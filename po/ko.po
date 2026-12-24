@@ -1,0 +1,4187 @@
+#
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/bz-addons-dialog.blp:172 src/bz-full-view.blp:266
+#: src/context-tile-callbacks.c:142
+msgid "Download"
+msgstr "다운로드"
+
+#. Translators: As in 'The app is installed'.
+#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:361 src/bz-full-view.blp:281
+#: src/bz-nxpm-page.blp:21 src/bz-releases-list.c:203
+msgid "Installed"
+msgstr "설치됨"
+
+#: src/bz-addons-dialog.c:346 src/bz-full-view.c:607 src/bz-section-view.blp:72
+msgid "Show More"
+msgstr "더 보기"
+
+#: src/bz-app-size-dialog.c:111 src/bz-bundle-install-dialog.c:183
+#: src/context-tile-callbacks.c:104 src/context-tile-callbacks.c:401
+#: src/context-tile-callbacks.c:423
+msgid "N/A"
+msgstr "해당 없음"
+
+#. Translators: Put one translator per line, in the form NAME <EMAIL>, YEAR1,
+#. YEAR2
+#: src/bz-application.c:804
+msgid "translator-credits"
+msgstr ""
+"차영호 <ganadist@gmail.com>\n"
+"류창우 <cwryu@debian.org>\n"
+"오창석 <changseok@gnome.org>"
+
+#: src/bz-application.c:1105
+msgid "Later"
+msgstr "나중에"
+
+#: src/bz-apps-page.blp:97 src/bz-full-view.c:212
+msgid "Show All"
+msgstr "모두 표시"
+
+#: src/bz-bulk-install-dialog.c:117 src/bz-transaction-dialog.c:199
+#: src/bz-transaction-dialog.c:244
+msgid "_Cancel"
+msgstr "취소(_C)"
+
+#: src/bz-bundle-install-dialog.blp:440 src/bz-bundle-install-dialog.blp:526
+#: src/bz-rich-app-tile.blp:199 src/bz-transaction-tile.blp:328
+msgid "Open"
+msgstr "열기"
+
+#: src/bz-curated-view.blp:49
+msgid "Offline"
+msgstr "오프라인"
+
+#: src/bz-entry-group-util.c:80 src/bz-nxpm-page.blp:144
+#: src/bz-rich-app-tile.blp:231
+msgid "Cancel"
+msgstr "취소"
+
+#: src/bz-error-dialog.blp:36 src/bz-safety-dialog.blp:100 src/error.c:69
+#: src/error.c:88 src/update-worker.c:495
+msgid "Details"
+msgstr "세부사항"
+
+#: src/bz-error-dialog.blp:48
+msgid "Copy"
+msgstr "복사"
+
+#: src/bz-favorites-page.blp:5 src/bz-window.blp:311
+msgid "Favorites"
+msgstr "즐겨 찾기"
+
+#: src/bz-featured-carousel.blp:33
+msgid "Previous"
+msgstr "이전"
+
+#: src/bz-featured-carousel.blp:57
+msgid "Next"
+msgstr "다음"
+
+#: src/bz-flathub-category.c:95
+msgid "Editing"
+msgstr "편집"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-flathub-category.c:98 src/bz-search-pill-list.c:77
+msgid "Music"
+msgstr "음악"
+
+#: src/bz-flathub-category.c:109
+msgid "Action"
+msgstr "액션"
+
+#: src/bz-flathub-category.c:112
+msgid "Blocks"
+msgstr "블록"
+
+#: src/bz-flathub-category.c:113
+msgid "Board"
+msgstr "보드"
+
+#: src/bz-flathub-category.c:119
+msgid "Simulation"
+msgstr "시뮬레이션"
+
+#: src/bz-flathub-category.c:128
+msgid "Mail"
+msgstr "메일"
+
+#: src/bz-flathub-category.c:134
+msgid "Media"
+msgstr "미디어"
+
+#: src/bz-flathub-category.c:136
+msgid "Learn"
+msgstr "학습"
+
+#: src/bz-flathub-category.c:137
+msgid "Play"
+msgstr "재생"
+
+#: src/bz-flathub-category.c:138
+msgid "Create"
+msgstr "만들기"
+
+#: src/bz-flathub-category.c:142
+msgid "System"
+msgstr "시스템"
+
+#: src/bz-flathub-category.c:143
+msgid "Utilities"
+msgstr "유틸리티"
+
+#: src/bz-flathub-category.c:143 src/bz-flathub-page.blp:434
+msgid "Tools"
+msgstr "도구"
+
+#: src/bz-flathub-category.c:146 src/bz-flathub-page.blp:161
+msgid "Recently Added"
+msgstr "최근 추가됨"
+
+#: src/bz-flathub-category.c:146 src/bz-flathub-page.blp:118
+msgid "New"
+msgstr "새로 만들기"
+
+#: src/bz-flathub-category.c:147 src/bz-flathub-page.blp:149
+msgid "Recently Updated"
+msgstr "최근 업데이트됨"
+
+#: src/bz-flathub-category.c:148
+msgid "Mobile"
+msgstr "모바일"
+
+#: src/bz-full-view.blp:673
+msgid "Links"
+msgstr "링크"
+
+#: src/bz-install-controls.blp:94
+msgid "_Open"
+msgstr "열기(_O)"
+
+#: src/bz-install-controls.blp:117 src/bz-transaction-dialog.c:200
+msgid "_Remove"
+msgstr "제거(_R)"
+
+#: src/bz-install-controls.blp:148 src/bz-nxpm-page.c:249
+msgid "Update"
+msgstr "업데이트"
+
+#: src/bz-install-controls.blp:170 src/bz-installed-tile.blp:106
+#: src/bz-nxpm-page.c:254
+msgid "Remove"
+msgstr "제거"
+
+#: src/bz-library-page.blp:113
+msgid "Downloads"
+msgstr "다운로드"
+
+#: src/bz-library-page.blp:312
+msgid "Name"
+msgstr "이름"
+
+#: src/bz-library-page.blp:318
+msgid "Size"
+msgstr "크기"
+
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "업데이트"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:19
+msgid "Preferences"
+msgstr "환경설정"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "창"
+
+#. Translators: something happened less than a day ago
+#: src/bz-releases-list.c:119
+msgid "Today"
+msgstr "오늘"
+
+#: src/bz-releases-list.c:193
+#, c-format
+msgid "Version %s"
+msgstr "버전 %s"
+
+#: src/bz-screenshot-page.blp:73
+msgid "Back"
+msgstr "뒤로"
+
+#: src/bz-screenshot-page.blp:201
+msgid "Zoom Out"
+msgstr "축소"
+
+#: src/bz-screenshot-page.blp:211
+msgid "Zoom In"
+msgstr "확대"
+
+#: src/bz-search-filter-popover.blp:64
+msgid "Categories"
+msgstr "범주"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:67
+msgid "Browser"
+msgstr "브라우저"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:72
+msgid "Video"
+msgstr "비디오"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:92
+msgid "Calendar"
+msgstr "달력"
+
+#: src/bz-stats-dialog.blp:28
+msgid "Timeline"
+msgstr "타임라인"
+
+#: src/bz-subcategory-list.c:77
+msgid "No Results Found"
+msgstr "결과를 찾을 수 없음"
+
+#: src/bz-transaction-dialog.c:117 src/context-tile-callbacks.c:251
+#: src/context-tile-callbacks.c:256 src/context-tile-callbacks.c:284
+#: src/context-tile-callbacks.c:293
+msgid "Unknown"
+msgstr "알 수 없음"
+
+#: src/bz-transaction-tile.blp:235
+msgid "Done"
+msgstr "완료"
+
+#: src/bz-transaction-tile.blp:283
+msgid "Error"
+msgstr "오류"
+
+#: src/bz-transaction-tile.blp:351
+msgid "Show Details"
+msgstr "세부 정보 표시"
+
+#. Translators: .
+#: src/bz-window.blp:122
+msgid "Library"
+msgstr "라이브러리"
+
+#: src/bz-window.blp:137
+msgid "Search"
+msgstr "검색"
+
+#: src/bz-window.blp:213
+msgid "Main Menu"
+msgstr "주 메뉴"
+
+#: src/bz-window.blp:284
+msgid "_Preferences"
+msgstr "환경설정(_P)"
+
+#: src/bz-window.blp:289
+msgid "_Keyboard Shortcuts"
+msgstr "키보드 바로 가기(_K)"
+
+#: data/os.nodalix.Store.desktop.in:20
+msgid "New Window"
+msgstr "새 창"
+
+#: src/bz-other-sources-list.vala:54
+msgid "User"
+msgstr "사용자"
+
+#: src/bz-addon-tile.blp:62 src/bz-installed-tile.blp:53
+#: src/bz-rich-app-tile.blp:142
+msgid "Stopped Receiving Updates"
+msgstr "업데이트 수신이 중단됨"
+
+#: src/bz-addon-tile.c:168 src/bz-favorites-tile.c:155
+msgctxt "Install Controls"
+msgid "Uninstall"
+msgstr "제거"
+
+#: src/bz-addon-tile.c:170 src/bz-bundle-install-dialog.blp:148
+#: src/bz-bundle-install-dialog.blp:162 src/bz-favorites-tile.c:157
+#: src/bz-install-controls.blp:49
+msgctxt "Install Controls"
+msgid "Install"
+msgstr "설치"
+
+#: src/bz-addons-dialog.blp:7
+msgid "Add-on"
+msgstr "추가 기능"
+
+#: src/bz-addons-dialog.blp:15 src/bz-addons-dialog.blp:22
+#: src/bz-addons-dialog.blp:71 src/bz-installed-tile.blp:93
+msgid "Manage Add-Ons"
+msgstr "추가 기능 관리"
+
+#: src/bz-addons-dialog.blp:81
+msgid "No Add-Ons Visible"
+msgstr "표시되는 추가 기능 없음"
+
+#: src/bz-addons-dialog.blp:82
+msgid ""
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
+msgstr ""
+"현재 필터 설정으로 인해 알려진 모든 추가 기능이 숨겨져 있습니다. 설정을 조정"
+"해 보세요."
+
+#: src/bz-addons-dialog.blp:89
+msgid "Add-on Page"
+msgstr "추가 기능 페이지"
+
+#: src/bz-addons-dialog.blp:221 src/bz-full-view.blp:405
+msgid "Downloads/Month"
+msgstr "월간 다운로드"
+
+#: src/bz-addons-dialog.blp:247 src/bz-full-view.blp:438
+msgid "Stopped Receiving Core Updates"
+msgstr "핵심 업데이트 수신이 중단됨"
+
+#: src/bz-addons-dialog.blp:261
+msgid ""
+"This add-on uses a runtime that no longer receives updates or security "
+"fixes. It may become unsafe to use."
+msgstr ""
+"이 추가 기능은 더 이상 업데이트나 보안 수정을 받지 않는 런타임을 사용합니다. "
+"사용하기 안전하지 않을 수 있습니다."
+
+#: src/bz-addons-dialog.blp:344 src/bz-full-view.blp:599
+msgid "Other Sources"
+msgstr "기타 소스"
+
+#: src/bz-addons-dialog.c:332
+#, c-format
+msgid "Add-on for %s"
+msgstr "%s용 추가 기능"
+
+#: src/bz-addons-dialog.c:346 src/bz-full-view.c:607
+msgid "Show Less"
+msgstr "간략히 보기"
+
+#: src/bz-addons-dialog.c:396
+msgid "Download Stats"
+msgstr "다운로드 통계"
+
+#: src/bz-age-rating-dialog.blp:7 src/bz-age-rating-dialog.blp:31
+#: src/bz-age-rating-dialog.c:737 src/context-tile-callbacks.c:194
+#: src/context-tile-callbacks.c:201
+msgid "Age Rating"
+msgstr "연령 등급"
+
+#: src/bz-age-rating-dialog.c:88
+msgid "Cartoon Violence"
+msgstr "만화 스타일 폭력"
+
+#: src/bz-age-rating-dialog.c:90
+msgid "No information regarding cartoon violence"
+msgstr "만화 스타일 폭력에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:94
+msgid "Fantasy Violence"
+msgstr "판타지 폭력"
+
+#: src/bz-age-rating-dialog.c:96
+msgid "No information regarding fantasy violence"
+msgstr "판타지 폭력에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:100
+msgid "Realistic Violence"
+msgstr "사실적 폭력"
+
+#: src/bz-age-rating-dialog.c:102
+msgid "No information regarding realistic violence"
+msgstr "사실적 폭력에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:106
+msgid "Violence Depicting Bloodshed"
+msgstr "피를 묘사하는 폭력"
+
+#: src/bz-age-rating-dialog.c:108
+msgid "No information regarding bloodshed"
+msgstr "피 묘사에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:112
+msgid "Sexual Violence"
+msgstr "성적 폭력"
+
+#: src/bz-age-rating-dialog.c:114
+msgid "No information regarding sexual violence"
+msgstr "성적 폭력에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:118
+msgid "Alcohol"
+msgstr "알코올"
+
+#: src/bz-age-rating-dialog.c:120
+msgid "No information regarding references to alcohol"
+msgstr "알코올 언급에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:124
+msgid "Narcotics"
+msgstr "마약"
+
+#: src/bz-age-rating-dialog.c:126
+msgid "No information regarding references to illicit drugs"
+msgstr "불법 약물 언급에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:130
+msgid "Tobacco"
+msgstr "담배"
+
+#: src/bz-age-rating-dialog.c:132
+msgid "No information regarding references to tobacco products"
+msgstr "담배 제품 언급에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:136 src/bz-age-rating-dialog.c:475
+msgid "Nudity"
+msgstr "나체"
+
+#: src/bz-age-rating-dialog.c:138
+msgid "No information regarding nudity of any sort"
+msgstr "어떤 형태의 나체에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:142
+msgid "Sexual Themes"
+msgstr "성적 주제"
+
+#: src/bz-age-rating-dialog.c:144
+msgid "No information regarding references to or depictions of sexual nature"
+msgstr "성적 성격의 언급이나 묘사에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:148
+msgid "Profanity"
+msgstr "욕설"
+
+#: src/bz-age-rating-dialog.c:150
+msgid "No information regarding profanity of any kind"
+msgstr "어떤 종류의 욕설에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:154
+msgid "Inappropriate Humor"
+msgstr "부적절한 유머"
+
+#: src/bz-age-rating-dialog.c:156
+msgid "No information regarding inappropriate humor"
+msgstr "부적절한 유머에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:160
+msgid "Discrimination"
+msgstr "차별"
+
+#: src/bz-age-rating-dialog.c:162
+msgid "No information regarding discriminatory language of any kind"
+msgstr "어떤 종류의 차별적 언어에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:166
+msgid "Advertising"
+msgstr "광고"
+
+#: src/bz-age-rating-dialog.c:168
+msgid "No information regarding advertising of any kind"
+msgstr "어떤 종류의 광고에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:172
+msgid "Gambling"
+msgstr "도박"
+
+#: src/bz-age-rating-dialog.c:174
+msgid "No information regarding gambling of any kind"
+msgstr "어떤 종류의 도박에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:178
+msgid "Purchasing"
+msgstr "구매"
+
+#: src/bz-age-rating-dialog.c:180
+msgid "No information regarding the ability to spend money"
+msgstr "돈을 쓸 수 있는 기능에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:184
+msgid "Chat Between Users"
+msgstr "사용자 간 채팅"
+
+#: src/bz-age-rating-dialog.c:186
+msgid "No information regarding ways to chat with other users"
+msgstr "다른 사용자와 채팅하는 방법에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:190
+msgid "Audio Chat Between Users"
+msgstr "사용자 간 음성 채팅"
+
+#: src/bz-age-rating-dialog.c:192
+msgid "No information regarding ways to talk with other users"
+msgstr "다른 사용자와 대화하는 방법에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:196
+msgid "Contact Details"
+msgstr "연락처 정보"
+
+#: src/bz-age-rating-dialog.c:198
+msgid ""
+"No information regarding sharing of social network usernames or email "
+"addresses"
+msgstr "소셜 네트워크 사용자 이름이나 이메일 주소 공유에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:202
+msgid "Identifying Information"
+msgstr "식별 정보"
+
+#: src/bz-age-rating-dialog.c:204
+msgid "No information regarding sharing of user information with third parties"
+msgstr "제3자와의 사용자 정보 공유에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:208
+msgid "Location Sharing"
+msgstr "위치 공유"
+
+#: src/bz-age-rating-dialog.c:210
+msgid "No information regarding sharing of physical location with other users"
+msgstr "다른 사용자와의 실제 위치 공유에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:214
+msgid "Prostitution"
+msgstr "매춘"
+
+#: src/bz-age-rating-dialog.c:216
+msgid "No information regarding references to prostitution"
+msgstr "매춘 언급에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:220
+msgid "Adultery"
+msgstr "간통"
+
+#: src/bz-age-rating-dialog.c:222
+msgid "No information regarding references to adultery"
+msgstr "간통 언급에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:226
+msgid "Sexualized Characters"
+msgstr "성적으로 묘사된 캐릭터"
+
+#: src/bz-age-rating-dialog.c:228
+msgid "No information regarding sexualized characters"
+msgstr "성적으로 묘사된 캐릭터에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:232
+msgid "Desecration"
+msgstr "모독"
+
+#: src/bz-age-rating-dialog.c:234
+msgid "No information regarding references to desecration"
+msgstr "모독 언급에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:238
+msgid "Human Remains"
+msgstr "시신"
+
+#: src/bz-age-rating-dialog.c:240
+msgid "No information regarding visible dead human remains"
+msgstr "눈에 보이는 시신에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:244
+msgid "Slavery"
+msgstr "노예제"
+
+#: src/bz-age-rating-dialog.c:246
+msgid "No information regarding references to slavery"
+msgstr "노예제 언급에 대한 정보 없음"
+
+#: src/bz-age-rating-dialog.c:424
+msgid "Does not include references to drugs"
+msgstr "약물 관련 내용을 포함하지 않음"
+
+#: src/bz-age-rating-dialog.c:426
+msgid ""
+"Does not include swearing, profanity, and other kinds of strong language"
+msgstr "욕설, 비속어 및 기타 강한 언어를 포함하지 않음"
+
+#: src/bz-age-rating-dialog.c:428
+msgid "Does not include ads or monetary transactions"
+msgstr "광고나 금전 거래를 포함하지 않음"
+
+#: src/bz-age-rating-dialog.c:430
+msgid "Does not include sex or nudity"
+msgstr "성적 내용이나 나체를 포함하지 않음"
+
+#: src/bz-age-rating-dialog.c:432
+msgid "Does not include uncontrolled chat functionality"
+msgstr "제어되지 않는 채팅 기능을 포함하지 않음"
+
+#: src/bz-age-rating-dialog.c:434
+msgid "Does not include violence"
+msgstr "폭력을 포함하지 않음"
+
+#: src/bz-age-rating-dialog.c:469
+msgid "Drugs"
+msgstr "마약"
+
+#: src/bz-age-rating-dialog.c:471
+msgid "Strong Language"
+msgstr "강한 언어"
+
+#: src/bz-age-rating-dialog.c:473
+msgid "Money"
+msgstr "돈"
+
+#: src/bz-age-rating-dialog.c:477
+msgid "Social"
+msgstr "소셜"
+
+#: src/bz-age-rating-dialog.c:479
+msgid "Violence"
+msgstr "폭력"
+
+#. Translators: Age rating format, e.g. "12+" for ages 12 and up
+#: src/bz-age-rating-dialog.c:686 src/context-tile-callbacks.c:184
+#, c-format
+msgid "%d+"
+msgstr "%d+"
+
+#: src/bz-age-rating-dialog.c:712
+msgctxt "Age rating"
+msgid "All"
+msgstr "전체"
+
+#: src/bz-age-rating-dialog.c:748
+#, c-format
+msgid "%s has an unknown age rating"
+msgstr "%s의 연령 등급을 알 수 없음"
+
+#: src/bz-age-rating-dialog.c:754
+#, c-format
+msgid "%s is suitable for everyone"
+msgstr "%s은(는) 모든 연령에 적합함"
+
+#: src/bz-age-rating-dialog.c:757
+#, c-format
+msgid "%s is suitable for young children"
+msgstr "%s은(는) 어린아이에게 적합함"
+
+#: src/bz-age-rating-dialog.c:760
+#, c-format
+msgid "%s is suitable for children"
+msgstr "%s은(는) 아동에게 적합함"
+
+#: src/bz-age-rating-dialog.c:763
+#, c-format
+msgid "%s is suitable for teenagers"
+msgstr "%s은(는) 청소년에게 적합함"
+
+#: src/bz-age-rating-dialog.c:766
+#, c-format
+msgid "%s is suitable for adults"
+msgstr "%s은(는) 성인에게 적합함"
+
+#: src/bz-age-rating-dialog.c:769
+#, c-format
+msgid "%s is suitable for %s"
+msgstr "%s은(는) %s에 적합함"
+
+#: src/bz-age-rating-dialog.c:868
+#, c-format
+msgid "%s • %s"
+msgstr "%s • %s"
+
+#: src/bz-app-permissions.c:175
+#, c-format
+msgid "System folder %s"
+msgstr "시스템 폴더 %s"
+
+#: src/bz-app-permissions.c:177
+#, c-format
+msgid "Home subfolder %s"
+msgstr "홈 하위 폴더 %s"
+
+#: src/bz-app-permissions.c:179
+msgid "Host system folders"
+msgstr "호스트 시스템 폴더"
+
+#: src/bz-app-permissions.c:181
+msgid "Host system configuration from /etc"
+msgstr "/etc의 호스트 시스템 설정"
+
+#: src/bz-app-permissions.c:184
+#, c-format
+msgid "Desktop subfolder %s"
+msgstr "바탕화면 하위 폴더 %s"
+
+#: src/bz-app-permissions.c:185
+msgid "Desktop folder"
+msgstr "바탕화면 폴더"
+
+#: src/bz-app-permissions.c:188
+#, c-format
+msgid "Documents subfolder %s"
+msgstr "문서 하위 폴더 %s"
+
+#: src/bz-app-permissions.c:189
+msgid "Documents folder"
+msgstr "문서 폴더"
+
+#: src/bz-app-permissions.c:192
+#, c-format
+msgid "Music subfolder %s"
+msgstr "음악 하위 폴더 %s"
+
+#: src/bz-app-permissions.c:193
+msgid "Music folder"
+msgstr "음악 폴더"
+
+#: src/bz-app-permissions.c:196
+#, c-format
+msgid "Pictures subfolder %s"
+msgstr "사진 하위 폴더 %s"
+
+#: src/bz-app-permissions.c:197
+msgid "Pictures folder"
+msgstr "사진 폴더"
+
+#: src/bz-app-permissions.c:200
+#, c-format
+msgid "Public Share subfolder %s"
+msgstr "공유 폴더 하위 폴더 %s"
+
+#: src/bz-app-permissions.c:201
+msgid "Public Share folder"
+msgstr "공유 폴더"
+
+#: src/bz-app-permissions.c:204
+#, c-format
+msgid "Videos subfolder %s"
+msgstr "비디오 하위 폴더 %s"
+
+#: src/bz-app-permissions.c:205
+msgid "Videos folder"
+msgstr "비디오 폴더"
+
+#: src/bz-app-permissions.c:208
+#, c-format
+msgid "Templates subfolder %s"
+msgstr "템플릿 하위 폴더 %s"
+
+#: src/bz-app-permissions.c:209
+msgid "Templates folder"
+msgstr "템플릿 폴더"
+
+#: src/bz-app-permissions.c:212
+#, c-format
+msgid "User cache subfolder %s"
+msgstr "사용자 캐시 하위 폴더 %s"
+
+#: src/bz-app-permissions.c:213
+msgid "User cache folder"
+msgstr "사용자 캐시 폴더"
+
+#: src/bz-app-permissions.c:216
+#, c-format
+msgid "User configuration subfolder %s"
+msgstr "사용자 설정 하위 폴더 %s"
+
+#: src/bz-app-permissions.c:217
+msgid "User configuration folder"
+msgstr "사용자 설정 폴더"
+
+#: src/bz-app-permissions.c:220
+#, c-format
+msgid "User data subfolder %s"
+msgstr "사용자 데이터 하위 폴더 %s"
+
+#: src/bz-app-permissions.c:221
+msgid "User data folder"
+msgstr "사용자 데이터 폴더"
+
+#: src/bz-app-permissions.c:224
+#, c-format
+msgid "User runtime subfolder %s"
+msgstr "사용자 런타임 하위 폴더 %s"
+
+#: src/bz-app-permissions.c:225
+msgid "User runtime folder"
+msgstr "사용자 런타임 폴더"
+
+#: src/bz-app-permissions.c:227
+#, c-format
+msgid "Filesystem access to %s"
+msgstr "%s에 대한 파일 시스템 접근"
+
+#: src/bz-app-permissions.c:229
+msgid "Unknown filesystem path"
+msgstr "알 수 없는 파일 시스템 경로"
+
+#: src/bz-app-size-dialog.blp:30 src/bz-app-size-dialog.blp:71
+msgid "Download Size"
+msgstr "다운로드 크기"
+
+#: src/bz-app-size-dialog.blp:40 src/bz-app-size-dialog.blp:99
+msgid "Installed Size"
+msgstr "설치된 크기"
+
+#: src/bz-app-size-dialog.blp:72
+msgid "Amount to download from the internet"
+msgstr "인터넷에서 다운로드할 양"
+
+#: src/bz-app-size-dialog.blp:100
+msgid "Size on Disk"
+msgstr "디스크 사용량"
+
+#: src/bz-app-size-dialog.blp:202
+msgid "Open user data folder"
+msgstr "사용자 데이터 폴더 열기"
+
+#: src/bz-app-size-dialog.blp:212
+msgid "Your User Data"
+msgstr "사용자 데이터"
+
+#: src/bz-app-size-dialog.blp:213
+msgid "Caches, settings, and other app data"
+msgstr "캐시, 설정 및 기타 앱 데이터"
+
+#: src/bz-app-size-dialog.blp:233
+msgid "Cache"
+msgstr "캐시"
+
+#: src/bz-app-size-dialog.blp:234
+msgid "Temporary cached data"
+msgstr "임시 캐시 데이터"
+
+#: src/bz-app-size-dialog.blp:246
+msgid "Clear Cache"
+msgstr "캐시 지우기"
+
+#: src/bz-app-size-dialog.c:99
+msgid "Installed Runtime Size"
+msgstr "설치된 런타임 크기"
+
+#: src/bz-app-size-dialog.c:99
+msgid "Runtime Download Size"
+msgstr "런타임 다운로드 크기"
+
+#: src/bz-app-size-dialog.c:195 src/bz-app-size-dialog.c:208
+msgid "Storage"
+msgstr "저장 공간"
+
+#: src/bz-app-tile.blp:55 src/bz-developer-badge.c:98
+#: src/bz-rich-app-tile.blp:106 src/bz-rich-app-tile.c:441
+msgid "Verified"
+msgstr "확인됨"
+
+#. Translators: Name of the application; translate it (Spanish: "Tienda").
+#. Translators: This is the name of the application, like "App Store" or
+#. * "Mail" on other systems: translate it (Spanish: "Tienda").
+#: src/bz-application.c:799 src/bz-window.blp:55 src/bz-window.blp:201
+#: src/bz-window.c:436 src/bz-window.c:437
+msgid "Store"
+msgstr "스토어"
+
+#: src/bz-application.c:814
+msgid "Special Thanks"
+msgstr "특별 감사"
+
+#: src/bz-application.c:884
+msgid "Logged Out Successfully!"
+msgstr "로그아웃되었습니다!"
+
+#: src/bz-application.c:1055
+msgid "Performing setup…"
+msgstr "설정 중…"
+
+#: src/bz-application.c:1097
+msgid "Set Up Flathub?"
+msgstr "Flathub을 설정하시겠습니까?"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"이 시스템에서는 Flathub이 설정되지 않았습니다. 사용할 수 없는 동안에는 스토어"
+"에서 앱을 찾아보고 설치할 수 없습니다.\n"
+"\n"
+"이미 설치된 앱을 찾아보고 제거하려면 여전히 스토어를 사용할 수 있습니다."
+
+#: src/bz-application.c:1106
+msgid "Set Up Flathub"
+msgstr "Flathub 설정"
+
+#: src/bz-application.c:1728
+msgid "A backend error occurred"
+msgstr "백엔드 오류가 발생했습니다"
+
+#: src/bz-application.c:1935 src/bz-application.c:4344
+msgid "Refreshing…"
+msgstr "새로 고치는 중…"
+
+#: src/bz-application.c:2096
+#, c-format
+msgid "Loading %d apps…"
+msgstr "앱 %d개 불러오는 중…"
+
+#: src/bz-application.c:2157 src/bz-application.c:2234
+msgid "Failed to open file"
+msgstr "파일을 열지 못했습니다"
+
+#: src/bz-application.c:2248
+msgid "Failed to load metainfo"
+msgstr "메타인포를 불러오지 못했습니다"
+
+#: src/bz-application.c:2374
+msgid "An initialization error occurred"
+msgstr "초기화 오류가 발생했습니다"
+
+#: src/bz-application.c:2782
+msgid "Checking for updates…"
+msgstr "업데이트 확인 중…"
+
+#: src/bz-application.c:2897
+msgid "Failed to check for updates"
+msgstr "업데이트를 확인하지 못했습니다"
+
+#: src/bz-application.c:4117
+msgid "Could not find app"
+msgstr "앱을 찾을 수 없습니다"
+
+#: src/bz-application.c:4339
+#, c-format
+msgid "Loading %d app…"
+msgid_plural "Loading %d apps…"
+msgstr[0] "앱 %d개 불러오는 중…"
+
+#: src/bz-application.c:4346
+msgid "Writing to cache…"
+msgstr "캐시에 쓰는 중…"
+
+#: src/bz-apps-page.c:214
+#, c-format
+msgid "All \"%s\""
+msgstr "\"%s\" 전체"
+
+#: src/bz-apps-page.c:462 src/bz-subcategory-list.c:88
+#, c-format
+msgid "%d Applications"
+msgstr "앱 %d개"
+
+#: src/bz-article.blp:86
+msgid "Failed to Load Article"
+msgstr "문서를 불러오지 못했습니다"
+
+#: src/bz-bulk-install-dialog.c:88
+msgid "All apps are already installed"
+msgstr "모든 앱이 이미 설치되어 있습니다"
+
+#: src/bz-bulk-install-dialog.c:90
+msgid "_OK"
+msgstr "_확인"
+
+#: src/bz-bulk-install-dialog.c:106
+#, c-format
+msgid "Install %u App?"
+msgid_plural "Install %u Apps?"
+msgstr[0] "앱 %u개를 설치하시겠습니까?"
+
+#: src/bz-bulk-install-dialog.c:114
+msgid ""
+"The following will be installed. Additional shared components may also be "
+"installed"
+msgstr "다음 항목이 설치됩니다. 추가 공유 구성 요소도 함께 설치될 수 있습니다"
+
+#: src/bz-bulk-install-dialog.c:115
+#, c-format
+msgid "%d addons will be installed."
+msgstr "추가 기능 %d개가 설치됩니다."
+
+#: src/bz-bulk-install-dialog.c:116
+msgid "Additionally, addons will be installed."
+msgstr "추가 기능도 함께 설치됩니다."
+
+#: src/bz-bulk-install-dialog.c:118
+msgid "_Install All"
+msgstr "모두 설치(_I)"
+
+#: src/bz-bundle-install-dialog.blp:20 src/bz-bundle-install-dialog.blp:26
+msgid "Bundle Installation"
+msgstr "번들 설치"
+
+#: src/bz-bundle-install-dialog.blp:198
+msgid "Additional dependencies may take extra space"
+msgstr "추가 종속 요소는 더 많은 공간을 차지할 수 있습니다"
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"이 앱을 설치하려면 새 소프트웨어 소스를 추가해야 할 수 있습니다. 이 소스의 다"
+"른 앱도 스토어에 표시됩니다.\n"
+"\n"
+"신뢰할 수 있는 경우에만 이 소스를 추가하세요."
+
+#: src/bz-bundle-install-dialog.blp:414
+msgid "Successfully Installed!"
+msgstr "설치 완료!"
+
+#: src/bz-bundle-install-dialog.blp:450 src/bz-bundle-install-dialog.blp:536
+msgid "Show App Details"
+msgstr "앱 세부 정보 표시"
+
+#: src/bz-bundle-install-dialog.blp:501
+msgid "Already Installed"
+msgstr "이미 설치됨"
+
+#: src/bz-bundle-install-dialog.blp:548
+msgid "Installation Failed"
+msgstr "설치 실패"
+
+#: src/bz-bundle-install-dialog.c:166
+msgid "Unknown install size"
+msgstr "설치 크기를 알 수 없음"
+
+#: src/bz-bundle-install-dialog.c:169
+#, c-format
+msgid "About %s to install"
+msgstr "설치에 약 %s 필요"
+
+#: src/bz-bundle-install-dialog.c:212
+msgid "No special permissions"
+msgstr "특별한 권한 없음"
+
+#: src/bz-curated-view.blp:27
+msgid "No Curation"
+msgstr "큐레이션 없음"
+
+#: src/bz-curated-view.blp:29
+msgid ""
+"There is no curation information provided on this system. You can still "
+"browse apps on Flathub"
+msgstr ""
+"이 시스템에는 큐레이션 정보가 없습니다. 여전히 Flathub에서 앱을 찾아볼 수 있"
+"습니다"
+
+#: src/bz-curated-view.blp:33
+msgid "Browse Flathub"
+msgstr "Flathub 둘러보기"
+
+#: src/bz-developer-badge.c:94 src/bz-developer-badge.c:98
+msgid "Not Verified"
+msgstr "확인되지 않음"
+
+#: src/bz-developer-badge.c:213
+msgid "Developer information not available."
+msgstr "개발자 정보를 사용할 수 없습니다."
+
+#: src/bz-developer-badge.c:219 src/bz-developer-badge.c:233
+#, c-format
+msgid ""
+"The ownership of the %s app ID has not been verified and it may be a "
+"community package."
+msgstr "%s 앱 ID의 소유권이 확인되지 않았으며 커뮤니티 패키지일 수 있습니다."
+
+#: src/bz-developer-badge.c:237
+#, c-format
+msgid ""
+"The ownership of the %s app ID has been manually verified by the Flathub "
+"team."
+msgstr "%s 앱 ID의 소유권은 Flathub 팀이 수동으로 확인했습니다."
+
+#: src/bz-developer-badge.c:253
+#, c-format
+msgid ""
+"The ownership of the %1$s app ID has been verified by <b>%2$s</b> on "
+"<b>%3$s</b>."
+msgstr "%1$s 앱 ID의 소유권은 <b>%3$s</b>에서 <b>%2$s</b>이(가) 확인했습니다."
+
+#: src/bz-developer-badge.c:260
+#, c-format
+msgid "The ownership of the %1$s app ID has been verified using %2$s."
+msgstr "%1$s 앱 ID의 소유권은 %2$s을(를) 사용하여 확인되었습니다."
+
+#: src/bz-developer-badge.c:264
+#, c-format
+msgid "The ownership of the %s app ID has been verified."
+msgstr "%s 앱 ID의 소유권이 확인되었습니다."
+
+#: src/bz-entry-group-util.c:73
+msgid "Choose an Installation"
+msgstr "설치 선택"
+
+#: src/bz-entry-group-util.c:76
+msgid ""
+"You have multiple versions of this app installed. Which one would you like "
+"to proceed with?"
+msgstr "이 앱의 여러 버전이 설치되어 있습니다. 어떤 버전으로 진행하시겠습니까?"
+
+#: src/bz-error-dialog.c:56
+msgid "Copied!"
+msgstr "복사됨!"
+
+#: src/bz-favorite-button.blp:13
+msgid "Favorite Count"
+msgstr "즐겨찾기 수"
+
+#: src/bz-favorite-button.c:391
+msgid "Failed to update favorite"
+msgstr "즐겨찾기를 업데이트하지 못했습니다"
+
+#: src/bz-favorite-button.c:438
+msgid "Log in with Flathub to manage favorites"
+msgstr "즐겨찾기를 관리하려면 Flathub에 로그인하세요"
+
+#: src/bz-favorite-button.c:444
+msgid "Log In"
+msgstr "로그인"
+
+#: src/bz-favorites-page.blp:16 src/bz-section-view.blp:87
+msgid "Install All"
+msgstr "모두 설치"
+
+#: src/bz-favorites-page.blp:46
+msgid "No Favorites"
+msgstr "즐겨찾기 없음"
+
+#: src/bz-favorites-page.blp:47
+msgid "Applications you mark as favorite will appear here"
+msgstr "즐겨찾기로 표시한 앱이 여기에 표시됩니다"
+
+#: src/bz-favorites-tile.blp:57
+msgid "Support This Application"
+msgstr "이 앱 지원하기"
+
+#: src/bz-favorites-tile.blp:104
+msgid "Remove From Favorites"
+msgstr "즐겨찾기에서 제거"
+
+#: src/bz-favorites-tile.c:353
+msgid "Failed to remove favorite"
+msgstr "즐겨찾기를 제거하지 못했습니다"
+
+#: src/bz-flathub-category.c:96
+msgid "Midi"
+msgstr "MIDI"
+
+#: src/bz-flathub-category.c:97
+msgid "Mixer"
+msgstr "믹서"
+
+#: src/bz-flathub-category.c:99
+msgid "Player"
+msgstr "플레이어"
+
+#: src/bz-flathub-category.c:100
+msgid "Recorder"
+msgstr "녹음기"
+
+#: src/bz-flathub-category.c:101
+msgid "Sequencer"
+msgstr "시퀀서"
+
+#: src/bz-flathub-category.c:102
+msgid "Tuner"
+msgstr "튜너"
+
+#: src/bz-flathub-category.c:103
+msgid "TV"
+msgstr "TV"
+
+#: src/bz-flathub-category.c:108
+msgid "Emulation"
+msgstr "에뮬레이션"
+
+#: src/bz-flathub-category.c:110
+msgid "Adventure"
+msgstr "모험"
+
+#: src/bz-flathub-category.c:111
+msgid "Arcade"
+msgstr "아케이드"
+
+#: src/bz-flathub-category.c:114
+msgid "Card"
+msgstr "카드"
+
+#: src/bz-flathub-category.c:115
+msgid "Kids"
+msgstr "어린이"
+
+#: src/bz-flathub-category.c:116
+msgid "Logic"
+msgstr "논리"
+
+#: src/bz-flathub-category.c:117
+msgid "Role Playing"
+msgstr "역할 수행"
+
+#: src/bz-flathub-category.c:118
+msgid "Shooter"
+msgstr "슈팅"
+
+#: src/bz-flathub-category.c:120
+msgid "Sports"
+msgstr "스포츠"
+
+#: src/bz-flathub-category.c:121
+msgid "Strategy"
+msgstr "전략"
+
+#: src/bz-flathub-category.c:126
+msgid "Browsers"
+msgstr "브라우저"
+
+#: src/bz-flathub-category.c:127
+msgid "Chat"
+msgstr "채팅"
+
+#: src/bz-flathub-category.c:129
+msgid "File Sharing"
+msgstr "파일 공유"
+
+#: src/bz-flathub-category.c:134
+msgid "Audio & Video"
+msgstr "오디오 및 비디오"
+
+#: src/bz-flathub-category.c:134
+msgid "More Audio & Video"
+msgstr "오디오 및 비디오 더 보기"
+
+#: src/bz-flathub-category.c:135
+msgid "Developer Tools"
+msgstr "개발자 도구"
+
+#: src/bz-flathub-category.c:135
+msgid "Develop"
+msgstr "개발"
+
+#: src/bz-flathub-category.c:135
+msgid "More Developer Tools"
+msgstr "개발자 도구 더 보기"
+
+#: src/bz-flathub-category.c:136
+msgid "Education"
+msgstr "교육"
+
+#: src/bz-flathub-category.c:136
+msgid "More Education"
+msgstr "교육 더 보기"
+
+#: src/bz-flathub-category.c:137
+msgid "Gaming"
+msgstr "게임"
+
+#: src/bz-flathub-category.c:137
+msgid "More Gaming"
+msgstr "게임 더 보기"
+
+#: src/bz-flathub-category.c:138
+msgid "Graphics & Photography"
+msgstr "그래픽 및 사진"
+
+#: src/bz-flathub-category.c:138
+msgid "More Graphics & Photography"
+msgstr "그래픽 및 사진 더 보기"
+
+#: src/bz-flathub-category.c:139
+msgid "Networking"
+msgstr "네트워킹"
+
+#: src/bz-flathub-category.c:139
+msgid "Internet"
+msgstr "인터넷"
+
+#: src/bz-flathub-category.c:139
+msgid "More Networking"
+msgstr "네트워킹 더 보기"
+
+#: src/bz-flathub-category.c:140
+msgid "Productivity"
+msgstr "생산성"
+
+#: src/bz-flathub-category.c:140
+msgid "Work"
+msgstr "업무"
+
+#: src/bz-flathub-category.c:140
+msgid "More Productivity"
+msgstr "생산성 더 보기"
+
+#: src/bz-flathub-category.c:141
+msgid "Science"
+msgstr "과학"
+
+#: src/bz-flathub-category.c:141
+msgid "More Science"
+msgstr "과학 더 보기"
+
+#: src/bz-flathub-category.c:142
+msgid "More System"
+msgstr "시스템 더 보기"
+
+#: src/bz-flathub-category.c:143
+msgid "More Utilities"
+msgstr "유틸리티 더 보기"
+
+#: src/bz-flathub-category.c:144 src/bz-flathub-page.blp:106
+#: src/bz-flathub-page.blp:138
+msgid "Trending"
+msgstr "트렌딩"
+
+#: src/bz-flathub-category.c:144
+msgid "More Trending"
+msgstr "트렌딩 더 보기"
+
+#: src/bz-flathub-category.c:145 src/bz-flathub-page.blp:112
+#: src/bz-flathub-page.blp:173
+msgid "Popular"
+msgstr "인기"
+
+#: src/bz-flathub-category.c:145
+msgid "More Popular"
+msgstr "인기 더 보기"
+
+#: src/bz-flathub-category.c:146
+msgid "More New"
+msgstr "새로운 항목 더 보기"
+
+#: src/bz-flathub-category.c:147 src/bz-flathub-page.blp:124
+msgid "Updated"
+msgstr "업데이트됨"
+
+#: src/bz-flathub-category.c:147
+msgid "More Updated"
+msgstr "업데이트 더 보기"
+
+#: src/bz-flathub-category.c:148
+msgid "More Mobile"
+msgstr "모바일 더 보기"
+
+#: src/bz-flathub-category.c:149
+msgid "Adwaita"
+msgstr "Adwaita"
+
+#: src/bz-flathub-category.c:149
+msgid "More Adwaita"
+msgstr "Adwaita 더 보기"
+
+#: src/bz-flathub-category.c:150
+msgid "KDE Apps"
+msgstr "KDE 앱"
+
+#: src/bz-flathub-category.c:150
+msgid "More KDE Apps"
+msgstr "KDE 앱 더 보기"
+
+#: src/bz-flathub-category.c:151
+msgid "Made for COSMIC™"
+msgstr "COSMIC™용으로 제작됨"
+
+#: src/bz-flathub-category.c:151
+msgid "For COSMIC™"
+msgstr "COSMIC™용"
+
+#: src/bz-flathub-category.c:151
+msgid "More COSMIC Apps"
+msgstr "COSMIC 앱 더 보기"
+
+#: src/bz-flathub-category.c:152 src/bz-flathub-page.blp:416
+msgid "Games"
+msgstr "게임"
+
+#: src/bz-flathub-category.c:152 src/bz-flathub-page.blp:461
+msgid "More Games"
+msgstr "게임 더 보기"
+
+#: src/bz-flathub-category.c:153 src/bz-flathub-page.blp:422
+msgid "Emulators"
+msgstr "에뮬레이터"
+
+#: src/bz-flathub-category.c:153
+msgid "More Emulators"
+msgstr "에뮬레이터 더 보기"
+
+#: src/bz-flathub-category.c:154 src/bz-flathub-page.blp:428
+msgid "Launchers"
+msgstr "런처"
+
+#: src/bz-flathub-category.c:154
+msgid "More Game Launchers"
+msgstr "게임 런처 더 보기"
+
+#: src/bz-flathub-category.c:155
+msgid "Game Tools"
+msgstr "게임 도구"
+
+#: src/bz-flathub-category.c:155
+msgid "More Game Tools"
+msgstr "게임 도구 더 보기"
+
+#: src/bz-flathub-page.blp:22
+msgid "Flathub Not Added"
+msgstr "Flathub이 추가되지 않음"
+
+#: src/bz-flathub-page.blp:23
+msgid "The Flathub remote was not found on any of your Flatpak installations"
+msgstr "여러 Flatpak 설치에서 Flathub 원격 저장소를 찾을 수 없습니다"
+
+#: src/bz-flathub-page.blp:32
+msgid "Can't Reach Flathub"
+msgstr "Flathub에 연결할 수 없음"
+
+#: src/bz-flathub-page.blp:33
+msgid "You can still manage and search for apps."
+msgstr "앱을 계속 관리하고 검색할 수 있습니다."
+
+#: src/bz-flathub-page.blp:39
+msgid "Search Apps"
+msgstr "앱 검색"
+
+#: src/bz-flathub-page.blp:50
+msgid "Reconnect"
+msgstr "다시 연결"
+
+#: src/bz-flathub-page.blp:207
+msgid "App of the Day"
+msgstr "오늘의 앱"
+
+#: src/bz-flathub-page.blp:272
+msgid "On the Go"
+msgstr "이동 중"
+
+#: src/bz-flathub-page.blp:284
+msgid "Apps for your Linux phones and tablets"
+msgstr "Linux 휴대폰 및 태블릿용 앱"
+
+#: src/bz-flathub-page.blp:295 src/bz-flathub-page.blp:318
+msgid "More Mobile Apps"
+msgstr "모바일 앱 더 보기"
+
+#: src/bz-flathub-page.blp:378
+msgid "We​ ♥​ Games"
+msgstr "게임을 사랑합니다"
+
+#: src/bz-flathub-page.blp:391
+msgid "Games and apps to run your favorite titles"
+msgstr "좋아하는 타이틀을 실행할 게임과 앱"
+
+#: src/bz-full-view.blp:94
+msgid ""
+"This is a local preview, some details may differ from the published listing"
+msgstr "로컬 미리 보기입니다. 일부 세부 정보는 게시된 목록과 다를 수 있습니다"
+
+#: src/bz-full-view.blp:97
+msgid "Preview Store Appearance"
+msgstr "스토어 모양 미리 보기"
+
+#: src/bz-full-view.blp:223
+msgid "_Support"
+msgstr "지원(_S)"
+
+#: src/bz-full-view.blp:452
+msgid ""
+"This app uses a runtime that no longer receives updates or security fixes. "
+"It may become unsafe to use."
+msgstr ""
+"이 앱은 더 이상 업데이트나 보안 수정을 받지 않는 런타임을 사용합니다. 사용하"
+"기 안전하지 않을 수 있습니다."
+
+#: src/bz-full-view.blp:530
+msgid "Trash Data"
+msgstr "데이터 삭제"
+
+#: src/bz-full-view.blp:627
+msgid "Add-ons"
+msgstr "추가 기능"
+
+#: src/bz-full-view.blp:662
+msgid "More Add-Ons"
+msgstr "추가 기능 더 보기"
+
+#: src/bz-full-view.blp:704
+msgid "Similar Apps"
+msgstr "비슷한 앱"
+
+#: src/bz-full-view.c:179
+msgid "No URL"
+msgstr "URL 없음"
+
+#: src/bz-full-view.c:197
+msgid ""
+"This app has a FLOSS license, meaning the source code can be audited for "
+"safety."
+msgstr ""
+"이 앱은 FLOSS 라이선스를 가지고 있어 소스 코드를 안전성 점검을 위해 감사할 "
+"수 있습니다."
+
+#: src/bz-full-view.c:198
+msgid ""
+"This app has a proprietary license, meaning the source code is developed "
+"privately and cannot be audited by an independent third party."
+msgstr ""
+"이 앱은 독점 라이선스를 가지고 있어 소스 코드가 비공개로 개발되며 독립된 제3"
+"자가 감사할 수 없습니다."
+
+#: src/bz-full-view.c:205
+msgid "Other Apps From This Developer"
+msgstr "이 개발자의 다른 앱"
+
+#: src/bz-full-view.c:206
+#, c-format
+msgid "Other Apps From %s"
+msgstr "%s의 다른 앱"
+
+#: src/bz-full-view.c:221
+#, c-format
+msgid "%s is not installed, but it still has <b>%s</b> of data present."
+msgstr ""
+"%s은(는) 설치되어 있지 않지만 여전히 <b>%s</b>의 데이터가 남아 있습니다."
+
+#: src/bz-full-view.c:303
+#, c-format
+msgid "Apps by %s"
+msgstr "%s의 앱"
+
+#: src/bz-full-view.c:305
+msgid "Apps by This Developer"
+msgstr "이 개발자의 앱"
+
+#: src/bz-full-view.c:307
+#, c-format
+msgid "%d Application"
+msgid_plural "%d Applications"
+msgstr[0] "앱 %d개"
+
+#: src/bz-full-view.c:462 src/bz-user-data-tile.c:160
+msgid "Failed to Remove User Data"
+msgstr "사용자 데이터를 제거하지 못했습니다"
+
+#: src/bz-hardware-support-dialog.blp:7 src/bz-hardware-support-dialog.blp:31
+msgid "Hardware Support"
+msgstr "하드웨어 지원"
+
+#: src/bz-hardware-support-dialog.c:62
+msgid "Keyboard support"
+msgstr "키보드 지원"
+
+#: src/bz-hardware-support-dialog.c:64
+msgid "Requires keyboards"
+msgstr "키보드가 필요함"
+
+#: src/bz-hardware-support-dialog.c:65
+msgid "Recommends keyboards"
+msgstr "키보드를 권장함"
+
+#: src/bz-hardware-support-dialog.c:66
+msgid "Supports keyboards"
+msgstr "키보드를 지원함"
+
+#: src/bz-hardware-support-dialog.c:67
+msgid "Unknown support for keyboards"
+msgstr "키보드 지원 여부를 알 수 없음"
+
+#: src/bz-hardware-support-dialog.c:69
+msgid "Mouse support"
+msgstr "마우스 지원"
+
+#: src/bz-hardware-support-dialog.c:71
+msgid "Requires mice or pointing devices"
+msgstr "마우스 또는 포인팅 장치가 필요함"
+
+#: src/bz-hardware-support-dialog.c:72
+msgid "Recommends mice or pointing devices"
+msgstr "마우스 또는 포인팅 장치를 권장함"
+
+#: src/bz-hardware-support-dialog.c:73
+msgid "Supports mice or pointing devices"
+msgstr "마우스 또는 포인팅 장치를 지원함"
+
+#: src/bz-hardware-support-dialog.c:74
+msgid "Unknown support for mice or pointing devices"
+msgstr "마우스 또는 포인팅 장치 지원 여부를 알 수 없음"
+
+#: src/bz-hardware-support-dialog.c:76
+msgid "Touchscreen support"
+msgstr "터치스크린 지원"
+
+#: src/safety-calculator.c:532
+#, c-format
+msgid "Use the %s System Service"
+msgstr "%s 시스템 서비스 사용"
+
+#: src/safety-calculator.c:536
+#, c-format
+msgid "Use the %s Session Service"
+msgstr "%s 세션 서비스 사용"
+
+#: src/safety-calculator.c:540
+#, c-format
+msgid "Use the %s Service"
+msgstr "%s 서비스 사용"
+
+#: src/safety-calculator.c:550
+msgid "Can see the non-portal service"
+msgstr "포털이 아닌 서비스를 볼 수 있음"
+
+#: src/safety-calculator.c:552
+msgid "Can talk to the non-portal service"
+msgstr "포털이 아닌 서비스와 통신할 수 있음"
+
+#: src/safety-calculator.c:554
+msgid "Can own the non-portal service"
+msgstr "포털이 아닌 서비스를 소유할 수 있음"
+
+#: src/safety-calculator.c:569
+msgid "Global Menu Integration"
+msgstr "전역 메뉴 통합"
+
+#: src/safety-calculator.c:570
+msgid "Can display its menus in a global menu bar"
+msgstr "메뉴를 전역 메뉴 막대에 표시할 수 있음"
+
+#: src/safety-calculator.c:575
+msgid "KDE Settings Integration"
+msgstr "KDE 설정 통합"
+
+#: src/safety-calculator.c:576
+msgid "Can detect when KDE desktop settings change"
+msgstr "KDE 데스크톱 설정 변경을 감지할 수 있음"
+
+#: src/safety-calculator.c:581
+msgid "KDE Global Settings"
+msgstr "KDE 전역 설정"
+
+#: src/safety-calculator.c:582
+msgid "Can read KDE desktop preferences like fonts and colors"
+msgstr "글꼴과 색상 같은 KDE 데스크톱 환경설정을 읽을 수 있음"
+
+#: src/safety-calculator.c:587
+msgid "Secret Storage Service"
+msgstr "보안 저장소 서비스"
+
+#: src/safety-calculator.c:588
+msgid "Can store and retrieve its own passwords using the system keyring"
+msgstr "시스템 키링을 사용해 자체 암호를 저장하고 가져올 수 있음"
+
+#: src/safety-calculator.c:593
+msgid "Desktop Notifications Service"
+msgstr "데스크톱 알림 서비스"
+
+#: src/safety-calculator.c:594
+msgid "Can send desktop notifications"
+msgstr "데스크톱 알림을 보낼 수 있음"
+
+#: src/safety-calculator.c:600
+msgid "System Tray Integration"
+msgstr "시스템 트레이 통합"
+
+#: src/safety-calculator.c:601
+msgid "Can display an icon in the system tray"
+msgstr "시스템 트레이에 아이콘을 표시할 수 있음"
+
+#: src/safety-calculator.c:606
+msgid "KDE Connect Integration"
+msgstr "KDE Connect 통합"
+
+#: src/safety-calculator.c:607
+msgid "Can interact with devices paired via KDE Connect"
+msgstr "KDE Connect로 페어링된 기기와 상호작용할 수 있음"
+
+#: src/shortcuts-dialog.blp:5
+msgctxt "shortcut window"
+msgid "Navigation"
+msgstr "탐색"
+
+#: src/shortcuts-dialog.blp:8
+msgctxt "shortcut window"
+msgid "Open Explore Page"
+msgstr "탐색 페이지 열기"
+
+#: src/shortcuts-dialog.blp:14
+msgctxt "shortcut window"
+msgid "Open Library Page"
+msgstr "라이브러리 페이지 열기"
+
+#: src/shortcuts-dialog.blp:20
+msgctxt "shortcut window"
+msgid "Open Search Page"
+msgstr "검색 페이지 열기"
+
+#: src/shortcuts-dialog.blp:25
+msgctxt "shortcut window"
+msgid "Remotes"
+msgstr "원격 저장소"
+
+#: src/shortcuts-dialog.blp:27
+msgctxt "shortcut window"
+msgid "Sync Remotes"
+msgstr "원격 저장소 동기화"
+
+#: src/shortcuts-dialog.blp:33
+msgctxt "shortcut window"
+msgid "General"
+msgstr "일반"
+
+#: src/shortcuts-dialog.blp:36
+msgctxt "shortcut window"
+msgid "Open Preferences"
+msgstr "환경설정 열기"
+
+#: src/shortcuts-dialog.blp:41
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "단축키 표시"
+
+#: src/shortcuts-dialog.blp:46
+msgctxt "shortcut window"
+msgid "Close Window"
+msgstr "창 닫기"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "스토어 종료"
+
+#: src/transaction-notification.c:133
+#, c-format
+msgid "%s Installed"
+msgstr "%s 설치됨"
+
+#: src/transaction-notification.c:135
+msgid "The app is ready to be used"
+msgstr "앱을 사용할 준비가 되었습니다"
+
+#: src/update-worker.c:278
+msgid "Updates Are Out of Date"
+msgstr "업데이트가 오래되었습니다"
+
+#: src/update-worker.c:279
+msgid "Please check for available updates"
+msgstr "사용 가능한 업데이트를 확인하세요"
+
+#: src/update-worker.c:535
+#, c-format
+msgid "%u App Updated"
+msgid_plural "%u Apps Updated"
+msgstr[0] "앱 %u개 업데이트됨"
+
+#: src/update-worker.c:538
+#, c-format
+msgid "%s has been updated."
+msgstr "%s이(가) 업데이트되었습니다."
+
+#: src/update-worker.c:541
+#, c-format
+msgid "%s and %s have been updated."
+msgstr "%s 및 %s이(가) 업데이트되었습니다."
+
+#: src/update-worker.c:545
+#, c-format
+msgid "Includes %s, %s and %s."
+msgstr "%s, %s, %s 포함."
+
+#: data/os.nodalix.Store.desktop.in:6
+msgid "App Store"
+msgstr "앱 스토어"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "Nodalix OS에서 소프트웨어를 찾고, 설치하고, 업데이트하세요"
+
+#: data/os.nodalix.Store.desktop.in:13
+msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
+msgstr "시스템;패키지;관리자;탐색;Flatpak;소프트웨어;앱;스토어;"
+
+#: src/bz-cosmic-place-applet-dialog.vala:25
+msgid "Place Applet"
+msgstr "애플릿 배치"
+
+#: src/bz-cosmic-place-applet-dialog.vala:26
+msgid "Choose where to add this applet."
+msgstr "이 애플릿을 추가할 위치를 선택하세요."
+
+#: src/bz-cosmic-place-applet-dialog.vala:30
+msgid "Panel"
+msgstr "패널"
+
+#: src/bz-cosmic-place-applet-dialog.vala:31
+msgid "Dock"
+msgstr "독"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "New Year, New Workflows"
+msgstr "새해, 새 워크플로"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "Apps to take notes, track tasks, and make plans"
+msgstr "메모 작성, 작업 추적, 계획 세우기 앱"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Staff Picks"
+msgstr "직원 추천"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Apps we love right now"
+msgstr "지금 우리가 좋아하는 앱"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Get Creative"
+msgstr "창작하기"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Essential apps for drawing, editing photos, and digital design"
+msgstr "그림 그리기, 사진 편집, 디지털 디자인에 필수적인 앱"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Build Native Apps"
+msgstr "네이티브 앱 만들기"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Develop apps that feel at home on your system"
+msgstr "시스템에 자연스럽게 어울리는 앱을 개발하세요"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Stay in Touch"
+msgstr "연락 유지하기"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Essential collaboration and communication apps"
+msgstr "필수 협업 및 커뮤니케이션 앱"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Ready for Vacations"
+msgstr "휴가 준비 완료"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Maps, transit, weather, and trip planning apps"
+msgstr "지도, 교통, 날씨, 여행 계획 앱"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Smarter Every Day"
+msgstr "매일 더 똑똑하게"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Apps to help you study, research, and write"
+msgstr "공부, 연구, 글쓰기를 도와주는 앱"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Get Cozy"
+msgstr "아늑하게 쉬기"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Great apps for reading, watching movies, and playing games"
+msgstr "읽기, 영화 감상, 게임에 좋은 앱"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Web Developer Essentials"
+msgstr "웹 개발 필수 앱"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Making websites is more fun with these apps"
+msgstr "이 앱들로 웹사이트 만들기가 더 즐거워집니다"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Take Better Notes"
+msgstr "더 좋은 메모하기"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Find your new favorite note taking tool"
+msgstr "새로운 최애 메모 도구를 찾아보세요"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Get Focused"
+msgstr "집중하기"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Great apps for task management"
+msgstr "작업 관리에 좋은 앱"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Make Some Noise"
+msgstr "소리 내기"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Apps for creating and producing music"
+msgstr "음악을 만들고 제작하는 앱"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Get To Work"
+msgstr "일하기"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Essential office apps"
+msgstr "필수 오피스 앱"
+
+#: src/bz-install-controls.vala:306
+#, c-format
+msgid "Install %s from %s"
+msgstr "%s을(를) %s에서 설치"
+
+#: src/bz-install-controls.vala:306
+#, c-format
+msgid "Install %s"
+msgstr "%s 설치"
+
+#: src/bz-new-permissions-dialog.vala:30
+msgid "New Permissions"
+msgstr "새 권한"
+
+#: src/bz-new-permissions-dialog.vala:51
+msgid "_Accept"
+msgstr "_동의"
+
+#: src/bz-new-permissions-dialog.vala:103
+#, c-format
+msgid "New Permission for %s"
+msgid_plural "New Permissions for %s"
+msgstr[0] "%s의 새 권한"
+
+#: src/bz-new-permissions-dialog.vala:108
+msgid "This update requires the following additional permission"
+msgid_plural "This update requires the following additional permissions"
+msgstr[0] "이 업데이트에는 다음과 같은 추가 권한이 필요합니다"
+
+#: src/bz-other-sources-list.vala:57
+msgid "Beta"
+msgstr "베타"
+
+#: src/bz-other-sources-list.vala:60
+msgid "End-Of-Life"
+msgstr "지원 종료"
+
+#: src/bz-runtime-updates-entry.vala:30 src/bz-updates-card.vala:199
+#, c-format
+msgid "%u Runtime Update"
+msgid_plural "%u Runtime Updates"
+msgstr[0] "런타임 업데이트 %u개"
+
+#: src/bz-share-list.vala:53
+msgid "Copy Link"
+msgstr "링크 복사"
+
+#: src/bz-share-list.vala:101
+msgctxt "Project URL Type"
+msgid "Flathub Page"
+msgstr "Flathub 페이지"
+
+#: src/bz-share-list.vala:102
+msgctxt "Project URL Type"
+msgid "Project Website"
+msgstr "프로젝트 웹사이트"
+
+#: src/bz-share-list.vala:103
+msgctxt "Project URL Type"
+msgid "Issue Tracker"
+msgstr "이슈 트래커"
+
+#: src/bz-share-list.vala:104
+msgctxt "Project URL Type"
+msgid "FAQ"
+msgstr "자주 묻는 질문"
+
+#: src/bz-share-list.vala:105
+msgctxt "Project URL Type"
+msgid "Help"
+msgstr "도움말"
+
+#: src/bz-share-list.vala:106
+msgctxt "Project URL Type"
+msgid "Donate"
+msgstr "기부"
+
+#: src/bz-share-list.vala:107
+msgctxt "Project URL Type"
+msgid "Translate"
+msgstr "번역"
+
+#: src/bz-share-list.vala:108
+msgctxt "Project URL Type"
+msgid "Contact"
+msgstr "연락처"
+
+#: src/bz-share-list.vala:109
+msgctxt "Project URL Type"
+msgid "Source Code"
+msgstr "소스 코드"
+
+#: src/bz-share-list.vala:110
+msgctxt "Project URL Type"
+msgid "Contribute"
+msgstr "기여"
+
+#: src/bz-share-list.vala:111
+msgctxt "Project URL Type"
+msgid "Manifest"
+msgstr "매니페스트"
+
+#: src/bz-updates-card.vala:159
+msgid "This update requests new permissions"
+msgstr "이 업데이트는 새 권한을 요청합니다"
+
+#: data/os.nodalix.Store.desktop.in:5
+msgid "Add, remove or update flatpak software on this computer"
+msgstr "이 컴퓨터의 flatpak 소프트웨어 추가, 제거 또는 업데이트"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Discover and install apps"
+msgstr "앱 찾아서 설치하기"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and add-ons, particularly from Flathub."
+msgstr ""
+"Linux용 빠르고 현대적인 앱 스토어로, 특히 Flathub의 Flatpak 앱과 추가 기능을 "
+"찾고 설치하는 데 중점을 둡니다."
+
+#: data/os.nodalix.Store.metainfo.xml.in:16
+msgid "Queue multiple installs and keep browsing"
+msgstr "여러 설치를 대기열에 넣고 계속 둘러보기"
+
+#: data/os.nodalix.Store.metainfo.xml.in:17
+msgid "Easily view app permissions"
+msgstr "앱 권한을 쉽게 확인"
+
+#: data/os.nodalix.Store.metainfo.xml.in:18
+msgid "Sign in to Flathub to view and manage your favorites"
+msgstr "즐겨찾기를 보고 관리하려면 Flathub에 로그인하세요"
+
+#: data/os.nodalix.Store.metainfo.xml.in:19
+msgid "Search apps directly from GNOME Shell"
+msgstr "GNOME Shell에서 바로 앱 검색"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "The home page displaying Flathub apps"
+msgstr "Flathub 앱을 표시하는 홈 페이지"
+
+#: data/os.nodalix.Store.metainfo.xml.in:63
+msgid "App page for Exhibit"
+msgstr "Exhibit 앱 페이지"
+
+#: data/os.nodalix.Store.metainfo.xml.in:67
+msgid "Library page"
+msgstr "라이브러리 페이지"
+
+#: data/os.nodalix.Store.metainfo.xml.in:71
+msgid "Search page"
+msgstr "검색 페이지"
+
+#: data/os.nodalix.Store.metainfo.xml.in:75
+msgid "Category page"
+msgstr "카테고리 페이지"
+
+#: data/os.nodalix.Store.desktop.in:9
+msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
+msgstr "GTK;시스템;패키지 관리자;탐색;Flatpak;소프트웨어;스토어;"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "Exhibit app page"
+msgstr "Exhibit 앱 페이지"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "애플리케이션 찾기 및 설치"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Linux용 새 앱 스토어로, 특히 Flathub 등 Flatpak 원격 저장소의 애플리케이션과 "
+"추가 기능을 찾고 설치하는 데 중점을 둡니다."
+
+#: data/os.nodalix.Store.metainfo.xml.in:29 src/bz-application.c:703
+msgid "Adam Masciola"
+msgstr "Adam Masciola"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"GNOME용 새 앱 스토어로, 특히 Flathub 등 Flatpak 원격 저장소의 애플리케이션과 "
+"추가 기능을 찾고 설치하는 데 중점을 둡니다."
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "Nucleus 앱 페이지"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "애플리케이션 찾기 및 관리"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"Linux용 빠르고 현대적인 앱 스토어로, 특히 Flathub의 Flatpak 앱과 추가 기능을 "
+"찾고 설치하는 데 중점을 둡니다."
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>새 기능</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "\"비슷한 앱\" 섹션 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>버그 수정</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr "로그인한 상태에서 두 번째 창을 열 때 발생하던 충돌 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "추천 섹션이 비어 있지 않을 때만 추천 섹션에서 시작"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr "스크린샷을 불러오는 동안 캐러셀이 레이아웃을 바꾸지 않도록 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "읽어 주셔서 감사합니다. 좋은 하루 보내세요!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "\"우리는 ❤️ 게임을\" 섹션에 탭 3개 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "앱 링크가 이제 두 열에 걸칠 수 있음"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "앱 시작 시간 개선"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "이미지 뷰어 열기 애니메이션 개선"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "접근성을 많이 개선함"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr "새로고침 중일 때 앱 페이지가 가끔 업데이트되지 않던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>유지보수 릴리스</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "모바일 검색 필터 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr "사용자 데이터 폴더 크기를 무한정 가져오던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "네트워크 하위 카테고리 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "SEO용 태그 목록 제거"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "일부 UI 구성 요소 재작업"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"업데이트가 표시되지 않던 문제에 대한 긴급 수정입니다. 검색 페이지의 앱 타일"
+"에 취소 버튼도 추가했습니다."
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>기타 수정 사항</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr "Flathub 페이지의 SVG 그래픽이 단색으로 채워져 렌더링되던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr "매우 새로운 Flathub 앱의 깨진 그래프 비활성화"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr "KRunner가 잘못된 앱 ID를 보내는 문제에 대한 우회 방법 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "(.flatpak) 번들 설치 지원 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "새 진행 표시기"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr "앱 캐시 보기 및 삭제 기능"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>수정 사항</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr ""
+"Flathub이 아닌 앱의 다운로드 컨텍스트 타일에 레이블이 표시되지 않던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "열린 창이 없을 때 RAM 사용량 줄임"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr "작업이 실행 중일 때 창이 잘못된 크기로 열리던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "기타 여러 버그 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "metainfo 파일 미리 보기 지원 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr "라이브러리 보기에 설치된 앱 총 개수 표시"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr "내보낸 데스크톱 검색 제공자 앱 아이콘 크기 조정 가능"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr "다운로드 타임라인 그래프가 과도하게 다시 그려지던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr "애니메이션 위젯 틱이 FPS와 동기화되지 않던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr "세로 프라이드 깃발 줄무늬의 진행 애니메이션 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "추가 기능 대화상자 재작업"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "다운로드 타임라인 아래에 그라데이션 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "검색 페이지에 필터 버튼 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr "일부 독점 앱의 EULA를 보여주는 버튼 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr "검증된 개발자 이름을 클릭 가능한 링크로 변경"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "업데이트 카드 색상 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "업데이트 배너가 강조 색상을 따르도록 변경"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>변경 사항</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "GNOME 50 런타임으로 업데이트"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "일관성을 위해 Adwaita 아이콘 테마 강제 사용"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr "앱 설명에서 클릭 가능한 링크 지원 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr "비동기 텍스처에 일정 시간 유지되는 캐시를 추가하여 이미지 깜박임 감소"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr "라이브러리 보기에서 설치된 앱을 크기순으로 정렬하는 기능 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "업데이트 카드 주변의 이중 그림자 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr "보이지 않을 때 전역 진행 버튼에 포커스 링이 표시되던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr "업데이트 작업에 잘못 표시되던 총 크기 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr "Flathub 동기화가 끝나지 않았을 때 UI가 비어 보이던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "읽어 주셔서 감사하고 좋은 하루 보내세요!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr ""
+"이번 릴리스에는 많은 기술적 개선이 포함되어 있습니다. 이 변경 기록은 약 2주 "
+"작업을 반영합니다."
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "시스템 자녀 보호 설정 존중"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr "모든 창을 닫으면 다운로드 작업자를 종료하여 전체 메모리 사용량 감소"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "전체 앱 보기에 니모닉 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "언어 번역 많은 업데이트"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr "설치된 앱 모델이 비어 있을 때 라이브러리 페이지가 깨지던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr "RetroDeck이 18.4 엑사바이트로 보이게 하던 정수 캐스팅 버그 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr "\"모든 앱\" 카테고리 페이지가 전역 필터를 따르도록 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "일부 텍스트 줄바꿈 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr "이번 릴리스는 몇 가지 버그를 수정하고 검색 기능을 크게 개선합니다."
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"이전 릴리스를 놓치셨다면, 0.7.9에서 라이브러리 보기의 작업 취소 기능, 완전히 "
+"새로운 스크린샷 캐러셀, 검색 제안 버튼, 앱 런타임 크기 정보도 추가했습니다. "
+"이제 작업을 시작할 때 Shift 키를 누르고 있으면 확인 대화상자를 건너뛸 수도 있"
+"습니다."
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "읽어 주셔서 감사합니다!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**새 기능**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "검색 제안 알약"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "**설치 취소** 작업"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "Shift 키를 눌러 대화상자 건너뛰기"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr "앱 페이지의 런타임 크기 정보"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**업데이트됨**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "새로 디자인된 \"새로운 기능\" 대화상자"
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr "Flathub 순위를 활용해 검색 결과 개선"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "스크린샷 캐러셀 개선"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"이번 릴리스에서는 Flatpak 버전 앱의 라이브러리 페이지에서 사용자 범위 설치 앱"
+"을 보고 제거할 수 있습니다. 사용자 원격 저장소에서의 설치는 아직 지원되지 않"
+"습니다."
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "이번 릴리스에는 다음과 같은 개선 사항이 포함되어 있습니다:"
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr "작업 사이드바와 설치 페이지를 라이브러리 페이지에 통합"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr "라이브러리 및 앱 페이지에 각 앱의 설치된 버전 번호 표시"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "후원 대화상자 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr "추가 기능 및 런타임 EOL 감지 오류 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "큐레이션된 섹션에 `enable-bulk-install` 키 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr "기본 설정의 `override-eol-markings` 문자열 목록 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "컨텍스트 대화상자 개선"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "남은 데이터 막대가 너무 일찍 표시되던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "플래그에 회전 전환 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "다운로드 통계 툴팁 개선"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "flatpak 번들 읽기 지원 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr "작업 중 간혹 나타나던 치명적 출력 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr "작업 사이드바에서 오류 팝오버가 열리지 않던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "사소한 버그 수정 릴리스"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr "두 번째 창을 열 때 설치됨 페이지가 비어 있던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "검색 결과에서 스크린샷이 깜박이던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr "일부 로캘에서 프라이드 깃발이 표시되지 않던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "즐겨찾기 페이지에 \"모두 설치\" 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "데이터를 삭제하지 않고 휴지통으로 이동"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "권한 대화상자 조정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr "깨진 EOL 필터링 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "설치됨 페이지에 텍스트 필터 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr "YAML 구성의 문자열 속성에 대한 선택적 번역 매핑 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "기본적으로 EOL 앱 숨기기"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "그 밖의 사소한 버그 수정과 개선"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr ""
+"이 작은 릴리스는 KDE Plasma에서 새 아이콘이 올바르게 렌더링되도록 합니다."
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "새 시장 가판대 아이콘"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "Flathub 스타일 제거"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "가로 방향 프라이드 깃발 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr "앱 설명의 텍스트 선택이 단락 경계를 넘어 가능"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr "구성 파싱에서 YAML 앵커와 별칭 지원"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr "변경되지 않은 항목을 건너뛰어 시간에 따른 디스크 캐시 쓰기를 크게 줄임"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "팝오버에 백그라운드 상태 표시"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "앱 권한 시스템 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "릴리스 URL 복원"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr "단축키 대화상자의 원격 저장소 동기화 동작 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "혜성 애니메이션의 시각적 끊김 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "북마크 관리 기능이 있는 Flathub 계정 지원"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr ""
+"Flathub 북마크가 별 개수를 대체합니다. 앱 페이지에서 북마크를 추가하거나 제거"
+"할 수 있습니다."
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "\"검증된 항목만 표시\" 옵션"
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "대부분의 카테고리에 대한 전체 카테고리 페이지"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr "데스크톱 환경에 따라 \"Adwaita\" 또는 \"KDE\" 카테고리 표시"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr "앱 타일의 설치됨 표시 업데이트"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "플래그 옵션 3개 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr "GNOME 검색 제공자가 검색 대신 앱 페이지를 표시하도록 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr ""
+"앱이 백그라운드에서 실행되지 않을 때 flatpakref URI가 열리지 않던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr "일부 독점 앱이 \"특수 라이선스\"로 표시되던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr "그래프가 터치로 동작하지 않던 문제 수정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr "설치됨 페이지의 알파벳 정렬을 복원하는 빠른 릴리스"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr "Flathub이 불안정할 때 수동 새로고침을 허용하는 빠른 릴리스"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr "잦은 디스크 쓰기 수정; 새로고침 주기를 1시간 대신 1일로 설정"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr "앱 제거 시 \"사용자 데이터 삭제\" 옵션 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr "비동기 로딩을 통해 첫 시작 이후 로딩 속도를 크게 향상"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "Flathub 페이지에 게임 섹션 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr "모바일 UI 개선, 특히 앱 페이지"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr "앱이 표시되는 대부분의 위치에 검증 배지 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr "검증과 비검증의 의미를 설명하는 팝오버"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr "개발자가 앱을 6개 넘게 가진 경우를 위한 \"다른 앱 by\" 페이지"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr "누르면 같은 태그의 다른 앱을 보여주는 태그"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "연령 등급 대화상자"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "검색 필터를 전역 콘텐츠 필터로 변경"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "프라이드 깃발 5개 추가"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "요약을 10~35자 사이로 짧게 유지"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "설명 없음"
+
+#: src/bz-hardware-support-dialog.c:78
+msgid "Requires touchscreens"
+msgstr "터치스크린이 필요함"
+
+#: src/bz-hardware-support-dialog.c:79
+msgid "Recommends touchscreens"
+msgstr "터치스크린을 권장함"
+
+#: src/bz-hardware-support-dialog.c:80
+msgid "Supports touchscreens"
+msgstr "터치스크린을 지원함"
+
+#: src/bz-hardware-support-dialog.c:81
+msgid "Unknown support for touchscreens"
+msgstr "터치스크린 지원 여부를 알 수 없음"
+
+#: src/bz-hardware-support-dialog.c:160
+msgid "Mobile support"
+msgstr "모바일 지원"
+
+#: src/bz-hardware-support-dialog.c:161
+msgid "Works on mobile devices"
+msgstr "모바일 기기에서 작동함"
+
+#: src/bz-hardware-support-dialog.c:161
+msgid "May not work well on mobile devices"
+msgstr "모바일 기기에서 제대로 작동하지 않을 수 있음"
+
+#: src/bz-hardware-support-dialog.c:166
+msgid "Desktop support"
+msgstr "데스크톱 지원"
+
+#: src/bz-hardware-support-dialog.c:167
+msgid "Works well on large screens"
+msgstr "큰 화면에서 잘 작동함"
+
+#: src/bz-hardware-support-dialog.c:201
+#, c-format
+msgid "%s works best on specific hardware"
+msgstr "%s은(는) 특정 하드웨어에서 가장 잘 작동함"
+
+#: src/bz-hardware-support-dialog.c:209
+#, c-format
+msgid "%s works on most devices"
+msgstr "%s은(는) 대부분의 기기에서 작동함"
+
+#: src/bz-install-controls.blp:57
+msgctxt "Install Controls"
+msgid "Cancel"
+msgstr "취소"
+
+#: src/bz-install-controls.blp:65
+msgctxt "Install Controls"
+msgid "Cancelling"
+msgstr "취소하는 중"
+
+#: src/bz-install-controls.blp:107 src/bz-install-controls.blp:160
+msgid "Uninstall Application"
+msgstr "앱 제거"
+
+#: src/bz-installed-tile.blp:77
+msgid "Donate"
+msgstr "기부"
+
+#: src/bz-library-page.blp:17
+msgid "Search installed apps"
+msgstr "설치된 앱 검색"
+
+#: src/bz-library-page.blp:32
+msgid "No Apps Found"
+msgstr "앱을 찾을 수 없음"
+
+#: src/bz-library-page.blp:49
+msgid "Search Store Instead"
+msgstr "대신 스토어에서 검색"
+
+#: src/bz-library-page.blp:86
+msgid "Pending Updates"
+msgstr "대기 중인 업데이트"
+
+#: src/bz-library-page.blp:156
+msgid "Recently Uninstalled"
+msgstr "최근 제거됨"
+
+#: src/bz-library-page.blp:207
+msgid "Clear Finished Tasks"
+msgstr "완료된 작업 지우기"
+
+#: src/bz-library-page.blp:234
+msgid "Sort Options"
+msgstr "정렬 옵션"
+
+#: src/bz-library-page.blp:298
+msgid "Sort By"
+msgstr "정렬 기준"
+
+#: src/bz-library-page.c:184
+#, c-format
+msgid "No matches found for \"%s\" in the list of installed apps"
+msgstr "설치된 앱 목록에서 \"%s\"과(와) 일치하는 항목이 없습니다"
+
+#: src/bz-library-page.c:197
+#, c-format
+msgid "%u Available Update"
+msgid_plural "%u Available Updates"
+msgstr[0] "사용 가능한 업데이트 %u개"
+
+#: src/bz-library-page.c:207
+#, c-format
+msgid "%u Installed App"
+msgid_plural "%u Installed Apps"
+msgstr[0] "설치된 앱 %u개"
+
+#: src/bz-library-page.c:664 src/bz-search-page.c:815
+msgid "No applications found"
+msgstr "앱을 찾을 수 없음"
+
+#: src/bz-library-page.c:664 src/bz-search-page.c:818
+#, c-format
+msgid "One application found"
+msgid_plural "%u applications found"
+msgstr[0] "앱 %u개를 찾음"
+
+#: src/bz-license-dialog.blp:87
+msgid "Get Involved"
+msgstr "참여하기"
+
+#: src/bz-license-dialog.blp:114
+msgid "Learn More"
+msgstr "자세히 알아보기"
+
+#: src/bz-license-dialog.c:127
+msgid "Unknown License"
+msgstr "알 수 없는 라이선스"
+
+#: src/bz-license-dialog.c:130
+msgid "Community Built"
+msgstr "커뮤니티에서 개발"
+
+#: src/bz-license-dialog.c:133 src/context-tile-callbacks.c:296
+msgid "Proprietary"
+msgstr "독점"
+
+#: src/bz-license-dialog.c:135 src/context-tile-callbacks.c:298
+msgid "Special License"
+msgstr "특수 라이선스"
+
+#: src/bz-license-dialog.c:203
+msgid ""
+"This app is developed in the open by an international community.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"이 앱은 국제 커뮤니티가 공개적으로 개발합니다.\n"
+"\n"
+"참여하여 앱을 더 좋게 만드는 데 도움을 줄 수 있습니다."
+
+#: src/bz-license-dialog.c:206
+msgid "The license of this app is not known"
+msgstr "이 앱의 라이선스를 알 수 없음"
+
+#: src/bz-license-dialog.c:212
+#, c-format
+msgid ""
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"이 앱은 국제 커뮤니티가 공개적으로 개발하며 %s 라이선스로 배포됩니다.\n"
+"\n"
+"참여하여 앱을 더 좋게 만드는 데 도움을 줄 수 있습니다."
+
+#: src/bz-license-dialog.c:220
+msgid ""
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"이 앱은 공개적으로 개발되지 않아 개발자만 작동 방식을 알고 있습니다. 감지하"
+"기 어려운 방식으로 안전하지 않을 수 있으며 감독 없이 변경될 수 있습니다.\n"
+"\n"
+"이 앱에 기여할 수 있을지도 모르고 없을지도 모릅니다."
+
+#: src/bz-license-dialog.c:226
+#, c-format
+msgid ""
+"This app is developed under the special license %s.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"이 앱은 특수 라이선스 %s에 따라 개발됩니다.\n"
+"\n"
+"이 앱에 기여할 수 있을지도 모르고 없을지도 모릅니다."
+
+#: src/bz-license-dialog.c:346 src/bz-license-dialog.c:365
+#: src/bz-safety-dialog.blp:103
+msgid "License"
+msgstr "라이선스"
+
+#: src/bz-login-page.blp:6 src/bz-login-page.blp:45
+msgid "Connect to Flathub"
+msgstr "Flathub에 연결"
+
+#: src/bz-login-page.blp:35
+msgid "Something Went Wrong"
+msgstr "문제가 발생했습니다"
+
+#: src/bz-login-page.blp:46
+msgid "Log in to sync your favorited apps across devices"
+msgstr "기기 간에 즐겨찾기 앱을 동기화하려면 로그인하세요"
+
+#: src/bz-login-page.blp:113
+msgid "Finish"
+msgstr "완료"
+
+#: src/bz-login-page.c:665
+#, c-format
+msgid "Hello, %s!"
+msgstr "안녕하세요, %s님!"
+
+#: src/bz-metainfo-preview.c:105
+msgid "Add Icon to Metainfo Preview?"
+msgstr "메타인포 미리 보기에 아이콘을 추가하시겠습니까?"
+
+#: src/bz-metainfo-preview.c:108
+msgid ""
+"Metainfo files don't include app icons by themselves. Would you like to "
+"select one manually?"
+msgstr ""
+"메타인포 파일에는 앱 아이콘이 포함되어 있지 않습니다. 직접 선택하시겠습니까?"
+
+#: src/bz-metainfo-preview.c:111
+msgid "Skip"
+msgstr "건너뛰기"
+
+#: src/bz-metainfo-preview.c:112 src/bz-metainfo-preview.c:163
+msgid "Select Icon"
+msgstr "아이콘 선택"
+
+#: src/bz-metainfo-preview.c:166
+msgid "Image Files"
+msgstr "이미지 파일"
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "Flatpak, Nodalia 및 공식 패키지 검색"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "업데이트 새로 고침"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "공식 패키지 업데이트"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "대기 중인 공식 저장소 업데이트를 함께 적용"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "소프트웨어 확인 중"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "NXPM에 Flatpak 및 공식 저장소 업데이트를 요청하는 중입니다."
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "소프트웨어가 최신 상태입니다"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr "Flatpak 앱, Nodalia 앱 및 공식 패키지에 대기 중인 업데이트가 없습니다."
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM을 사용할 수 없음"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "NXPM 대기 중…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "NXPM에 연결되어 있지 않습니다."
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "작업 요청 중…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "업데이트 사용 가능"
+
+#. Translators: As in, "1 Install" / "100 Installs"
+#: src/bz-nxpm-page.c:259 src/bz-world-map.c:603
+msgid "Install"
+msgid_plural "Installs"
+msgstr[0] "설치"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "찾은 항목 없음"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "NXPM에 제공할 Nodalia 앱이 없습니다."
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM에서 설치된 소프트웨어를 찾지 못했습니다."
+
+#: src/bz-preferences-dialog.blp:25
+msgid "Network connection is metered — automatic store data refresh is paused"
+msgstr ""
+"데이터 요금제 네트워크 연결입니다. 스토어 데이터 자동 새로 고침이 일시 중지되"
+"었습니다"
+
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:222 src/bz-window.blp:233
+msgid "Refresh Manually"
+msgstr "수동으로 새로 고침"
+
+#: src/bz-preferences-dialog.blp:31
+msgid "App Updates"
+msgstr "앱 업데이트"
+
+#: src/bz-preferences-dialog.blp:33
+msgid ""
+"Auto-updates will pause on metered networks or when power saving is on to "
+"save data and battery."
+msgstr ""
+"데이터 요금제 네트워크이거나 절전 모드가 켜져 있으면 데이터와 배터리를 아끼"
+"기 위해 자동 업데이트가 일시 중지됩니다."
+
+#: src/bz-preferences-dialog.blp:36
+msgid "_Automatic"
+msgstr "자동(_A)"
+
+#: src/bz-preferences-dialog.blp:37
+msgid "Automatically check for and download app updates"
+msgstr "앱 업데이트를 자동으로 확인하고 다운로드"
+
+#: src/bz-preferences-dialog.blp:49
+msgid "_Manual"
+msgstr "수동(_M)"
+
+#: src/bz-preferences-dialog.blp:50
+msgid "Checking for and downloading app updates must be done manually"
+msgstr "앱 업데이트 확인 및 다운로드는 수동으로 해야 합니다"
+
+#: src/bz-preferences-dialog.blp:69
+msgid "Automatic Update _Notifications"
+msgstr "자동 업데이트 알림(_N)"
+
+#: src/bz-preferences-dialog.blp:70
+msgid "Notify when updates have been automatically installed"
+msgstr "업데이트가 자동으로 설치되면 알림"
+
+#: src/bz-preferences-dialog.blp:75
+msgid "Content Filters"
+msgstr "콘텐츠 필터"
+
+#: src/bz-preferences-dialog.blp:78
+msgid "_Free Software Only"
+msgstr "무료 소프트웨어만(_F)"
+
+#: src/bz-preferences-dialog.blp:79
+msgid "Hide proprietary apps when browsing and searching"
+msgstr "찾아보기 및 검색 시 독점 앱 숨기기"
+
+#: src/bz-preferences-dialog.blp:84
+msgid "F_lathub Results Only"
+msgstr "Flathub 결과만(_L)"
+
+#: src/bz-preferences-dialog.blp:85
+msgid "Limit search and browse results to apps only available on Flathub"
+msgstr "검색 및 찾아보기 결과를 Flathub에서만 사용할 수 있는 앱으로 제한"
+
+#: src/bz-preferences-dialog.blp:90
+msgid "_Verified Results Only"
+msgstr "확인된 결과만(_V)"
+
+#: src/bz-preferences-dialog.blp:91
+msgid "Hide results that are not verified on Flathub"
+msgstr "Flathub에서 확인되지 않은 결과 숨기기"
+
+#: src/bz-preferences-dialog.blp:96
+msgid "Hide _End-of-Life Apps"
+msgstr "지원 종료된 앱 숨기기(_E)"
+
+#: src/bz-preferences-dialog.blp:97
+msgid "Hide apps which are no longer supported by their developers"
+msgstr "개발자가 더 이상 지원하지 않는 앱 숨기기"
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "데스크톱 창 컨트롤(_D)"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"데스크톱의 최소화, 최대화, 닫기 버튼을 사용합니다. 다음에 스토어를 시작할 때 "
+"적용됩니다"
+
+#: src/bz-preferences-dialog.blp:113
+msgid "Progress Bar Theme"
+msgstr "진행률 표시줄 테마"
+
+#: src/bz-preferences-dialog.c:43
+msgid "Accent Color"
+msgstr "강조 색"
+
+#: src/bz-preferences-dialog.c:44
+msgid "Pride Colors"
+msgstr "프라이드 색상"
+
+#: src/bz-preferences-dialog.c:45
+msgid "Lesbian Pride Colors"
+msgstr "레즈비언 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:46
+msgid "Male Homosexual Pride Colors"
+msgstr "남성 동성애자 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:47
+msgid "Transgender Pride Colors"
+msgstr "트랜스젠더 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:48
+msgid "Nonbinary Pride Colors"
+msgstr "논바이너리 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:49
+msgid "Bisexual Pride Colors"
+msgstr "양성애자 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:50
+msgid "Asexual Pride Colors"
+msgstr "무성애자 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:51
+msgid "Pansexual Pride Colors"
+msgstr "범성애자 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:52
+msgid "Aromantic Pride Colors"
+msgstr "무연애자 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:53
+msgid "Genderfluid Pride Colors"
+msgstr "젠더플루이드 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:54
+msgid "Polysexual Pride Colors"
+msgstr "폴리섹슈얼 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:55
+msgid "Omnisexual Pride Colors"
+msgstr "옴니섹슈얼 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:56
+msgid "Aroace Pride Colors"
+msgstr "아로에이스 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:57
+msgid "Agender Pride Colors"
+msgstr "무성 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:58
+msgid "Genderqueer Pride Colors"
+msgstr "젠더퀴어 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:59
+msgid "Intersex Pride Colors"
+msgstr "인터섹스 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:60
+msgid "Demigender Pride Colors"
+msgstr "데미젠더 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:61
+msgid "Biromantic Pride Colors"
+msgstr "바이로맨틱 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:62
+msgid "Disability Pride Colors"
+msgstr "장애 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:63
+msgid "Femboy Pride Colors"
+msgstr "펨보이 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:64
+msgid "Neutrois Pride Colors"
+msgstr "뉴트로이스 프라이드 색상"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr ""
+"앱 업데이트를 확인하려면 Nodalix Store가 백그라운드에서 실행되어야 합니다"
+
+#: src/bz-releases-dialog.blp:5
+msgid "Version History"
+msgstr "버전 기록"
+
+#. Translators: something happened more than a day ago but less than 2 days
+#. ago
+#: src/bz-releases-list.c:122
+msgid "Yesterday"
+msgstr "어제"
+
+#. Translators: something happened days ago
+#: src/bz-releases-list.c:125
+#, c-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d일 전"
+
+#. Translators: something happened weeks ago
+#: src/bz-releases-list.c:128
+#, c-format
+msgid "%d week ago"
+msgid_plural "%d weeks ago"
+msgstr[0] "%d주 전"
+
+#. Translators: something happened months ago
+#: src/bz-releases-list.c:131
+#, c-format
+msgid "%d month ago"
+msgid_plural "%d months ago"
+msgstr[0] "%d개월 전"
+
+#. Translators: something happened years ago
+#: src/bz-releases-list.c:134
+#, c-format
+msgid "%d year ago"
+msgid_plural "%d years ago"
+msgstr[0] "%d년 전"
+
+#: src/bz-releases-list.c:152
+msgid "%e %B %Y"
+msgstr "%e %B %Y"
+
+#: src/bz-releases-list.c:248
+msgid "No details for this release"
+msgstr "이 릴리스에 대한 세부 정보 없음"
+
+#: src/bz-releases-list.c:261
+msgid "Get More Information"
+msgstr "더 많은 정보 보기"
+
+#: src/bz-releases-preview.blp:30
+msgid "_Version History"
+msgstr "버전 기록(_V)"
+
+#: src/bz-rich-app-tile.blp:217
+msgid "Uninstall"
+msgstr "제거"
+
+#. Translators: If you can't find a short enough translation, use "/" to use
+#. an icon instead.
+#: src/bz-rich-app-tile.c:381
+msgid "Get"
+msgstr "받기"
+
+#: src/bz-safety-dialog.blp:30 src/bz-safety-dialog.c:237
+#: src/safety-calculator.c:158
+msgid "Arbitrary Permissions"
+msgstr "임의 권한"
+
+#: src/bz-safety-dialog.blp:47
+msgid ""
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
+"\n"
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
+msgstr ""
+"이 앱은 Flatpak 샌드박스를 우회하여 <b>원하는 다른 모든 권한</b>을 스스로 부"
+"여할 수 있는 권한을 간접적으로 가지고 있습니다.\n"
+"\n"
+"따라서 샌드박스에 격리되지 않은 특권 앱이 할 수 있는 모든 작업, 예를 들어 모"
+"든 파일에 접근하고 인터넷에 연결하는 작업을 할 수 있습니다.\n"
+"\n"
+"다른 권한을 살펴보면 앱이 무엇을 할 가능성이 큰지 더 잘 알 수 있습니다."
+
+#: src/bz-safety-dialog.blp:51
+msgid "View Other Permissions"
+msgstr "다른 권한 보기"
+
+#: src/bz-safety-dialog.blp:81 src/context-tile-callbacks.c:409
+msgid "Safe"
+msgstr "안전"
+
+#: src/bz-safety-dialog.blp:114
+msgid "App ID"
+msgstr "앱 ID"
+
+#: src/bz-safety-dialog.blp:124
+msgid "SDK"
+msgstr "SDK"
+
+#: src/bz-safety-dialog.blp:157
+msgid ""
+"This app uses an outdated version of the software platform (SDK) and might "
+"contain bugs or security vulnerabilities which will not be fixed."
+msgstr ""
+"이 앱은 오래된 소프트웨어 플랫폼(SDK) 버전을 사용하고 있으며, 수정되지 않는 "
+"버그나 보안 취약점이 있을 수 있습니다."
+
+#: src/bz-safety-dialog.c:228 src/bz-safety-dialog.c:256
+msgid "Safety"
+msgstr "안전성"
+
+#: src/bz-safety-dialog.c:316
+#, c-format
+msgid "%s is Safe"
+msgstr "%s은(는) 안전함"
+
+#: src/bz-safety-dialog.c:321
+#, c-format
+msgid "%s has no Unsafe Permissions"
+msgstr "%s에는 안전하지 않은 권한이 없음"
+
+#: src/bz-safety-dialog.c:326
+#, c-format
+msgid "%s is Probably Safe"
+msgstr "%s은(는) 아마 안전함"
+
+#: src/bz-safety-dialog.c:331
+#, c-format
+msgid "%s is Possibly Unsafe"
+msgstr "%s은(는) 안전하지 않을 수 있음"
+
+#: src/bz-safety-dialog.c:336
+#, c-format
+msgid "%s is Unsafe"
+msgstr "%s은(는) 안전하지 않음"
+
+#: src/bz-screenshot-page.blp:101
+msgid "Previous Screenshot"
+msgstr "이전 스크린샷"
+
+#: src/bz-screenshot-page.blp:112
+msgid "Next Screenshot"
+msgstr "다음 스크린샷"
+
+#: src/bz-screenshot-page.blp:129
+msgid "Copy Image"
+msgstr "이미지 복사"
+
+#: src/bz-screenshot-page.blp:190
+msgid "Reset View"
+msgstr "보기 초기화"
+
+#: src/bz-screenshots-carousel.blp:6
+msgid "Screenshots Carousel"
+msgstr "스크린샷 캐러셀"
+
+#: src/bz-screenshots-carousel.blp:108
+msgid "No Screenshots"
+msgstr "스크린샷 없음"
+
+#: src/bz-screenshots-carousel.c:304
+#, c-format
+msgid "Screenshot %u %s"
+msgstr "스크린샷 %u %s"
+
+#: src/bz-screenshots-carousel.c:306
+#, c-format
+msgid "Screenshot %u"
+msgstr "스크린샷 %u"
+
+#: src/bz-search-bar.blp:47 src/bz-search-bar.blp:57
+msgid "Clear Search"
+msgstr "검색 지우기"
+
+#: src/bz-search-filter-popover.blp:18 src/bz-search-page.blp:66
+msgid "Filters"
+msgstr "필터"
+
+#: src/bz-search-filter-popover.blp:35
+msgid "_Verified"
+msgstr "확인됨(_V)"
+
+#: src/bz-search-filter-popover.blp:42
+msgid "_Free/Open"
+msgstr "무료/공개(_F)"
+
+#: src/bz-search-filter-popover.blp:49
+msgid "Non-_EOL"
+msgstr "지원 종료 아님(_E)"
+
+#: src/bz-search-filter-popover.blp:52
+msgid "Filter out End-of-Life apps"
+msgstr "지원 종료된 앱 필터링"
+
+#: src/bz-search-filter-popover.blp:57
+msgid "_Mobile Friendly"
+msgstr "모바일 지원(_M)"
+
+#: src/bz-search-page.blp:45
+msgid "Search Apps, Games, Software"
+msgstr "앱, 게임, 소프트웨어 검색"
+
+#: src/bz-search-page.blp:52
+msgid "Search Filters"
+msgstr "검색 필터"
+
+#: src/bz-search-page.blp:174
+msgid "Browse Categories"
+msgstr "카테고리 찾아보기"
+
+#: src/bz-search-page.blp:210
+msgid "Categories Unavailable"
+msgstr "카테고리를 사용할 수 없음"
+
+#: src/bz-search-page.blp:211
+msgid "Search for apps using the search bar above."
+msgstr "위의 검색 창에서 앱을 검색하세요."
+
+#: src/bz-search-page.blp:329
+msgid "No Applications Found"
+msgstr "앱을 찾을 수 없음"
+
+#: src/bz-search-page.c:253
+#, c-format
+msgid "No results found for \"%s\" in Flathub"
+msgstr "Flathub에서 \"%s\"에 대한 결과를 찾을 수 없음"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:82
+msgid "Office"
+msgstr "오피스"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:87
+msgid "PDF"
+msgstr "PDF"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:97
+msgid "Messaging"
+msgstr "메시지"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:102
+msgid "Paint"
+msgstr "그림판"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:107
+msgid "VPN"
+msgstr "VPN"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:112
+msgid "Torrent"
+msgstr "토렌트"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:117
+msgid "Emulator"
+msgstr "에뮬레이터"
+
+#: src/bz-stats-dialog.blp:48
+msgid "Installs:"
+msgstr "설치 수:"
+
+#: src/bz-stats-dialog.blp:58
+msgid "World"
+msgstr "전 세계"
+
+#: src/bz-stats-dialog.blp:72
+msgid "Since 4/15/2024"
+msgstr "2024년 4월 15일부터"
+
+#. Translators: M is the suffix for millions
+#: src/bz-stats-dialog.c:126
+#, c-format
+msgid "%.2fM Total Installs"
+msgstr "총 설치 %.2fM"
+
+#. Translators: K is the suffix for thousands
+#: src/bz-stats-dialog.c:129
+#, c-format
+msgid "%.2fK Total Installs"
+msgstr "총 설치 %.2fK"
+
+#: src/bz-stats-dialog.c:131
+#, c-format
+msgid "%'d Total Installs"
+msgstr "총 설치 %'d"
+
+#: src/bz-subcategory-list.c:99
+msgid "Search failed"
+msgstr "검색 실패"
+
+#: src/bz-transaction-dialog.c:147
+msgid "Keep User Data"
+msgstr "사용자 데이터 유지"
+
+#: src/bz-transaction-dialog.c:148
+msgid "Allow restoring personal settings &amp; content"
+msgstr "개인 설정 &amp; 콘텐츠 복원 허용"
+
+#: src/bz-transaction-dialog.c:157
+msgid "Delete All Data"
+msgstr "모든 데이터 삭제"
+
+#: src/bz-transaction-dialog.c:158
+msgid "Permanently erase user data to save space"
+msgstr "공간을 확보하기 위해 사용자 데이터를 영구적으로 삭제"
+
+#: src/bz-transaction-dialog.c:188
+#, c-format
+msgid "Remove %s?"
+msgstr "%s을(를) 제거하시겠습니까?"
+
+#: src/bz-transaction-dialog.c:191
+msgid "Select which version to remove."
+msgstr "제거할 버전을 선택하세요."
+
+#: src/bz-transaction-dialog.c:193
+#, c-format
+msgid "It will not be possible to use %s after it is uninstalled."
+msgstr "제거한 후에는 %s을(를) 사용할 수 없습니다."
+
+#: src/bz-transaction-dialog.c:216
+#, c-format
+msgid "“%s” is High Risk"
+msgstr "“%s”은(는) 위험도 높음"
+
+#: src/bz-transaction-dialog.c:220
+msgid ""
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
+"\n"
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
+msgstr ""
+"이 앱은 <b>파일, 브라우저 기록, 저장된 비밀번호</b> 등 시스템 전체에 완전히 "
+"접근할 수 있습니다. 또한 인터넷에 접근할 수 있어 데이터를 외부로 보낼 수 있습"
+"니다.\n"
+"\n"
+"이 앱은 독점 앱이므로 이러한 권한으로 무엇을 하는지 감사할 수 없습니다."
+
+#: src/bz-transaction-dialog.c:229
+msgid ""
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
+"\n"
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
+msgstr ""
+"이 앱은 레거시 X11 창 시스템을 사용하며, 이를 통해 <b>모든 키 입력을 기록하"
+"고, 스크린샷을 캡처하며, 다른 애플리케이션을 모니터링</b>할 수 있습니다. 또"
+"한 인터넷에 접근할 수 있어 데이터를 외부로 보낼 수 있습니다.\n"
+"\n"
+"이 앱은 독점 앱이므로 이러한 권한으로 무엇을 하는지 감사할 수 없습니다."
+
+#: src/bz-transaction-dialog.c:245
+msgid "_Install Anyway"
+msgstr "그래도 설치(_I)"
+
+#: src/bz-transaction-dialog.c:297 src/bz-transaction-dialog.c:325
+msgid "Failed to load transaction dialog"
+msgstr "거래 대화 상자를 불러오지 못했습니다"
+
+#: src/bz-transaction-manager.c:835
+#, c-format
+msgid "Finished in %.02f seconds"
+msgstr "%.02f초 만에 완료됨"
+
+#: src/bz-transaction-tile.blp:130
+msgid "App Add-On"
+msgstr "앱 추가 기능"
+
+#: src/bz-transaction-tile.blp:159
+msgid "Runtime"
+msgstr "런타임"
+
+#: src/bz-transaction-tile.blp:183
+msgid "In Queue"
+msgstr "대기 중"
+
+#: src/bz-transaction-tile.blp:211
+msgid "Finishing Up"
+msgstr "마무리 중"
+
+#: src/bz-transaction-tile.blp:259
+msgid "Cancelled"
+msgstr "취소됨"
+
+#: src/bz-transaction-tile.blp:341
+msgid "Cancel Transaction"
+msgstr "작업 취소"
+
+#: src/bz-transaction-tile.blp:464
+msgid "Show Error Info"
+msgstr "오류 정보 표시"
+
+#: src/bz-transaction-tile.c:107
+#, c-format
+msgid "%s Freed"
+msgstr "%s 확보됨"
+
+#: src/bz-transaction-tile.c:360 src/bz-transaction-tile.c:363
+msgid "Transaction Error"
+msgstr "작업 오류"
+
+#: src/bz-transaction.c:345
+msgid "Pending"
+msgstr "보류 중"
+
+#: src/bz-update-history-dialog.blp:5 src/bz-update-history-dialog.blp:11
+msgid "Installed Updates"
+msgstr "설치된 업데이트"
+
+#: src/bz-update-history-dialog.blp:128 src/bz-update-history-dialog.c:99
+msgid "Release Notes"
+msgstr "릴리스 노트"
+
+#: src/bz-update-history-dialog.blp:143
+msgid "No Release Info"
+msgstr "릴리스 정보 없음"
+
+#: src/bz-updates-card.blp:23
+msgid "_Update All"
+msgstr "모두 업데이트(_U)"
+
+#: src/bz-user-data-page.blp:5
+msgid "Manage Leftover User Data"
+msgstr "남은 사용자 데이터 관리"
+
+#: src/bz-user-data-page.blp:32
+msgid "No Leftover User Data Found"
+msgstr "남은 사용자 데이터를 찾을 수 없음"
+
+#: src/bz-user-data-page.blp:33
+msgid "Personal data left behind by apps that were removed will show up here"
+msgstr "제거된 앱이 남긴 개인 데이터가 여기에 표시됩니다"
+
+#: src/bz-user-data-page.c:230
+#, c-format
+msgid "Trashed User Data for %u App"
+msgid_plural "Trashed User Data for %u Apps"
+msgstr[0] "%u개 앱의 휴지통에 있는 사용자 데이터"
+
+#: src/bz-user-data-page.c:234
+#, c-format
+msgid "Trashed User Data for %s"
+msgstr "%s의 휴지통에 있는 사용자 데이터"
+
+#: src/bz-user-data-tile.blp:91
+msgid "Open User Data Folder"
+msgstr "사용자 데이터 폴더 열기"
+
+#: src/bz-user-data-tile.blp:102
+msgid "Trash User Data"
+msgstr "사용자 데이터를 휴지통으로 이동"
+
+#: src/bz-window.blp:80
+msgid "Refreshing"
+msgstr "새로 고치는 중"
+
+#: src/bz-window.blp:98
+msgid "Curated"
+msgstr "큐레이션됨"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "찾아보기"
+
+#: src/bz-window.blp:221
+msgid ""
+"You have a network connection but are viewing a cached version of Flathub"
+msgstr "네트워크에 연결되어 있지만 Flathub의 캐시된 버전을 보고 있습니다"
+
+#: src/bz-window.blp:232
+msgid "Network connection is metered — automatic refreshes disabled"
+msgstr "데이터 요금제 네트워크 연결입니다. 자동 새로 고침이 비활성화되었습니다"
+
+#: src/bz-window.blp:268
+msgid "_Refresh"
+msgstr "새로 고침(_R)"
+
+#: src/bz-window.blp:272
+msgid "_Login With Flathub"
+msgstr "Flathub으로 로그인(_L)"
+
+#: src/bz-window.blp:278
+msgid "_Manage Leftover User Data"
+msgstr "남은 사용자 데이터 관리(_M)"
+
+#. Translators: Menu entry; "Store" is the translated name of the application.
+#: src/bz-window.blp:295
+msgid "_About Store"
+msgstr "스토어 정보(_A)"
+
+#. Translators: "Store" is the translated name of the application.
+#: src/bz-window.blp:302
+msgid "_Quit Store"
+msgstr "스토어 종료(_Q)"
+
+#: src/bz-window.blp:318
+msgid "Log Out"
+msgstr "로그아웃"
+
+#. Translators: %s is the title of the current page. The first word is the
+#. name of the application.
+#: src/bz-window.c:439
+#, c-format
+msgid "Store — %s"
+msgstr "스토어 — %s"
+
+#: src/bz-window.c:719 src/bz-window.c:768
+msgid "Failed to launch application"
+msgstr "앱을 실행하지 못했습니다"
+
+#: src/bz-window.c:847
+msgid "Could not open link"
+msgstr "링크를 열 수 없습니다"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "Nodalix Store에서 Nodalix Store를 제거할 수 없습니다!"
+
+#: src/bz-window.c:1439 src/bz-window.c:1473
+msgid "Can't do that right now!"
+msgstr "지금은 할 수 없습니다!"
+
+#: src/context-tile-callbacks.c:68
+msgid "---"
+msgstr "---"
+
+#. Translators: M is the suffix for millions
+#: src/context-tile-callbacks.c:75
+#, c-format
+msgid "%.*fM"
+msgstr "%.*fM"
+
+#. Translators: K is the suffix for thousands
+#: src/context-tile-callbacks.c:82
+#, c-format
+msgid "%.*fK"
+msgstr "%.*fK"
+
+#: src/context-tile-callbacks.c:92
+#, c-format
+msgid "%d downloads in the last month"
+msgstr "지난 한 달 동안 %d회 다운로드"
+
+#: src/context-tile-callbacks.c:139
+#, c-format
+msgid "+%s Runtime"
+msgstr "+%s 런타임"
+
+#: src/context-tile-callbacks.c:151 src/context-tile-callbacks.c:163
+msgid "Size information unavailable"
+msgstr "크기 정보를 사용할 수 없음"
+
+#: src/context-tile-callbacks.c:154
+#, c-format
+msgid "Download size of %s"
+msgstr "%s의 다운로드 크기"
+
+#: src/context-tile-callbacks.c:166
+#, c-format
+msgid "Installed size of %s"
+msgstr "%s의 설치 크기"
+
+#: src/context-tile-callbacks.c:199
+msgid "All Ages"
+msgstr "모든 연령"
+
+#: src/context-tile-callbacks.c:211
+msgid "Age rating information unavailable"
+msgstr "연령 등급 정보를 사용할 수 없음"
+
+#: src/context-tile-callbacks.c:216
+msgid "Suitable for all ages"
+msgstr "모든 연령에 적합"
+
+#: src/context-tile-callbacks.c:218
+#, c-format
+msgid "Suitable for ages %d and up"
+msgstr "%d세 이상 적합"
+
+#: src/context-tile-callbacks.c:261
+#, c-format
+msgid "Free software licensed under %s"
+msgstr "%s 라이선스의 무료 소프트웨어"
+
+#: src/context-tile-callbacks.c:266
+msgid "Free software"
+msgstr "무료 소프트웨어"
+
+#: src/context-tile-callbacks.c:269
+msgid "Proprietary Software"
+msgstr "독점 소프트웨어"
+
+#: src/context-tile-callbacks.c:272
+#, c-format
+msgid "Special License: %s"
+msgstr "특수 라이선스: %s"
+
+#: src/context-tile-callbacks.c:290
+msgid "Free Software"
+msgstr "무료 소프트웨어"
+
+#: src/context-tile-callbacks.c:318
+msgid "Adaptive"
+msgstr "적응형"
+
+#: src/context-tile-callbacks.c:318
+msgid "Desktop Only"
+msgstr "데스크톱 전용"
+
+#: src/context-tile-callbacks.c:324
+msgid "Works on desktop, tablets, and phones"
+msgstr "데스크톱, 태블릿, 휴대폰에서 작동"
+
+#: src/context-tile-callbacks.c:325
+msgid "May not work on mobile devices"
+msgstr "모바일 기기에서 작동하지 않을 수 있음"
+
+#: src/context-tile-callbacks.c:412 src/context-tile-callbacks.c:415
+msgid "Low Risk"
+msgstr "낮은 위험"
+
+#: src/context-tile-callbacks.c:418
+msgid "Medium Risk"
+msgstr "중간 위험"
+
+#: src/context-tile-callbacks.c:421
+msgid "High Risk"
+msgstr "높은 위험"
+
+#: src/safety-calculator.c:80
+msgid "Unknown Permissions"
+msgstr "알 수 없는 권한"
+
+#: src/safety-calculator.c:81
+msgid "Permissions are missing for this app."
+msgstr "이 앱의 권한 정보가 없습니다."
+
+#: src/safety-calculator.c:95
+msgid "No Permissions"
+msgstr "권한 없음"
+
+#: src/safety-calculator.c:96
+msgid "App is fully sandboxed"
+msgstr "앱이 완전히 샌드박스화됨"
+
+#: src/safety-calculator.c:103
+msgid "Network Access"
+msgstr "네트워크 접근"
+
+#: src/safety-calculator.c:104
+msgid "Can access the internet"
+msgstr "인터넷에 접근할 수 있음"
+
+#: src/safety-calculator.c:106
+msgid "No Network Access"
+msgstr "네트워크 접근 없음"
+
+#: src/safety-calculator.c:107
+msgid "Cannot access the internet"
+msgstr "인터넷에 접근할 수 없음"
+
+#: src/safety-calculator.c:114
+msgid "User Device Access"
+msgstr "사용자 장치 접근"
+
+#: src/safety-calculator.c:115
+msgid "Can access devices such as webcams or gaming controllers"
+msgstr "웹캠이나 게임 컨트롤러 같은 장치에 접근할 수 있음"
+
+#: src/safety-calculator.c:117
+msgid "No User Device Access"
+msgstr "사용자 장치 접근 없음"
+
+#: src/safety-calculator.c:118
+msgid "Cannot access devices such as webcams or gaming controllers"
+msgstr "웹캠이나 게임 컨트롤러 같은 장치에 접근할 수 없음"
+
+#: src/safety-calculator.c:123
+msgid "Input Device Access"
+msgstr "입력 장치 접근"
+
+#: src/safety-calculator.c:124
+msgid "Can access input devices"
+msgstr "입력 장치에 접근할 수 있음"
+
+#: src/safety-calculator.c:130
+msgid "Microphone Access and Audio Playback"
+msgstr "마이크 접근 및 오디오 재생"
+
+#: src/safety-calculator.c:131
+msgid "Can listen using microphones and play audio without asking permission"
+msgstr "권한을 묻지 않고 마이크로 듣고 오디오를 재생할 수 있음"
+
+#: src/safety-calculator.c:137
+msgid "System Device Access"
+msgstr "시스템 장치 접근"
+
+#: src/safety-calculator.c:138
+msgid "Can access system devices which require elevated permissions"
+msgstr "높은 권한이 필요한 시스템 장치에 접근할 수 있음"
+
+#: src/safety-calculator.c:144
+msgid "Screen Contents Access"
+msgstr "화면 내용 접근"
+
+#: src/safety-calculator.c:145
+msgid "Can access the contents of the screen or other windows"
+msgstr "화면이나 다른 창의 내용에 접근할 수 있음"
+
+#: src/safety-calculator.c:151
+msgid "Legacy Windowing System"
+msgstr "레거시 창 시스템"
+
+#: src/safety-calculator.c:152
+msgid "Always uses a legacy windowing system (X11)"
+msgstr "항상 레거시 창 시스템(X11)을 사용함"
+
+#: src/safety-calculator.c:159
+msgid "Can acquire arbitrary permissions"
+msgstr "임의 권한을 얻을 수 있음"
+
+#: src/safety-calculator.c:165
+msgid "User Settings"
+msgstr "사용자 설정"
+
+#: src/safety-calculator.c:166
+msgid "Can access and change user settings"
+msgstr "사용자 설정에 접근하고 변경할 수 있음"
+
+#: src/safety-calculator.c:172
+msgid "Full File System Read/Write Access"
+msgstr "파일 시스템 전체 읽기/쓰기 접근"
+
+#: src/safety-calculator.c:173
+msgid "Can read and write all data on the file system"
+msgstr "파일 시스템의 모든 데이터를 읽고 쓸 수 있음"
+
+#: src/safety-calculator.c:180
+msgid "Home Folder Read/Write Access"
+msgstr "홈 폴더 읽기/쓰기 접근"
+
+#: src/safety-calculator.c:181
+msgid "Can read and write all data in your home directory"
+msgstr "홈 디렉터리의 모든 데이터를 읽고 쓸 수 있음"
+
+#: src/safety-calculator.c:188
+msgid "Full File System Read Access"
+msgstr "파일 시스템 전체 읽기 접근"
+
+#: src/safety-calculator.c:189
+msgid "Can read all data on the file system"
+msgstr "파일 시스템의 모든 데이터를 읽을 수 있음"
+
+#: src/safety-calculator.c:197
+msgid "Home Folder Read Access"
+msgstr "홈 폴더 읽기 접근"
+
+#: src/safety-calculator.c:198
+msgid "Can read all data in your home directory"
+msgstr "홈 디렉터리의 모든 데이터를 읽을 수 있음"
+
+#: src/safety-calculator.c:206
+msgid "Download Folder Read/Write Access"
+msgstr "다운로드 폴더 읽기/쓰기 접근"
+
+#: src/safety-calculator.c:207
+msgid "Can read and write all data in your downloads directory"
+msgstr "다운로드 디렉터리의 모든 데이터를 읽고 쓸 수 있음"
+
+#: src/safety-calculator.c:217
+msgid "Download Folder Read Access"
+msgstr "다운로드 폴더 읽기 접근"
+
+#: src/safety-calculator.c:218
+msgid "Can read all data in your downloads directory"
+msgstr "다운로드 디렉터리의 모든 데이터를 읽을 수 있음"
+
+#: src/safety-calculator.c:235
+msgid "Can read and write all data in the directory"
+msgstr "디렉터리의 모든 데이터를 읽고 쓸 수 있음"
+
+#: src/safety-calculator.c:255
+msgid "Can read all data in the directory"
+msgstr "디렉터리의 모든 데이터를 읽을 수 있음"
+
+#: src/safety-calculator.c:271
+msgid "No File System Access"
+msgstr "파일 시스템 접근 없음"
+
+#: src/safety-calculator.c:272
+msgid "Cannot access the file system at all"
+msgstr "파일 시스템에 전혀 접근할 수 없음"
+
+#: src/safety-calculator.c:279
+msgid "Uses System Services"
+msgstr "시스템 서비스 사용"
+
+#: src/safety-calculator.c:280
+msgid "Can request data from non-portal system services"
+msgstr "포털이 아닌 시스템 서비스에 데이터를 요청할 수 있음"
+
+#: src/safety-calculator.c:286
+msgid "Uses Session Services"
+msgstr "세션 서비스 사용"
+
+#: src/safety-calculator.c:287
+msgid "Can request data from non-portal session services"
+msgstr "포털이 아닌 세션 서비스에 데이터를 요청할 수 있음"
+
+#: src/safety-calculator.c:332
+msgid "No Service Access"
+msgstr "서비스 접근 없음"
+
+#: src/safety-calculator.c:333
+msgid "Cannot access non-portal session or system services at all"
+msgstr "포털이 아닌 세션 또는 시스템 서비스에 전혀 접근할 수 없음"
+
+#: src/safety-calculator.c:372
+msgid "Verified App Developer"
+msgstr "확인된 앱 개발자"
+
+#: src/safety-calculator.c:373
+msgid "The developer of this app has been verified to be who they say they are"
+msgstr "이 앱의 개발자는 본인이 주장하는 사람임이 확인되었습니다"
+
+#: src/safety-calculator.c:382
+msgid "Proprietary Code"
+msgstr "독점 코드"
+
+#: src/safety-calculator.c:383
+msgid ""
+"The source code is not public, so it cannot be independently audited and "
+"might be unsafe"
+msgstr ""
+"소스 코드가 공개되어 있지 않아 독립적으로 감사할 수 없으며 안전하지 않을 수 "
+"있습니다"
+
+#: src/safety-calculator.c:393
+msgid "Auditable Code"
+msgstr "감사 가능한 코드"
+
+#: src/safety-calculator.c:394
+msgid ""
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
+msgstr ""
+"소스 코드가 공개되어 있어 독립적으로 감사할 수 있으므로 앱이 안전할 가능성이 "
+"더 높습니다"

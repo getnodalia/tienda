@@ -17,7 +17,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : "
+"n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Lokalize 25.12.1\n"
 
 #: data/os.nodalix.Store.desktop.in:4
@@ -26,13 +27,13 @@ msgstr "Крамниця програм"
 
 #: data/os.nodalix.Store.desktop.in:5
 msgid "Add, remove or update flatpak software on this computer"
-msgstr ""
-"Встановлюйте, видаляйте та оновлюйте пакунки Flatpak на Ваш компʼютер"
+msgstr "Встановлюйте, видаляйте та оновлюйте пакунки Flatpak на Ваш компʼютер"
 
 #: data/os.nodalix.Store.desktop.in:11
 msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
 msgstr ""
-"System;Package;Manager;Discover;Flatpak;Software;App;Store;система;пакунок;керування;виявлення;програми;застосунок;крамниця;"
+"System;Package;Manager;Discover;Flatpak;Software;App;Store;система;пакунок;"
+"керування;виявлення;програми;застосунок;крамниця;"
 
 #: data/os.nodalix.Store.desktop.in:18
 msgid "New Window"
@@ -47,9 +48,8 @@ msgid ""
 "A fast and modern app store for Linux with a focus on discovering and "
 "installing Flatpak apps and add-ons, particularly from Flathub."
 msgstr ""
-"Швидка та сучасна крамниця застосунків для Linux, зосереджена на "
-"знаходженні та встановленні застосунків і розширень зі сховищ Flatpak, "
-"зокрема Flathub."
+"Швидка та сучасна крамниця застосунків для Linux, зосереджена на знаходженні "
+"та встановленні застосунків і розширень зі сховищ Flatpak, зокрема Flathub."
 
 #: data/os.nodalix.Store.metainfo.xml.in:16
 msgid "Queue multiple installs and keep browsing"
@@ -119,8 +119,8 @@ msgstr "Не видно жодного розширення"
 
 #: src/bz-addons-dialog.blp:82
 msgid ""
-"Your current filter preferences are hiding all known add-ons. Try adjusting"
-" them."
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
 msgstr ""
 "Ваші налаштування відсіювання сховали всі відомі розширення. Спробуйте "
 "відкоригувати їх."
@@ -135,8 +135,8 @@ msgid "Download"
 msgstr "Завантажити"
 
 #. Translators: As in 'The app is installed'.
-#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:356
-#: src/bz-full-view.blp:283 src/bz-releases-list.c:204
+#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:356 src/bz-full-view.blp:283
+#: src/bz-releases-list.c:204
 msgid "Installed"
 msgstr "Встановлені"
 
@@ -170,8 +170,7 @@ msgstr "Розширення для %s"
 msgid "Show Less"
 msgstr "Згорнути"
 
-#: src/bz-addons-dialog.c:365 src/bz-full-view.c:612
-#: src/bz-section-view.blp:72
+#: src/bz-addons-dialog.c:365 src/bz-full-view.c:612 src/bz-section-view.blp:72
 msgid "Show More"
 msgstr "Розгорнути"
 
@@ -408,8 +407,7 @@ msgstr "Виявні дані"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:204
-msgid ""
-"No information regarding sharing of user information with third parties"
+msgid "No information regarding sharing of user information with third parties"
 msgstr "Без даних щодо розголошення користувацьких даних третім сторонам"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
@@ -420,8 +418,7 @@ msgstr "Місцезнаходження"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:210
-msgid ""
-"No information regarding sharing of physical location with other users"
+msgid "No information regarding sharing of physical location with other users"
 msgstr "Без даних щодо розголошення розташування іншим користувачам"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
@@ -1001,8 +998,8 @@ msgid ""
 "There is no curation information provided on this system. You can still "
 "browse apps on Flathub"
 msgstr ""
-"Ваша операційна система не надає підібранoго вмісту. Ви все ще можете "
-"шукати застосунки на Flathub"
+"Ваша операційна система не надає підібранoго вмісту. Ви все ще можете шукати "
+"застосунки на Flathub"
 
 #: src/bz-curated-view.blp:33
 msgid "Browse Flathub"
@@ -1026,8 +1023,8 @@ msgid ""
 "The ownership of the %s app ID has not been verified and it may be a "
 "community package."
 msgstr ""
-"Володіння ідентифікатором цього застосунку %s не було підтверджено. "
-"Можливо, цей пакунок було вивантажено спільнотою."
+"Володіння ідентифікатором цього застосунку %s не було підтверджено. Можливо, "
+"цей пакунок було вивантажено спільнотою."
 
 #: src/bz-developer-badge.c:237
 #, c-format
@@ -1063,8 +1060,7 @@ msgstr "Повна примітка до випуску"
 #: src/bz-donations-dialog.blp:112
 msgid "This release was made possible by users like you!"
 msgstr ""
-"Випуск цієї крамниці став можливим завдяки таким самим користувачам, що і "
-"Ви!"
+"Випуск цієї крамниці став можливим завдяки таким самим користувачам, що і Ви!"
 
 #. Translators: the %s format specifier will be something along the lines of
 #. "0.7.6" etc
@@ -1702,17 +1698,16 @@ msgid ""
 "This app has a FLOSS license, meaning the source code can be audited for "
 "safety."
 msgstr ""
-"Цей застосунок має вільну ліцензію. Це означає, що початковий код може бути"
-" перевірено на безпечність."
+"Цей застосунок має вільну ліцензію. Це означає, що початковий код може бути "
+"перевірено на безпечність."
 
 #: src/bz-full-view.c:202
 msgid ""
 "This app has a proprietary license, meaning the source code is developed "
 "privately and cannot be audited by an independent third party."
 msgstr ""
-"Цей застосунок має невільну (власницьку) ліцензію. Це означає, що "
-"початковий код не є публічно доступним і не може бути перевіреним на "
-"безпечність."
+"Цей застосунок має невільну (власницьку) ліцензію. Це означає, що початковий "
+"код не є публічно доступним і не може бути перевіреним на безпечність."
 
 #: src/bz-full-view.c:209
 msgid "Other Apps From This Developer"
@@ -2021,22 +2016,28 @@ msgstr "Ліцензія цього застосунку невідома"
 #: src/bz-license-dialog.c:212
 #, c-format
 msgid ""
-"This app is developed in the open by an international community, and released under the %s license.\n"
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
 "\n"
 "You can participate and help make it even better."
 msgstr ""
-"Цей застосунок розробляється у відкритому доступі міжнародною спільнотою та випускається під %s.\n"
+"Цей застосунок розробляється у відкритому доступі міжнародною спільнотою та "
+"випускається під %s.\n"
 "\n"
 "Ви можете долучитися до проєкту та зробити його ліпшим."
 
 # Згідно перекладу на Flathub
 #: src/bz-license-dialog.c:220
 msgid ""
-"This app is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
 "\n"
 "You may or may not be able to contribute to this app."
 msgstr ""
-"Цей застосунок не розробляється у відкритому доступі, тому лише його розробники знають, як він працює. Він може мати вразливості, які важко виявити, і може змінюватися без нагляду.\n"
+"Цей застосунок не розробляється у відкритому доступі, тому лише його "
+"розробники знають, як він працює. Він може мати вразливості, які важко "
+"виявити, і може змінюватися без нагляду.\n"
 "\n"
 "Ви можете не мати можливості долучитися до проєкту."
 
@@ -2086,8 +2087,8 @@ msgid ""
 "Metainfo files don't include app icons by themselves. Would you like to "
 "select one manually?"
 msgstr ""
-"Файли метаданих самі не містять піктограм програм. Хочете вибрати "
-"піктограму вручну?"
+"Файли метаданих самі не містять піктограм програм. Хочете вибрати піктограму "
+"вручну?"
 
 #: src/bz-metainfo-preview.c:111
 msgid "Skip"
@@ -2152,12 +2153,10 @@ msgid "Preferences"
 msgstr "Налаштування"
 
 #: src/bz-preferences-dialog.blp:25
-msgid ""
-"Network connection is metered — automatic store data refresh is paused"
+msgid "Network connection is metered — automatic store data refresh is paused"
 msgstr "Платне зʼєднання — автоматичне освіження вмісту крамниці призупинено"
 
-#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:226
-#: src/bz-window.blp:237
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:226 src/bz-window.blp:237
 msgid "Refresh Manually"
 msgstr "Освіжити власноруч"
 
@@ -2196,8 +2195,7 @@ msgstr "С_повіщення щодо автоматичних оновлень
 
 #: src/bz-preferences-dialog.blp:70
 msgid "Notify when updates have been automatically installed"
-msgstr ""
-"Показувати сповіщення, коли програма автоматично встановлює оновлення"
+msgstr "Показувати сповіщення, коли програма автоматично встановлює оновлення"
 
 #: src/bz-preferences-dialog.blp:75
 msgid "Content Filters"
@@ -2425,17 +2423,24 @@ msgstr "Власні дозволи"
 
 #: src/bz-safety-dialog.blp:49
 msgid ""
-"This app has a permission that indirectly allows it to grant itself <b>any other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
 "\n"
-"It can therefore do anything a privileged, non-sandboxed application can do, such as accessing all your files and connecting to the internet.\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
 "\n"
-"Viewing the other permissions may still give a better idea of what the app is likely to do."
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
 msgstr ""
-"Ця програма має права доступу, які опосередковано дозволяють їй надавати собі <b>будь-які інші права доступу</b>, минаючи пісочницю Flatpak.\n"
+"Ця програма має права доступу, які опосередковано дозволяють їй надавати "
+"собі <b>будь-які інші права доступу</b>, минаючи пісочницю Flatpak.\n"
 "\n"
-"Таким чином, вона може робити все, що може робити привілейована програма без пісочниці, наприклад, отримувати доступ до всіх ваших файлів та встановлювати з'єднання з інтернетом.\n"
+"Таким чином, вона може робити все, що може робити привілейована програма без "
+"пісочниці, наприклад, отримувати доступ до всіх ваших файлів та "
+"встановлювати з'єднання з інтернетом.\n"
 "\n"
-"Перегляд інших прав доступу може дати краще уявлення про те, що програма, ймовірно, робитиме."
+"Перегляд інших прав доступу може дати краще уявлення про те, що програма, "
+"ймовірно, робитиме."
 
 #: src/bz-safety-dialog.blp:53
 msgid "View Other Permissions"
@@ -2830,23 +2835,37 @@ msgstr "«%s» має високий ризик"
 
 #: src/bz-transaction-dialog.c:221
 msgid ""
-"This app has full access to your system, including all <b>your files, browser history, saved passwords</b>, and more. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Цей застосунок має повний доступ до Вашої системи, історії оглядача, збережених паролів, тощо. Він також має доступ до мережі, що створює йому можливість надсилати Ваші дані стороннім особам.\n"
+"Цей застосунок має повний доступ до Вашої системи, історії оглядача, "
+"збережених паролів, тощо. Він також має доступ до мережі, що створює йому "
+"можливість надсилати Ваші дані стороннім особам.\n"
 "\n"
-"Оскільки застосунок є закритим (власницьким), то неможливо перевірити, що він робить із цими дозволами."
+"Оскільки застосунок є закритим (власницьким), то неможливо перевірити, що "
+"він робить із цими дозволами."
 
 #: src/bz-transaction-dialog.c:230
 msgid ""
-"This app uses the legacy X11 windowing system, which allows it to <b>record all keystrokes, capture screenshots, and monitor other applications</b>. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Цей застосунок користує застарілий сервер керування вікнами X11, що дозволяє застосунку записувати усі натискання клавіш, отримувати знімки екрану, та стежити за іншими застосунками. Він також має доступ до мережі, що дає йому можливість надсилати Ваші дані стороннім особам.\n"
+"Цей застосунок користує застарілий сервер керування вікнами X11, що дозволяє "
+"застосунку записувати усі натискання клавіш, отримувати знімки екрану, та "
+"стежити за іншими застосунками. Він також має доступ до мережі, що дає йому "
+"можливість надсилати Ваші дані стороннім особам.\n"
 "\n"
-"Оскільки застосунок є закритим (власницьким), то неможливо перевірити, що він робить із цими дозволами."
+"Оскільки застосунок є закритим (власницьким), то неможливо перевірити, що "
+"він робить із цими дозволами."
 
 #: src/bz-transaction-dialog.c:246
 msgid "_Install Anyway"
@@ -3010,8 +3029,7 @@ msgstr "Огляньте зміни"
 #: src/bz-window.blp:225
 msgid ""
 "You have a network connection but are viewing a cached version of Flathub"
-msgstr ""
-"Ви маєте зʼєднання з мережею, але переглядаєте кешовану версію Flathub"
+msgstr "Ви маєте зʼєднання з мережею, але переглядаєте кешовану версію Flathub"
 
 #: src/bz-window.blp:236
 msgid "Network connection is metered — automatic refreshes disabled"
@@ -3364,8 +3382,7 @@ msgid "Verified App Developer"
 msgstr "Підтверджені розробники"
 
 #: src/safety-calculator.c:373
-msgid ""
-"The developer of this app has been verified to be who they say they are"
+msgid "The developer of this app has been verified to be who they say they are"
 msgstr "Приналежність застосунку до заявлених розробників було підтверджено"
 
 #: src/safety-calculator.c:382
@@ -3377,8 +3394,8 @@ msgid ""
 "The source code is not public, so it cannot be independently audited and "
 "might be unsafe"
 msgstr ""
-"Початковий код не оприлюднено, відтак не може бути перевіреним та може бути"
-" небезпечним"
+"Початковий код не оприлюднено, відтак не може бути перевіреним та може бути "
+"небезпечним"
 
 #: src/safety-calculator.c:393
 msgid "Auditable Code"
@@ -3386,11 +3403,11 @@ msgstr "Доступний коду"
 
 #: src/safety-calculator.c:394
 msgid ""
-"The source code is public and can be independently audited, which makes the"
-" app more likely to be safe"
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
 msgstr ""
-"Початковий код є оприлюдненим, що дозволяє перевірити його на безпечність "
-"та збільшує імовірність, що він є безпечним"
+"Початковий код є оприлюдненим, що дозволяє перевірити його на безпечність та "
+"збільшує імовірність, що він є безпечним"
 
 #: src/safety-calculator.c:532
 #, c-format
@@ -3441,8 +3458,7 @@ msgstr "Загальні налаштування KDE"
 
 #: src/safety-calculator.c:582
 msgid "Can read KDE desktop preferences like fonts and colors"
-msgstr ""
-"Може читати деякі налаштування стільниці KDE, як-от шрифти та кольори"
+msgstr "Може читати деякі налаштування стільниці KDE, як-от шрифти та кольори"
 
 #: src/safety-calculator.c:587
 msgid "Secret Storage Service"
@@ -3570,9 +3586,8 @@ msgid "Includes %s, %s and %s."
 msgstr "Включає %s, %s і %s."
 
 #: data/os.nodalix.Store.desktop.in:5 data/os.nodalix.Store.metainfo.xml.in:8
-#: src/bz-application.c:816 src/bz-donations-dialog.blp:8
-#: src/bz-window.blp:55 src/bz-window.blp:201 src/bz-window.c:435
-#: src/bz-window.c:436
+#: src/bz-application.c:816 src/bz-donations-dialog.blp:8 src/bz-window.blp:55
+#: src/bz-window.blp:201 src/bz-window.c:435 src/bz-window.c:436
 msgid "Store"
 msgstr "Магазин"
 
@@ -3580,6 +3595,917 @@ msgstr "Магазин"
 #, c-format
 msgid "Store — %s"
 msgstr "Магазин — %s"
+
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "Оновлення"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "Вікно"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"Flathub не налаштовано в цій системі. Поки він недоступний, ви не зможете "
+"переглядати та встановлювати програми в Крамниці.\n"
+"\n"
+"Ви все ще можете використовувати Крамницю, щоб переглядати та вилучати вже "
+"встановлені програми."
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"Встановлення цієї програми може вимагати додавання нового джерела "
+"програмного забезпечення. Інші програми з цього джерела з'являться в "
+"Крамниці.\n"
+"\n"
+"Додавайте це джерело, лише якщо ви впевнені, що йому можна довіряти."
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "Пошук пакетів Flatpak, Nodalia та офіційних пакетів"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "Оновити"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "Оновити офіційні пакети"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "Застосувати разом очікувані оновлення офіційних репозиторіїв"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "Перевірка програмного забезпечення"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "Запит NXPM щодо оновлень Flatpak та офіційних репозиторіїв."
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "Програмне забезпечення актуальне"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr ""
+"Програми Flatpak, програми Nodalia та офіційні пакети не мають очікуваних "
+"оновлень."
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM недоступний"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "Очікування NXPM…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "NXPM не під'єднано."
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "Виконується запит операції…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "доступне оновлення"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "Нічого не знайдено"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "NXPM не має програм Nodalia для пропонування."
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM не знайшов встановленого програмного забезпечення."
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "_Керування вікнами стільниці"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"Використовувати власні кнопки згортання, розгортання та закриття стільниці. "
+"Набуде чинності під час наступного запуску Крамниці"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr ""
+"Крамниця Nodalix має працювати у фоні, щоб перевіряти оновлення програм"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "Знайти"
+
+#. Translators: Menu entry; "Store" is the translated name of the application.
+#: src/bz-window.blp:295
+msgid "_About Store"
+msgstr "_Про крамницю"
+
+#. Translators: "Store" is the translated name of the application.
+#: src/bz-window.blp:302
+msgid "_Quit Store"
+msgstr "_Вийти з крамниці"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "Ви не можете вилучити Крамницю Nodalix з Крамниці Nodalix!"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "Вийти з крамниці"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr ""
+"Знаходьте, встановлюйте та оновлюйте програмне забезпечення в Nodalix OS"
+
+#: data/os.nodalix.Store.desktop.in:9
+msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
+msgstr "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "Exhibit app page"
+msgstr "Сторінка програми Exhibit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "Знаходьте та встановлюйте програми"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Нова крамниця програм для Linux, зосереджена на пошуку та встановленні "
+"програм і доповнень із віддалених джерел Flatpak, особливо Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:29 src/bz-application.c:703
+msgid "Adam Masciola"
+msgstr "Adam Masciola"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Нова крамниця програм для GNOME, зосереджена на пошуку та встановленні "
+"програм і доповнень із віддалених джерел Flatpak, особливо Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "Сторінка програми Nucleus"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "Знаходьте та керуйте програмами"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"Швидка та сучасна крамниця програм для Linux, зосереджена на пошуку та "
+"встановленні програм і доповнень Flatpak, особливо з Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>Нові можливості</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "Додано розділ «Схожі програми»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>Виправлення помилок</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr ""
+"Виправлено аварійне завершення роботи під час відкриття другого вікна після "
+"входу"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "Починати з розділу «Добірка», лише якщо він не порожній"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr "Карусель більше не змінює макет, поки завантажуються знімки екрана"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "Дякуємо за читання та гарного дня!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "Додано три нові вкладки до розділу «Ми ❤️ ігри»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "Посилання на програми тепер можуть займати дві колонки"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "Покращено час запуску програм"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "Покращено анімацію відкриття переглядача зображень"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "Зроблено багато покращень доступності"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr ""
+"Виправлено проблему, через яку сторінка програми іноді не оновлювалася під "
+"час оновлення"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>Технічне оновлення</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "Додано фільтр пошуку для мобільних пристроїв"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr "Виправлено нескінченне отримання розміру теки даних користувача"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "Додано підкатегорії мережі"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "Вилучено SEO-елементи зі списку міток"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "Переопрацьовано деякі компоненти інтерфейсу"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"Швидке виправлення проблеми, через яку оновлення не відображалися. Також "
+"додано кнопку скасування на плитках програм на сторінці пошуку."
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>Інші виправлення</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr ""
+"Виправлено відображення SVG-графіки на сторінці Flathub із суцільним "
+"заповненням"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr "Вимкнено пошкоджені графіки для дуже нових програм Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr ""
+"Додано обхідний шлях для випадків, коли KRunner надсилає пошкоджені "
+"ідентифікатори програм"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "Додано підтримку встановлення пакетів (.flatpak)"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "Нові індикатори прогресу"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr "Можливість переглядати та видаляти кеші програм"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>Виправлення</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr ""
+"Виправлено відсутність підпису плитки контексту завантаження для програм не "
+"з Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "Зменшено використання ОЗП, коли немає відкритих вікон"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr ""
+"Виправлено проблему, через яку вікно могло відкритися з неправильним "
+"розміром під час виконання транзакції"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "Багато інших виправлень помилок"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "Додано підтримку попереднього перегляду файлів metainfo"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr ""
+"Показувати загальну кількість встановлених програм у перегляді бібліотеки"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr ""
+"Зроблено розміри значків експортованого постачальника пошуку стільниці "
+"налаштовуваними"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr "Виправлено надмірне перемальовування графіка хронології завантажень"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr "Виправлено невідповідність анімованих позначок віджетів частоті кадрів"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr "Виправлено анімацію прогресу для вертикальних смуг прапора pride"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "Переопрацьовано діалог доповнень"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "Додано градієнт під хронологією завантажень"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "Додано кнопку фільтра на сторінку пошуку"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr "Додано кнопку для показу EULA для деяких пропрієтарних програм"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr "Імена перевірених розробників тепер є клікабельними посиланнями"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "Виправлено кольори картки оновлення"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "Банер оновлення тепер відповідає акцентному кольору"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>Зміни</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "Оновлено до середовища виконання GNOME 50"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "Примусово використовувати тему значків Adwaita для узгодженості"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr "Додано підтримку клікабельних посилань в описах програм"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr ""
+"Додано кеш із часовим утриманням для асинхронних текстур, що зменшує "
+"мерехтіння зображень"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr ""
+"Додано можливість сортувати встановлені програми за розміром у перегляді "
+"бібліотеки"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "Виправлено подвійну тінь навколо карток оновлення"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr ""
+"Виправлено відображення рамки фокусу загальною кнопкою прогресу, коли вона "
+"невидима"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr ""
+"Виправлено неправильний загальний розмір, що відображався для завдань "
+"оновлення"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr ""
+"Виправлено порожній інтерфейс, коли Flathub ще не завершив синхронізацію"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "Дякуємо за читання та гарного дня!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr ""
+"Цей випуск містить багато технічних покращень. Цей журнал змін охоплює "
+"приблизно 2 тижні роботи."
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "Враховувати системні налаштування батьківського контролю"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr ""
+"Завершувати робочі процеси завантаження, коли закрито всі вікна, що зменшує "
+"загальне використання пам'яті"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "Додано мнемоніки до повного перегляду програм"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "Багато оновлень перекладів мовами"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr ""
+"Виправлено некоректну сторінку бібліотеки, коли модель встановлених програм "
+"порожня"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr ""
+"Виправлено помилку приведення цілих чисел, через яку RetroDeck відображався "
+"як 18,4 ексабайта"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr "Сторінки категорій «усі програми» тепер враховують глобальні фільтри"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "Виправлено деякі проблеми з переносом тексту"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr "Цей випуск виправляє деякі помилки та суттєво покращує функцію пошуку."
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"Якщо ви пропустили попередній випуск: у 0.7.9 ми також додали можливість "
+"скасовувати транзакції в перегляді бібліотеки, абсолютно новий карусель "
+"знімків екрана, кнопки пропозицій пошуку та відомості про розмір середовища "
+"виконання програм. Тепер також можна пропускати діалоги підтвердження, "
+"утримуючи Shift під час початку транзакції."
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "Дякуємо за читання!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**Нові можливості**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "Кнопки пропозицій пошуку"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "Транзакції **скасування встановлення**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "Пропуск діалогів натисканням Shift"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr "Відомості про розмір середовища виконання на сторінках програм"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**Оновлено**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "Переопрацьований діалог «Що нового»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr "Покращено результати пошуку завдяки рейтингам Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "Покращений карусель знімків екрана"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"Цей випуск дає змогу переглядати та вилучати встановлені для користувача "
+"програми на сторінці бібліотеки у версії застосунку для Flatpak. "
+"Встановлення з віддалених джерел користувача поки не підтримується."
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "Цей випуск містить такі покращення:"
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr ""
+"Об'єднано бічну панель завдань і сторінку встановлення зі сторінкою "
+"бібліотеки"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr ""
+"Додано номери встановлених версій кожної програми на сторінках бібліотеки та "
+"програм"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "Додано діалог пожертв"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr ""
+"Виправлено визначення пошкоджених доповнень і кінця життя середовища "
+"виконання"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "Додано ключ `enable-bulk-install` до курованих розділів"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr "Додано список рядків `override-eol-markings` до основної конфігурації"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "Покращено контекстні діалоги"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "Виправлено передчасне відображення смуги залишкових даних"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "Додано перемикач обертання для прапорів"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "Покращено підказки статистики завантажень"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "Додано підтримку читання пакетів flatpak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr "Виправлено критичний вивід, що іноді з'являвся під час транзакцій"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr ""
+"Виправлено відмову спливаючого вікна помилки відкриватися в бічній панелі "
+"транзакцій"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "Незначне виправлення помилок"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr ""
+"Виправлено проблему, коли сторінка встановлених програм порожня під час "
+"відкриття другого вікна"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "Виправлено мерехтіння знімків екрана в результатах пошуку"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr ""
+"Виправлено проблему, коли прапори pride іноді не відображалися для певних "
+"локалей"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "Додано «Встановити всі» на сторінку обраного"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "Переміщувати дані користувача до смітника замість видалення"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "Коригування діалогу дозволів"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr "Виправлено некоректну фільтрацію EOL"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "Додано текстовий фільтр на сторінку встановлених"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr ""
+"Додано необов'язкові відповідності перекладів для властивостей рядків у "
+"конфігураціях YAML"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "Програми EOL приховано за замовчуванням"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "Багато інших дрібних виправлень помилок і покращень"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr ""
+"Цей невеликий випуск гарантує правильне відображення нового значка в KDE "
+"Plasma."
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "Новий значок ринкової торговельної стійки"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "Вилучено стилізацію Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "Додано горизонтальні версії прапорів pride"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr ""
+"Виділення тексту в описах програм тепер можна виконувати через межі абзаців"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr "Підтримка якорів і псевдонімів YAML у розборі конфігурації"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr ""
+"Значно зменшено запис дискового кешу з часом, пропускаючи незмінені записи"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "Показувати стан фонової роботи у спливаючому вікні"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "Додано систему дозволів програм"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "Повернуто URL-адреси випусків"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr ""
+"Виправлено дію синхронізації віддалених джерел у діалозі клавіатурних "
+"скорочень"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "Виправлено візуальні затримки в анімаціях комет"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "Підтримка облікового запису Flathub із можливістю керувати закладками"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr ""
+"Закладки Flathub замінили кількість зірочок; ви можете додавати або вилучати "
+"закладки на сторінках програм"
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "Параметр «Показувати лише перевірені»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "Вичерпні сторінки категорій для більшості категорій"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr "Категорія «Adwaita» або «KDE» залежно від стільничного середовища"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr "Оновлено індикатор встановлення для плиток програм"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "3 нові параметри прапорів"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr ""
+"Виправлено провайдер пошуку GNOME, щоб він показував сторінку програми "
+"замість пошуку"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr ""
+"Виправлено проблему, через яку URI flatpakref не відкривалися, коли програма "
+"не працювала у фоні"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr ""
+"Виправлено проблему, через яку деякі пропрієтарні програми позначалися як "
+"«Спеціальна ліцензія»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr ""
+"Виправлено проблему, через яку графіки не працювали з сенсорним екраном"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr ""
+"Ще один швидкий випуск для відновлення алфавітного сортування на сторінці "
+"встановлених"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr "Швидкий випуск для ручного оновлення, якщо Flathub працює нестабільно"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr ""
+"Виправлено часті записи на диск; частоту оновлення встановлено на 1 день "
+"замість 1 години"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr "Додано опцію «Видалити дані користувача» під час видалення програми"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr ""
+"Перероблене завантаження, яке після першого запуску працює значно швидше "
+"завдяки асинхронному завантаженню"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "Ігровий розділ на сторінці Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr ""
+"Покращено інтерфейс на мобільних пристроях, особливо на сторінках програм"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr "Значки перевірки поруч із більшістю місць, де показуються програми"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr "Спливаюче вікно, яке пояснює, що означають перевірка та її відсутність"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr ""
+"Сторінка «інші програми від» для випадків, коли розробник має понад 6 програм"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr ""
+"Мітки, що показують інші програми з такою самою міткою після натискання"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "Діалог вікового рейтингу"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "Фільтри пошуку перетворено на глобальні фільтри вмісту"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "5 нових прапорів pride"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "Зробіть підсумок коротшим: від 10 до 35 символів"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "Без опису"
 
 #~ msgid "Notice for Ubuntu Users"
 #~ msgstr "Зауваження для користувачів Ubuntu"
@@ -3622,22 +4548,23 @@ msgstr "Магазин — %s"
 #~ msgstr "Хибне посилання"
 
 #~ msgid ""
-#~ "The link used to open this app has incorrect capitalization and may stop working in the future.\n"
+#~ "The link used to open this app has incorrect capitalization and may stop "
+#~ "working in the future.\n"
 #~ "\n"
 #~ "This is most likely caused by KRunner sending incorrect app IDs"
 #~ msgstr ""
-#~ "Посилання, за котрим було відкрито цей застосунок, містить хибне використання малих і великих літер та може перестати працювати в майбутньому.\n"
+#~ "Посилання, за котрим було відкрито цей застосунок, містить хибне "
+#~ "використання малих і великих літер та може перестати працювати в "
+#~ "майбутньому.\n"
 #~ "\n"
-#~ "Найвірогіднішою причиною може бути KRunner, котрий надсилає хибні ID застосунків."
+#~ "Найвірогіднішою причиною може бути KRunner, котрий надсилає хибні ID "
+#~ "застосунків."
 
 #~ msgid "No Results"
 #~ msgstr "Нічого не знайдено"
 
 #~ msgid "Try a different search query"
 #~ msgstr "Спробуйте інший запит"
-
-#~ msgid "Exhibit app page"
-#~ msgstr "Сторінка застосунку Exhibit"
 
 #~ msgid "Donate Button"
 #~ msgstr "Кнопка пожертв"

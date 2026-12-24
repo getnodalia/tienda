@@ -15,7 +15,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Poedit 3.6\n"
 
 #: data/os.nodalix.Store.desktop.in:3
@@ -54,8 +55,7 @@ msgstr "Upravljanje dodacima"
 
 #: src/bz-app-tile.blp:65 src/bz-full-view.blp:139
 msgid "This flatpak is verified by the original developers of the software."
-msgstr ""
-"Ovaj flatpak je verifikovan od strane originalnih programera softvera."
+msgstr "Ovaj flatpak je verifikovan od strane originalnih programera softvera."
 
 #: src/bz-application.c:1186
 msgctxt "About Dialog Developer Credit"
@@ -229,8 +229,8 @@ msgstr "Nema URL-a"
 
 #: src/bz-full-view.c:233
 msgid ""
-"This application has a FLOSS license, meaning the source code can be "
-"audited for safety."
+"This application has a FLOSS license, meaning the source code can be audited "
+"for safety."
 msgstr ""
 "Ova aplikacija ima FLOSS licencu, što znači da se izvorni kod može "
 "revidirati radi sigurnosti."
@@ -385,8 +385,8 @@ msgstr ""
 #, c-format
 msgid "Additionally, %d runtimes and/or addons will be updated."
 msgstr ""
-"Pored toga, ažurirat će se i sljedeći broj runtime okruženja i/ili "
-"dodataka: %d."
+"Pored toga, ažurirat će se i sljedeći broj runtime okruženja i/ili dodataka: "
+"%d."
 
 #: src/bz-window.blp:36
 msgid "Transactions Will Appear Here"
@@ -474,13 +474,15 @@ msgstr "_Prečice na tastaturi"
 
 #: src/bz-window.c:856
 msgid ""
-"The ability to inspect and install local .flatpak bundle files is coming soon! In the meantime, try running\n"
+"The ability to inspect and install local .flatpak bundle files is coming "
+"soon! In the meantime, try running\n"
 "\n"
 "flatpak install --bundle your-bundle.flatpak\n"
 "\n"
 "on the command line."
 msgstr ""
-"Mogućnost pregleda i instaliranja lokalnih .flatpak datoteka paketa uskoro stiže! U međuvremenu, pokušajte pokrenuti\n"
+"Mogućnost pregleda i instaliranja lokalnih .flatpak datoteka paketa uskoro "
+"stiže! U međuvremenu, pokušajte pokrenuti\n"
 "\n"
 "flatpak install --bundle your-bundle.flatpak\n"
 "\n"
@@ -579,9 +581,8 @@ msgid "Quit"
 msgstr "Odustani"
 
 #: data/os.nodalix.Store.desktop.in:5 data/os.nodalix.Store.metainfo.xml.in:8
-#: src/bz-application.c:816 src/bz-donations-dialog.blp:8
-#: src/bz-window.blp:55 src/bz-window.blp:201 src/bz-window.c:435
-#: src/bz-window.c:436
+#: src/bz-application.c:816 src/bz-donations-dialog.blp:8 src/bz-window.blp:55
+#: src/bz-window.blp:201 src/bz-window.c:435 src/bz-window.c:436
 msgid "Store"
 msgstr "Trgovina"
 
@@ -589,3 +590,4153 @@ msgstr "Trgovina"
 #, c-format
 msgid "Store — %s"
 msgstr "Trgovina — %s"
+
+#: src/bz-addons-dialog.blp:172 src/bz-full-view.blp:266
+#: src/context-tile-callbacks.c:142
+msgid "Download"
+msgstr "Preuzmi"
+
+#: src/bz-app-size-dialog.c:111 src/bz-bundle-install-dialog.c:183
+#: src/context-tile-callbacks.c:104 src/context-tile-callbacks.c:401
+#: src/context-tile-callbacks.c:423
+msgid "N/A"
+msgstr "N/A"
+
+#: src/bz-apps-page.blp:97 src/bz-full-view.c:212
+msgid "Show All"
+msgstr "Prikaži sve"
+
+#: src/bz-bulk-install-dialog.c:90
+msgid "_OK"
+msgstr "U _redu"
+
+#: src/bz-bulk-install-dialog.c:117 src/bz-transaction-dialog.c:199
+#: src/bz-transaction-dialog.c:244
+msgid "_Cancel"
+msgstr "_Odustani"
+
+#: src/bz-bundle-install-dialog.blp:440 src/bz-bundle-install-dialog.blp:526
+#: src/bz-rich-app-tile.blp:199 src/bz-transaction-tile.blp:328
+msgid "Open"
+msgstr "Otvori"
+
+#: src/bz-error-dialog.blp:36 src/bz-safety-dialog.blp:100 src/error.c:69
+#: src/error.c:88 src/update-worker.c:495
+msgid "Details"
+msgstr "Detalji"
+
+#: src/bz-error-dialog.blp:48
+msgid "Copy"
+msgstr "Kopiraj"
+
+#: src/bz-favorites-page.blp:5 src/bz-window.blp:311
+msgid "Favorites"
+msgstr "Omiljeno"
+
+#: src/bz-featured-carousel.blp:33
+msgid "Previous"
+msgstr "Prethodno"
+
+#: src/bz-featured-carousel.blp:57
+msgid "Next"
+msgstr "Sljedeće"
+
+#: src/bz-flathub-category.c:95
+msgid "Editing"
+msgstr "Uređivanje"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-flathub-category.c:98 src/bz-search-pill-list.c:77
+msgid "Music"
+msgstr "Muzika"
+
+#: src/bz-flathub-category.c:109
+msgid "Action"
+msgstr "Radnja"
+
+#: src/bz-flathub-category.c:112
+msgid "Blocks"
+msgstr "Blokovi"
+
+#: src/bz-flathub-category.c:113
+msgid "Board"
+msgstr "Tabla"
+
+#: src/bz-flathub-category.c:119
+msgid "Simulation"
+msgstr "Simulacija"
+
+#: src/bz-flathub-category.c:120
+msgid "Sports"
+msgstr "Sport"
+
+#: src/bz-flathub-category.c:128
+msgid "Mail"
+msgstr "Pošta"
+
+#: src/bz-flathub-category.c:134
+msgid "Media"
+msgstr "Mediji"
+
+#: src/bz-flathub-category.c:136
+msgid "Learn"
+msgstr "Učenje"
+
+#: src/bz-flathub-category.c:137
+msgid "Play"
+msgstr "Reprodukuj"
+
+#: src/bz-flathub-category.c:138
+msgid "Create"
+msgstr "Kreiraj"
+
+#: src/bz-flathub-category.c:140
+msgid "Work"
+msgstr "Posao"
+
+#: src/bz-flathub-category.c:142
+msgid "System"
+msgstr "Sistem"
+
+#: src/bz-flathub-category.c:143
+msgid "Utilities"
+msgstr "Pomoćni alati"
+
+#: src/bz-flathub-category.c:143 src/bz-flathub-page.blp:434
+msgid "Tools"
+msgstr "Alati"
+
+#: src/bz-flathub-category.c:146 src/bz-flathub-page.blp:118
+msgid "New"
+msgstr "Novo"
+
+#: src/bz-flathub-category.c:148
+msgid "Mobile"
+msgstr "Mobilno"
+
+#: src/bz-full-view.blp:673
+msgid "Links"
+msgstr "Veze"
+
+#: src/bz-install-controls.blp:94
+msgid "_Open"
+msgstr "_Otvori"
+
+#: src/bz-install-controls.blp:117 src/bz-transaction-dialog.c:200
+msgid "_Remove"
+msgstr "_Ukloni"
+
+#: src/bz-library-page.blp:113
+msgid "Downloads"
+msgstr "Preuzimanja"
+
+#: src/bz-library-page.blp:312
+msgid "Name"
+msgstr "Naziv"
+
+#: src/bz-library-page.blp:318
+msgid "Size"
+msgstr "Veličina"
+
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "Ažuriranja"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:36
+msgid "_Automatic"
+msgstr "_Automatski"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "Prozor"
+
+#. Translators: something happened less than a day ago
+#: src/bz-releases-list.c:119
+msgid "Today"
+msgstr "Danas"
+
+#. Translators: something happened more than a day ago but less than 2 days
+#. ago
+#: src/bz-releases-list.c:122
+msgid "Yesterday"
+msgstr "Juče"
+
+#: src/bz-releases-list.c:193
+#, c-format
+msgid "Version %s"
+msgstr "Verzija %s"
+
+#: src/bz-screenshot-page.blp:73
+msgid "Back"
+msgstr "Nazad"
+
+#: src/bz-screenshot-page.blp:201
+msgid "Zoom Out"
+msgstr "Umanji"
+
+#: src/bz-screenshot-page.blp:211
+msgid "Zoom In"
+msgstr "Uvećaj"
+
+#: src/bz-search-filter-popover.blp:18 src/bz-search-page.blp:66
+msgid "Filters"
+msgstr "Filteri"
+
+#: src/bz-search-filter-popover.blp:64
+msgid "Categories"
+msgstr "Kategorije"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:72
+msgid "Video"
+msgstr "Video"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:92
+msgid "Calendar"
+msgstr "Kalendar"
+
+#: src/bz-stats-dialog.blp:28
+msgid "Timeline"
+msgstr "Vremenska linija"
+
+#: src/bz-transaction-dialog.c:117 src/context-tile-callbacks.c:251
+#: src/context-tile-callbacks.c:256 src/context-tile-callbacks.c:284
+#: src/context-tile-callbacks.c:293
+msgid "Unknown"
+msgstr "Nepoznat"
+
+#: src/bz-transaction-tile.blp:235
+msgid "Done"
+msgstr "Gotovo"
+
+#: src/bz-transaction-tile.blp:283
+msgid "Error"
+msgstr "Greška"
+
+#: src/bz-transaction-tile.blp:351
+msgid "Show Details"
+msgstr "Prikaži detalje"
+
+#. Translators: .
+#: src/bz-window.blp:122
+msgid "Library"
+msgstr "Biblioteka"
+
+#: src/bz-window.blp:284
+msgid "_Preferences"
+msgstr "_Postavke"
+
+#: data/os.nodalix.Store.desktop.in:20
+msgid "New Window"
+msgstr "Novi prozor"
+
+#: src/bz-other-sources-list.vala:54
+msgid "User"
+msgstr "Korisnik"
+
+#: src/bz-addon-tile.blp:62 src/bz-installed-tile.blp:53
+#: src/bz-rich-app-tile.blp:142
+msgid "Stopped Receiving Updates"
+msgstr "Više ne prima ažuriranja"
+
+#: src/bz-addon-tile.c:168 src/bz-favorites-tile.c:155
+msgctxt "Install Controls"
+msgid "Uninstall"
+msgstr "Deinstaliraj"
+
+#: src/bz-addon-tile.c:170 src/bz-bundle-install-dialog.blp:148
+#: src/bz-bundle-install-dialog.blp:162 src/bz-favorites-tile.c:157
+#: src/bz-install-controls.blp:49
+msgctxt "Install Controls"
+msgid "Install"
+msgstr "Instaliraj"
+
+#: src/bz-addons-dialog.blp:7
+msgid "Add-on"
+msgstr "Dodatak"
+
+#: src/bz-addons-dialog.blp:15 src/bz-addons-dialog.blp:22
+#: src/bz-addons-dialog.blp:71 src/bz-installed-tile.blp:93
+msgid "Manage Add-Ons"
+msgstr "Upravljaj dodacima"
+
+#: src/bz-addons-dialog.blp:81
+msgid "No Add-Ons Visible"
+msgstr "Nema vidljivih dodataka"
+
+#: src/bz-addons-dialog.blp:82
+msgid ""
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
+msgstr ""
+"Vaše trenutne postavke filtera skrivaju sve poznate dodatke. Pokušajte ih "
+"prilagoditi."
+
+#: src/bz-addons-dialog.blp:89
+msgid "Add-on Page"
+msgstr "Stranica dodatka"
+
+#: src/bz-addons-dialog.blp:221 src/bz-full-view.blp:405
+msgid "Downloads/Month"
+msgstr "Preuzimanja mjesečno"
+
+#: src/bz-addons-dialog.blp:247 src/bz-full-view.blp:438
+msgid "Stopped Receiving Core Updates"
+msgstr "Više ne prima osnovna ažuriranja"
+
+#: src/bz-addons-dialog.blp:261
+msgid ""
+"This add-on uses a runtime that no longer receives updates or security "
+"fixes. It may become unsafe to use."
+msgstr ""
+"Ovaj dodatak koristi izvršno okruženje koje više ne prima ažuriranja ni "
+"sigurnosne ispravke. Može postati nesigurno za korištenje."
+
+#: src/bz-addons-dialog.blp:344 src/bz-full-view.blp:599
+msgid "Other Sources"
+msgstr "Ostali izvori"
+
+#: src/bz-addons-dialog.c:332
+#, c-format
+msgid "Add-on for %s"
+msgstr "Dodatak za %s"
+
+#: src/bz-addons-dialog.c:346 src/bz-full-view.c:607
+msgid "Show Less"
+msgstr "Prikaži manje"
+
+#: src/bz-addons-dialog.c:346 src/bz-full-view.c:607 src/bz-section-view.blp:72
+msgid "Show More"
+msgstr "Prikaži više"
+
+#: src/bz-addons-dialog.c:396
+msgid "Download Stats"
+msgstr "Statistika preuzimanja"
+
+#: src/bz-age-rating-dialog.blp:7 src/bz-age-rating-dialog.blp:31
+#: src/bz-age-rating-dialog.c:737 src/context-tile-callbacks.c:194
+#: src/context-tile-callbacks.c:201
+msgid "Age Rating"
+msgstr "Dobna ograničenja"
+
+#: src/bz-age-rating-dialog.c:88
+msgid "Cartoon Violence"
+msgstr "Nasilje iz crtanih filmova"
+
+#: src/bz-age-rating-dialog.c:90
+msgid "No information regarding cartoon violence"
+msgstr "Nema informacija o nasilju iz crtanih filmova"
+
+#: src/bz-age-rating-dialog.c:94
+msgid "Fantasy Violence"
+msgstr "Fantastično nasilje"
+
+#: src/bz-age-rating-dialog.c:96
+msgid "No information regarding fantasy violence"
+msgstr "Nema informacija o fantastičnom nasilju"
+
+#: src/bz-age-rating-dialog.c:100
+msgid "Realistic Violence"
+msgstr "Realistično nasilje"
+
+#: src/bz-age-rating-dialog.c:102
+msgid "No information regarding realistic violence"
+msgstr "Nema informacija o realističnom nasilju"
+
+#: src/bz-age-rating-dialog.c:106
+msgid "Violence Depicting Bloodshed"
+msgstr "Nasilje s prikazom krvi"
+
+#: src/bz-age-rating-dialog.c:108
+msgid "No information regarding bloodshed"
+msgstr "Nema informacija o prolijevanju krvi"
+
+#: src/bz-age-rating-dialog.c:112
+msgid "Sexual Violence"
+msgstr "Seksualno nasilje"
+
+#: src/bz-age-rating-dialog.c:114
+msgid "No information regarding sexual violence"
+msgstr "Nema informacija o seksualnom nasilju"
+
+#: src/bz-age-rating-dialog.c:118
+msgid "Alcohol"
+msgstr "Alkohol"
+
+#: src/bz-age-rating-dialog.c:120
+msgid "No information regarding references to alcohol"
+msgstr "Nema informacija o referencama na alkohol"
+
+#: src/bz-age-rating-dialog.c:124
+msgid "Narcotics"
+msgstr "Narkotici"
+
+#: src/bz-age-rating-dialog.c:126
+msgid "No information regarding references to illicit drugs"
+msgstr "Nema informacija o referencama na nedozvoljene droge"
+
+#: src/bz-age-rating-dialog.c:130
+msgid "Tobacco"
+msgstr "Duhan"
+
+#: src/bz-age-rating-dialog.c:132
+msgid "No information regarding references to tobacco products"
+msgstr "Nema informacija o referencama na duhanske proizvode"
+
+#: src/bz-age-rating-dialog.c:136 src/bz-age-rating-dialog.c:475
+msgid "Nudity"
+msgstr "Golotinja"
+
+#: src/bz-age-rating-dialog.c:138
+msgid "No information regarding nudity of any sort"
+msgstr "Nema informacija o golotinji bilo koje vrste"
+
+#: src/bz-age-rating-dialog.c:142
+msgid "Sexual Themes"
+msgstr "Seksualne teme"
+
+#: src/bz-age-rating-dialog.c:144
+msgid "No information regarding references to or depictions of sexual nature"
+msgstr ""
+"Nema informacija o referencama na seksualnu prirodu ili njihovim prikazima"
+
+#: src/bz-age-rating-dialog.c:148
+msgid "Profanity"
+msgstr "Psovke"
+
+#: src/bz-age-rating-dialog.c:150
+msgid "No information regarding profanity of any kind"
+msgstr "Nema informacija o psovkama bilo koje vrste"
+
+#: src/bz-age-rating-dialog.c:154
+msgid "Inappropriate Humor"
+msgstr "Neprikladan humor"
+
+#: src/bz-age-rating-dialog.c:156
+msgid "No information regarding inappropriate humor"
+msgstr "Nema informacija o neprikladnom humoru"
+
+#: src/bz-age-rating-dialog.c:160
+msgid "Discrimination"
+msgstr "Diskriminacija"
+
+#: src/bz-age-rating-dialog.c:162
+msgid "No information regarding discriminatory language of any kind"
+msgstr "Nema informacija o diskriminatornom jeziku bilo koje vrste"
+
+#: src/bz-age-rating-dialog.c:166
+msgid "Advertising"
+msgstr "Oglašavanje"
+
+#: src/bz-age-rating-dialog.c:168
+msgid "No information regarding advertising of any kind"
+msgstr "Nema informacija o oglašavanju bilo koje vrste"
+
+#: src/bz-age-rating-dialog.c:172
+msgid "Gambling"
+msgstr "Kockanje"
+
+#: src/bz-age-rating-dialog.c:174
+msgid "No information regarding gambling of any kind"
+msgstr "Nema informacija o kockanju bilo koje vrste"
+
+#: src/bz-age-rating-dialog.c:178
+msgid "Purchasing"
+msgstr "Kupovina"
+
+#: src/bz-age-rating-dialog.c:180
+msgid "No information regarding the ability to spend money"
+msgstr "Nema informacija o mogućnosti trošenja novca"
+
+#: src/bz-age-rating-dialog.c:184
+msgid "Chat Between Users"
+msgstr "Razgovor između korisnika"
+
+#: src/bz-age-rating-dialog.c:186
+msgid "No information regarding ways to chat with other users"
+msgstr "Nema informacija o načinima razgovora s drugim korisnicima"
+
+#: src/bz-age-rating-dialog.c:190
+msgid "Audio Chat Between Users"
+msgstr "Audio razgovor između korisnika"
+
+#: src/bz-age-rating-dialog.c:192
+msgid "No information regarding ways to talk with other users"
+msgstr "Nema informacija o načinima razgovora glasom s drugim korisnicima"
+
+#: src/bz-age-rating-dialog.c:196
+msgid "Contact Details"
+msgstr "Kontakt podaci"
+
+#: src/bz-age-rating-dialog.c:198
+msgid ""
+"No information regarding sharing of social network usernames or email "
+"addresses"
+msgstr ""
+"Nema informacija o dijeljenju korisničkih imena društvenih mreža ili e-mail "
+"adresa"
+
+#: src/bz-age-rating-dialog.c:202
+msgid "Identifying Information"
+msgstr "Podaci za identifikaciju"
+
+#: src/bz-age-rating-dialog.c:204
+msgid "No information regarding sharing of user information with third parties"
+msgstr "Nema informacija o dijeljenju korisničkih podataka s trećim stranama"
+
+#: src/bz-age-rating-dialog.c:208
+msgid "Location Sharing"
+msgstr "Dijeljenje lokacije"
+
+#: src/bz-age-rating-dialog.c:210
+msgid "No information regarding sharing of physical location with other users"
+msgstr "Nema informacija o dijeljenju fizičke lokacije s drugim korisnicima"
+
+#: src/bz-age-rating-dialog.c:214
+msgid "Prostitution"
+msgstr "Prostitucija"
+
+#: src/bz-age-rating-dialog.c:216
+msgid "No information regarding references to prostitution"
+msgstr "Nema informacija o referencama na prostituciju"
+
+#: src/bz-age-rating-dialog.c:220
+msgid "Adultery"
+msgstr "Preljub"
+
+#: src/bz-age-rating-dialog.c:222
+msgid "No information regarding references to adultery"
+msgstr "Nema informacija o referencama na preljub"
+
+#: src/bz-age-rating-dialog.c:226
+msgid "Sexualized Characters"
+msgstr "Seksualizirani likovi"
+
+#: src/bz-age-rating-dialog.c:228
+msgid "No information regarding sexualized characters"
+msgstr "Nema informacija o seksualiziranim likovima"
+
+#: src/bz-age-rating-dialog.c:232
+msgid "Desecration"
+msgstr "Oskvrnuće"
+
+#: src/bz-age-rating-dialog.c:234
+msgid "No information regarding references to desecration"
+msgstr "Nema informacija o referencama na oskvrnuće"
+
+#: src/bz-age-rating-dialog.c:238
+msgid "Human Remains"
+msgstr "Ljudski posmrtni ostaci"
+
+#: src/bz-age-rating-dialog.c:240
+msgid "No information regarding visible dead human remains"
+msgstr "Nema informacija o vidljivim ljudskim posmrtnim ostacima"
+
+#: src/bz-age-rating-dialog.c:244
+msgid "Slavery"
+msgstr "Ropstvo"
+
+#: src/bz-age-rating-dialog.c:246
+msgid "No information regarding references to slavery"
+msgstr "Nema informacija o referencama na ropstvo"
+
+#: src/bz-age-rating-dialog.c:424
+msgid "Does not include references to drugs"
+msgstr "Ne sadrži reference na droge"
+
+#: src/bz-age-rating-dialog.c:426
+msgid ""
+"Does not include swearing, profanity, and other kinds of strong language"
+msgstr "Ne sadrži psovke, vulgarnosti i druge jake izraze"
+
+#: src/bz-age-rating-dialog.c:428
+msgid "Does not include ads or monetary transactions"
+msgstr "Ne sadrži oglase ni novčane transakcije"
+
+#: src/bz-age-rating-dialog.c:430
+msgid "Does not include sex or nudity"
+msgstr "Ne sadrži seks ni golotinju"
+
+#: src/bz-age-rating-dialog.c:432
+msgid "Does not include uncontrolled chat functionality"
+msgstr "Ne sadrži nekontroliranu mogućnost razgovora"
+
+#: src/bz-age-rating-dialog.c:434
+msgid "Does not include violence"
+msgstr "Ne sadrži nasilje"
+
+#: src/bz-age-rating-dialog.c:469
+msgid "Drugs"
+msgstr "Droge"
+
+#: src/bz-age-rating-dialog.c:471
+msgid "Strong Language"
+msgstr "Jak jezik"
+
+#: src/bz-age-rating-dialog.c:473
+msgid "Money"
+msgstr "Novac"
+
+#: src/bz-age-rating-dialog.c:477
+msgid "Social"
+msgstr "Društveno"
+
+#: src/bz-age-rating-dialog.c:479
+msgid "Violence"
+msgstr "Nasilje"
+
+#. Translators: Age rating format, e.g. "12+" for ages 12 and up
+#: src/bz-age-rating-dialog.c:686 src/context-tile-callbacks.c:184
+#, c-format
+msgid "%d+"
+msgstr "%d+"
+
+#: src/bz-age-rating-dialog.c:712
+msgctxt "Age rating"
+msgid "All"
+msgstr "Sve"
+
+#: src/bz-age-rating-dialog.c:748
+#, c-format
+msgid "%s has an unknown age rating"
+msgstr "%s ima nepoznatu dobnu ocjenu"
+
+#: src/bz-age-rating-dialog.c:754
+#, c-format
+msgid "%s is suitable for everyone"
+msgstr "%s je pogodno za sve"
+
+#: src/bz-age-rating-dialog.c:757
+#, c-format
+msgid "%s is suitable for young children"
+msgstr "%s je pogodno za malu djecu"
+
+#: src/bz-age-rating-dialog.c:760
+#, c-format
+msgid "%s is suitable for children"
+msgstr "%s je pogodno za djecu"
+
+#: src/bz-age-rating-dialog.c:763
+#, c-format
+msgid "%s is suitable for teenagers"
+msgstr "%s je pogodno za tinejdžere"
+
+#: src/bz-age-rating-dialog.c:766
+#, c-format
+msgid "%s is suitable for adults"
+msgstr "%s je pogodno za odrasle"
+
+#: src/bz-age-rating-dialog.c:769
+#, c-format
+msgid "%s is suitable for %s"
+msgstr "%s je pogodno za %s"
+
+#: src/bz-age-rating-dialog.c:868
+#, c-format
+msgid "%s • %s"
+msgstr "%s • %s"
+
+#: src/bz-app-permissions.c:175
+#, c-format
+msgid "System folder %s"
+msgstr "Sistemska mapa %s"
+
+#: src/bz-app-permissions.c:177
+#, c-format
+msgid "Home subfolder %s"
+msgstr "Podmapa početne mape %s"
+
+#: src/bz-app-permissions.c:179
+msgid "Host system folders"
+msgstr "Mape host sistema"
+
+#: src/bz-app-permissions.c:181
+msgid "Host system configuration from /etc"
+msgstr "Konfiguracija host sistema iz /etc"
+
+#: src/bz-app-permissions.c:184
+#, c-format
+msgid "Desktop subfolder %s"
+msgstr "Podmapa radne površine %s"
+
+#: src/bz-app-permissions.c:185
+msgid "Desktop folder"
+msgstr "Mapa Radna površina"
+
+#: src/bz-app-permissions.c:188
+#, c-format
+msgid "Documents subfolder %s"
+msgstr "Podmapa Dokumenti %s"
+
+#: src/bz-app-permissions.c:189
+msgid "Documents folder"
+msgstr "Mapa Dokumenti"
+
+#: src/bz-app-permissions.c:192
+#, c-format
+msgid "Music subfolder %s"
+msgstr "Podmapa Muzika %s"
+
+#: src/bz-app-permissions.c:193
+msgid "Music folder"
+msgstr "Mapa Muzika"
+
+#: src/bz-app-permissions.c:196
+#, c-format
+msgid "Pictures subfolder %s"
+msgstr "Podmapa Slike %s"
+
+#: src/bz-app-permissions.c:197
+msgid "Pictures folder"
+msgstr "Mapa Slike"
+
+#: src/bz-app-permissions.c:200
+#, c-format
+msgid "Public Share subfolder %s"
+msgstr "Podmapa Javno dijeljenje %s"
+
+#: src/bz-app-permissions.c:201
+msgid "Public Share folder"
+msgstr "Mapa Javno dijeljenje"
+
+#: src/bz-app-permissions.c:204
+#, c-format
+msgid "Videos subfolder %s"
+msgstr "Podmapa Video %s"
+
+#: src/bz-app-permissions.c:205
+msgid "Videos folder"
+msgstr "Mapa Video"
+
+#: src/bz-app-permissions.c:208
+#, c-format
+msgid "Templates subfolder %s"
+msgstr "Podmapa Šabloni %s"
+
+#: src/bz-app-permissions.c:209
+msgid "Templates folder"
+msgstr "Mapa Šabloni"
+
+#: src/bz-app-permissions.c:212
+#, c-format
+msgid "User cache subfolder %s"
+msgstr "Podmapa korisničkog keša %s"
+
+#: src/bz-app-permissions.c:213
+msgid "User cache folder"
+msgstr "Mapa korisničkog keša"
+
+#: src/bz-app-permissions.c:216
+#, c-format
+msgid "User configuration subfolder %s"
+msgstr "Podmapa korisničke konfiguracije %s"
+
+#: src/bz-app-permissions.c:217
+msgid "User configuration folder"
+msgstr "Mapa korisničke konfiguracije"
+
+#: src/bz-app-permissions.c:220
+#, c-format
+msgid "User data subfolder %s"
+msgstr "Podmapa korisničkih podataka %s"
+
+#: src/bz-app-permissions.c:221
+msgid "User data folder"
+msgstr "Mapa korisničkih podataka"
+
+#: src/bz-app-permissions.c:224
+#, c-format
+msgid "User runtime subfolder %s"
+msgstr "Podmapa korisničkog izvršnog okruženja %s"
+
+#: src/bz-app-permissions.c:225
+msgid "User runtime folder"
+msgstr "Mapa korisničkog izvršnog okruženja"
+
+#: src/bz-app-permissions.c:227
+#, c-format
+msgid "Filesystem access to %s"
+msgstr "Pristup datotečnom sistemu za %s"
+
+#: src/bz-app-permissions.c:229
+msgid "Unknown filesystem path"
+msgstr "Nepoznata putanja datotečnog sistema"
+
+#: src/bz-app-size-dialog.blp:30 src/bz-app-size-dialog.blp:71
+msgid "Download Size"
+msgstr "Veličina preuzimanja"
+
+#: src/bz-app-size-dialog.blp:40 src/bz-app-size-dialog.blp:99
+msgid "Installed Size"
+msgstr "Instalirana veličina"
+
+#: src/bz-app-size-dialog.blp:72
+msgid "Amount to download from the internet"
+msgstr "Količina za preuzimanje s interneta"
+
+#: src/bz-app-size-dialog.blp:100
+msgid "Size on Disk"
+msgstr "Veličina na disku"
+
+#: src/bz-app-size-dialog.blp:202
+msgid "Open user data folder"
+msgstr "Otvori mapu korisničkih podataka"
+
+#: src/bz-app-size-dialog.blp:212
+msgid "Your User Data"
+msgstr "Vaši korisnički podaci"
+
+#: src/bz-app-size-dialog.blp:213
+msgid "Caches, settings, and other app data"
+msgstr "Keševi, postavke i drugi podaci aplikacije"
+
+#: src/bz-app-size-dialog.blp:233
+msgid "Cache"
+msgstr "Keš"
+
+#: src/bz-app-size-dialog.blp:234
+msgid "Temporary cached data"
+msgstr "Privremeni keširani podaci"
+
+#: src/bz-app-size-dialog.blp:246
+msgid "Clear Cache"
+msgstr "Očisti keš"
+
+#: src/bz-app-size-dialog.c:99
+msgid "Installed Runtime Size"
+msgstr "Veličina instaliranog izvršnog okruženja"
+
+#: src/bz-app-size-dialog.c:99
+msgid "Runtime Download Size"
+msgstr "Veličina preuzimanja izvršnog okruženja"
+
+#: src/bz-app-size-dialog.c:195 src/bz-app-size-dialog.c:208
+msgid "Storage"
+msgstr "Pohrana"
+
+#: src/bz-app-tile.blp:55 src/bz-developer-badge.c:98
+#: src/bz-rich-app-tile.blp:106 src/bz-rich-app-tile.c:441
+msgid "Verified"
+msgstr "Provjereno"
+
+#: src/bz-application.c:814
+msgid "Special Thanks"
+msgstr "Posebna zahvalnost"
+
+#: src/bz-application.c:884
+msgid "Logged Out Successfully!"
+msgstr "Uspješno ste se odjavili!"
+
+#: src/bz-application.c:1055
+msgid "Performing setup…"
+msgstr "Izvodi se postavljanje…"
+
+#: src/bz-application.c:1097
+msgid "Set Up Flathub?"
+msgstr "Postaviti Flathub?"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"Flathub nije postavljen na ovom sistemu. Dok je nedostupan, nećete moći "
+"pregledavati i instalirati aplikacije u Store-u.\n"
+"\n"
+"I dalje možete koristiti Store za pregled i uklanjanje već instaliranih "
+"aplikacija."
+
+#: src/bz-application.c:1106
+msgid "Set Up Flathub"
+msgstr "Postavi Flathub"
+
+#: src/bz-application.c:1728
+msgid "A backend error occurred"
+msgstr "Došlo je do greške u pozadinskom dijelu"
+
+#: src/bz-application.c:1935 src/bz-application.c:4344
+msgid "Refreshing…"
+msgstr "Osvježavanje…"
+
+#: src/bz-application.c:2096
+#, c-format
+msgid "Loading %d apps…"
+msgstr "Učitavanje %d aplikacija…"
+
+#: src/bz-application.c:2157 src/bz-application.c:2234
+msgid "Failed to open file"
+msgstr "Otvaranje datoteke nije uspjelo"
+
+#: src/bz-application.c:2248
+msgid "Failed to load metainfo"
+msgstr "Učitavanje metapodataka nije uspjelo"
+
+#: src/bz-application.c:2374
+msgid "An initialization error occurred"
+msgstr "Došlo je do greške pri pokretanju"
+
+#: src/bz-application.c:2782
+msgid "Checking for updates…"
+msgstr "Provjera ažuriranja…"
+
+#: src/bz-application.c:2897
+msgid "Failed to check for updates"
+msgstr "Provjera ažuriranja nije uspjela"
+
+#: src/bz-application.c:4117
+msgid "Could not find app"
+msgstr "Aplikacija nije pronađena"
+
+#: src/bz-application.c:4339
+#, c-format
+msgid "Loading %d app…"
+msgid_plural "Loading %d apps…"
+msgstr[0] "Učitavanje %d aplikacije…"
+msgstr[1] "Učitavanje %d aplikacije…"
+msgstr[2] "Učitavanje %d aplikacija…"
+
+#: src/bz-application.c:4346
+msgid "Writing to cache…"
+msgstr "Upisivanje u keš…"
+
+#: src/bz-apps-page.c:214
+#, c-format
+msgid "All \"%s\""
+msgstr "Sve \"%s\""
+
+#: src/bz-apps-page.c:462 src/bz-subcategory-list.c:88
+#, c-format
+msgid "%d Applications"
+msgstr "%d aplikacija"
+
+#: src/bz-article.blp:86
+msgid "Failed to Load Article"
+msgstr "Učitavanje članka nije uspjelo"
+
+#: src/bz-bulk-install-dialog.c:88
+msgid "All apps are already installed"
+msgstr "Sve aplikacije su već instalirane"
+
+#: src/bz-bulk-install-dialog.c:106
+#, c-format
+msgid "Install %u App?"
+msgid_plural "Install %u Apps?"
+msgstr[0] "Instalirati %u aplikaciju?"
+msgstr[1] "Instalirati %u aplikacije?"
+msgstr[2] "Instalirati %u aplikacija?"
+
+#: src/bz-bulk-install-dialog.c:114
+msgid ""
+"The following will be installed. Additional shared components may also be "
+"installed"
+msgstr ""
+"Sljedeće će biti instalirano. Mogu biti instalirane i dodatne zajedničke "
+"komponente"
+
+#: src/bz-bulk-install-dialog.c:115
+#, c-format
+msgid "%d addons will be installed."
+msgstr "Bit će instalirano %d dodataka."
+
+#: src/bz-bulk-install-dialog.c:116
+msgid "Additionally, addons will be installed."
+msgstr "Dodatno će biti instalirani i dodaci."
+
+#: src/bz-bulk-install-dialog.c:118
+msgid "_Install All"
+msgstr "_Instaliraj sve"
+
+#: src/bz-bundle-install-dialog.blp:20 src/bz-bundle-install-dialog.blp:26
+msgid "Bundle Installation"
+msgstr "Instalacija paketa"
+
+#: src/bz-bundle-install-dialog.blp:198
+msgid "Additional dependencies may take extra space"
+msgstr "Dodatne zavisnosti mogu zauzeti više prostora"
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"Instalacija ove aplikacije može zahtijevati dodavanje novog izvora softvera. "
+"Ostale aplikacije iz tog izvora pojavit će se u Store-u.\n"
+"\n"
+"Dodajte ovaj izvor samo ako mu potpuno vjerujete."
+
+#: src/bz-bundle-install-dialog.blp:414
+msgid "Successfully Installed!"
+msgstr "Uspješno instalirano!"
+
+#: src/bz-bundle-install-dialog.blp:450 src/bz-bundle-install-dialog.blp:536
+msgid "Show App Details"
+msgstr "Prikaži detalje aplikacije"
+
+#: src/bz-bundle-install-dialog.blp:501
+msgid "Already Installed"
+msgstr "Već instalirano"
+
+#: src/bz-bundle-install-dialog.blp:548
+msgid "Installation Failed"
+msgstr "Instalacija nije uspjela"
+
+#: src/bz-bundle-install-dialog.c:166
+msgid "Unknown install size"
+msgstr "Nepoznata veličina instalacije"
+
+#: src/bz-bundle-install-dialog.c:169
+#, c-format
+msgid "About %s to install"
+msgstr "Oko %s za instalaciju"
+
+#: src/bz-bundle-install-dialog.c:212
+msgid "No special permissions"
+msgstr "Nema posebnih dozvola"
+
+#: src/bz-curated-view.blp:27
+msgid "No Curation"
+msgstr "Nema kuracije"
+
+#: src/bz-curated-view.blp:29
+msgid ""
+"There is no curation information provided on this system. You can still "
+"browse apps on Flathub"
+msgstr ""
+"Na ovom sistemu nema informacija o kuraciji. I dalje možete pregledavati "
+"aplikacije na Flathubu"
+
+#: src/bz-curated-view.blp:33
+msgid "Browse Flathub"
+msgstr "Pregledaj Flathub"
+
+#: src/bz-developer-badge.c:94 src/bz-developer-badge.c:98
+msgid "Not Verified"
+msgstr "Nije provjereno"
+
+#: src/bz-developer-badge.c:213
+msgid "Developer information not available."
+msgstr "Podaci o programeru nisu dostupni."
+
+#: src/bz-developer-badge.c:219 src/bz-developer-badge.c:233
+#, c-format
+msgid ""
+"The ownership of the %s app ID has not been verified and it may be a "
+"community package."
+msgstr ""
+"Vlasništvo nad ID-em aplikacije %s nije provjereno i može se raditi o paketu "
+"zajednice."
+
+#: src/bz-developer-badge.c:237
+#, c-format
+msgid ""
+"The ownership of the %s app ID has been manually verified by the Flathub "
+"team."
+msgstr "Vlasništvo nad ID-em aplikacije %s ručno je provjerio tim Flathuba."
+
+#: src/bz-developer-badge.c:253
+#, c-format
+msgid ""
+"The ownership of the %1$s app ID has been verified by <b>%2$s</b> on "
+"<b>%3$s</b>."
+msgstr ""
+"Vlasništvo nad ID-em aplikacije %1$s provjerio je <b>%2$s</b> na <b>%3$s</b>."
+
+#: src/bz-developer-badge.c:260
+#, c-format
+msgid "The ownership of the %1$s app ID has been verified using %2$s."
+msgstr "Vlasništvo nad ID-em aplikacije %1$s provjereno je pomoću %2$s."
+
+#: src/bz-developer-badge.c:264
+#, c-format
+msgid "The ownership of the %s app ID has been verified."
+msgstr "Vlasništvo nad ID-em aplikacije %s je provjereno."
+
+#: src/bz-entry-group-util.c:73
+msgid "Choose an Installation"
+msgstr "Odaberite instalaciju"
+
+#: src/bz-entry-group-util.c:76
+msgid ""
+"You have multiple versions of this app installed. Which one would you like "
+"to proceed with?"
+msgstr "Imate instalirano više verzija ove aplikacije. Koju želite koristiti?"
+
+#: src/bz-error-dialog.c:56
+msgid "Copied!"
+msgstr "Kopirano!"
+
+#: src/bz-favorite-button.blp:13
+msgid "Favorite Count"
+msgstr "Broj favorita"
+
+#: src/bz-favorite-button.c:391
+msgid "Failed to update favorite"
+msgstr "Ažuriranje favorita nije uspjelo"
+
+#: src/bz-favorite-button.c:438
+msgid "Log in with Flathub to manage favorites"
+msgstr "Prijavite se na Flathub da biste upravljali favoritima"
+
+#: src/bz-favorite-button.c:444
+msgid "Log In"
+msgstr "Prijava"
+
+#: src/bz-favorites-page.blp:16 src/bz-section-view.blp:87
+msgid "Install All"
+msgstr "Instaliraj sve"
+
+#: src/bz-favorites-page.blp:46
+msgid "No Favorites"
+msgstr "Nema favorita"
+
+#: src/bz-favorites-page.blp:47
+msgid "Applications you mark as favorite will appear here"
+msgstr "Aplikacije koje označite kao favorite pojavit će se ovdje"
+
+#: src/bz-favorites-tile.blp:57
+msgid "Support This Application"
+msgstr "Podržite ovu aplikaciju"
+
+#: src/bz-favorites-tile.blp:104
+msgid "Remove From Favorites"
+msgstr "Ukloni iz favorita"
+
+#: src/bz-favorites-tile.c:353
+msgid "Failed to remove favorite"
+msgstr "Uklanjanje favorita nije uspjelo"
+
+#: src/bz-flathub-category.c:96
+msgid "Midi"
+msgstr "MIDI"
+
+#: src/bz-flathub-category.c:97
+msgid "Mixer"
+msgstr "Mikser"
+
+#: src/bz-flathub-category.c:99
+msgid "Player"
+msgstr "Plejer"
+
+#: src/bz-flathub-category.c:100
+msgid "Recorder"
+msgstr "Snimač"
+
+#: src/bz-flathub-category.c:101
+msgid "Sequencer"
+msgstr "Sekvencer"
+
+#: src/bz-flathub-category.c:102
+msgid "Tuner"
+msgstr "Tjuner"
+
+#: src/bz-flathub-category.c:103
+msgid "TV"
+msgstr "TV"
+
+#: src/bz-flathub-category.c:108
+msgid "Emulation"
+msgstr "Emulacija"
+
+#: src/bz-flathub-category.c:110
+msgid "Adventure"
+msgstr "Avantura"
+
+#: src/bz-flathub-category.c:111
+msgid "Arcade"
+msgstr "Arkada"
+
+#: src/bz-flathub-category.c:114
+msgid "Card"
+msgstr "Kartaške"
+
+#: src/bz-flathub-category.c:115
+msgid "Kids"
+msgstr "Dječije"
+
+#: src/bz-flathub-category.c:116
+msgid "Logic"
+msgstr "Logika"
+
+#: src/bz-flathub-category.c:117
+msgid "Role Playing"
+msgstr "Igre uloga"
+
+#: src/bz-flathub-category.c:118
+msgid "Shooter"
+msgstr "Pucačine"
+
+#: src/bz-flathub-category.c:121
+msgid "Strategy"
+msgstr "Strategija"
+
+#: src/bz-flathub-category.c:126
+msgid "Browsers"
+msgstr "Preglednici"
+
+#: src/bz-flathub-category.c:127
+msgid "Chat"
+msgstr "Razgovor"
+
+#: src/bz-flathub-category.c:129
+msgid "File Sharing"
+msgstr "Dijeljenje datoteka"
+
+#: src/bz-flathub-category.c:134
+msgid "Audio & Video"
+msgstr "Audio i video"
+
+#: src/bz-flathub-category.c:134
+msgid "More Audio & Video"
+msgstr "Više audio i video aplikacija"
+
+#: src/bz-flathub-category.c:135
+msgid "Developer Tools"
+msgstr "Alati za programere"
+
+#: src/bz-flathub-category.c:135
+msgid "Develop"
+msgstr "Razvoj"
+
+#: src/bz-flathub-category.c:135
+msgid "More Developer Tools"
+msgstr "Više alata za programere"
+
+#: src/bz-flathub-category.c:136
+msgid "Education"
+msgstr "Obrazovanje"
+
+#: src/bz-flathub-category.c:136
+msgid "More Education"
+msgstr "Više obrazovnih aplikacija"
+
+#: src/bz-flathub-category.c:137
+msgid "Gaming"
+msgstr "Igre"
+
+#: src/bz-flathub-category.c:137
+msgid "More Gaming"
+msgstr "Više igara"
+
+#: src/bz-flathub-category.c:138
+msgid "Graphics & Photography"
+msgstr "Grafika i fotografija"
+
+#: src/bz-flathub-category.c:138
+msgid "More Graphics & Photography"
+msgstr "Više aplikacija za grafiku i fotografiju"
+
+#: src/bz-flathub-category.c:139
+msgid "Networking"
+msgstr "Umrežavanje"
+
+#: src/bz-flathub-category.c:139
+msgid "Internet"
+msgstr "Internet"
+
+#: src/bz-flathub-category.c:139
+msgid "More Networking"
+msgstr "Više aplikacija za umrežavanje"
+
+#: src/bz-flathub-category.c:140
+msgid "Productivity"
+msgstr "Produktivnost"
+
+#: src/bz-flathub-category.c:140
+msgid "More Productivity"
+msgstr "Više aplikacija za produktivnost"
+
+#: src/bz-flathub-category.c:141
+msgid "Science"
+msgstr "Nauka"
+
+#: src/bz-flathub-category.c:141
+msgid "More Science"
+msgstr "Više naučnih aplikacija"
+
+#: src/bz-flathub-category.c:142
+msgid "More System"
+msgstr "Više sistemskih aplikacija"
+
+#: src/bz-flathub-category.c:143
+msgid "More Utilities"
+msgstr "Više uslužnih programa"
+
+#: src/bz-flathub-category.c:144
+msgid "More Trending"
+msgstr "Više u trendu"
+
+#: src/bz-flathub-category.c:145
+msgid "More Popular"
+msgstr "Više popularnih"
+
+#: src/bz-flathub-category.c:146
+msgid "More New"
+msgstr "Više novih"
+
+#: src/bz-flathub-category.c:147 src/bz-flathub-page.blp:124
+msgid "Updated"
+msgstr "Ažurirano"
+
+#: src/bz-flathub-category.c:147
+msgid "More Updated"
+msgstr "Više ažuriranih"
+
+#: src/bz-flathub-category.c:148
+msgid "More Mobile"
+msgstr "Više za mobilne uređaje"
+
+#: src/bz-flathub-category.c:149
+msgid "Adwaita"
+msgstr "Adwaita"
+
+#: src/bz-flathub-category.c:149
+msgid "More Adwaita"
+msgstr "Više Adwaita aplikacija"
+
+#: src/bz-flathub-category.c:150
+msgid "KDE Apps"
+msgstr "KDE aplikacije"
+
+#: src/bz-flathub-category.c:150
+msgid "More KDE Apps"
+msgstr "Više KDE aplikacija"
+
+#: src/bz-flathub-category.c:151
+msgid "Made for COSMIC™"
+msgstr "Napravljeno za COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "For COSMIC™"
+msgstr "Za COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "More COSMIC Apps"
+msgstr "Više COSMIC aplikacija"
+
+#: src/bz-flathub-category.c:152 src/bz-flathub-page.blp:416
+msgid "Games"
+msgstr "Igre"
+
+#: src/bz-flathub-category.c:152 src/bz-flathub-page.blp:461
+msgid "More Games"
+msgstr "Više igara"
+
+#: src/bz-flathub-category.c:153 src/bz-flathub-page.blp:422
+msgid "Emulators"
+msgstr "Emulatori"
+
+#: src/bz-flathub-category.c:153
+msgid "More Emulators"
+msgstr "Više emulatora"
+
+#: src/bz-flathub-category.c:154 src/bz-flathub-page.blp:428
+msgid "Launchers"
+msgstr "Pokretači"
+
+#: src/bz-flathub-category.c:154
+msgid "More Game Launchers"
+msgstr "Više pokretača igara"
+
+#: src/bz-flathub-category.c:155
+msgid "Game Tools"
+msgstr "Alati za igre"
+
+#: src/bz-flathub-category.c:155
+msgid "More Game Tools"
+msgstr "Više alata za igre"
+
+#: src/bz-flathub-page.blp:22
+msgid "Flathub Not Added"
+msgstr "Flathub nije dodan"
+
+#: src/bz-flathub-page.blp:23
+msgid "The Flathub remote was not found on any of your Flatpak installations"
+msgstr "Flathub izvor nije pronađen ni na jednoj vašoj Flatpak instalaciji"
+
+#: src/bz-flathub-page.blp:32
+msgid "Can't Reach Flathub"
+msgstr "Flathub nije dostupan"
+
+#: src/bz-flathub-page.blp:33
+msgid "You can still manage and search for apps."
+msgstr "I dalje možete upravljati aplikacijama i pretraživati ih."
+
+#: src/bz-flathub-page.blp:39
+msgid "Search Apps"
+msgstr "Pretraži aplikacije"
+
+#: src/bz-flathub-page.blp:50
+msgid "Reconnect"
+msgstr "Ponovo se povežite"
+
+#: src/bz-flathub-page.blp:207
+msgid "App of the Day"
+msgstr "Aplikacija dana"
+
+#: src/bz-flathub-page.blp:272
+msgid "On the Go"
+msgstr "U pokretu"
+
+#: src/bz-flathub-page.blp:284
+msgid "Apps for your Linux phones and tablets"
+msgstr "Aplikacije za vaše Linux telefone i tablete"
+
+#: src/bz-flathub-page.blp:295 src/bz-flathub-page.blp:318
+msgid "More Mobile Apps"
+msgstr "Više mobilnih aplikacija"
+
+#: src/bz-flathub-page.blp:378
+msgid "We​ ♥​ Games"
+msgstr "Volimo igre"
+
+#: src/bz-flathub-page.blp:391
+msgid "Games and apps to run your favorite titles"
+msgstr "Igre i aplikacije za pokretanje vaših omiljenih naslova"
+
+#: src/bz-full-view.blp:94
+msgid ""
+"This is a local preview, some details may differ from the published listing"
+msgstr ""
+"Ovo je lokalni pregled, neki detalji se mogu razlikovati od objavljenog "
+"izgleda"
+
+#: src/bz-full-view.blp:97
+msgid "Preview Store Appearance"
+msgstr "Pregled izgleda Store-a"
+
+#: src/bz-full-view.blp:223
+msgid "_Support"
+msgstr "_Podrška"
+
+#: src/bz-full-view.blp:452
+msgid ""
+"This app uses a runtime that no longer receives updates or security fixes. "
+"It may become unsafe to use."
+msgstr ""
+"Ova aplikacija koristi izvršno okruženje koje više ne prima ažuriranja ni "
+"sigurnosne ispravke. Može postati nesigurno za korištenje."
+
+#: src/bz-full-view.blp:530
+msgid "Trash Data"
+msgstr "Obriši podatke"
+
+#: src/bz-full-view.blp:627
+msgid "Add-ons"
+msgstr "Dodaci"
+
+#: src/bz-full-view.blp:662
+msgid "More Add-Ons"
+msgstr "Više dodataka"
+
+#: src/bz-full-view.blp:704
+msgid "Similar Apps"
+msgstr "Slične aplikacije"
+
+#: src/bz-full-view.c:197
+msgid ""
+"This app has a FLOSS license, meaning the source code can be audited for "
+"safety."
+msgstr ""
+"Ova aplikacija ima FLOSS licencu, što znači da se izvorni kod može "
+"provjeriti zbog sigurnosti."
+
+#: src/bz-full-view.c:198
+msgid ""
+"This app has a proprietary license, meaning the source code is developed "
+"privately and cannot be audited by an independent third party."
+msgstr ""
+"Ova aplikacija ima vlasničku licencu: izvorni kod se razvija privatno i "
+"nezavisna treća strana ga ne može provjeriti."
+
+#: src/bz-full-view.c:205
+msgid "Other Apps From This Developer"
+msgstr "Ostale aplikacije ovog programera"
+
+#: src/bz-full-view.c:206
+#, c-format
+msgid "Other Apps From %s"
+msgstr "Ostale aplikacije programera %s"
+
+#: src/bz-full-view.c:221
+#, c-format
+msgid "%s is not installed, but it still has <b>%s</b> of data present."
+msgstr "%s nije instalirano, ali još uvijek ima <b>%s</b> podataka."
+
+#: src/bz-full-view.c:303
+#, c-format
+msgid "Apps by %s"
+msgstr "Aplikacije programera %s"
+
+#: src/bz-full-view.c:305
+msgid "Apps by This Developer"
+msgstr "Aplikacije ovog programera"
+
+#: src/bz-full-view.c:307
+#, c-format
+msgid "%d Application"
+msgid_plural "%d Applications"
+msgstr[0] "%d aplikacija"
+msgstr[1] "%d aplikacije"
+msgstr[2] "%d aplikacija"
+
+#: src/bz-full-view.c:462 src/bz-user-data-tile.c:160
+msgid "Failed to Remove User Data"
+msgstr "Uklanjanje korisničkih podataka nije uspjelo"
+
+#: src/bz-hardware-support-dialog.blp:7 src/bz-hardware-support-dialog.blp:31
+msgid "Hardware Support"
+msgstr "Podrška za hardver"
+
+#: src/bz-hardware-support-dialog.c:62
+msgid "Keyboard support"
+msgstr "Podrška za tastaturu"
+
+#: src/bz-hardware-support-dialog.c:64
+msgid "Requires keyboards"
+msgstr "Zahtijeva tastaturu"
+
+#: src/bz-hardware-support-dialog.c:65
+msgid "Recommends keyboards"
+msgstr "Preporučuje tastaturu"
+
+#: src/bz-hardware-support-dialog.c:66
+msgid "Supports keyboards"
+msgstr "Podržava tastaturu"
+
+#: src/bz-hardware-support-dialog.c:67
+msgid "Unknown support for keyboards"
+msgstr "Nepoznata podrška za tastaturu"
+
+#: src/bz-hardware-support-dialog.c:69
+msgid "Mouse support"
+msgstr "Podrška za miš"
+
+#: src/bz-hardware-support-dialog.c:71
+msgid "Requires mice or pointing devices"
+msgstr "Zahtijeva miš ili uređaje za pokazivanje"
+
+#: src/bz-hardware-support-dialog.c:72
+msgid "Recommends mice or pointing devices"
+msgstr "Preporučuje miš ili uređaje za pokazivanje"
+
+#: src/bz-hardware-support-dialog.c:73
+msgid "Supports mice or pointing devices"
+msgstr "Podržava miš ili uređaje za pokazivanje"
+
+#: src/bz-hardware-support-dialog.c:74
+msgid "Unknown support for mice or pointing devices"
+msgstr "Nepoznata podrška za miš ili uređaje za pokazivanje"
+
+#: src/bz-hardware-support-dialog.c:76
+msgid "Touchscreen support"
+msgstr "Podrška za ekran osjetljiv na dodir"
+
+#: src/bz-hardware-support-dialog.c:78
+msgid "Requires touchscreens"
+msgstr "Zahtijeva ekrane osjetljive na dodir"
+
+#: src/bz-hardware-support-dialog.c:79
+msgid "Recommends touchscreens"
+msgstr "Preporučuje ekrane osjetljive na dodir"
+
+#: src/bz-hardware-support-dialog.c:80
+msgid "Supports touchscreens"
+msgstr "Podržava ekrane osjetljive na dodir"
+
+#: src/bz-hardware-support-dialog.c:81
+msgid "Unknown support for touchscreens"
+msgstr "Nepoznata podrška za ekrane osjetljive na dodir"
+
+#: src/bz-hardware-support-dialog.c:160
+msgid "Mobile support"
+msgstr "Podrška za mobilne uređaje"
+
+#: src/bz-hardware-support-dialog.c:161
+msgid "Works on mobile devices"
+msgstr "Radi na mobilnim uređajima"
+
+#: src/safety-calculator.c:593
+msgid "Desktop Notifications Service"
+msgstr "Servis obavještenja radne površine"
+
+#: src/safety-calculator.c:594
+msgid "Can send desktop notifications"
+msgstr "Može slati obavještenja radne površine"
+
+#: src/safety-calculator.c:600
+msgid "System Tray Integration"
+msgstr "Integracija sistemske trake"
+
+#: src/safety-calculator.c:601
+msgid "Can display an icon in the system tray"
+msgstr "Može prikazivati ikonu u sistemskoj traci"
+
+#: src/safety-calculator.c:606
+msgid "KDE Connect Integration"
+msgstr "Integracija KDE Connect"
+
+#: src/safety-calculator.c:607
+msgid "Can interact with devices paired via KDE Connect"
+msgstr "Može komunicirati s uređajima uparenim putem KDE Connect"
+
+#: src/shortcuts-dialog.blp:5
+msgctxt "shortcut window"
+msgid "Navigation"
+msgstr "Navigacija"
+
+#: src/shortcuts-dialog.blp:8
+msgctxt "shortcut window"
+msgid "Open Explore Page"
+msgstr "Otvori stranicu Istraži"
+
+#: src/shortcuts-dialog.blp:14
+msgctxt "shortcut window"
+msgid "Open Library Page"
+msgstr "Otvori stranicu Biblioteka"
+
+#: src/shortcuts-dialog.blp:20
+msgctxt "shortcut window"
+msgid "Open Search Page"
+msgstr "Otvori stranicu pretrage"
+
+#: src/shortcuts-dialog.blp:25
+msgctxt "shortcut window"
+msgid "Remotes"
+msgstr "Udaljeni izvori"
+
+#: src/shortcuts-dialog.blp:27
+msgctxt "shortcut window"
+msgid "Sync Remotes"
+msgstr "Sinhronizuj udaljene izvore"
+
+#: src/shortcuts-dialog.blp:36
+msgctxt "shortcut window"
+msgid "Open Preferences"
+msgstr "Otvori postavke"
+
+#: src/shortcuts-dialog.blp:46
+msgctxt "shortcut window"
+msgid "Close Window"
+msgstr "Zatvori prozor"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "Izađi iz Store-a"
+
+#: src/transaction-notification.c:133
+#, c-format
+msgid "%s Installed"
+msgstr "%s instalirano"
+
+#: src/transaction-notification.c:135
+msgid "The app is ready to be used"
+msgstr "Aplikacija je spremna za upotrebu"
+
+#: src/update-worker.c:278
+msgid "Updates Are Out of Date"
+msgstr "Ažuriranja su zastarjela"
+
+#: src/update-worker.c:279
+msgid "Please check for available updates"
+msgstr "Provjerite dostupna ažuriranja"
+
+#: src/update-worker.c:535
+#, c-format
+msgid "%u App Updated"
+msgid_plural "%u Apps Updated"
+msgstr[0] "%u aplikacija ažurirana"
+msgstr[1] "%u aplikacije ažurirane"
+msgstr[2] "%u aplikacija ažurirana"
+
+#: src/update-worker.c:538
+#, c-format
+msgid "%s has been updated."
+msgstr "%s je ažuriran."
+
+#: src/update-worker.c:541
+#, c-format
+msgid "%s and %s have been updated."
+msgstr "%s i %s su ažurirani."
+
+#: src/update-worker.c:545
+#, c-format
+msgid "Includes %s, %s and %s."
+msgstr "Uključuje %s, %s i %s."
+
+#: data/os.nodalix.Store.desktop.in:6
+msgid "App Store"
+msgstr "Store aplikacija"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "Pronađite, instalirajte i ažurirajte softver na Nodalix OS-u"
+
+#: data/os.nodalix.Store.desktop.in:13
+msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
+msgstr "Sistem;Paket;Menadžer;Otkrij;Flatpak;Softver;Aplikacija;Store;"
+
+#: src/bz-cosmic-place-applet-dialog.vala:25
+msgid "Place Applet"
+msgstr "Postavi aplet"
+
+#: src/bz-cosmic-place-applet-dialog.vala:26
+msgid "Choose where to add this applet."
+msgstr "Odaberite gdje dodati ovaj aplet."
+
+#: src/bz-cosmic-place-applet-dialog.vala:30
+msgid "Panel"
+msgstr "Panel"
+
+#: src/bz-cosmic-place-applet-dialog.vala:31
+msgid "Dock"
+msgstr "Dok"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "New Year, New Workflows"
+msgstr "Nova godina, novi tokovi rada"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "Apps to take notes, track tasks, and make plans"
+msgstr "Aplikacije za pisanje bilješki, praćenje zadataka i planiranje"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Staff Picks"
+msgstr "Izbor urednika"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Apps we love right now"
+msgstr "Aplikacije koje trenutno volimo"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Get Creative"
+msgstr "Budite kreativni"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Essential apps for drawing, editing photos, and digital design"
+msgstr ""
+"Osnovne aplikacije za crtanje, uređivanje fotografija i digitalni dizajn"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Build Native Apps"
+msgstr "Pravite izvorne aplikacije"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Develop apps that feel at home on your system"
+msgstr "Razvijajte aplikacije koje se osjećaju kao kod kuće na vašem sistemu"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Stay in Touch"
+msgstr "Ostanite u kontaktu"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Essential collaboration and communication apps"
+msgstr "Osnovne aplikacije za saradnju i komunikaciju"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Ready for Vacations"
+msgstr "Spremni za odmor"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Maps, transit, weather, and trip planning apps"
+msgstr ""
+"Aplikacije za mape, prijevoz, vremensku prognozu i planiranje putovanja"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Smarter Every Day"
+msgstr "Pametnije svakog dana"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Apps to help you study, research, and write"
+msgstr "Aplikacije koje pomažu u učenju, istraživanju i pisanju"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Get Cozy"
+msgstr "Udobno se smjestite"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Great apps for reading, watching movies, and playing games"
+msgstr "Odlične aplikacije za čitanje, gledanje filmova i igranje igara"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Web Developer Essentials"
+msgstr "Osnovno za web programere"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Making websites is more fun with these apps"
+msgstr "Pravljenje web stranica zabavnije je uz ove aplikacije"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Take Better Notes"
+msgstr "Pišite bolje bilješke"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Find your new favorite note taking tool"
+msgstr "Pronađite novi omiljeni alat za bilješke"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Get Focused"
+msgstr "Usredsredite se"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Great apps for task management"
+msgstr "Odlične aplikacije za upravljanje zadacima"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Make Some Noise"
+msgstr "Napravite malo buke"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Apps for creating and producing music"
+msgstr "Aplikacije za stvaranje i produkciju muzike"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Get To Work"
+msgstr "Prihvatite posao"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Essential office apps"
+msgstr "Osnovne kancelarijske aplikacije"
+
+#: src/bz-install-controls.vala:306
+#, c-format
+msgid "Install %s from %s"
+msgstr "Instaliraj %s iz %s"
+
+#: src/bz-install-controls.vala:306
+#, c-format
+msgid "Install %s"
+msgstr "Instaliraj %s"
+
+#: src/bz-new-permissions-dialog.vala:30
+msgid "New Permissions"
+msgstr "Nove dozvole"
+
+#: src/bz-new-permissions-dialog.vala:51
+msgid "_Accept"
+msgstr "_Prihvati"
+
+#: src/bz-new-permissions-dialog.vala:103
+#, c-format
+msgid "New Permission for %s"
+msgid_plural "New Permissions for %s"
+msgstr[0] "Nova dozvola za %s"
+msgstr[1] "Nove dozvole za %s"
+msgstr[2] "Nove dozvole za %s"
+
+#: src/bz-new-permissions-dialog.vala:108
+msgid "This update requires the following additional permission"
+msgid_plural "This update requires the following additional permissions"
+msgstr[0] "Ovo ažuriranje zahtijeva sljedeću dodatnu dozvolu"
+msgstr[1] "Ovo ažuriranje zahtijeva sljedeće dodatne dozvole"
+msgstr[2] "Ovo ažuriranje zahtijeva sljedeće dodatne dozvole"
+
+#: src/bz-other-sources-list.vala:57
+msgid "Beta"
+msgstr "Beta"
+
+#: src/bz-other-sources-list.vala:60
+msgid "End-Of-Life"
+msgstr "Kraj životnog vijeka"
+
+#: src/bz-runtime-updates-entry.vala:30 src/bz-updates-card.vala:199
+#, c-format
+msgid "%u Runtime Update"
+msgid_plural "%u Runtime Updates"
+msgstr[0] "%u ažuriranje izvršnog okruženja"
+msgstr[1] "%u ažuriranja izvršnog okruženja"
+msgstr[2] "%u ažuriranja izvršnog okruženja"
+
+#: src/bz-share-list.vala:53
+msgid "Copy Link"
+msgstr "Kopiraj link"
+
+#: src/bz-share-list.vala:101
+msgctxt "Project URL Type"
+msgid "Flathub Page"
+msgstr "Stranica na Flathubu"
+
+#: src/bz-share-list.vala:102
+msgctxt "Project URL Type"
+msgid "Project Website"
+msgstr "Web stranica projekta"
+
+#: src/bz-share-list.vala:103
+msgctxt "Project URL Type"
+msgid "Issue Tracker"
+msgstr "Praćenje grešaka"
+
+#: src/bz-share-list.vala:104
+msgctxt "Project URL Type"
+msgid "FAQ"
+msgstr "Česta pitanja"
+
+#: src/bz-share-list.vala:105
+msgctxt "Project URL Type"
+msgid "Help"
+msgstr "Pomoć"
+
+#: src/bz-share-list.vala:106
+msgctxt "Project URL Type"
+msgid "Donate"
+msgstr "Doniraj"
+
+#: src/bz-share-list.vala:107
+msgctxt "Project URL Type"
+msgid "Translate"
+msgstr "Prevedi"
+
+#: src/bz-share-list.vala:108
+msgctxt "Project URL Type"
+msgid "Contact"
+msgstr "Kontakt"
+
+#: src/bz-share-list.vala:109
+msgctxt "Project URL Type"
+msgid "Source Code"
+msgstr "Izvorni kod"
+
+#: src/bz-share-list.vala:110
+msgctxt "Project URL Type"
+msgid "Contribute"
+msgstr "Doprinesi"
+
+#: src/bz-share-list.vala:111
+msgctxt "Project URL Type"
+msgid "Manifest"
+msgstr "Manifest"
+
+#: src/bz-updates-card.vala:159
+msgid "This update requests new permissions"
+msgstr "Ovo ažuriranje traži nove dozvole"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Discover and install apps"
+msgstr "Otkrijte i instalirajte aplikacije"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and add-ons, particularly from Flathub."
+msgstr ""
+"Brz i moderan Store aplikacija za Linux, usmjeren na otkrivanje i "
+"instalaciju Flatpak aplikacija i dodataka, posebno s Flathuba."
+
+#: data/os.nodalix.Store.metainfo.xml.in:16
+msgid "Queue multiple installs and keep browsing"
+msgstr "Stavite više instalacija u red i nastavite pregledavati"
+
+#: data/os.nodalix.Store.metainfo.xml.in:17
+msgid "Easily view app permissions"
+msgstr "Lako pregledajte dozvole aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:18
+msgid "Sign in to Flathub to view and manage your favorites"
+msgstr "Prijavite se na Flathub da biste pregledali i upravljali favoritima"
+
+#: data/os.nodalix.Store.metainfo.xml.in:19
+msgid "Search apps directly from GNOME Shell"
+msgstr "Pretražujte aplikacije direktno iz GNOME Shella"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "The home page displaying Flathub apps"
+msgstr "Početna stranica sa Flathub aplikacijama"
+
+#: data/os.nodalix.Store.metainfo.xml.in:63
+msgid "App page for Exhibit"
+msgstr "Stranica aplikacije za Exhibit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:67
+msgid "Library page"
+msgstr "Stranica biblioteke"
+
+#: data/os.nodalix.Store.metainfo.xml.in:71
+msgid "Search page"
+msgstr "Stranica za pretragu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:75
+msgid "Category page"
+msgstr "Stranica kategorije"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "Exhibit app page"
+msgstr "Stranica aplikacije Exhibit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "Otkrijte i instalirajte aplikacije"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Novi Store aplikacija za Linux, usmjeren na otkrivanje i instalaciju "
+"aplikacija i dodataka iz Flatpak udaljenih izvora, posebno Flathuba."
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Novi Store aplikacija za GNOME, usmjeren na otkrivanje i instalaciju "
+"aplikacija i dodataka iz Flatpak udaljenih izvora, posebno Flathuba."
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "Stranica aplikacije Nucleus"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "Otkrijte i upravljajte aplikacijama"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"Brz i moderan Store aplikacija za Linux, usmjeren na otkrivanje i "
+"instalaciju Flatpak aplikacija i dodataka, posebno s Flathuba."
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>Nove funkcije</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "Dodan je odjeljak \"Slične aplikacije\""
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>Ispravke grešaka</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr "Ispravljen pad pri otvaranju druge stranice dok ste prijavljeni"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "Pokreće se na odjeljku Izbor samo ako nije prazan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr "Karusel više ne mijenja raspored dok se učitavaju snimci ekrana"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "Hvala na čitanju i lijep dan želimo!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "Dodane su tri nove kartice u odjeljak \"Volimo igre\""
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "Linkovi aplikacija sada mogu zauzimati dvije kolone"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "Poboljšano vrijeme pokretanja aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "Poboljšana animacija otvaranja pregledača slika"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "Urađena su mnoga poboljšanja pristupačnosti"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr ""
+"Ispravljen problem zbog kojeg se stranica aplikacije ponekad nije ažurirala "
+"tokom osvježavanja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>Održavajuće izdanje</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "Dodan filter pretrage za mobilne uređaje"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr "Ispravljeno beskonačno preuzimanje veličine mape korisničkih podataka"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "Dodane podkategorije za mrežu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "Uklonjena lista oznaka za SEO"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "Preuređene su neke komponente korisničkog interfejsa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"Hitna ispravka problema zbog kojeg se ažuriranja nisu prikazivala. Dodano je "
+"i dugme za otkazivanje na pločicama aplikacija na stranici za pretragu."
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>Ostale ispravke</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr ""
+"Ispravljena SVG grafika na stranici Flathub koja se prikazivala s punom "
+"ispunom"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr "Isključeni neispravni grafikoni za vrlo nove Flathub aplikacije"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr ""
+"Dodato rješenje za slučaj da KRunner šalje neispravne ID-ove aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "Dodana podrška za instalaciju (.flatpak) paketa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "Novi indikatori napretka"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr "Mogućnost pregleda i brisanja keševa aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>Ispravke</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr ""
+"Ispravljeno da pločica kontekstualnih preuzimanja ne prikazuje oznaku za "
+"aplikacije koje nisu s Flathuba"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "Smanjena upotreba RAM-a kada nema otvorenih prozora"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr ""
+"Ispravljen problem zbog kojeg se prozor mogao otvoriti pogrešne veličine dok "
+"je transakcija bila u toku"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "Mnoge druge ispravke grešaka"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "Dodana podrška za pregled metainfo datoteka"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr "Prikaz ukupnog broja instaliranih aplikacija u prikazu biblioteke"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr ""
+"Veličine ikona izvezenog pružaoca pretrage za radnu površinu mogu se podesiti"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr ""
+"Ispravljeno prečesto ponovno iscrtavanje grafikona vremenske linije "
+"preuzimanja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr ""
+"Ispravljeno da oznake animiranih widgeta nisu usklađene s brojem sličica u "
+"sekundi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr "Ispravljena animacija napretka za vertikalne pruge zastava ponosa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "Preuređen dijalog dodataka"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "Dodat gradijent ispod vremenske linije preuzimanja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "Dodano dugme za filter na stranici za pretragu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr "Dodano dugme za prikaz EULA za neke vlasničke aplikacije"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr "Imena provjerenih programera su sada klikabilni linkovi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "Ispravljene boje kartice ažuriranja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "Traka ažuriranja prati akcentnu boju"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>Promjene</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "Ažuriranje na GNOME 50 izvršno okruženje"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "Prisilno korištenje Adwaita teme ikona radi dosljednosti"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr "Dodana podrška za klikabilne linkove u opisima aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr ""
+"Dodan vremenski ograničen keš za asinhrone teksture, čime se smanjuje "
+"treperenje slika"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr ""
+"Dodana mogućnost sortiranja instaliranih aplikacija po veličini u prikazu "
+"biblioteke"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "Ispravljena dvostruka sjenka oko kartica ažuriranja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr ""
+"Ispravljeno da globalno dugme napretka prikazuje okvir fokusa kada je "
+"nevidljivo"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr "Ispravljena netačna ukupna veličina prikazana na zadacima ažuriranja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr "Ispravljen prazan prikaz kada Flathub još nije završio sinhronizaciju"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "Hvala na čitanju i lijep dan želimo!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr ""
+"Ovo izdanje sadrži mnoga tehnička poboljšanja. Ovaj dnevnik promjena "
+"odražava otprilike 2 sedmice rada."
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "Poštuje postavke roditeljske kontrole sistema"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr ""
+"Zaustavljanje radnika za preuzimanje kada su svi prozori zatvoreni, čime se "
+"smanjuje ukupna upotreba memorije"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "Dodane mnemonike u potpuni prikaz aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "Mnoga ažuriranja prijevoda"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr ""
+"Ispravljena neispravna stranica biblioteke kada je model instaliranih "
+"aplikacija prazan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr ""
+"Ispravljena greška pretvorbe cijelog broja zbog koje se RetroDeck prikazivao "
+"kao 18,4 exabajta"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr "Stranice kategorije \"sve aplikacije\" poštuju globalne filtere"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "Ispravljeni neki problemi s prelamanjem teksta"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr "Ovo izdanje ispravlja neke greške i znatno poboljšava pretragu."
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"Ako ste propustili prethodno izdanje: u 0.7.9 smo dodali i mogućnost "
+"otkazivanja transakcija u prikazu biblioteke, potpuno novi karusel snimaka "
+"ekrana, dugmad za prijedloge pretrage i informacije o veličini izvršnog "
+"okruženja aplikacija. Sada možete i preskočiti dijaloge za potvrdu držeći "
+"shift pri pokretanju transakcije."
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "Hvala na čitanju!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**Nove funkcije**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "Pilule s prijedlozima pretrage"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "Transakcije **otkazivanja instalacije**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "Preskakanje dijaloga pritiskom na shift"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr "Informacije o veličini izvršnog okruženja na stranicama aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**Ažurirano**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "Redizajniran dijalog \"Šta je novo\""
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr "Poboljšani rezultati pretrage korištenjem Flathub rangiranja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "Poboljšan karusel snimaka ekrana"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"Ovo izdanje omogućava pregled i uklanjanje instaliranih aplikacija s "
+"korisničkim opsegom iz prikaza biblioteke u Flatpak verziji aplikacije. "
+"Instalacija iz korisničkih udaljenih izvora još nije podržana."
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "Ovo izdanje donosi sljedeća poboljšanja:"
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr ""
+"Spaja bočnu traku zadataka i stranicu instalacije u stranicu biblioteke"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr ""
+"Dodati brojevi instaliranih verzija svake aplikacije na stranicama "
+"biblioteke i aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "Dodan dijalog za donacije"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr ""
+"Ispravljeno neispravno otkrivanje kraja životnog vijeka dodataka i izvršnih "
+"okruženja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "Dodan ključ `enable-bulk-install` u odjeljke izbora"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr "Dodana lista stringova `override-eol-markings` u glavnoj konfiguraciji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "Poboljšani kontekstualni dijalozi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "Ispravljeno prerano prikazivanje trake preostalih podataka"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "Dodan prekidač rotacije za zastave"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "Poboljšani tekstualni savjeti za statistiku preuzimanja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "Dodano čitanje flatpak paketa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr "Ispravljen kritični izlaz koji se ponekad javljao tokom transakcija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr ""
+"Ispravljeno da se skočni prozor s greškom ne prikazuje u bočnoj traci "
+"transakcija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "Manje izdanje s ispravkama"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr ""
+"Ispravljen problem zbog kojeg je stranica instaliranih aplikacija prazna pri "
+"otvaranju druge stranice"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "Ispravljeno treperenje snimaka ekrana u rezultatima pretrage"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr ""
+"Ispravljeno da zastave ponosa ponekad nisu prikazane u pojedinim jezicima"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "Dodano \"Instaliraj sve\" na stranicu favorita"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "Premještanje korisničkih podataka u smeće umjesto brisanja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "Sitne izmjene dijaloga za dozvole"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr ""
+"Ispravljeno neispravno filtriranje aplikacija kojima je istekla podrška"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "Dodan tekstualni filter na stranicu instaliranih aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr ""
+"Dodato opciono mapiranje prijevoda za svojstva stringova u YAML "
+"konfiguracijama"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "Podrazumijevano sakrij aplikacije kojima je istekla podrška"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "Mnoge druge manje ispravke i poboljšanja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr "Ovo malo izdanje osigurava ispravan prikaz nove ikone na KDE Plasmi."
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "Nova ikona tržnice"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "Uklonjen Flathub stil"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "Dodate horizontalne verzije zastava ponosa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr ""
+"Odabir teksta u opisima aplikacija može se vršiti preko prijeloma pasusa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr "Podrška za YAML sidrišta i aliase pri parsiranju konfiguracije"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr ""
+"Znatno smanjeno upisivanje u disk keš tokom vremena preskakanjem "
+"nepromijenjenih unosa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "Prikaz statusa pozadine u skočnom prozoru"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "Dodan sistem dozvola aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "Ponovo dodani URL-ovi izdanja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr "Ispravljena radnja sinhronizacije udaljenih izvora u dijalogu prečica"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "Ispravljeni vizuelni zastoji u animacijama kometa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "Podrška za Flathub račun s mogućnošću upravljanja oznakama"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr ""
+"Flathub oznake zamjenjuju broj zvjezdica; oznake možete dodavati ili "
+"uklanjati sa stranica aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "Opcija \"Prikaži samo provjerene\""
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "Iscrpne stranice kategorija za većinu kategorija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr ""
+"Kategorija \"Adwaita\" ili \"KDE\" prikazuje se u zavisnosti od radnog "
+"okruženja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr "Ažuriran indikator instalacije na pločicama aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "3 nove opcije zastava"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr ""
+"Ispravljen GNOME pružalac pretrage tako da prikazuje stranicu aplikacije "
+"umjesto pretrage"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr ""
+"Ispravljen problem zbog kojeg se flatpakref URI-ji nisu otvarali kada "
+"aplikacija nije radila u pozadini"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr ""
+"Ispravljen problem zbog kojeg su neke vlasničke aplikacije bile označene kao "
+"\"Posebna licenca\""
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr ""
+"Ispravljen problem zbog kojeg grafikoni nisu radili sa ekranom osjetljivim "
+"na dodir"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr ""
+"Još jedno brzo izdanje za vraćanje abecednog sortiranja na stranici "
+"instaliranih aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr ""
+"Brzo izdanje koje omogućava ručno osvježavanje kada Flathub nestabilno radi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr ""
+"Ispravljeno često upisivanje na disk; učestalost osvježavanja postavljena na "
+"1 dan umjesto 1 sat"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr ""
+"Dodana opcija \"Obriši korisničke podatke\" pri deinstalaciji aplikacije"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr ""
+"Preuređeno učitavanje, znatno brže nakon prvog pokretanja zahvaljujući "
+"asinhronom učitavanju"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "Odjeljak za igre na stranici Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr ""
+"Poboljšan korisnički interfejs na mobilnim uređajima, posebno na stranicama "
+"aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr "Oznake provjerenosti uz većinu mjesta gdje se prikazuju aplikacije"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr "Skočni prozor koji objašnjava šta znače provjera i neprovjera"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr ""
+"Stranica \"ostale aplikacije programera\" za programere sa više od 6 "
+"aplikacija"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr "Oznake koje pri pritisku prikazuju ostale aplikacije sa istom oznakom"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "Dijalog dobne ocjene"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "Filteri pretrage pretvoreni su u opće filtere sadržaja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "5 novih zastava ponosa"
+
+#: src/bz-hardware-support-dialog.c:161
+msgid "May not work well on mobile devices"
+msgstr "Možda neće dobro raditi na mobilnim uređajima"
+
+#: src/bz-hardware-support-dialog.c:166
+msgid "Desktop support"
+msgstr "Podrška za radnu površinu"
+
+#: src/bz-hardware-support-dialog.c:167
+msgid "Works well on large screens"
+msgstr "Dobro radi na velikim ekranima"
+
+#: src/bz-hardware-support-dialog.c:201
+#, c-format
+msgid "%s works best on specific hardware"
+msgstr "%s najbolje radi na određenom hardveru"
+
+#: src/bz-hardware-support-dialog.c:209
+#, c-format
+msgid "%s works on most devices"
+msgstr "%s radi na većini uređaja"
+
+#: src/bz-install-controls.blp:57
+msgctxt "Install Controls"
+msgid "Cancel"
+msgstr "Otkaži"
+
+#: src/bz-install-controls.blp:65
+msgctxt "Install Controls"
+msgid "Cancelling"
+msgstr "Otkazivanje"
+
+#: src/bz-install-controls.blp:107 src/bz-install-controls.blp:160
+msgid "Uninstall Application"
+msgstr "Deinstaliraj aplikaciju"
+
+#: src/bz-installed-tile.blp:77
+msgid "Donate"
+msgstr "Doniraj"
+
+#: src/bz-library-page.blp:17
+msgid "Search installed apps"
+msgstr "Pretraži instalirane aplikacije"
+
+#: src/bz-library-page.blp:32
+msgid "No Apps Found"
+msgstr "Nije pronađena nijedna aplikacija"
+
+#: src/bz-library-page.blp:49
+msgid "Search Store Instead"
+msgstr "Umjesto toga pretraži Store"
+
+#: src/bz-library-page.blp:86
+msgid "Pending Updates"
+msgstr "Ažuriranja na čekanju"
+
+#: src/bz-library-page.blp:156
+msgid "Recently Uninstalled"
+msgstr "Nedavno deinstalirane"
+
+#: src/bz-library-page.blp:207
+msgid "Clear Finished Tasks"
+msgstr "Očisti završene zadatke"
+
+#: src/bz-library-page.blp:234
+msgid "Sort Options"
+msgstr "Opcije sortiranja"
+
+#: src/bz-library-page.blp:298
+msgid "Sort By"
+msgstr "Sortiraj po"
+
+#: src/bz-library-page.c:184
+#, c-format
+msgid "No matches found for \"%s\" in the list of installed apps"
+msgstr "Nema podudaranja za \"%s\" u listi instaliranih aplikacija"
+
+#: src/bz-library-page.c:197
+#, c-format
+msgid "%u Available Update"
+msgid_plural "%u Available Updates"
+msgstr[0] "%u dostupno ažuriranje"
+msgstr[1] "%u dostupna ažuriranja"
+msgstr[2] "%u dostupnih ažuriranja"
+
+#: src/bz-library-page.c:207
+#, c-format
+msgid "%u Installed App"
+msgid_plural "%u Installed Apps"
+msgstr[0] "%u instalirana aplikacija"
+msgstr[1] "%u instalirane aplikacije"
+msgstr[2] "%u instaliranih aplikacija"
+
+#: src/bz-library-page.c:664 src/bz-search-page.c:815
+msgid "No applications found"
+msgstr "Nije pronađena nijedna aplikacija"
+
+#: src/bz-library-page.c:664 src/bz-search-page.c:818
+#, c-format
+msgid "One application found"
+msgid_plural "%u applications found"
+msgstr[0] "Pronađena %u aplikacija"
+msgstr[1] "Pronađeno %u aplikacije"
+msgstr[2] "Pronađeno %u aplikacija"
+
+#: src/bz-license-dialog.blp:87
+msgid "Get Involved"
+msgstr "Uključite se"
+
+#: src/bz-license-dialog.blp:114
+msgid "Learn More"
+msgstr "Saznajte više"
+
+#: src/bz-license-dialog.c:127
+msgid "Unknown License"
+msgstr "Nepoznata licenca"
+
+#: src/bz-license-dialog.c:130
+msgid "Community Built"
+msgstr "Izgradila zajednica"
+
+#: src/bz-license-dialog.c:133 src/context-tile-callbacks.c:296
+msgid "Proprietary"
+msgstr "Vlasnička"
+
+#: src/bz-license-dialog.c:135 src/context-tile-callbacks.c:298
+msgid "Special License"
+msgstr "Posebna licenca"
+
+#: src/bz-license-dialog.c:203
+msgid ""
+"This app is developed in the open by an international community.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"Ovu aplikaciju razvija međunarodna zajednica javno.\n"
+"\n"
+"Možete učestvovati i pomoći da bude još bolja."
+
+#: src/bz-license-dialog.c:206
+msgid "The license of this app is not known"
+msgstr "Licenca ove aplikacije nije poznata"
+
+#: src/bz-license-dialog.c:212
+#, c-format
+msgid ""
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"Ovu aplikaciju javno razvija međunarodna zajednica i objavljena je pod "
+"licencom %s.\n"
+"\n"
+"Možete učestvovati i pomoći da bude još bolja."
+
+#: src/bz-license-dialog.c:220
+msgid ""
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"Ova aplikacija se ne razvija javno, pa samo njeni programeri znaju kako "
+"radi. Može biti nesigurna na načine koje je teško otkriti i može se "
+"mijenjati bez nadzora.\n"
+"\n"
+"Možda možete, a možda ne možete doprinijeti ovoj aplikaciji."
+
+#: src/bz-license-dialog.c:226
+#, c-format
+msgid ""
+"This app is developed under the special license %s.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"Ova aplikacija se razvija pod posebnom licencom %s.\n"
+"\n"
+"Možda možete, a možda ne možete doprinijeti ovoj aplikaciji."
+
+#: src/bz-license-dialog.c:346 src/bz-license-dialog.c:365
+#: src/bz-safety-dialog.blp:103
+msgid "License"
+msgstr "Licenca"
+
+#: src/bz-login-page.blp:6 src/bz-login-page.blp:45
+msgid "Connect to Flathub"
+msgstr "Povežite se s Flathubom"
+
+#: src/bz-login-page.blp:35
+msgid "Something Went Wrong"
+msgstr "Nešto nije u redu"
+
+#: src/bz-login-page.blp:46
+msgid "Log in to sync your favorited apps across devices"
+msgstr ""
+"Prijavite se da biste sinhronizovali omiljene aplikacije na svim uređajima"
+
+#: src/bz-login-page.blp:113
+msgid "Finish"
+msgstr "Završi"
+
+#: src/bz-login-page.c:665
+#, c-format
+msgid "Hello, %s!"
+msgstr "Zdravo, %s!"
+
+#: src/bz-metainfo-preview.c:105
+msgid "Add Icon to Metainfo Preview?"
+msgstr "Dodati ikonu u pregled metapodataka?"
+
+#: src/bz-metainfo-preview.c:108
+msgid ""
+"Metainfo files don't include app icons by themselves. Would you like to "
+"select one manually?"
+msgstr ""
+"Datoteke metapodataka same po sebi ne sadrže ikone aplikacija. Želite li "
+"ručno odabrati jednu?"
+
+#: src/bz-metainfo-preview.c:111
+msgid "Skip"
+msgstr "Preskoči"
+
+#: src/bz-metainfo-preview.c:112 src/bz-metainfo-preview.c:163
+msgid "Select Icon"
+msgstr "Odaberi ikonu"
+
+#: src/bz-metainfo-preview.c:166
+msgid "Image Files"
+msgstr "Datoteke slika"
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "Pretraži Flatpak, Nodalia i zvanične pakete"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "Osvježi ažuriranja"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "Ažuriraj zvanične pakete"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "Primijeni zajedno ažuriranja zvaničnih repozitorija na čekanju"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "Provjera softvera"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "Traženje Flatpak i zvaničnih ažuriranja repozitorija od NXPM-a."
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "Softver je ažuran"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr ""
+"Flatpak aplikacije, Nodalia aplikacije i zvanični paketi nemaju ažuriranja "
+"na čekanju."
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM nije dostupan"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "Čeka se NXPM…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "NXPM nije povezan."
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "Traženje operacije…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "dostupno ažuriranje"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "Ništa nije pronađeno"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "NXPM nema Nodalia aplikacija za ponuditi."
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM nije pronašao instalirani softver."
+
+#: src/bz-preferences-dialog.blp:25
+msgid "Network connection is metered — automatic store data refresh is paused"
+msgstr ""
+"Mrežna veza je ograničena — automatsko osvježavanje podataka Store-a je "
+"pauzirano"
+
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:222 src/bz-window.blp:233
+msgid "Refresh Manually"
+msgstr "Osvježi ručno"
+
+#: src/bz-preferences-dialog.blp:31
+msgid "App Updates"
+msgstr "Ažuriranja aplikacija"
+
+#: src/bz-preferences-dialog.blp:33
+msgid ""
+"Auto-updates will pause on metered networks or when power saving is on to "
+"save data and battery."
+msgstr ""
+"Automatska ažuriranja se pauziraju na ograničenim mrežama ili kad je "
+"uključena ušteda energije, radi uštede podataka i baterije."
+
+#: src/bz-preferences-dialog.blp:37
+msgid "Automatically check for and download app updates"
+msgstr "Automatski provjeravaj i preuzimaj ažuriranja aplikacija"
+
+#: src/bz-preferences-dialog.blp:49
+msgid "_Manual"
+msgstr "_Ručno"
+
+#: src/bz-preferences-dialog.blp:50
+msgid "Checking for and downloading app updates must be done manually"
+msgstr "Provjera i preuzimanje ažuriranja aplikacija moraju se obavljati ručno"
+
+#: src/bz-preferences-dialog.blp:69
+msgid "Automatic Update _Notifications"
+msgstr "Obavještenja o automatskom _ažuriranju"
+
+#: src/bz-preferences-dialog.blp:70
+msgid "Notify when updates have been automatically installed"
+msgstr "Obavijesti kada su ažuriranja automatski instalirana"
+
+#: src/bz-preferences-dialog.blp:75
+msgid "Content Filters"
+msgstr "Filteri sadržaja"
+
+#: src/bz-preferences-dialog.blp:78
+msgid "_Free Software Only"
+msgstr "_Samo slobodan softver"
+
+#: src/bz-preferences-dialog.blp:79
+msgid "Hide proprietary apps when browsing and searching"
+msgstr "Sakrij vlasničke aplikacije pri pregledanju i pretraživanju"
+
+#: src/bz-preferences-dialog.blp:84
+msgid "F_lathub Results Only"
+msgstr "Samo rezultati _Flathuba"
+
+#: src/bz-preferences-dialog.blp:85
+msgid "Limit search and browse results to apps only available on Flathub"
+msgstr ""
+"Ograniči rezultate pretrage i pregleda na aplikacije dostupne samo na "
+"Flathubu"
+
+#: src/bz-preferences-dialog.blp:90
+msgid "_Verified Results Only"
+msgstr "Samo _provjereni rezultati"
+
+#: src/bz-preferences-dialog.blp:91
+msgid "Hide results that are not verified on Flathub"
+msgstr "Sakrij rezultate koji nisu provjereni na Flathubu"
+
+#: src/bz-preferences-dialog.blp:96
+msgid "Hide _End-of-Life Apps"
+msgstr "Sakrij aplikacije kojima je _istekla podrška"
+
+#: src/bz-preferences-dialog.blp:97
+msgid "Hide apps which are no longer supported by their developers"
+msgstr "Sakrij aplikacije koje programeri više ne podržavaju"
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "Kontrole prozora _radne površine"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"Koristi dugmad za minimiziranje, maksimiziranje i zatvaranje radne površine. "
+"Primjenjuje se pri sljedećem pokretanju Store-a"
+
+#: src/bz-preferences-dialog.blp:113
+msgid "Progress Bar Theme"
+msgstr "Tema trake napretka"
+
+#: src/bz-preferences-dialog.c:43
+msgid "Accent Color"
+msgstr "Akcentna boja"
+
+#: src/bz-preferences-dialog.c:44
+msgid "Pride Colors"
+msgstr "Boje ponosa"
+
+#: src/bz-preferences-dialog.c:45
+msgid "Lesbian Pride Colors"
+msgstr "Boje ponosa lezbejki"
+
+#: src/bz-preferences-dialog.c:46
+msgid "Male Homosexual Pride Colors"
+msgstr "Boje ponosa gej muškaraca"
+
+#: src/bz-preferences-dialog.c:47
+msgid "Transgender Pride Colors"
+msgstr "Boje ponosa transrodnih osoba"
+
+#: src/bz-preferences-dialog.c:48
+msgid "Nonbinary Pride Colors"
+msgstr "Boje ponosa nebinarnih osoba"
+
+#: src/bz-preferences-dialog.c:49
+msgid "Bisexual Pride Colors"
+msgstr "Boje ponosa biseksualnih osoba"
+
+#: src/bz-preferences-dialog.c:50
+msgid "Asexual Pride Colors"
+msgstr "Boje ponosa aseksualnih osoba"
+
+#: src/bz-preferences-dialog.c:51
+msgid "Pansexual Pride Colors"
+msgstr "Boje ponosa panseksualnih osoba"
+
+#: src/bz-preferences-dialog.c:52
+msgid "Aromantic Pride Colors"
+msgstr "Boje ponosa aromantičnih osoba"
+
+#: src/bz-preferences-dialog.c:53
+msgid "Genderfluid Pride Colors"
+msgstr "Boje ponosa genderfluid osoba"
+
+#: src/bz-preferences-dialog.c:54
+msgid "Polysexual Pride Colors"
+msgstr "Boje ponosa polisekusalnih osoba"
+
+#: src/bz-preferences-dialog.c:55
+msgid "Omnisexual Pride Colors"
+msgstr "Boje ponosa omniseksualnih osoba"
+
+#: src/bz-preferences-dialog.c:56
+msgid "Aroace Pride Colors"
+msgstr "Boje ponosa aroace osoba"
+
+#: src/bz-preferences-dialog.c:57
+msgid "Agender Pride Colors"
+msgstr "Boje ponosa agender osoba"
+
+#: src/bz-preferences-dialog.c:58
+msgid "Genderqueer Pride Colors"
+msgstr "Boje ponosa genderqueer osoba"
+
+#: src/bz-preferences-dialog.c:59
+msgid "Intersex Pride Colors"
+msgstr "Boje ponosa interspolnih osoba"
+
+#: src/bz-preferences-dialog.c:60
+msgid "Demigender Pride Colors"
+msgstr "Boje ponosa demigender osoba"
+
+#: src/bz-preferences-dialog.c:61
+msgid "Biromantic Pride Colors"
+msgstr "Boje ponosa biromantičnih osoba"
+
+#: src/bz-preferences-dialog.c:62
+msgid "Disability Pride Colors"
+msgstr "Boje ponosa osoba s invaliditetom"
+
+#: src/bz-preferences-dialog.c:63
+msgid "Femboy Pride Colors"
+msgstr "Boje ponosa femboy osoba"
+
+#: src/bz-preferences-dialog.c:64
+msgid "Neutrois Pride Colors"
+msgstr "Boje ponosa neutrois osoba"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr ""
+"Nodalix Store mora raditi u pozadini da bi provjerio ažuriranja aplikacija"
+
+#: src/bz-releases-dialog.blp:5
+msgid "Version History"
+msgstr "Historija verzija"
+
+#. Translators: something happened days ago
+#: src/bz-releases-list.c:125
+#, c-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "prije %d dan"
+msgstr[1] "prije %d dana"
+msgstr[2] "prije %d dana"
+
+#. Translators: something happened weeks ago
+#: src/bz-releases-list.c:128
+#, c-format
+msgid "%d week ago"
+msgid_plural "%d weeks ago"
+msgstr[0] "prije %d sedmicu"
+msgstr[1] "prije %d sedmice"
+msgstr[2] "prije %d sedmica"
+
+#. Translators: something happened months ago
+#: src/bz-releases-list.c:131
+#, c-format
+msgid "%d month ago"
+msgid_plural "%d months ago"
+msgstr[0] "prije %d mjesec"
+msgstr[1] "prije %d mjeseca"
+msgstr[2] "prije %d mjeseci"
+
+#. Translators: something happened years ago
+#: src/bz-releases-list.c:134
+#, c-format
+msgid "%d year ago"
+msgid_plural "%d years ago"
+msgstr[0] "prije %d godinu"
+msgstr[1] "prije %d godine"
+msgstr[2] "prije %d godina"
+
+#: src/bz-releases-list.c:152
+msgid "%e %B %Y"
+msgstr "%e %B %Y"
+
+#: src/bz-releases-list.c:248
+msgid "No details for this release"
+msgstr "Nema detalja za ovo izdanje"
+
+#: src/bz-releases-list.c:261
+msgid "Get More Information"
+msgstr "Saznajte više informacija"
+
+#: src/bz-releases-preview.blp:30
+msgid "_Version History"
+msgstr "Historija _verzija"
+
+#: src/bz-rich-app-tile.blp:217
+msgid "Uninstall"
+msgstr "Deinstaliraj"
+
+#. Translators: If you can't find a short enough translation, use "/" to use
+#. an icon instead.
+#: src/bz-rich-app-tile.c:381
+msgid "Get"
+msgstr "Preuzmi"
+
+#: src/bz-safety-dialog.blp:30 src/bz-safety-dialog.c:237
+#: src/safety-calculator.c:158
+msgid "Arbitrary Permissions"
+msgstr "Proizvoljne dozvole"
+
+#: src/bz-safety-dialog.blp:47
+msgid ""
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
+"\n"
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
+msgstr ""
+"Ova aplikacija ima dozvolu koja joj indirektno omogućava da sama sebi "
+"dodijeli <b>bilo koju drugu dozvolu</b>, zaobilazeći Flatpak sandbox.\n"
+"\n"
+"Zbog toga može raditi sve što može privilegirana aplikacija bez sandboxa, "
+"kao što je pristup svim vašim datotekama i povezivanje na internet.\n"
+"\n"
+"Pregled ostalih dozvola ipak može dati bolju predstavu o tome šta će "
+"aplikacija vjerovatno raditi."
+
+#: src/bz-safety-dialog.blp:51
+msgid "View Other Permissions"
+msgstr "Pregledaj ostale dozvole"
+
+#: src/bz-safety-dialog.blp:81 src/context-tile-callbacks.c:409
+msgid "Safe"
+msgstr "Sigurno"
+
+#: src/bz-safety-dialog.blp:114
+msgid "App ID"
+msgstr "ID aplikacije"
+
+#: src/bz-safety-dialog.blp:124
+msgid "SDK"
+msgstr "SDK"
+
+#: src/bz-safety-dialog.blp:157
+msgid ""
+"This app uses an outdated version of the software platform (SDK) and might "
+"contain bugs or security vulnerabilities which will not be fixed."
+msgstr ""
+"Ova aplikacija koristi zastarjelu verziju softverske platforme (SDK) i može "
+"sadržavati greške ili sigurnosne ranjivosti koje neće biti ispravljene."
+
+#: src/bz-safety-dialog.c:228 src/bz-safety-dialog.c:256
+msgid "Safety"
+msgstr "Sigurnost"
+
+#: src/bz-safety-dialog.c:316
+#, c-format
+msgid "%s is Safe"
+msgstr "%s je sigurno"
+
+#: src/bz-safety-dialog.c:321
+#, c-format
+msgid "%s has no Unsafe Permissions"
+msgstr "%s nema nesigurnih dozvola"
+
+#: src/bz-safety-dialog.c:326
+#, c-format
+msgid "%s is Probably Safe"
+msgstr "%s je vjerovatno sigurno"
+
+#: src/bz-safety-dialog.c:331
+#, c-format
+msgid "%s is Possibly Unsafe"
+msgstr "%s je možda nesigurno"
+
+#: src/bz-safety-dialog.c:336
+#, c-format
+msgid "%s is Unsafe"
+msgstr "%s je nesigurno"
+
+#: src/bz-screenshot-page.blp:101
+msgid "Previous Screenshot"
+msgstr "Prethodni snimak ekrana"
+
+#: src/bz-screenshot-page.blp:112
+msgid "Next Screenshot"
+msgstr "Sljedeći snimak ekrana"
+
+#: src/bz-screenshot-page.blp:129
+msgid "Copy Image"
+msgstr "Kopiraj sliku"
+
+#: src/bz-screenshot-page.blp:190
+msgid "Reset View"
+msgstr "Vrati prikaz"
+
+#: src/bz-screenshots-carousel.blp:6
+msgid "Screenshots Carousel"
+msgstr "Karusel snimaka ekrana"
+
+#: src/bz-screenshots-carousel.blp:108
+msgid "No Screenshots"
+msgstr "Nema snimaka ekrana"
+
+#: src/bz-screenshots-carousel.c:304
+#, c-format
+msgid "Screenshot %u %s"
+msgstr "Snimak ekrana %u %s"
+
+#: src/bz-screenshots-carousel.c:306
+#, c-format
+msgid "Screenshot %u"
+msgstr "Snimak ekrana %u"
+
+#: src/bz-search-bar.blp:47 src/bz-search-bar.blp:57
+msgid "Clear Search"
+msgstr "Očisti pretragu"
+
+#: src/bz-search-filter-popover.blp:35
+msgid "_Verified"
+msgstr "_Provjereno"
+
+#: src/bz-search-filter-popover.blp:42
+msgid "_Free/Open"
+msgstr "_Slobodno/otvoreno"
+
+#: src/bz-search-filter-popover.blp:49
+msgid "Non-_EOL"
+msgstr "Non-_EOL"
+
+#: src/bz-search-filter-popover.blp:52
+msgid "Filter out End-of-Life apps"
+msgstr "Filtriraj aplikacije kojima je istekla podrška"
+
+#: src/bz-search-filter-popover.blp:57
+msgid "_Mobile Friendly"
+msgstr "Prilagođeno _mobilnim uređajima"
+
+#: src/bz-search-page.blp:45
+msgid "Search Apps, Games, Software"
+msgstr "Pretraži aplikacije, igre, softver"
+
+#: src/bz-search-page.blp:52
+msgid "Search Filters"
+msgstr "Filteri pretrage"
+
+#: src/bz-search-page.blp:174
+msgid "Browse Categories"
+msgstr "Pregledaj kategorije"
+
+#: src/bz-search-page.blp:210
+msgid "Categories Unavailable"
+msgstr "Kategorije nisu dostupne"
+
+#: src/bz-search-page.blp:211
+msgid "Search for apps using the search bar above."
+msgstr "Pretražite aplikacije pomoću trake za pretragu iznad."
+
+#: src/bz-search-page.blp:329
+msgid "No Applications Found"
+msgstr "Nije pronađena nijedna aplikacija"
+
+#: src/bz-search-page.c:253
+#, c-format
+msgid "No results found for \"%s\" in Flathub"
+msgstr "Nema rezultata za \"%s\" na Flathubu"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:82
+msgid "Office"
+msgstr "Kancelarija"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:87
+msgid "PDF"
+msgstr "PDF"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:97
+msgid "Messaging"
+msgstr "Razmjena poruka"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:102
+msgid "Paint"
+msgstr "Crtanje"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:107
+msgid "VPN"
+msgstr "VPN"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:112
+msgid "Torrent"
+msgstr "Torrent"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:117
+msgid "Emulator"
+msgstr "Emulator"
+
+#: src/bz-stats-dialog.blp:48
+msgid "Installs:"
+msgstr "Instalacije:"
+
+#: src/bz-stats-dialog.blp:58
+msgid "World"
+msgstr "Svijet"
+
+#: src/bz-stats-dialog.blp:72
+msgid "Since 4/15/2024"
+msgstr "Od 15. 4. 2024."
+
+#. Translators: M is the suffix for millions
+#: src/bz-stats-dialog.c:126
+#, c-format
+msgid "%.2fM Total Installs"
+msgstr "%.2fM ukupnih instalacija"
+
+#. Translators: K is the suffix for thousands
+#: src/bz-stats-dialog.c:129
+#, c-format
+msgid "%.2fK Total Installs"
+msgstr "%.2fK ukupnih instalacija"
+
+#: src/bz-stats-dialog.c:131
+#, c-format
+msgid "%'d Total Installs"
+msgstr "%'d ukupnih instalacija"
+
+#: src/bz-subcategory-list.c:77
+msgid "No Results Found"
+msgstr "Nema rezultata"
+
+#: src/bz-subcategory-list.c:99
+msgid "Search failed"
+msgstr "Pretraga nije uspjela"
+
+#: src/bz-transaction-dialog.c:147
+msgid "Keep User Data"
+msgstr "Zadrži korisničke podatke"
+
+#: src/bz-transaction-dialog.c:148
+msgid "Allow restoring personal settings &amp; content"
+msgstr "Dozvoli vraćanje ličnih postavki &amp; sadržaja"
+
+#: src/bz-transaction-dialog.c:157
+msgid "Delete All Data"
+msgstr "Obriši sve podatke"
+
+#: src/bz-transaction-dialog.c:158
+msgid "Permanently erase user data to save space"
+msgstr "Trajno obriši korisničke podatke da uštediš prostor"
+
+#: src/bz-transaction-dialog.c:188
+#, c-format
+msgid "Remove %s?"
+msgstr "Ukloniti %s?"
+
+#: src/bz-transaction-dialog.c:191
+msgid "Select which version to remove."
+msgstr "Odaberite verziju koju želite ukloniti."
+
+#: src/bz-transaction-dialog.c:193
+#, c-format
+msgid "It will not be possible to use %s after it is uninstalled."
+msgstr "Nakon deinstalacije neće biti moguće koristiti %s."
+
+#: src/bz-transaction-dialog.c:216
+#, c-format
+msgid "“%s” is High Risk"
+msgstr "“%s” je visokog rizika"
+
+#: src/bz-transaction-dialog.c:220
+msgid ""
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
+"\n"
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
+msgstr ""
+"Ova aplikacija ima potpun pristup vašem sistemu, uključujući sve <b>vaše "
+"datoteke, historiju pregledavanja, sačuvane lozinke</b> i još mnogo toga. "
+"Ima i pristup internetu, pa bi mogla slati vaše podatke trećim stranama.\n"
+"\n"
+"Pošto je aplikacija vlasnička, nije moguće provjeriti šta radi s ovim "
+"dozvolama."
+
+#: src/bz-transaction-dialog.c:229
+msgid ""
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
+"\n"
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
+msgstr ""
+"Ova aplikacija koristi zastarjeli X11 sistem prozora, što joj omogućava da "
+"<b>bilježi sve pritiske tipki, pravi snimke ekrana i prati druge aplikacije</"
+"b>. Ima i pristup internetu, pa bi mogla slati vaše podatke trećim "
+"stranama.\n"
+"\n"
+"Pošto je aplikacija vlasnička, nije moguće provjeriti šta radi s ovim "
+"dozvolama."
+
+#: src/bz-transaction-dialog.c:245
+msgid "_Install Anyway"
+msgstr "_Ipak instaliraj"
+
+#: src/bz-transaction-dialog.c:297 src/bz-transaction-dialog.c:325
+msgid "Failed to load transaction dialog"
+msgstr "Učitavanje dijaloga transakcije nije uspjelo"
+
+#: src/bz-transaction-tile.blp:130
+msgid "App Add-On"
+msgstr "Dodatak aplikacije"
+
+#: src/bz-transaction-tile.blp:159
+msgid "Runtime"
+msgstr "Izvršno okruženje"
+
+#: src/bz-transaction-tile.blp:183
+msgid "In Queue"
+msgstr "U redu čekanja"
+
+#: src/bz-transaction-tile.blp:211
+msgid "Finishing Up"
+msgstr "Završavanje"
+
+#: src/bz-transaction-tile.blp:259
+msgid "Cancelled"
+msgstr "Otkazano"
+
+#: src/bz-transaction-tile.blp:341
+msgid "Cancel Transaction"
+msgstr "Otkaži transakciju"
+
+#: src/bz-transaction-tile.blp:464
+msgid "Show Error Info"
+msgstr "Prikaži informacije o grešci"
+
+#: src/bz-transaction-tile.c:107
+#, c-format
+msgid "%s Freed"
+msgstr "Oslobođeno %s"
+
+#: src/bz-transaction-tile.c:360 src/bz-transaction-tile.c:363
+msgid "Transaction Error"
+msgstr "Greška transakcije"
+
+#: src/bz-update-history-dialog.blp:5 src/bz-update-history-dialog.blp:11
+msgid "Installed Updates"
+msgstr "Instalirana ažuriranja"
+
+#: src/bz-update-history-dialog.blp:128 src/bz-update-history-dialog.c:99
+msgid "Release Notes"
+msgstr "Napomene o izdanju"
+
+#: src/bz-update-history-dialog.blp:143
+msgid "No Release Info"
+msgstr "Nema informacija o izdanju"
+
+#: src/bz-updates-card.blp:23
+msgid "_Update All"
+msgstr "_Ažuriraj sve"
+
+#: src/bz-user-data-page.blp:5
+msgid "Manage Leftover User Data"
+msgstr "Upravljaj preostalim korisničkim podacima"
+
+#: src/bz-user-data-page.blp:32
+msgid "No Leftover User Data Found"
+msgstr "Nisu pronađeni preostali korisnički podaci"
+
+#: src/bz-user-data-page.blp:33
+msgid "Personal data left behind by apps that were removed will show up here"
+msgstr "Lični podaci koje su ostavile uklonjene aplikacije pojavit će se ovdje"
+
+#: src/bz-user-data-page.c:230
+#, c-format
+msgid "Trashed User Data for %u App"
+msgid_plural "Trashed User Data for %u Apps"
+msgstr[0] "Korisnički podaci u smeću za %u aplikaciju"
+msgstr[1] "Korisnički podaci u smeću za %u aplikacije"
+msgstr[2] "Korisnički podaci u smeću za %u aplikacija"
+
+#: src/bz-user-data-page.c:234
+#, c-format
+msgid "Trashed User Data for %s"
+msgstr "Korisnički podaci u smeću za %s"
+
+#: src/bz-user-data-tile.blp:91
+msgid "Open User Data Folder"
+msgstr "Otvori mapu korisničkih podataka"
+
+#: src/bz-user-data-tile.blp:102
+msgid "Trash User Data"
+msgstr "Premjesti korisničke podatke u smeće"
+
+#: src/bz-window.blp:80
+msgid "Refreshing"
+msgstr "Osvježavanje"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "Otkrij"
+
+#: src/bz-window.blp:221
+msgid ""
+"You have a network connection but are viewing a cached version of Flathub"
+msgstr "Imate mrežnu vezu, ali pregledate keširanu verziju Flathuba"
+
+#: src/bz-window.blp:232
+msgid "Network connection is metered — automatic refreshes disabled"
+msgstr "Mrežna veza je ograničena — automatsko osvježavanje je isključeno"
+
+#: src/bz-window.blp:268
+msgid "_Refresh"
+msgstr "_Osvježi"
+
+#: src/bz-window.blp:272
+msgid "_Login With Flathub"
+msgstr "_Prijavi se na Flathub"
+
+#: src/bz-window.blp:278
+msgid "_Manage Leftover User Data"
+msgstr "_Upravljaj preostalim korisničkim podacima"
+
+#. Translators: Menu entry; "Store" is the translated name of the application.
+#: src/bz-window.blp:295
+msgid "_About Store"
+msgstr "_O Store-u"
+
+#. Translators: "Store" is the translated name of the application.
+#: src/bz-window.blp:302
+msgid "_Quit Store"
+msgstr "_Zatvori Store"
+
+#: src/bz-window.blp:318
+msgid "Log Out"
+msgstr "Odjava"
+
+#: src/bz-window.c:719 src/bz-window.c:768
+msgid "Failed to launch application"
+msgstr "Pokretanje aplikacije nije uspjelo"
+
+#: src/bz-window.c:847
+msgid "Could not open link"
+msgstr "Link nije mogao biti otvoren"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "Ne možete ukloniti Nodalix Store iz Nodalix Store-a!"
+
+#: src/context-tile-callbacks.c:68
+msgid "---"
+msgstr "---"
+
+#. Translators: M is the suffix for millions
+#: src/context-tile-callbacks.c:75
+#, c-format
+msgid "%.*fM"
+msgstr "%.*fM"
+
+#. Translators: K is the suffix for thousands
+#: src/context-tile-callbacks.c:82
+#, c-format
+msgid "%.*fK"
+msgstr "%.*fK"
+
+#: src/context-tile-callbacks.c:92
+#, c-format
+msgid "%d downloads in the last month"
+msgstr "%d preuzimanja u posljednjih mjesec dana"
+
+#: src/context-tile-callbacks.c:139
+#, c-format
+msgid "+%s Runtime"
+msgstr "+%s izvršnog okruženja"
+
+#: src/context-tile-callbacks.c:151 src/context-tile-callbacks.c:163
+msgid "Size information unavailable"
+msgstr "Informacije o veličini nisu dostupne"
+
+#: src/context-tile-callbacks.c:154
+#, c-format
+msgid "Download size of %s"
+msgstr "Veličina preuzimanja za %s"
+
+#: src/context-tile-callbacks.c:166
+#, c-format
+msgid "Installed size of %s"
+msgstr "Instalirana veličina %s"
+
+#: src/context-tile-callbacks.c:199
+msgid "All Ages"
+msgstr "Svi uzrasti"
+
+#: src/context-tile-callbacks.c:211
+msgid "Age rating information unavailable"
+msgstr "Informacije o dobnoj ocjeni nisu dostupne"
+
+#: src/context-tile-callbacks.c:216
+msgid "Suitable for all ages"
+msgstr "Pogodno za sve uzraste"
+
+#: src/context-tile-callbacks.c:218
+#, c-format
+msgid "Suitable for ages %d and up"
+msgstr "Pogodno za uzrast od %d godina i više"
+
+#: src/context-tile-callbacks.c:261
+#, c-format
+msgid "Free software licensed under %s"
+msgstr "Slobodan softver licenciran pod %s"
+
+#: src/context-tile-callbacks.c:266
+msgid "Free software"
+msgstr "Slobodan softver"
+
+#: src/context-tile-callbacks.c:269
+msgid "Proprietary Software"
+msgstr "Vlasnički softver"
+
+#: src/context-tile-callbacks.c:272
+#, c-format
+msgid "Special License: %s"
+msgstr "Posebna licenca: %s"
+
+#: src/context-tile-callbacks.c:290
+msgid "Free Software"
+msgstr "Slobodan softver"
+
+#: src/context-tile-callbacks.c:318
+msgid "Adaptive"
+msgstr "Prilagodljivo"
+
+#: src/context-tile-callbacks.c:318
+msgid "Desktop Only"
+msgstr "Samo za radnu površinu"
+
+#: src/context-tile-callbacks.c:324
+msgid "Works on desktop, tablets, and phones"
+msgstr "Radi na radnoj površini, tabletima i telefonima"
+
+#: src/context-tile-callbacks.c:325
+msgid "May not work on mobile devices"
+msgstr "Možda neće raditi na mobilnim uređajima"
+
+#: src/context-tile-callbacks.c:412 src/context-tile-callbacks.c:415
+msgid "Low Risk"
+msgstr "Nizak rizik"
+
+#: src/context-tile-callbacks.c:418
+msgid "Medium Risk"
+msgstr "Srednji rizik"
+
+#: src/context-tile-callbacks.c:421
+msgid "High Risk"
+msgstr "Visok rizik"
+
+#: src/safety-calculator.c:80
+msgid "Unknown Permissions"
+msgstr "Nepoznate dozvole"
+
+#: src/safety-calculator.c:81
+msgid "Permissions are missing for this app."
+msgstr "Za ovu aplikaciju nedostaju dozvole."
+
+#: src/safety-calculator.c:95
+msgid "No Permissions"
+msgstr "Nema dozvola"
+
+#: src/safety-calculator.c:96
+msgid "App is fully sandboxed"
+msgstr "Aplikacija je u potpunosti u sandboxu"
+
+#: src/safety-calculator.c:103
+msgid "Network Access"
+msgstr "Pristup mreži"
+
+#: src/safety-calculator.c:104
+msgid "Can access the internet"
+msgstr "Može pristupiti internetu"
+
+#: src/safety-calculator.c:106
+msgid "No Network Access"
+msgstr "Nema pristupa mreži"
+
+#: src/safety-calculator.c:107
+msgid "Cannot access the internet"
+msgstr "Ne može pristupiti internetu"
+
+#: src/safety-calculator.c:114
+msgid "User Device Access"
+msgstr "Pristup korisničkim uređajima"
+
+#: src/safety-calculator.c:115
+msgid "Can access devices such as webcams or gaming controllers"
+msgstr "Može pristupiti uređajima kao što su web kamere ili kontroleri za igre"
+
+#: src/safety-calculator.c:117
+msgid "No User Device Access"
+msgstr "Nema pristupa korisničkim uređajima"
+
+#: src/safety-calculator.c:118
+msgid "Cannot access devices such as webcams or gaming controllers"
+msgstr ""
+"Ne može pristupiti uređajima kao što su web kamere ili kontroleri za igre"
+
+#: src/safety-calculator.c:123
+msgid "Input Device Access"
+msgstr "Pristup ulaznim uređajima"
+
+#: src/safety-calculator.c:124
+msgid "Can access input devices"
+msgstr "Može pristupiti ulaznim uređajima"
+
+#: src/safety-calculator.c:130
+msgid "Microphone Access and Audio Playback"
+msgstr "Pristup mikrofonu i reprodukcija zvuka"
+
+#: src/safety-calculator.c:131
+msgid "Can listen using microphones and play audio without asking permission"
+msgstr "Može slušati preko mikrofona i reproducirati zvuk bez traženja dozvole"
+
+#: src/safety-calculator.c:137
+msgid "System Device Access"
+msgstr "Pristup sistemskim uređajima"
+
+#: src/safety-calculator.c:138
+msgid "Can access system devices which require elevated permissions"
+msgstr "Može pristupiti sistemskim uređajima koji zahtijevaju povišene dozvole"
+
+#: src/safety-calculator.c:144
+msgid "Screen Contents Access"
+msgstr "Pristup sadržaju ekrana"
+
+#: src/safety-calculator.c:145
+msgid "Can access the contents of the screen or other windows"
+msgstr "Može pristupiti sadržaju ekrana ili drugih prozora"
+
+#: src/safety-calculator.c:151
+msgid "Legacy Windowing System"
+msgstr "Zastarjeli sistem prozora"
+
+#: src/safety-calculator.c:152
+msgid "Always uses a legacy windowing system (X11)"
+msgstr "Uvijek koristi zastarjeli sistem prozora (X11)"
+
+#: src/safety-calculator.c:159
+msgid "Can acquire arbitrary permissions"
+msgstr "Može steći proizvoljne dozvole"
+
+#: src/safety-calculator.c:165
+msgid "User Settings"
+msgstr "Korisničke postavke"
+
+#: src/safety-calculator.c:166
+msgid "Can access and change user settings"
+msgstr "Može pristupiti i mijenjati korisničke postavke"
+
+#: src/safety-calculator.c:172
+msgid "Full File System Read/Write Access"
+msgstr "Potpun pristup datotečnom sistemu za čitanje i pisanje"
+
+#: src/safety-calculator.c:173
+msgid "Can read and write all data on the file system"
+msgstr "Može čitati i pisati sve podatke na datotečnom sistemu"
+
+#: src/safety-calculator.c:180
+msgid "Home Folder Read/Write Access"
+msgstr "Pristup početnoj mapi za čitanje i pisanje"
+
+#: src/safety-calculator.c:181
+msgid "Can read and write all data in your home directory"
+msgstr "Može čitati i pisati sve podatke u vašoj početnoj mapi"
+
+#: src/safety-calculator.c:188
+msgid "Full File System Read Access"
+msgstr "Potpun pristup datotečnom sistemu za čitanje"
+
+#: src/safety-calculator.c:189
+msgid "Can read all data on the file system"
+msgstr "Može čitati sve podatke na datotečnom sistemu"
+
+#: src/safety-calculator.c:197
+msgid "Home Folder Read Access"
+msgstr "Pristup početnoj mapi za čitanje"
+
+#: src/safety-calculator.c:198
+msgid "Can read all data in your home directory"
+msgstr "Može čitati sve podatke u vašoj početnoj mapi"
+
+#: src/safety-calculator.c:206
+msgid "Download Folder Read/Write Access"
+msgstr "Pristup mapi Preuzimanja za čitanje i pisanje"
+
+#: src/safety-calculator.c:207
+msgid "Can read and write all data in your downloads directory"
+msgstr "Može čitati i pisati sve podatke u vašoj mapi za preuzimanja"
+
+#: src/safety-calculator.c:217
+msgid "Download Folder Read Access"
+msgstr "Pristup mapi Preuzimanja za čitanje"
+
+#: src/safety-calculator.c:218
+msgid "Can read all data in your downloads directory"
+msgstr "Može čitati sve podatke u vašoj mapi za preuzimanja"
+
+#: src/safety-calculator.c:235
+msgid "Can read and write all data in the directory"
+msgstr "Može čitati i pisati sve podatke u mapi"
+
+#: src/safety-calculator.c:255
+msgid "Can read all data in the directory"
+msgstr "Može čitati sve podatke u mapi"
+
+#: src/safety-calculator.c:271
+msgid "No File System Access"
+msgstr "Nema pristupa datotečnom sistemu"
+
+#: src/safety-calculator.c:272
+msgid "Cannot access the file system at all"
+msgstr "Uopšte ne može pristupiti datotečnom sistemu"
+
+#: src/safety-calculator.c:279
+msgid "Uses System Services"
+msgstr "Koristi sistemske servise"
+
+#: src/safety-calculator.c:280
+msgid "Can request data from non-portal system services"
+msgstr "Može tražiti podatke od sistemskih servisa koji nisu portali"
+
+#: src/safety-calculator.c:286
+msgid "Uses Session Services"
+msgstr "Koristi servise sesije"
+
+#: src/safety-calculator.c:287
+msgid "Can request data from non-portal session services"
+msgstr "Može tražiti podatke od servisa sesije koji nisu portali"
+
+#: src/safety-calculator.c:332
+msgid "No Service Access"
+msgstr "Nema pristupa servisima"
+
+#: src/safety-calculator.c:333
+msgid "Cannot access non-portal session or system services at all"
+msgstr ""
+"Uopšte ne može pristupiti servisima sesije ili sistema koji nisu portali"
+
+#: src/safety-calculator.c:372
+msgid "Verified App Developer"
+msgstr "Provjereni programer aplikacije"
+
+#: src/safety-calculator.c:373
+msgid "The developer of this app has been verified to be who they say they are"
+msgstr ""
+"Programer ove aplikacije je provjeren i potvrđeno je da je ono što tvrdi da "
+"jeste"
+
+#: src/safety-calculator.c:382
+msgid "Proprietary Code"
+msgstr "Vlasnički kod"
+
+#: src/safety-calculator.c:383
+msgid ""
+"The source code is not public, so it cannot be independently audited and "
+"might be unsafe"
+msgstr ""
+"Izvorni kod nije javan, pa ga nezavisno nije moguće provjeriti i može biti "
+"nesiguran"
+
+#: src/safety-calculator.c:393
+msgid "Auditable Code"
+msgstr "Kod koji se može provjeriti"
+
+#: src/safety-calculator.c:394
+msgid ""
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
+msgstr ""
+"Izvorni kod je javan i može se nezavisno provjeriti, što čini aplikaciju "
+"vjerovatnije sigurnom"
+
+#: src/safety-calculator.c:532
+#, c-format
+msgid "Use the %s System Service"
+msgstr "Koristi sistemski servis %s"
+
+#: src/safety-calculator.c:536
+#, c-format
+msgid "Use the %s Session Service"
+msgstr "Koristi servis sesije %s"
+
+#: src/safety-calculator.c:540
+#, c-format
+msgid "Use the %s Service"
+msgstr "Koristi servis %s"
+
+#: src/safety-calculator.c:550
+msgid "Can see the non-portal service"
+msgstr "Može vidjeti servis koji nije portal"
+
+#: src/safety-calculator.c:552
+msgid "Can talk to the non-portal service"
+msgstr "Može komunicirati sa servisom koji nije portal"
+
+#: src/safety-calculator.c:554
+msgid "Can own the non-portal service"
+msgstr "Može posjedovati servis koji nije portal"
+
+#: src/safety-calculator.c:569
+msgid "Global Menu Integration"
+msgstr "Integracija globalnog menija"
+
+#: src/safety-calculator.c:570
+msgid "Can display its menus in a global menu bar"
+msgstr "Može prikazivati svoje menije u globalnoj traci menija"
+
+#: src/safety-calculator.c:575
+msgid "KDE Settings Integration"
+msgstr "Integracija KDE postavki"
+
+#: src/safety-calculator.c:576
+msgid "Can detect when KDE desktop settings change"
+msgstr "Može otkriti kada se promijene postavke KDE radne površine"
+
+#: src/safety-calculator.c:581
+msgid "KDE Global Settings"
+msgstr "Globalne postavke KDE-a"
+
+#: src/safety-calculator.c:582
+msgid "Can read KDE desktop preferences like fonts and colors"
+msgstr "Može čitati KDE postavke radne površine, kao što su fontovi i boje"
+
+#: src/safety-calculator.c:587
+msgid "Secret Storage Service"
+msgstr "Servis tajnog skladišta"
+
+#: src/safety-calculator.c:588
+msgid "Can store and retrieve its own passwords using the system keyring"
+msgstr ""
+"Može pohranjivati i preuzimati vlastite lozinke koristeći sistemski "
+"privjesak ključeva"

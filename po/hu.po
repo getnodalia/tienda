@@ -26,8 +26,7 @@ msgstr "Alkalmazásbolt"
 #: data/os.nodalix.Store.desktop.in:5
 msgid "Add, remove or update flatpak software on this computer"
 msgstr ""
-"Flatpak szoftverek telepítése, eltávolítása és frissítése ezen a "
-"számítógépen"
+"Flatpak szoftverek telepítése, eltávolítása és frissítése ezen a számítógépen"
 
 #: data/os.nodalix.Store.desktop.in:11
 msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
@@ -48,8 +47,8 @@ msgid ""
 "installing Flatpak apps and add-ons, particularly from Flathub."
 msgstr ""
 "Gyors és modern alkalmazásbolt Linuxhoz, amelynek középpontjában a Flatpak-"
-"alkalmazások és kiegészítők – különösen a Flathubról származók – "
-"felfedezése és telepítése áll."
+"alkalmazások és kiegészítők – különösen a Flathubról származók – felfedezése "
+"és telepítése áll."
 
 #: data/os.nodalix.Store.metainfo.xml.in:16
 msgid "Queue multiple installs and keep browsing"
@@ -61,8 +60,7 @@ msgstr "Alkalmazásjogosultságok egyszerű megtekintése"
 
 #: data/os.nodalix.Store.metainfo.xml.in:18
 msgid "Sign in to Flathub to view and manage your favorites"
-msgstr ""
-"Jelentkezzen be a Flathubba a kedvencei megtekintéséhez és kezeléséhez"
+msgstr "Jelentkezzen be a Flathubba a kedvencei megtekintéséhez és kezeléséhez"
 
 #: data/os.nodalix.Store.metainfo.xml.in:19
 msgid "Search apps directly from GNOME Shell"
@@ -120,11 +118,11 @@ msgstr "Nincsenek látható kiegészítők"
 
 #: src/bz-addons-dialog.blp:82
 msgid ""
-"Your current filter preferences are hiding all known add-ons. Try adjusting"
-" them."
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
 msgstr ""
-"A jelenlegi szűrőbeállításai elrejtik az összes ismert kiegészítőt. "
-"Próbálja meg módosítani azokat."
+"A jelenlegi szűrőbeállításai elrejtik az összes ismert kiegészítőt. Próbálja "
+"meg módosítani azokat."
 
 #: src/bz-addons-dialog.blp:89
 msgid "Add-on Page"
@@ -143,8 +141,8 @@ msgid ""
 "This add-on uses a runtime that no longer receives updates or security "
 "fixes. It may become unsafe to use."
 msgstr ""
-"Ez a kiegészítő olyan futtatókörnyezetet használ, amelyhez már nem érkeznek"
-" frissítések vagy biztonsági javítások. A használata veszélyessé válhat."
+"Ez a kiegészítő olyan futtatókörnyezetet használ, amelyhez már nem érkeznek "
+"frissítések vagy biztonsági javítások. A használata veszélyessé válhat."
 
 #: src/bz-addons-dialog.blp:328 src/bz-full-view.blp:602
 msgid "Other Sources"
@@ -159,8 +157,7 @@ msgstr "Kiegészítő ehhez: %s"
 msgid "Show Less"
 msgstr "Kevesebb megjelenítése"
 
-#: src/bz-addons-dialog.c:365 src/bz-full-view.c:616
-#: src/bz-section-view.blp:72
+#: src/bz-addons-dialog.c:365 src/bz-full-view.c:616 src/bz-section-view.blp:72
 msgid "Show More"
 msgstr "Több megjelenítése"
 
@@ -404,11 +401,10 @@ msgstr "Azonosításra alkalmas információk"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:204
-msgid ""
-"No information regarding sharing of user information with third parties"
+msgid "No information regarding sharing of user information with third parties"
 msgstr ""
-"Nincs információ a felhasználói adatok harmadik felekkel való megosztásával"
-" kapcsolatban"
+"Nincs információ a felhasználói adatok harmadik felekkel való megosztásával "
+"kapcsolatban"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:208
@@ -418,8 +414,7 @@ msgstr "Helymegosztás"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:210
-msgid ""
-"No information regarding sharing of physical location with other users"
+msgid "No information regarding sharing of physical location with other users"
 msgstr ""
 "Nincs információ a fizikai hely más felhasználókkal való megosztásával "
 "kapcsolatban"
@@ -433,8 +428,7 @@ msgstr "Prostitúció"
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:216
 msgid "No information regarding references to prostitution"
-msgstr ""
-"Nincs információ a prostitúcióra történő hivatkozásokkal kapcsolatban"
+msgstr "Nincs információ a prostitúcióra történő hivatkozásokkal kapcsolatban"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:220
@@ -490,8 +484,7 @@ msgstr "Rabszolgaság"
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:246
 msgid "No information regarding references to slavery"
-msgstr ""
-"Nincs információ a rabszolgaságra történő hivatkozásokkal kapcsolatban"
+msgstr "Nincs információ a rabszolgaságra történő hivatkozásokkal kapcsolatban"
 
 #: src/bz-age-rating-dialog.c:424
 msgid "Does not include references to drugs"
@@ -913,8 +906,8 @@ msgid ""
 "The following will be installed. Additional shared components may also be "
 "installed"
 msgstr ""
-"A következők lesznek telepítve. További megosztott összetevők is "
-"telepítésre kerülhetnek."
+"A következők lesznek telepítve. További megosztott összetevők is telepítésre "
+"kerülhetnek."
 
 #: src/bz-bulk-install-dialog.c:114
 #, c-format
@@ -1494,8 +1487,8 @@ msgstr "Új év, új munkafolyamatok"
 #: src/bz-flathub-curated-section.vala:41
 msgid "Apps to take notes, track tasks, and make plans"
 msgstr ""
-"Alkalmazások jegyzetek készítéséhez, feladatok nyomon követéséhez és tervek"
-" készítéséhez"
+"Alkalmazások jegyzetek készítéséhez, feladatok nyomon követéséhez és tervek "
+"készítéséhez"
 
 #: src/bz-flathub-curated-section.vala:42
 msgid "Staff Picks"
@@ -1663,9 +1656,8 @@ msgid ""
 "This app uses a runtime that no longer receives updates or security fixes. "
 "It may become unsafe to use."
 msgstr ""
-"Ez az alkalmazás olyan futtatókörnyezetet használ, amelyhez már nem "
-"érkeznek frissítések vagy biztonsági javítások. A használata veszélyessé "
-"válhat."
+"Ez az alkalmazás olyan futtatókörnyezetet használ, amelyhez már nem érkeznek "
+"frissítések vagy biztonsági javítások. A használata veszélyessé válhat."
 
 #: src/bz-full-view.blp:533
 msgid "Trash Data"
@@ -1704,8 +1696,8 @@ msgid ""
 "This app has a proprietary license, meaning the source code is developed "
 "privately and cannot be audited by an independent third party."
 msgstr ""
-"Ez az alkalmazás tulajdonosi licenccel rendelkezik, ami azt jelenti, hogy a"
-" forráskódot zárt körben fejlesztik, és független harmadik fél nem "
+"Ez az alkalmazás tulajdonosi licenccel rendelkezik, ami azt jelenti, hogy a "
+"forráskódot zárt körben fejlesztik, és független harmadik fél nem "
 "ellenőrizheti."
 
 #: src/bz-full-view.c:210
@@ -2002,21 +1994,27 @@ msgstr "Az alkalmazás licence nem ismert"
 #: src/bz-license-dialog.c:212
 #, c-format
 msgid ""
-"This app is developed in the open by an international community, and released under the %s license.\n"
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
 "\n"
 "You can participate and help make it even better."
 msgstr ""
-"Ezt az alkalmazást egy nemzetközi közösség nyíltan fejleszti, és %s licenc alatt adja ki.\n"
+"Ezt az alkalmazást egy nemzetközi közösség nyíltan fejleszti, és %s licenc "
+"alatt adja ki.\n"
 "\n"
 "Ön is részt vehet benne, és segíthet még jobbá tenni."
 
 #: src/bz-license-dialog.c:220
 msgid ""
-"This app is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
 "\n"
 "You may or may not be able to contribute to this app."
 msgstr ""
-"Ezt az alkalmazást nem nyíltan fejlesztik, így csak a fejlesztői tudják, hogy hogyan működik. Lehet, hogy nem biztonságos olyan módon, amely nehezen észrevehető, és felügyelet nélkül változhat.\n"
+"Ezt az alkalmazást nem nyíltan fejlesztik, így csak a fejlesztői tudják, "
+"hogy hogyan működik. Lehet, hogy nem biztonságos olyan módon, amely nehezen "
+"észrevehető, és felügyelet nélkül változhat.\n"
 "\n"
 "Lehet, hogy közreműködhet ebben az alkalmazásban, de lehet, hogy nem."
 
@@ -2106,14 +2104,12 @@ msgid "Preferences"
 msgstr "Beállítások"
 
 #: src/bz-preferences-dialog.blp:25
-msgid ""
-"Network connection is metered — automatic store data refresh is paused"
+msgid "Network connection is metered — automatic store data refresh is paused"
 msgstr ""
 "A hálózati kapcsolat forgalomkorlátos – az automatikus boltadatfrissítés "
 "szüneteltetve van"
 
-#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:244
-#: src/bz-window.blp:255
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:244 src/bz-window.blp:255
 msgid "Refresh Manually"
 msgstr "Frissítés kézileg"
 
@@ -2144,8 +2140,7 @@ msgstr "_Kézi"
 
 #: src/bz-preferences-dialog.blp:50
 msgid "Checking for and downloading app updates must be done manually"
-msgstr ""
-"Az alkalmazásfrissítések keresését és letöltését kézzel kell elvégezni"
+msgstr "Az alkalmazásfrissítések keresését és letöltését kézzel kell elvégezni"
 
 #: src/bz-preferences-dialog.blp:69
 msgid "Automatic Update _Notifications"
@@ -2372,17 +2367,25 @@ msgstr "Tetszőleges jogosultságok"
 
 #: src/bz-safety-dialog.blp:49
 msgid ""
-"This app has a permission that indirectly allows it to grant itself <b>any other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
 "\n"
-"It can therefore do anything a privileged, non-sandboxed application can do, such as accessing all your files and connecting to the internet.\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
 "\n"
-"Viewing the other permissions may still give a better idea of what the app is likely to do."
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
 msgstr ""
-"Ez az alkalmazás olyan jogosultsággal rendelkezik, amely közvetett módon lehetővé teszi számára, hogy <b>bármely más, általa kívánt jogosultságot</b> megadjon magának, megkerülve ezzel a Flatpak biztonságos, zárt környezetét.\n"
+"Ez az alkalmazás olyan jogosultsággal rendelkezik, amely közvetett módon "
+"lehetővé teszi számára, hogy <b>bármely más, általa kívánt jogosultságot</b> "
+"megadjon magának, megkerülve ezzel a Flatpak biztonságos, zárt környezetét.\n"
 "\n"
-"Ezért bármit megtehet, amit egy kiváltságos, nem a biztonságos, zárt környezetben futó alkalmazás megtehet, például hozzáférhet az összes fájlhoz és kapcsolódhat az internethez.\n"
+"Ezért bármit megtehet, amit egy kiváltságos, nem a biztonságos, zárt "
+"környezetben futó alkalmazás megtehet, például hozzáférhet az összes fájlhoz "
+"és kapcsolódhat az internethez.\n"
 "\n"
-"A többi jogosultság megtekintése még mindig jobb képet adhat arról, hogy az alkalmazás várhatóan miket fog csinálni."
+"A többi jogosultság megtekintése még mindig jobb képet adhat arról, hogy az "
+"alkalmazás várhatóan miket fog csinálni."
 
 #: src/bz-safety-dialog.blp:53
 msgid "View Other Permissions"
@@ -2777,23 +2780,39 @@ msgstr "A(z) „%s” magas kockázatú"
 
 #: src/bz-transaction-dialog.c:221
 msgid ""
-"This app has full access to your system, including all <b>your files, browser history, saved passwords</b>, and more. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Ennek az alkalmazásnak teljes hozzáférése van a rendszerhez, beleértve az Ön összes <b>fájlját, a böngészőelőzményeit, a mentett jelszavait</b> és egyebeket. Emellett hozzáféréssel rendelkezik az internethez is, ami azt jelenti, hogy elküldheti az adatait külső feleknek.\n"
+"Ennek az alkalmazásnak teljes hozzáférése van a rendszerhez, beleértve az Ön "
+"összes <b>fájlját, a böngészőelőzményeit, a mentett jelszavait</b> és "
+"egyebeket. Emellett hozzáféréssel rendelkezik az internethez is, ami azt "
+"jelenti, hogy elküldheti az adatait külső feleknek.\n"
 "\n"
-"Mivel az alkalmazás tulajdonosi, nem lehet ellenőrizni, hogy mit csinál ezekkel a jogosultságokkal."
+"Mivel az alkalmazás tulajdonosi, nem lehet ellenőrizni, hogy mit csinál "
+"ezekkel a jogosultságokkal."
 
 #: src/bz-transaction-dialog.c:230
 msgid ""
-"This app uses the legacy X11 windowing system, which allows it to <b>record all keystrokes, capture screenshots, and monitor other applications</b>. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Ez az alkalmazás az örökölt X11 ablakkezelő rendszert használja, amely lehetővé teszi számára, hogy <b>rögzítse az összes billentyűleütést, képernyőképeket készítsen, és megfigyelje a többi alkalmazást</b>. Emellett hozzáféréssel rendelkezik az internethez is, ami azt jelenti, hogy elküldheti az adatait külső feleknek.\n"
+"Ez az alkalmazás az örökölt X11 ablakkezelő rendszert használja, amely "
+"lehetővé teszi számára, hogy <b>rögzítse az összes billentyűleütést, "
+"képernyőképeket készítsen, és megfigyelje a többi alkalmazást</b>. Emellett "
+"hozzáféréssel rendelkezik az internethez is, ami azt jelenti, hogy "
+"elküldheti az adatait külső feleknek.\n"
 "\n"
-"Mivel az alkalmazás tulajdonosi, nem lehet ellenőrizni, hogy mit csinál ezekkel a jogosultságokkal."
+"Mivel az alkalmazás tulajdonosi, nem lehet ellenőrizni, hogy mit csinál "
+"ezekkel a jogosultságokkal."
 
 #: src/bz-transaction-dialog.c:246
 msgid "_Install Anyway"
@@ -2891,8 +2910,8 @@ msgstr "Nem található megmaradt felhasználói adat"
 #: src/bz-user-data-page.blp:33
 msgid "Personal data left behind by apps that were removed will show up here"
 msgstr ""
-"Az eltávolított alkalmazások által hátrahagyott személyes adatok itt fognak"
-" megjelenni"
+"Az eltávolított alkalmazások által hátrahagyott személyes adatok itt fognak "
+"megjelenni"
 
 #: src/bz-user-data-page.c:229
 #, c-format
@@ -2946,14 +2965,13 @@ msgstr "Újdonságok megtekintése"
 #: src/bz-window.blp:243
 msgid ""
 "You have a network connection but are viewing a cached version of Flathub"
-msgstr ""
-"Van hálózati kapcsolata, de a Flathub gyorsítótárazott verzióját nézi"
+msgstr "Van hálózati kapcsolata, de a Flathub gyorsítótárazott verzióját nézi"
 
 #: src/bz-window.blp:254
 msgid "Network connection is metered — automatic refreshes disabled"
 msgstr ""
-"A hálózati kapcsolat forgalomkorlátos – az automatikus frissítések le "
-"vannak tiltva"
+"A hálózati kapcsolat forgalomkorlátos – az automatikus frissítések le vannak "
+"tiltva"
 
 #: src/bz-window.blp:297
 msgid "_Refresh"
@@ -3146,8 +3164,7 @@ msgstr "Felhasználói eszközhöz való hozzáférés"
 
 #: src/safety-calculator.c:118
 msgid "Can access devices such as webcams or gaming controllers"
-msgstr ""
-"Hozzáférhet olyan eszközökhöz, mint a webkamerák vagy a játékvezérlők"
+msgstr "Hozzáférhet olyan eszközökhöz, mint a webkamerák vagy a játékvezérlők"
 
 #: src/safety-calculator.c:120
 msgid "No User Device Access"
@@ -3308,8 +3325,7 @@ msgid "Verified App Developer"
 msgstr "Ellenőrzött alkalmazás-fejlesztő"
 
 #: src/safety-calculator.c:355
-msgid ""
-"The developer of this app has been verified to be who they say they are"
+msgid "The developer of this app has been verified to be who they say they are"
 msgstr ""
 "Ellenőrizve lett, hogy az alkalmazás fejlesztője valóban az, akinek mondja "
 "magát"
@@ -3323,8 +3339,8 @@ msgid ""
 "The source code is not public, so it cannot be independently audited and "
 "might be unsafe"
 msgstr ""
-"A forráskód nem nyilvános, így nem lehet függetlenül ellenőrizni, és lehet,"
-" hogy nem biztonságos"
+"A forráskód nem nyilvános, így nem lehet függetlenül ellenőrizni, és lehet, "
+"hogy nem biztonságos"
 
 #: src/safety-calculator.c:375
 msgid "Auditable Code"
@@ -3332,8 +3348,8 @@ msgstr "Auditálható kód"
 
 #: src/safety-calculator.c:376
 msgid ""
-"The source code is public and can be independently audited, which makes the"
-" app more likely to be safe"
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
 msgstr ""
 "A forráskód nyilvános, és függetlenül ellenőrizhető, emiatt az alkalmazás "
 "valószínűbb, hogy biztonságos"
@@ -3423,8 +3439,7 @@ msgstr "KDE Connect integráció"
 
 #: src/safety-calculator.c:591
 msgid "Can interact with devices paired via KDE Connect"
-msgstr ""
-"Interakcióba léphet a KDE Connect használatával párosított eszközökkel"
+msgstr "Interakcióba léphet a KDE Connect használatával párosított eszközökkel"
 
 #: src/shortcuts-dialog.blp:5
 msgctxt "shortcut window"
@@ -3516,9 +3531,8 @@ msgid "Includes %s, %s and %s."
 msgstr "Tartalmazza a következőket: %s, %s és %s."
 
 #: data/os.nodalix.Store.desktop.in:5 data/os.nodalix.Store.metainfo.xml.in:8
-#: src/bz-application.c:816 src/bz-donations-dialog.blp:8
-#: src/bz-window.blp:55 src/bz-window.blp:201 src/bz-window.c:435
-#: src/bz-window.c:436
+#: src/bz-application.c:816 src/bz-donations-dialog.blp:8 src/bz-window.blp:55
+#: src/bz-window.blp:201 src/bz-window.c:435 src/bz-window.c:436
 msgid "Store"
 msgstr "Áruház"
 
@@ -3526,3 +3540,963 @@ msgstr "Áruház"
 #, c-format
 msgid "Store — %s"
 msgstr "Áruház — %s"
+
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "Frissítések"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "Ablak"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"A Flathub nincs beállítva ezen a rendszeren. Amíg nem érhető el, nem tud "
+"alkalmazásokat böngészni és telepíteni az Áruházban.\n"
+"\n"
+"Az Áruházat továbbra is használhatja a már telepített alkalmazások "
+"böngészéséhez és eltávolításához."
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"Ennek az alkalmazásnak a telepítéséhez szükség lehet új szoftverforrás "
+"hozzáadására. Az ebből a forrásból származó további alkalmazások megjelennek "
+"az Áruházban.\n"
+"\n"
+"Csak akkor adja hozzá ezt a forrást, ha biztos benne, hogy megbízik benne."
+
+#: src/bz-flathub-category.c:151
+msgid "Made for COSMIC™"
+msgstr "COSMIC™-hoz készült"
+
+#: src/bz-flathub-category.c:151
+msgid "For COSMIC™"
+msgstr "COSMIC™-hoz"
+
+#: src/bz-flathub-category.c:151
+msgid "More COSMIC Apps"
+msgstr "További COSMIC-alkalmazások"
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "Flatpak, Nodalia és hivatalos csomagok keresése"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "Frissítések frissítése"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "Hivatalos csomagok frissítése"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "A függőben lévő hivatalos tárolófrissítések együttes alkalmazása"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "Szoftverek ellenőrzése"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "Lekérdezés az NXPM-től a Flatpak- és a hivatalos tárolófrissítésekről."
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "A szoftver naprakész"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr ""
+"A Flatpak-alkalmazásoknak, a Nodalia-alkalmazásoknak és a hivatalos "
+"csomagoknak nincs függőben lévő frissítése."
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "Az NXPM nem érhető el"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "Várakozás az NXPM-re…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "Az NXPM nincs csatlakoztatva."
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "A művelet kérése…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "frissítés érhető el"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "Nincs találat"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "Az NXPM nem kínál Nodalia-alkalmazásokat."
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "Az NXPM nem talált telepített szoftvert."
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "_Asztali ablakvezérlők"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"Az asztal saját minimalizálás, maximalizálás és bezárás gombjainak "
+"használata. A következő áruházindításkor lép életbe"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr ""
+"Az Nodalix Áruháznak a háttérben kell futnia, hogy az "
+"alkalmazásfrissítéseket ellenőrizhesse"
+
+#: src/bz-transaction-tile.blp:211
+msgid "Finishing Up"
+msgstr "Befejezés"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "Felfedezés"
+
+#. Translators: Menu entry; "Store" is the translated name of the application.
+#: src/bz-window.blp:295
+msgid "_About Store"
+msgstr "_Az áruházról"
+
+#. Translators: "Store" is the translated name of the application.
+#: src/bz-window.blp:302
+msgid "_Quit Store"
+msgstr "_Kilépés az áruházból"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "Az Nodalix Áruházat nem lehet eltávolítani az Nodalix Áruházból!"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "Kilépés az áruházból"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "Szoftverek keresése, telepítése és frissítése a Nodalix OS-en"
+
+#: src/bz-new-permissions-dialog.vala:30
+msgid "New Permissions"
+msgstr "Új engedélyek"
+
+#: src/bz-new-permissions-dialog.vala:51
+msgid "_Accept"
+msgstr "_Elfogadom"
+
+#: src/bz-new-permissions-dialog.vala:103
+#, c-format
+msgid "New Permission for %s"
+msgid_plural "New Permissions for %s"
+msgstr[0] "Új engedély: %s"
+msgstr[1] "Új engedélyek: %s"
+
+#: src/bz-new-permissions-dialog.vala:108
+msgid "This update requires the following additional permission"
+msgid_plural "This update requires the following additional permissions"
+msgstr[0] "Ez a frissítés a következő további engedélyt igényli"
+msgstr[1] "Ez a frissítés a következő további engedélyeket igényli"
+
+#: src/bz-updates-card.vala:159
+msgid "This update requests new permissions"
+msgstr "Ez a frissítés új engedélyeket kér"
+
+#: data/os.nodalix.Store.desktop.in:9
+msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
+msgstr "GTK;Rendszer;Csomagkezelő;Felfedezés;Flatpak;Szoftver;Áruház;"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "Exhibit app page"
+msgstr "Az Exhibit alkalmazás oldala"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "Alkalmazások felfedezése és telepítése"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Új Linux-os alkalmazásáruház, amely a Flatpak-tárolókból, különösen a "
+"Flathubról származó alkalmazások és bővítmények felfedezésére és "
+"telepítésére összpontosít."
+
+#: data/os.nodalix.Store.metainfo.xml.in:29 src/bz-application.c:703
+msgid "Adam Masciola"
+msgstr "Adam Masciola"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Új GNOME-alkalmazásáruház, amely a Flatpak-tárolókból, különösen a "
+"Flathubról származó alkalmazások és bővítmények felfedezésére és "
+"telepítésére összpontosít."
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "A Nucleus alkalmazás oldala"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "Alkalmazások felfedezése és kezelése"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"Gyors és modern Linux-os alkalmazásáruház, amely a Flatpak-alkalmazások és "
+"bővítmények felfedezésére és telepítésére összpontosít, különösen a "
+"Flathubról."
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>Új funkciók</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "Hozzáadva a „Hasonló alkalmazások” szakasz"
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>Hibajavítások</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr ""
+"Javítva egy összeomlás, amely bejelentkezve egy második ablak megnyitásakor "
+"következett be"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "A Kiválogatott szakaszt csak akkor indítsa el, ha nem üres"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr ""
+"Megakadályozva, hogy a képernyőkép-görgető megváltoztassa az elrendezést, "
+"amíg a képernyőképek töltődnek"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "Köszönjük az olvasást, és szép napot kívánunk!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "Három új lap került a „Szeretjük a játékokat” szakaszba"
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "Az alkalmazáshivatkozások mostantól két oszlopot is átfoghatnak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "Javult az alkalmazások indulási ideje"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "Javult a képnézegető megnyitási animációja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "Számos akadálymentesítési fejlesztés történt"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr ""
+"Javítva egy probléma, amelyben az alkalmazásoldal elfoglalt frissítéskor "
+"néha nem frissült"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>Karbantartási kiadás</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "Mobil keresési szűrő hozzáadása"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr "A felhasználói adatmappa méretének végtelen lekérdezése javítva"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "Hálózati alkategóriák hozzáadása"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "A címkelista SEO-jellegű elemének eltávolítása"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "Néhány felhasználói felületi összetevő átdolgozva"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"Gyorsjavítás arra a problémára, amelyben a frissítések nem jelentek meg. A "
+"keresőoldal alkalmazáscsempéihez is hozzáadtunk egy Mégse gombot."
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>Egyéb javítások</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr ""
+"Javítva, hogy a Flathub oldal SVG-grafikái tömör kitöltéssel jelentek meg"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr "Letiltva a törött grafikonok nagyon friss Flathub-alkalmazásoknál"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr ""
+"Megkerülő megoldás hozzáadva arra az esetre, ha a KRunner hibás "
+"alkalmazásazonosítókat küld"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "Támogatás hozzáadva (.flatpak) csomagok telepítéséhez"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "Új folyamatjelzők"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr "Lehetőség az alkalmazás-gyorsítótárak megtekintésére és törlésére"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>Javítások</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr ""
+"Javítva, hogy a letöltési környezeti csempe nem jelenített meg címkét a nem "
+"Flathub-alkalmazásoknál"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "Csökkentett RAM-használat, ha nincs nyitott ablak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr ""
+"Javítva egy probléma, amelyben egy ablak rossz méretben nyílhatott meg futó "
+"művelet közben"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "Számos további hibajavítás"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "Támogatás hozzáadva a metainfo fájlok előnézetéhez"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr ""
+"A telepített alkalmazások teljes számának megjelenítése a könyvtárnézetben"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr ""
+"Az exportált asztali keresési szolgáltató alkalmazásikonjainak mérete "
+"állítható lett"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr ""
+"Javítva, hogy a letöltési idővonal grafikonja túl sokszor rajzolódott újra"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr "Javítva, hogy az animált widgetjelölők nem igazodtak az FPS-hez"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr "Javítva a függőleges szivárványzászló-csíkok folyamatjelző animációja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "A bővítményekről szóló párbeszédablak átdolgozva"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "Színátmenet hozzáadva a letöltési idővonal alá"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "Szűrőgomb hozzáadva a keresőoldalhoz"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr ""
+"Gomb hozzáadva néhány zárt forráskódú alkalmazás EULA-jának megjelenítéséhez"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr "Az ellenőrzött fejlesztők nevei kattintható hivatkozások lettek"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "Javítva a frissítési kártya színei"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "A frissítési szalag mostantól követi a kiemelőszínt"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>Változások</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "Frissítés a GNOME 50 futtatókörnyezetre"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "Az Adwaita ikontéma kényszerítése a következetesség érdekében"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr ""
+"Támogatás hozzáadva az alkalmazásleírásokban lévő kattintható hivatkozásokhoz"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr ""
+"Időzített utánéléses gyorsítótár hozzáadva az aszinkron textúrákhoz, ami "
+"csökkenti a képek villogását"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr ""
+"Lehetőség a telepített alkalmazások méret szerinti rendezésére a "
+"könyvtárnézetben"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "Javítva a frissítési kártyák körüli dupla árnyék"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr ""
+"Javítva, hogy a globális folyamatgomb láthatatlanként is fókuszgyűrűt "
+"mutatott"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr "Javítva a frissítési feladatoknál megjelenő helytelen összméret"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr ""
+"Javítva az üres felület, ha a Flathub még nem fejezte be a szinkronizálást"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "Köszönjük az olvasást, és szép napot kívánunk!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr ""
+"Ez a kiadás számos technikai fejlesztést tartalmaz. Ez a változásnapló "
+"nagyjából két hét munkáját tükrözi."
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "A rendszer szülői felügyeleti beállításainak figyelembevétele"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr ""
+"A letöltő munkafolyamatok felszabadítása, ha az összes ablak bezárult, így "
+"csökken a teljes memóriahasználat"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "Mnemonikok hozzáadása a teljes alkalmazásnézethez"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "Számos fordítás frissítése"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr ""
+"Javítva a törött könyvtároldal, ha a tartalék telepített alkalmazás-modell "
+"üres"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr ""
+"Javítva egy egész számra konvertálási hiba, amely miatt a RetroDeck 18,4 "
+"exabájtosnak látszott"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr ""
+"A „minden alkalmazás” kategórialapok mostantól tiszteletben tartják a "
+"globális szűrőket"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "Javítva néhány szövegtördelési probléma"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr ""
+"Ez a kiadás több hibát javít, és jelentősen javítja a keresési funkciót."
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"Ha lemaradt az előző kiadásról: a 0.7.9-ben a könyvtárnézetben is lehetett "
+"tranzakciókat megszakítani, új képernyőképgörgetőt és keresési "
+"javaslatgombokat kapott, valamint az alkalmazások futtatókörnyezetének "
+"méretét is megmutatja. A tranzakció indításakor a Shift nyomva tartásával "
+"most már át is ugorhat a megerősítő párbeszédablakokon."
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "Köszönjük az olvasást!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**Új funkciók**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "Keresési javaslat gombok"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "**Telepítés megszakítása** tranzakciók"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "Párbeszédablakok átugrása a Shift megnyomásával"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr "Futtatókörnyezet-méret adatok az alkalmazásoldalakon"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**Frissítve**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "Átdolgozott „Újdonságok” párbeszédablak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr "Javított keresési találatok a Flathub-rangsorok felhasználásával"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "Javított képernyőképgörgető"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"Ez a kiadás lehetővé teszi, hogy az alkalmazás Flatpak-verziójának "
+"könyvtároldalán megtekintse és eltávolítsa a felhasználói hatókörű "
+"telepített alkalmazásokat. A felhasználói tárolókból való telepítés még nem "
+"támogatott."
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "Ez a kiadás a következő fejlesztéseket tartalmazza:"
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr "A feladatoldalsáv és a telepítőoldal egyesítve a könyvtároldallal"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr ""
+"Minden alkalmazás telepített verziószámának megjelenítése a könyvtár- és "
+"alkalmazásoldalakon"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "Adománykérő párbeszédablak hozzáadva"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr ""
+"Javítva a bővítmények és a futtatókörnyezetek életciklus-végének érzékelése"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "Az `enable-bulk-install` kulcs hozzáadva a kiválogatott szakaszokhoz"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr "Az `override-eol-markings` főbeállítás-szöveglista hozzáadva"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "Javított helyi menü párbeszédablakok"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "Javítva, hogy a maradék adatsáv túl korán jelent meg"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "Zászlókhoz forgatókapcsoló hozzáadva"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "Javított letöltési statisztikai súgószövegek"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "Olvasási támogatás hozzáadva a flatpak csomagokhoz"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr "Javítva, hogy időnként kritikus kimenet jelent meg a tranzakciók alatt"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr "Javítva, hogy a hibapopover nem jelent meg a tranzakció oldalsávjában"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "Kisebb hibajavító kiadás"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr "Javítva, hogy a telepített oldal üres volt második ablak megnyitásakor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "Javítva a képernyőképek villogása a keresési találatokban"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr ""
+"Javítva, hogy a szivárványzászlók bizonyos nyelvi beállításoknál néha nem "
+"jelentek meg"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "„Összes telepítése” hozzáadva a kedvencek oldalhoz"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "A felhasználói adatok törlés helyett a kukába kerülnek"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "Finomhangolások az engedélyek párbeszédablakában"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr "Javítva a törött életciklus-szűrés"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "Szövegszűrő hozzáadva a telepített oldalhoz"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr ""
+"Opcionális fordítási leképezések hozzáadva a YAML-konfigurációk karakterlánc-"
+"tulajdonságaihoz"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "Az életciklus végét elérő alkalmazások alapértelmezés szerint rejtve"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "Számos további kisebb hibajavítás és fejlesztés"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr ""
+"Ez a kis kiadás biztosítja, hogy az új ikon helyesen jelenjen meg a KDE "
+"Plasmán."
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "Új piacistáló ikon"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "A Flathub stílusának eltávolítása"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "Szivárványzászlók vízszintes változatai hozzáadva"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr ""
+"Az alkalmazásleírásokban a szöveg kijelölése átívelhet bekezdéshatárokon"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr "YAML-horgonyok és -álnevek támogatása a konfiguráció elemzésében"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr ""
+"Drasztikusan csökkentve a lemezes gyorsítótár-írások száma az idő múlásával, "
+"a változatlan bejegyzések kihagyásával"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "Háttérállapot megjelenítése a popoverben"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "Alkalmazásengedélyezési rendszer hozzáadva"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "Kiadási URL-ek visszaállítva"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr "Javítva a sync-remotes művelet a billentyűparancs-párbeszédablakban"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "Javítva a vizuális akadozás a kométaanimációkban"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "Flathub-fiókok támogatása a könyvjelzők kezelési lehetőségével"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr ""
+"A Flathub-könyvjelzők a csillagszámot váltják fel; könyvjelzőket az "
+"alkalmazásoldalakról adhat hozzá vagy távolíthat el"
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "Egy „Csak az ellenőrzöttek megjelenítése” lehetőség"
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "Kimerítő kategórialapok a legtöbb kategóriához"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr ""
+"Az asztali környezettől függően megjelenő „Adwaita” vagy „KDE” kategória"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr "Frissített telepítve jelző az alkalmazáscsempékben"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "3 új zászlóbeállítás"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr ""
+"Javítva a GNOME keresési szolgáltató, hogy a keresés helyett az "
+"alkalmazásoldalt mutassa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr ""
+"Javítva, hogy a flatpakref URI-k nem nyíltak meg, ha az alkalmazás nem "
+"futott a háttérben"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr ""
+"Javítva, hogy néhány zárt forráskódú alkalmazás „Különleges licenc” jelölést "
+"kapott"
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr "Javítva, hogy a grafikonok nem működtek érintőképernyővel"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr ""
+"Újabb gyors kiadás az ábécé szerinti rendezés visszaállításához a telepített "
+"oldalon"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr ""
+"Gyors kiadás, amely kézi frissítést tesz lehetővé, ha a Flathub hibásan "
+"működik"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr ""
+"Javítva a gyakori lemezírás; a frissítési gyakoriság 1 órárol 1 napra "
+"változott"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr ""
+"„Felhasználói adatok törlése” lehetőség hozzáadva az alkalmazás "
+"eltávolításakor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr ""
+"Újraírt betöltés, amely az első indítás után aszinkron betöltésnek "
+"köszönhetően jelentősen gyorsabb"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "Játékok szakasz a Flathub oldalon"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr ""
+"Javított felhasználói felület mobilon, különösen az alkalmazásoldalakon"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr "Ellenőrzött jelvények a legtöbb helyen, ahol alkalmazások jelennek meg"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr ""
+"Egy popover, amely magyarázza, mit jelent az ellenőrzés és a nem ellenőrzés"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr ""
+"„További alkalmazások ettől” oldal arra az esetre, ha egy fejlesztőnek hat "
+"alkalmazásnál több van"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr ""
+"Címkék, amelyek megnyomásakor ugyanazzal a címkével rendelkező további "
+"alkalmazások jelennek meg"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "Korhatár-besorolási párbeszédablak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "A keresési szűrők globális tartalomszűrőkké váltak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "5 új szivárványzászló"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "Rövidebb összefoglaló, 10–35 karakter között"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "Nincs leírás"

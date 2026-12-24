@@ -48,8 +48,8 @@ msgid ""
 "A fast and modern app store for Linux with a focus on discovering and "
 "installing Flatpak apps and add-ons, particularly from Flathub."
 msgstr ""
-"Rychlý a moderní obchod s aplikacemi pro Linux se zaměřením na objevování a"
-" instalaci aplikací a doplňků Flatpaku, zejména z Flathubu."
+"Rychlý a moderní obchod s aplikacemi pro Linux se zaměřením na objevování a "
+"instalaci aplikací a doplňků Flatpaku, zejména z Flathubu."
 
 #: data/os.nodalix.Store.metainfo.xml.in:16
 msgid "Queue multiple installs and keep browsing"
@@ -120,8 +120,8 @@ msgstr "Žádné viditelné doplňky"
 
 #: src/bz-addons-dialog.blp:82
 msgid ""
-"Your current filter preferences are hiding all known add-ons. Try adjusting"
-" them."
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
 msgstr ""
 "Vaše aktuální nastavení filtrů skrývají všechny známé doplňky. Zkuste je "
 "upravit."
@@ -136,8 +136,8 @@ msgid "Download"
 msgstr "Stáhnout"
 
 #. Translators: As in 'The app is installed'.
-#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:356
-#: src/bz-full-view.blp:283 src/bz-releases-list.c:204
+#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:356 src/bz-full-view.blp:283
+#: src/bz-releases-list.c:204
 msgid "Installed"
 msgstr "Nainstalováno"
 
@@ -154,8 +154,8 @@ msgid ""
 "This add-on uses a runtime that no longer receives updates or security "
 "fixes. It may become unsafe to use."
 msgstr ""
-"Tento doplněk používá běhové prostředí, které již nedostává aktualizace ani"
-" opravy zabezpečení. Jeho používání nemusí být bezpečné."
+"Tento doplněk používá běhové prostředí, které již nedostává aktualizace ani "
+"opravy zabezpečení. Jeho používání nemusí být bezpečné."
 
 #: src/bz-addons-dialog.blp:346 src/bz-full-view.blp:603
 msgid "Other Sources"
@@ -170,8 +170,7 @@ msgstr "Doplněk pro %s"
 msgid "Show Less"
 msgstr "Zobrazit méně"
 
-#: src/bz-addons-dialog.c:365 src/bz-full-view.c:612
-#: src/bz-section-view.blp:72
+#: src/bz-addons-dialog.c:365 src/bz-full-view.c:612 src/bz-section-view.blp:72
 msgid "Show More"
 msgstr "Zobrazit více"
 
@@ -395,8 +394,8 @@ msgid ""
 "No information regarding sharing of social network usernames or email "
 "addresses"
 msgstr ""
-"Bez informací o sdílení uživatelských jmen ze sociálních sítí nebo "
-"e-mailových adres"
+"Bez informací o sdílení uživatelských jmen ze sociálních sítí nebo e-"
+"mailových adres"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:202
@@ -406,8 +405,7 @@ msgstr "Identifikační údaje"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:204
-msgid ""
-"No information regarding sharing of user information with third parties"
+msgid "No information regarding sharing of user information with third parties"
 msgstr "Bez informací o sdílení údajů o uživatelích se třetími stranami"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
@@ -418,8 +416,7 @@ msgstr "Sdílení polohy"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:210
-msgid ""
-"No information regarding sharing of physical location with other users"
+msgid "No information regarding sharing of physical location with other users"
 msgstr "Bez informací o sdílení fyzické polohy s ostatními uživateli"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
@@ -898,8 +895,8 @@ msgid ""
 "The following will be installed. Additional shared components may also be "
 "installed"
 msgstr ""
-"Následující aplikace budou nainstalovány. Mohou být také nainstalovány "
-"další sdílené komponenty"
+"Následující aplikace budou nainstalovány. Mohou být také nainstalovány další "
+"sdílené komponenty"
 
 #: src/bz-bulk-install-dialog.c:114
 #, c-format
@@ -1033,8 +1030,8 @@ msgid ""
 "The ownership of the %1$s app ID has been verified by <b>%2$s</b> on "
 "<b>%3$s</b>."
 msgstr ""
-"Vlastnictví ID aplikace %1$s bylo ověřeno uživatelem <b>%2$s</b> na "
-"<b>%3$s</b>."
+"Vlastnictví ID aplikace %1$s bylo ověřeno uživatelem <b>%2$s</b> na <b>%3$s</"
+"b>."
 
 #: src/bz-developer-badge.c:260
 #, c-format
@@ -1486,8 +1483,7 @@ msgstr "S novým rokem nové postupy"
 #: src/bz-flathub-curated-section.vala:41
 msgid "Apps to take notes, track tasks, and make plans"
 msgstr ""
-"Aplikace pro pořizování poznámek, udržování si přehledu o úkolech a "
-"plánování"
+"Aplikace pro pořizování poznámek, udržování si přehledu o úkolech a plánování"
 
 #: src/bz-flathub-curated-section.vala:42
 msgid "Staff Picks"
@@ -1637,8 +1633,7 @@ msgstr "Hry a aplikace pro spuštění vašich oblíbených titulů"
 msgid ""
 "This is a local preview, some details may differ from the published listing"
 msgstr ""
-"Toto je místní náhled, některé podrobnosti se mohou lišit od zveřejněné "
-"verze"
+"Toto je místní náhled, některé podrobnosti se mohou lišit od zveřejněné verze"
 
 #: src/bz-full-view.blp:97
 msgid "Preview Store Appearance"
@@ -1653,8 +1648,8 @@ msgid ""
 "This app uses a runtime that no longer receives updates or security fixes. "
 "It may become unsafe to use."
 msgstr ""
-"Tato aplikace používá běhové prostředí, které již nedostává aktualizace ani"
-" opravy zabezpečení. Její používání nemusí být bezpečné."
+"Tato aplikace používá běhové prostředí, které již nedostává aktualizace ani "
+"opravy zabezpečení. Její používání nemusí být bezpečné."
 
 #: src/bz-full-view.blp:534
 msgid "Trash Data"
@@ -1989,21 +1984,27 @@ msgstr "Licence této aplikace není známa"
 #: src/bz-license-dialog.c:212
 #, c-format
 msgid ""
-"This app is developed in the open by an international community, and released under the %s license.\n"
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
 "\n"
 "You can participate and help make it even better."
 msgstr ""
-"Tato aplikace je otevřeně vyvíjena mezinárodní komunitou a je uvolněna pod licencí %s.\n"
+"Tato aplikace je otevřeně vyvíjena mezinárodní komunitou a je uvolněna pod "
+"licencí %s.\n"
 "\n"
 "Můžete se zapojit a pomoci ji ještě vylepšit."
 
 #: src/bz-license-dialog.c:220
 msgid ""
-"This app is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
 "\n"
 "You may or may not be able to contribute to this app."
 msgstr ""
-"Tato aplikace není vyvíjena otevřeně, takže o jejím fungování vědí pouze její vývojáři. Může být nezabezpečena způsobem, který je těžké odhalit, a může se měnit, aniž byste o tom věděli.\n"
+"Tato aplikace není vyvíjena otevřeně, takže o jejím fungování vědí pouze "
+"její vývojáři. Může být nezabezpečena způsobem, který je těžké odhalit, a "
+"může se měnit, aniž byste o tom věděli.\n"
 "\n"
 "Můžete nebo nemusíte být schopni do této aplikace přispívat."
 
@@ -2033,8 +2034,7 @@ msgstr "Něco se pokazilo"
 
 #: src/bz-login-page.blp:46
 msgid "Log in to sync your favorited apps across devices"
-msgstr ""
-"Přihlaste se a synchronizujte své oblíbené aplikace napříč zařízeními"
+msgstr "Přihlaste se a synchronizujte své oblíbené aplikace napříč zařízeními"
 
 #: src/bz-login-page.blp:113
 msgid "Finish"
@@ -2054,8 +2054,8 @@ msgid ""
 "Metainfo files don't include app icons by themselves. Would you like to "
 "select one manually?"
 msgstr ""
-"Soubory Metainfo neobsahují ikony aplikací samy o sobě. Chcete jednu vybrat"
-" ručně?"
+"Soubory Metainfo neobsahují ikony aplikací samy o sobě. Chcete jednu vybrat "
+"ručně?"
 
 #: src/bz-metainfo-preview.c:111
 msgid "Skip"
@@ -2117,14 +2117,11 @@ msgid "Preferences"
 msgstr "Předvolby"
 
 #: src/bz-preferences-dialog.blp:25
-msgid ""
-"Network connection is metered — automatic store data refresh is paused"
+msgid "Network connection is metered — automatic store data refresh is paused"
 msgstr ""
-"Připojení k síti je měřené – automatické obnovení dat obchodu je "
-"pozastaveno"
+"Připojení k síti je měřené – automatické obnovení dat obchodu je pozastaveno"
 
-#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:226
-#: src/bz-window.blp:237
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:226 src/bz-window.blp:237
 msgid "Refresh Manually"
 msgstr "Obnovit ručně"
 
@@ -2383,17 +2380,23 @@ msgstr "Libovolná oprávnění"
 
 #: src/bz-safety-dialog.blp:49
 msgid ""
-"This app has a permission that indirectly allows it to grant itself <b>any other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
 "\n"
-"It can therefore do anything a privileged, non-sandboxed application can do, such as accessing all your files and connecting to the internet.\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
 "\n"
-"Viewing the other permissions may still give a better idea of what the app is likely to do."
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
 msgstr ""
-"Tato aplikace má oprávnění, které jí nepřímo umožňuje udělit si <b>jakékoli jiné oprávnění, které chce</b>, a obejít tak izolované prostředí Flatpaku.\n"
+"Tato aplikace má oprávnění, které jí nepřímo umožňuje udělit si <b>jakékoli "
+"jiné oprávnění, které chce</b>, a obejít tak izolované prostředí Flatpaku.\n"
 "\n"
-"Může tedy dělat cokoli, co privilegovaná aplikace bez izolovaného prostředí, například přistupovat ke všem vašim souborům a připojením k internetu.\n"
+"Může tedy dělat cokoli, co privilegovaná aplikace bez izolovaného prostředí, "
+"například přistupovat ke všem vašim souborům a připojením k internetu.\n"
 "\n"
-"Zobrazení dalších oprávnění vám může stále poskytnout lepší představu o tom, co aplikace pravděpodobně udělá."
+"Zobrazení dalších oprávnění vám může stále poskytnout lepší představu o tom, "
+"co aplikace pravděpodobně udělá."
 
 #: src/bz-safety-dialog.blp:53
 msgid "View Other Permissions"
@@ -2787,23 +2790,38 @@ msgstr "Aplikace „%s“ je vysoce riziková"
 
 #: src/bz-transaction-dialog.c:221
 msgid ""
-"This app has full access to your system, including all <b>your files, browser history, saved passwords</b>, and more. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Tato aplikace má plný přístup k vašemu systému, včetně všech <b>vašich souborů, historie prohlížení, uložených hesel</b> a dalších údajů. Má také přístup k internetu, což znamená, že může odesílat vaše data externím stranám.\n"
+"Tato aplikace má plný přístup k vašemu systému, včetně všech <b>vašich "
+"souborů, historie prohlížení, uložených hesel</b> a dalších údajů. Má také "
+"přístup k internetu, což znamená, že může odesílat vaše data externím "
+"stranám.\n"
 "\n"
-"Protože je aplikace uzavřený software, nelze auditovat, co s těmito oprávněními dělá."
+"Protože je aplikace uzavřený software, nelze auditovat, co s těmito "
+"oprávněními dělá."
 
 #: src/bz-transaction-dialog.c:230
 msgid ""
-"This app uses the legacy X11 windowing system, which allows it to <b>record all keystrokes, capture screenshots, and monitor other applications</b>. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Tato aplikace používá starší okenní systém X11, který jí umožňuje <b>zaznamenávat všechny stisky kláves, pořizovat snímky obrazovky a monitorovat další aplikace</b>. Má také přístup k internetu, což znamená, že může odesílat vaše data externím stranám.\n"
+"Tato aplikace používá starší okenní systém X11, který jí umožňuje "
+"<b>zaznamenávat všechny stisky kláves, pořizovat snímky obrazovky a "
+"monitorovat další aplikace</b>. Má také přístup k internetu, což znamená, že "
+"může odesílat vaše data externím stranám.\n"
 "\n"
-"Protože je aplikace uzavřený software, nelze auditovat, co s těmito oprávněními dělá."
+"Protože je aplikace uzavřený software, nelze auditovat, co s těmito "
+"oprávněními dělá."
 
 #: src/bz-transaction-dialog.c:246
 msgid "_Install Anyway"
@@ -2965,8 +2983,7 @@ msgstr "Podívejte se, co je nového"
 msgid ""
 "You have a network connection but are viewing a cached version of Flathub"
 msgstr ""
-"Máte připojení k síti, ale prohlížíte si verzi Flathubu uloženou v "
-"mezipaměti"
+"Máte připojení k síti, ale prohlížíte si verzi Flathubu uloženou v mezipaměti"
 
 #: src/bz-window.blp:236
 msgid "Network connection is metered — automatic refreshes disabled"
@@ -3167,8 +3184,7 @@ msgstr "Žádný přístup k uživatelským zařízením"
 
 #: src/safety-calculator.c:118
 msgid "Cannot access devices such as webcams or gaming controllers"
-msgstr ""
-"Nemůže přistupovat k zařízením jako jsou webkamery nebo herní ovladače"
+msgstr "Nemůže přistupovat k zařízením jako jsou webkamery nebo herní ovladače"
 
 #: src/safety-calculator.c:123
 msgid "Input Device Access"
@@ -3262,8 +3278,7 @@ msgstr "Přístup ke složce se staženými soubory pro čtení/zápis"
 
 #: src/safety-calculator.c:207
 msgid "Can read and write all data in your downloads directory"
-msgstr ""
-"Může číst a zapisovat všechna data ve vaší složce se staženými soubory"
+msgstr "Může číst a zapisovat všechna data ve vaší složce se staženými soubory"
 
 #: src/safety-calculator.c:217
 msgid "Download Folder Read Access"
@@ -3318,8 +3333,7 @@ msgid "Verified App Developer"
 msgstr "Ověřený vývojář aplikace"
 
 #: src/safety-calculator.c:373
-msgid ""
-"The developer of this app has been verified to be who they say they are"
+msgid "The developer of this app has been verified to be who they say they are"
 msgstr "Vývojář této aplikace byl ověřen jako ten, za koho se vydává"
 
 #: src/safety-calculator.c:382
@@ -3340,8 +3354,8 @@ msgstr "Otevřený kód"
 
 #: src/safety-calculator.c:394
 msgid ""
-"The source code is public and can be independently audited, which makes the"
-" app more likely to be safe"
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
 msgstr ""
 "Zdrojový kód je veřejný a může být nezávisle kontrolován, což zvyšuje "
 "pravděpodobnost, že je aplikace bezpečná"
@@ -3520,9 +3534,8 @@ msgid "Includes %s, %s and %s."
 msgstr "Včetně %s, %s a %s."
 
 #: data/os.nodalix.Store.desktop.in:5 data/os.nodalix.Store.metainfo.xml.in:8
-#: src/bz-application.c:816 src/bz-donations-dialog.blp:8
-#: src/bz-window.blp:55 src/bz-window.blp:201 src/bz-window.c:435
-#: src/bz-window.c:436
+#: src/bz-application.c:816 src/bz-donations-dialog.blp:8 src/bz-window.blp:55
+#: src/bz-window.blp:201 src/bz-window.c:435 src/bz-window.c:436
 msgid "Store"
 msgstr "Obchod"
 
@@ -3530,6 +3543,892 @@ msgstr "Obchod"
 #, c-format
 msgid "Store — %s"
 msgstr "Obchod — %s"
+
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "Aktualizace"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "Okno"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"Flathub není v tomto systému nastaven. Dokud je nedostupný, nebudete moci v "
+"Obchodě procházet a instalovat aplikace.\n"
+"\n"
+"Obchod můžete stále používat k procházení a odebírání již nainstalovaných "
+"aplikací."
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"Instalace této aplikace může vyžadovat přidání nového zdroje softwaru. "
+"Ostatní aplikace z tohoto zdroje se pak zobrazí v Obchodě.\n"
+"\n"
+"Tento zdroj přidávejte, jen pokud mu důvěřujete."
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "Hledat ve Flatpak, Nodalia a oficiálních balíčcích"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "Obnovit aktualizace"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "Aktualizovat oficiální balíčky"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "Použít všechny čekající aktualizace oficiálních repozitářů najednou"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "Kontrola softwaru"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "Dotazování NXPM na aktualizace Flatpak a oficiálních repozitářů."
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "Software je aktuální"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr ""
+"Aplikace Flatpak, aplikace Nodalia a oficiální balíčky nemají žádné čekající "
+"aktualizace."
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM není dostupný"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "Čekání na NXPM…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "NXPM není připojen."
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "Odesílání požadavku…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "dostupná aktualizace"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "Nic nenalezeno"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "NXPM nemá žádné aplikace Nodalia k nabídnutí."
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM nenašel žádný nainstalovaný software."
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "_Ovládací prvky okna pracovní plochy"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"Používat vlastní tlačítka pracovní plochy pro minimalizaci, maximalizaci a "
+"zavření. Projeví se při příštím spuštění Obchodu"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr ""
+"Nodalix Store musí běžet na pozadí, aby mohl kontrolovat aktualizace aplikací"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "Objevovat"
+
+#. Translators: Menu entry; "Store" is the translated name of the application.
+#: src/bz-window.blp:295
+msgid "_About Store"
+msgstr "_O Obchodu"
+
+#. Translators: "Store" is the translated name of the application.
+#: src/bz-window.blp:302
+msgid "_Quit Store"
+msgstr "_Ukončit Obchod"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "Nodalix Store nelze odebrat z Nodalix Store!"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "Ukončit Obchod"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "Vyhledávejte, instalujte a aktualizujte software v Nodalix OS"
+
+#: data/os.nodalix.Store.desktop.in:9
+msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
+msgstr "GTK;Systém;Balíčky;Objevovat;Flatpak;Software;Obchod;"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "Exhibit app page"
+msgstr "Zobrazit stránku aplikace"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "Objevujte a instalujte aplikace"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Nový obchod s aplikacemi pro Linux zaměřený na objevování a instalaci "
+"aplikací a doplňků z Flatpak zdrojů, zejména z Flathubu."
+
+#: data/os.nodalix.Store.metainfo.xml.in:29 src/bz-application.c:703
+msgid "Adam Masciola"
+msgstr "Adam Masciola"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Nový obchod s aplikacemi pro GNOME zaměřený na objevování a instalaci "
+"aplikací a doplňků z Flatpak zdrojů, zejména z Flathubu."
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "Stránka aplikace Nucleus"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "Objevujte a spravujte aplikace"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"Rychlý a moderní obchod s aplikacemi pro Linux zaměřený na objevování a "
+"instalaci aplikací Flatpak a doplňků, zejména z Flathubu."
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>Nové funkce</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "Přidána sekce „Podobné aplikace“"
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>Opravy chyb</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr "Opraven pád při otevření druhého okna během přihlášení"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "Sekce Kurátorované se spustí, jen pokud není prázdná"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr "Karusel už při načítání snímků obrazovky nemění rozvržení"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "Děkujeme za přečtení a přejeme hezký den!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "Do sekce „Milujeme hry“ přidány tři nové karty"
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "Odkazy na aplikace se nyní mohou rozkládat přes dva sloupce"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "Zlepšen čas spuštění aplikací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "Vylepšena animace otevírání prohlížeče obrázků"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "Provedeno mnoho vylepšení přístupnosti"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr ""
+"Opraven problém, kdy se stránka aplikace při obnovování občas neaktualizovala"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>Údržbové vydání</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "Přidán filtr vyhledávání pro mobilní zařízení"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr "Opravena nekonečná kontrola velikosti složky s uživatelskými daty"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "Přidány podkategorie Síť"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "Odstraněn seznam značek kvůli SEO"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "Přepracovány některé komponenty uživatelského rozhraní"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"Rychlá oprava problému, kdy se aktualizace nezobrazovaly. Na dlaždicích "
+"aplikací na stránce vyhledávání přibyl také tlačítko pro zrušení."
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>Ostatní opravy</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr ""
+"Opraveno, že SVG grafika na stránce Flathubu se vykreslovala s plnou výplní"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr "Vypnuty nefunkční grafy pro velmi nové aplikace na Flathubu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr "Přidáno obejití pro případ, kdy KRunner posílá nesprávná ID aplikací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "Přidána podpora pro instalaci balíčků (.flatpak)"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "Nové indikátory průběhu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr "Možnost zobrazit a smazat mezipaměť aplikací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>Opravy</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr ""
+"Opraveno, že dlaždice kontextu stahování nezobrazovala popisek pro aplikace "
+"mimo Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "Sníženo využití RAM, když nejsou otevřena žádná okna"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr ""
+"Opraven problém, kdy se okno mohlo otevřít v nesprávné velikosti během "
+"probíhající operace"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "Mnoho dalších oprav chyb"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "Přidána podpora pro náhled souborů metainfo"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr "Zobrazení celkového počtu nainstalovaných aplikací v knihovně"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr ""
+"Velikosti ikon exportovaného poskytovatele vyhledávání pro pracovní plochu "
+"lze nyní upravit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr "Opraveno příliš časté překreslování grafu časové osy stahování"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr "Opraveno, že animované prvky nebyly synchronizovány s FPS"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr "Opravena animace průběhu pro svislé pruhy pride vlajky"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "Přepracován dialog doplňků"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "Přidán přechod pod časovou osu stahování"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "Na stránku vyhledávání přidáno tlačítko filtru"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr ""
+"Přidáno tlačítko pro zobrazení EULA u některých proprietárních aplikací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr "Názvy ověřených vývojářů jsou nyní klikatelné odkazy"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "Opraveny barvy karty aktualizace"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "Banner aktualizace nyní sleduje barvu zvýraznění"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>Změny</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "Aktualizováno na běhové prostředí GNOME 50"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "Vynucen motiv ikon Adwaita pro zajištění konzistence"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr "Přidána podpora klikatelných odkazů v popisech aplikací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr ""
+"Do asynchronních textur přidána dočasná paměť, což snižuje blikání obrázků"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr ""
+"Přidána možnost řadit nainstalované aplikace podle velikosti v knihovně"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "Opraven dvojitý stín kolem karet aktualizací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr ""
+"Opraveno, že globální tlačítko průběhu zobrazovalo při neviditelnosti "
+"rámeček zaměření"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr "Opraven nesprávný celkový údaj o velikosti u úloh aktualizací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr "Opraveno prázdné UI, dokud Flathub nedokončil synchronizaci"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "Děkujeme za přečtení a přejeme hezký den!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr ""
+"Toto vydání obsahuje mnoho technických vylepšení. Tento seznam změn odpovídá "
+"zhruba dvěma týdnům práce."
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "Respektovat nastavení rodičovské kontroly systému"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr ""
+"Pracovní vlákna stahování se ukončí, když jsou zavřena všechna okna, čímž se "
+"sníží celková spotřeba paměti"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "Do zobrazení všech aplikací přidány mnemotechnické zkratky"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "Mnoho aktualizací jazykových překladů"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr ""
+"Opravena rozbitá stránka knihovny, když je model nainstalovaných aplikací "
+"prázdný"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr ""
+"Opravena chyba přetypování celých čísel, kvůli které se RetroDeck jevil jako "
+"18,4 exabajtu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr "Stránky kategorie „všechny aplikace“ nyní respektují globální filtry"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "Opraveny některé problémy se zalamováním textu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr "Toto vydání opravuje několik chyb a výrazně zlepšuje vyhledávání."
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"Pokud jste minulé vydání vynechali: ve verzi 0.7.9 jsme přidali také možnost "
+"zrušit operace v zobrazení knihovny, zcela nový karusel snímků obrazovky, "
+"tlačítka návrhů při vyhledávání a informace o velikosti běhového prostředí "
+"aplikací. Potvrzovací dialogy nyní můžete také přeskočit podržením klávesy "
+"Shift při zahájení operace."
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "Děkujeme za přečtení!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**Nové funkce**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "Pilulky s návrhy vyhledávání"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "Operace **zrušení instalace**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "Přeskočení dialogů stisknutím klávesy Shift"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr "Informace o velikosti běhového prostředí na stránkách aplikací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**Aktualizováno**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "Přepracovaný dialog „Co je nového“"
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr "Zlepšené výsledky vyhledávání díky hodnocení Flathubu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "Vylepšený karusel snímků obrazovky"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"Toto vydání umožňuje zobrazit a odebrat aplikace nainstalované pro daného "
+"uživatele ze stránky knihovny ve verzi aplikace pro Flatpak. Instalace z "
+"uživatelských vzdálených zdrojů zatím není podporována."
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "Toto vydání přináší tato vylepšení:"
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr ""
+"Postranní panel úloh a stránka instalace jsou sloučeny do stránky knihovny"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr ""
+"Na stránkách knihovny a aplikací přidána čísla nainstalovaných verzí každé "
+"aplikace"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "Přidán dialog pro dary"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr "Opravena detekce doplňků a konce životnosti běhového prostředí"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "Přidán klíč `enable-bulk-install` do kurátorovaných sekcí"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr "Přidán seznam řetězců `override-eol-markings` do hlavní konfigurace"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "Vylepšeny kontextové dialogy"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "Opraveno předčasné zobrazení pruhu se zbylými daty"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "Přidán přepínač otáčení vlajek"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "Vylepšeny popisky statistik stahování"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "Přidána podpora čtení balíčků flatpak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr "Opraven kritický výstup, který se občas objevoval během operací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr ""
+"Opraveno, že vyskakovací chybové okno se nezobrazovalo v postranním panelu "
+"operací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "Drobné opravné vydání"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr ""
+"Opraven problém, kdy je stránka nainstalovaných prázdná při otevření druhého "
+"okna"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "Opraveno blikání snímků obrazovky ve výsledcích vyhledávání"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr "Opraveno, že pride vlajky se někdy nezobrazovaly v některých jazycích"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "Na stránku oblíbených přidáno „Nainstalovat vše“"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "Uživatelská data se nyní přesouvají do koše místo smazání"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "Úpravy dialogu oprávnění"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr "Opraveno nefunkční filtrování podle konce životnosti"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "Na stránku nainstalovaných přidán textový filtr"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr ""
+"Do konfigurací YAML přidány volitelné překladové mapování pro textové "
+"vlastnosti"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "Aplikace po skončení životnosti se ve výchozím nastavení skrývají"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "Mnoho dalších drobných oprav a vylepšení"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr "Toto malé vydání zajišťuje správné vykreslení nové ikony v KDE Plasma."
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "Nová ikona tržního stánku"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "Odstraněn styl Flathubu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "Přidány horizontální varianty pride vlajek"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr ""
+"Výběr textu v popisech aplikací lze nyní provádět i přes hranice odstavců"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr "Podpora YAML kotev a aliasů při zpracování konfigurací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr ""
+"Výrazně snížen počet zápisů do diskové mezipaměti v čase, nezměněné položky "
+"se přeskakují"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "Zobrazení stavu na pozadí v popover"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "Přidán systém oprávnění aplikací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "Znovu přidány adresy vydání"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr "Opraven příkaz sync-remotes v dialogu zkratek"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "Opraveno vizuální cukání v animacích komet"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "Podpora účtu Flathub se správou záložek"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr ""
+"Záložky Flathubu nahrazují počet hvězdiček; záložky lze přidávat nebo "
+"odebírat na stránkách aplikací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "Volba „Zobrazit pouze ověřené“"
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "Vyčerpávající stránky kategorií pro většinu kategorií"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr "Kategorie „Adwaita“ nebo „KDE“ podle desktopového prostředí"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr "Aktualizován indikátor instalace na dlaždicích aplikací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "3 nové možnosti vlajek"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr ""
+"Opraven poskytovatel vyhledávání pro GNOME, aby zobrazoval stránku aplikace "
+"místo vyhledávání"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr ""
+"Opraveno, že URI flatpakref se neotevřely, když aplikace neběžela na pozadí"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr ""
+"Opraveno, že některé proprietární aplikace byly označeny jako „Speciální "
+"licence“"
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr "Opraveno, že grafy nefungovaly s dotykem"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr ""
+"Další rychlé vydání, které obnovuje abecední řazení na stránce "
+"nainstalovaných"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr ""
+"Rychlé vydání, které umožňuje ruční obnovení, když je Flathub nestabilní"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr ""
+"Opraveny časté zápisy na disk; frekvence obnovení nastavena na 1 den místo 1 "
+"hodiny"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr "Při odinstalaci aplikace přidána možnost „Smazat uživatelská data“"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr ""
+"Přepracováno načítání, které je po prvním spuštění výrazně rychlejší díky "
+"asynchronnímu načítání"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "Herní sekce na stránce Flathubu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr "Vylepšené UI na mobilních zařízeních, zejména na stránkách aplikací"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr "Odznaky „Ověřeno“ vedle většiny míst, kde se aplikace zobrazují"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr "Vyskakovací okno, které vysvětluje, co znamená ověření a neověření"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr "Stránka „další aplikace od“ pro vývojáře s více než 6 aplikacemi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr "Štítky, které po stisknutí zobrazí další aplikace se stejným štítkem"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "Dialog hodnocení věku"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "Filtry vyhledávání změněny na globální filtry obsahu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "5 nových pride vlajek"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "Shrnutí ponechat kratší, mezi 10 a 35 znaky"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "Bez popisu"
 
 #~ msgid "Notice for Ubuntu Users"
 #~ msgstr "Upozornění pro uživatele Ubuntu"

@@ -29,7 +29,8 @@ msgstr "Tambah, hapus atau perbarui aplikasi Flatpak pada komputer ini"
 #: data/os.nodalix.Store.desktop.in:9
 msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
 msgstr ""
-"GTK;Sistem;PackageManager;Discover;Flatpak;Aplikasi;Toko;PerangkatLunak;PusatAplikasi;ManajerPaket;"
+"GTK;Sistem;PackageManager;Discover;Flatpak;Aplikasi;Toko;PerangkatLunak;"
+"PusatAplikasi;ManajerPaket;"
 
 #: data/os.nodalix.Store.desktop.in:16
 msgid "New Window"
@@ -44,9 +45,8 @@ msgid ""
 "A fast and modern app store for Linux with a focus on discovering and "
 "installing Flatpak apps and add-ons, particularly from Flathub."
 msgstr ""
-"Toko aplikasi Linux yang cepat dan modern, berfokus pada kemudahan "
-"menemukan serta memasang aplikasi dan modul tambahan Flatpak, terutama dari"
-" Flathub."
+"Toko aplikasi Linux yang cepat dan modern, berfokus pada kemudahan menemukan "
+"serta memasang aplikasi dan modul tambahan Flatpak, terutama dari Flathub."
 
 #: data/os.nodalix.Store.metainfo.xml.in:15
 msgid "Queue multiple installs and keep browsing"
@@ -112,8 +112,8 @@ msgstr "Tiada Modul Tambahan Nampak"
 
 #: src/bz-addons-dialog.blp:81
 msgid ""
-"Your current filter preferences are hiding all known add-ons. Try adjusting"
-" them."
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
 msgstr ""
 "Opsi saringan Anda saat ini menyembunyikan semua modul tambahan. Coba atur "
 "ulang kembali."
@@ -148,8 +148,7 @@ msgstr "Modul Tambahan untuk %s"
 msgid "Show Less"
 msgstr "Sembunyikan"
 
-#: src/bz-addons-dialog.c:347 src/bz-full-view.c:626
-#: src/bz-section-view.blp:72
+#: src/bz-addons-dialog.c:347 src/bz-full-view.c:626 src/bz-section-view.blp:72
 msgid "Show More"
 msgstr "Tampilkan Lebih Banyak"
 
@@ -240,8 +239,7 @@ msgstr "Narkotika"
 #: src/bz-age-rating-dialog.c:126
 msgid "No information regarding references to illicit drugs"
 msgstr ""
-"Tidak ada info mengenai referensi terkait narkotika dan obat-obatan "
-"terlarang"
+"Tidak ada info mengenai referensi terkait narkotika dan obat-obatan terlarang"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:130
@@ -390,11 +388,9 @@ msgstr "Informasi Identifikasi"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:204
-msgid ""
-"No information regarding sharing of user information with third parties"
+msgid "No information regarding sharing of user information with third parties"
 msgstr ""
-"Tidak ada info terkait tindakan membagikan info pengguna dengan pihak "
-"ketiga "
+"Tidak ada info terkait tindakan membagikan info pengguna dengan pihak ketiga "
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:208
@@ -404,8 +400,7 @@ msgstr "Berbagi Lokasi"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:210
-msgid ""
-"No information regarding sharing of physical location with other users"
+msgid "No information regarding sharing of physical location with other users"
 msgstr "Tidak ada info mengenai tindakan berbagi lokasi dengan pengguna lain"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
@@ -842,13 +837,16 @@ msgstr "Format Tautan Salah"
 
 #: src/bz-application.c:3825
 msgid ""
-"The link used to open this app has incorrect capitalization and may stop working in the future.\n"
+"The link used to open this app has incorrect capitalization and may stop "
+"working in the future.\n"
 "\n"
 "This is most likely caused by KRunner sending incorrect app IDs"
 msgstr ""
-"Tautan untuk membuka aplikasi ini memiliki format kapitalisasi yang salah, dan mungkin tak berfungsi optimal di masa depan.\n"
+"Tautan untuk membuka aplikasi ini memiliki format kapitalisasi yang salah, "
+"dan mungkin tak berfungsi optimal di masa depan.\n"
 "\n"
-"Hal ini kemungkinan disebabkan oleh terkirimnya ID aplikasi yang tidak tepat oleh KRunner"
+"Hal ini kemungkinan disebabkan oleh terkirimnya ID aplikasi yang tidak tepat "
+"oleh KRunner"
 
 #: src/bz-application.c:3833
 msgid "Could not find app"
@@ -1114,8 +1112,8 @@ msgid ""
 "The ownership of the %1$s app ID has been verified by <b>%2$s</b> on "
 "<b>%3$s</b>."
 msgstr ""
-"Kepemilikan ID aplikasi %1$s telah diverifikasi oleh <b>%2$s</b> di "
-"<b>%3$s</b>."
+"Kepemilikan ID aplikasi %1$s telah diverifikasi oleh <b>%2$s</b> di <b>%3$s</"
+"b>."
 
 #: src/bz-developer-badge.c:260
 #, c-format
@@ -1157,8 +1155,8 @@ msgid ""
 "You have multiple versions of this app installed. Which one would you like "
 "to proceed with?"
 msgstr ""
-"Anda telah memasang beberapa versi aplikasi ini. Versi mana yang ingin Anda"
-" gunakan?"
+"Anda telah memasang beberapa versi aplikasi ini. Versi mana yang ingin Anda "
+"gunakan?"
 
 #: src/bz-entry-group-util.c:80 src/bz-rich-app-tile.blp:233
 msgid "Cancel"
@@ -1974,21 +1972,27 @@ msgstr "Lisensi aplikasi ini tidak diketahui"
 #: src/bz-license-dialog.c:212
 #, c-format
 msgid ""
-"This app is developed in the open by an international community, and released under the %s license.\n"
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
 "\n"
 "You can participate and help make it even better."
 msgstr ""
-"Aplikasi ini dikembangkan secara terbuka oleh komunitas dari seluruh dunia, dan dirilis di bawah lisensi %s.\n"
+"Aplikasi ini dikembangkan secara terbuka oleh komunitas dari seluruh dunia, "
+"dan dirilis di bawah lisensi %s.\n"
 "\n"
 "Anda dapat berpartisipasi membuat aplikasi ini lebih baik."
 
 #: src/bz-license-dialog.c:220
 msgid ""
-"This app is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
 "\n"
 "You may or may not be able to contribute to this app."
 msgstr ""
-"Aplikasi ini tidak dikembangkan secara terbuka, sehingga hanya pihak pengembang yang memahami penuh cara kerjanya. Pengawasan keamanan aplikasi ini mungkin lebih sulit, dan statusnya dapat berubah sewaktu-waktu.\n"
+"Aplikasi ini tidak dikembangkan secara terbuka, sehingga hanya pihak "
+"pengembang yang memahami penuh cara kerjanya. Pengawasan keamanan aplikasi "
+"ini mungkin lebih sulit, dan statusnya dapat berubah sewaktu-waktu.\n"
 "\n"
 "Anda mungkin tidak dapat berkontribusi pada aplikasi ini."
 
@@ -2053,13 +2057,10 @@ msgid "Preferences"
 msgstr "Preferensi"
 
 #: src/bz-preferences-dialog.blp:25
-msgid ""
-"Network connection is metered — automatic store data refresh is paused"
-msgstr ""
-"Koneksi jaringan dibatasi — sinkronisasi data otomatis saat ini dijeda"
+msgid "Network connection is metered — automatic store data refresh is paused"
+msgstr "Koneksi jaringan dibatasi — sinkronisasi data otomatis saat ini dijeda"
 
-#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:236
-#: src/bz-window.blp:247
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:236 src/bz-window.blp:247
 msgid "Refresh Manually"
 msgstr "Segarkan Langsung"
 
@@ -2097,8 +2098,7 @@ msgstr "Sembunyikan Aplikasi Tanpa Dukungan"
 
 #: src/bz-preferences-dialog.blp:50
 msgid "Hide apps which are no longer supported by their developers"
-msgstr ""
-"Sembunyikan aplikasi yang sudah tidak didukung oleh para pengembangnya"
+msgstr "Sembunyikan aplikasi yang sudah tidak didukung oleh para pengembangnya"
 
 #: src/bz-preferences-dialog.blp:55
 msgid "Progress Bar Theme"
@@ -2314,8 +2314,7 @@ msgstr "Tidak Ada Akses Perangkat Pengguna"
 
 #: src/safety-calculator.c:121
 msgid "Cannot access devices such as webcams or gaming controllers"
-msgstr ""
-"Tidak dapat mengakses perangkat seperti kamera atau pengontrol mainan"
+msgstr "Tidak dapat mengakses perangkat seperti kamera atau pengontrol mainan"
 
 #: src/safety-calculator.c:126
 msgid "Input Device Access"
@@ -2465,16 +2464,14 @@ msgstr "Tidak Ada Akses Layanan"
 
 #: src/safety-calculator.c:346
 msgid "Cannot access non-portal session or system services at all"
-msgstr ""
-"Tidak dapat mengakses layanan sistem atau sesi non-portal sama sekali"
+msgstr "Tidak dapat mengakses layanan sistem atau sesi non-portal sama sekali"
 
 #: src/safety-calculator.c:354
 msgid "Verified App Developer"
 msgstr "Pengembang Terverifikasi"
 
 #: src/safety-calculator.c:355
-msgid ""
-"The developer of this app has been verified to be who they say they are"
+msgid "The developer of this app has been verified to be who they say they are"
 msgstr "Pengembang aplikasi ini sudah terverifikasi oleh Flathub"
 
 #: src/safety-calculator.c:364
@@ -2486,8 +2483,8 @@ msgid ""
 "The source code is not public, so it cannot be independently audited and "
 "might be unsafe"
 msgstr ""
-"Kode sumber aplikasi ini tidak bersifat publik, sehingga aplikasi ini tidak"
-" dapat diaudit secara independen dan mungkin tidak aman"
+"Kode sumber aplikasi ini tidak bersifat publik, sehingga aplikasi ini tidak "
+"dapat diaudit secara independen dan mungkin tidak aman"
 
 #: src/safety-calculator.c:375
 msgid "Auditable Code"
@@ -2495,8 +2492,8 @@ msgstr "Kode Dapat Diaudit"
 
 #: src/safety-calculator.c:376
 msgid ""
-"The source code is public and can be independently audited, which makes the"
-" app more likely to be safe"
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
 msgstr ""
 "Kode sumber aplikasi ini bersifat publik dan dapat diaudit secara "
 "independen, sehingga kemungkinan besar aplikasi ini aman"
@@ -2559,8 +2556,7 @@ msgstr "Layanan Penyimpanan Sandi"
 #: src/safety-calculator.c:572
 msgid "Can store and retrieve its own passwords using the system keyring"
 msgstr ""
-"Dapat menyimpan dan mengambil kata sandi menggunakan penyimpanan kunci "
-"sistem"
+"Dapat menyimpan dan mengambil kata sandi menggunakan penyimpanan kunci sistem"
 
 #: src/safety-calculator.c:577
 msgid "Desktop Notifications Service"
@@ -2589,17 +2585,23 @@ msgstr ""
 
 #: src/bz-safety-dialog.blp:48
 msgid ""
-"This app has a permission that indirectly allows it to grant itself <b>any other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
 "\n"
-"It can therefore do anything a normal, non-sandboxed application can do, such as accessing all your files and connecting to the internet.\n"
+"It can therefore do anything a normal, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
 "\n"
-"Viewing the other permissions may still give a better idea of what the app is likely to do."
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
 msgstr ""
-"Aplikasi ini memiliki izin yang secara tidak langsung memungkinkannya mendapatkan <b>izin sewenang-wenang</b>, melewati isolasi Flatpak.\n"
+"Aplikasi ini memiliki izin yang secara tidak langsung memungkinkannya "
+"mendapatkan <b>izin sewenang-wenang</b>, melewati isolasi Flatpak.\n"
 "\n"
-"Maka aplikasi ini dapat <b>melakukan aksi apapun tanpa isolasi</b>, seperti mengakses berkas Anda atau berkomunikasi melalui jaringan internet.\n"
+"Maka aplikasi ini dapat <b>melakukan aksi apapun tanpa isolasi</b>, seperti "
+"mengakses berkas Anda atau berkomunikasi melalui jaringan internet.\n"
 "\n"
-"Anda dapat melihat detail izin lainnya untuk mendapatkan gambaran apa saja yang dapat dilakukan aplikasi ini."
+"Anda dapat melihat detail izin lainnya untuk mendapatkan gambaran apa saja "
+"yang dapat dilakukan aplikasi ini."
 
 #: src/bz-safety-dialog.blp:52
 msgid "View Other Permissions"
@@ -2994,23 +2996,38 @@ msgstr "\"%s\" memiliki risiko tinggi"
 
 #: src/bz-transaction-dialog.c:250
 msgid ""
-"This app has full access to your system, including all <b>your files, browser history, saved passwords</b>, and more. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Aplikasi ini memiliki akses penuh pada sistem Anda, termasuk semua <b>file, riwayat peramban, kata sandi tersimpan</b>, dan data lainnya. Aplikasi ini juga memiliki akses internet, yang memungkinkannya mengirim data Anda ke pihak luar. \n"
+"Aplikasi ini memiliki akses penuh pada sistem Anda, termasuk semua <b>file, "
+"riwayat peramban, kata sandi tersimpan</b>, dan data lainnya. Aplikasi ini "
+"juga memiliki akses internet, yang memungkinkannya mengirim data Anda ke "
+"pihak luar. \n"
 "\n"
-"Karena kode sumbernya tidak terbuka, aplikasi ini tidak dapat diaudit terkait penggunaan izin-izin tersebut."
+"Karena kode sumbernya tidak terbuka, aplikasi ini tidak dapat diaudit "
+"terkait penggunaan izin-izin tersebut."
 
 #: src/bz-transaction-dialog.c:259
 msgid ""
-"This app uses the legacy X11 windowing system, which allows it to <b>record all keystrokes, capture screenshots, and monitor other applications</b>. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Aplikasi ini menggunakan sistem jendela lawas X11, yang memungkinkannya <b>merekam semua penekanan tombol, mengambil tangkapan layar, dan memantau aplikasi lain</b>. Aplikasi ini juga memiliki akses internet, yang memungkinkannya mengirim data Anda ke pihak luar.\n"
+"Aplikasi ini menggunakan sistem jendela lawas X11, yang memungkinkannya "
+"<b>merekam semua penekanan tombol, mengambil tangkapan layar, dan memantau "
+"aplikasi lain</b>. Aplikasi ini juga memiliki akses internet, yang "
+"memungkinkannya mengirim data Anda ke pihak luar.\n"
 "\n"
-"Karena kode sumbernya tidak terbuka, aplikasi ini tidak dapat diaudit terkait penggunaan izin-izin tersebut."
+"Karena kode sumbernya tidak terbuka, aplikasi ini tidak dapat diaudit "
+"terkait penggunaan izin-izin tersebut."
 
 #: src/bz-transaction-dialog.c:275
 msgid "_Install Anyway"
@@ -3254,9 +3271,8 @@ msgid "Close Window"
 msgstr "Tutup Jendela"
 
 #: data/os.nodalix.Store.desktop.in:5 data/os.nodalix.Store.metainfo.xml.in:8
-#: src/bz-application.c:816 src/bz-donations-dialog.blp:8
-#: src/bz-window.blp:55 src/bz-window.blp:201 src/bz-window.c:435
-#: src/bz-window.c:436
+#: src/bz-application.c:816 src/bz-donations-dialog.blp:8 src/bz-window.blp:55
+#: src/bz-window.blp:201 src/bz-window.c:435 src/bz-window.c:436
 msgid "Store"
 msgstr "Toko"
 
@@ -3273,8 +3289,1308 @@ msgstr "_Tentang Toko"
 msgid "_Quit Store"
 msgstr "_Tutup Toko"
 
-#~ msgid "Adam Masciola"
-#~ msgstr "Adam Masciola"
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "Pembaruan"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "Jendela"
+
+#: src/bz-other-sources-list.vala:54
+msgid "User"
+msgstr "Pengguna"
+
+#: src/bz-addons-dialog.blp:7
+msgid "Add-on"
+msgstr "Add-on"
+
+#: src/bz-addons-dialog.blp:344 src/bz-full-view.blp:599
+msgid "Other Sources"
+msgstr "Sumber Lain"
+
+#: src/bz-app-size-dialog.c:195 src/bz-app-size-dialog.c:208
+msgid "Storage"
+msgstr "Penyimpanan"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"Flathub belum diatur pada sistem ini. Anda tidak dapat menjelajahi dan "
+"memasang aplikasi di Toko selama Flathub tidak tersedia.\n"
+"\n"
+"Anda tetap dapat menggunakan Toko untuk menjelajahi dan menghapus aplikasi "
+"yang sudah terpasang."
+
+#: src/bz-application.c:4339
+#, c-format
+msgid "Loading %d app…"
+msgid_plural "Loading %d apps…"
+msgstr[0] "Memuat %d aplikasi…"
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"Memasang aplikasi ini mungkin memerlukan penambahan sumber perangkat lunak "
+"baru. Aplikasi lain dari sumber ini akan muncul di Toko.\n"
+"\n"
+"Tambahkan sumber ini hanya jika Anda yakin mempercayainya."
+
+#: src/bz-flathub-category.c:151
+msgid "Made for COSMIC™"
+msgstr "Dibuat untuk COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "For COSMIC™"
+msgstr "Untuk COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "More COSMIC Apps"
+msgstr "Aplikasi COSMIC Lainnya"
+
+#: src/bz-full-view.blp:704
+msgid "Similar Apps"
+msgstr "Aplikasi Serupa"
+
+#: src/bz-full-view.c:205
+msgid "Other Apps From This Developer"
+msgstr "Aplikasi Lain dari Pengembang Ini"
+
+#: src/bz-full-view.c:206
+#, c-format
+msgid "Other Apps From %s"
+msgstr "Aplikasi Lain dari %s"
+
+#: src/bz-full-view.c:303
+#, c-format
+msgid "Apps by %s"
+msgstr "Aplikasi oleh %s"
+
+#: src/bz-full-view.c:305
+msgid "Apps by This Developer"
+msgstr "Aplikasi oleh Pengembang Ini"
+
+#: src/bz-installed-tile.blp:77
+msgid "Donate"
+msgstr "Donasi"
+
+#: src/bz-library-page.c:664 src/bz-search-page.c:815
+msgid "No applications found"
+msgstr "Tidak ada aplikasi yang ditemukan"
+
+#: src/bz-library-page.c:664 src/bz-search-page.c:818
+#, c-format
+msgid "One application found"
+msgid_plural "%u applications found"
+msgstr[0] "%u aplikasi ditemukan"
+
+#: src/bz-metainfo-preview.c:105
+msgid "Add Icon to Metainfo Preview?"
+msgstr "Tambahkan Ikon ke Pratinjau Metainfo?"
+
+#: src/bz-metainfo-preview.c:108
+msgid ""
+"Metainfo files don't include app icons by themselves. Would you like to "
+"select one manually?"
+msgstr ""
+"File metainfo tidak menyertakan ikon aplikasi dengan sendirinya. Apakah Anda "
+"ingin memilih ikon secara manual?"
+
+#: src/bz-metainfo-preview.c:111
+msgid "Skip"
+msgstr "Lewati"
+
+#: src/bz-metainfo-preview.c:112 src/bz-metainfo-preview.c:163
+msgid "Select Icon"
+msgstr "Pilih Ikon"
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "Cari paket Flatpak, Nodalia, dan resmi"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "Segarkan pembaruan"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "Perbarui paket resmi"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "Terapkan pembaruan repositori resmi yang tertunda sekaligus"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "Memeriksa perangkat lunak"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "Meminta NXPM untuk pembaruan repositori Flatpak dan resmi."
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "Perangkat lunak sudah mutakhir"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr ""
+"Aplikasi Flatpak, aplikasi Nodalia, dan paket resmi tidak memiliki pembaruan "
+"tertunda."
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM tidak tersedia"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "Menunggu NXPM…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "NXPM tidak terhubung."
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "Meminta operasi…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "pembaruan tersedia"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "Tidak ada yang ditemukan"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "NXPM tidak memiliki aplikasi Nodalia untuk ditawarkan."
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM tidak menemukan perangkat lunak yang terpasang."
+
+#: src/bz-preferences-dialog.blp:31
+msgid "App Updates"
+msgstr "Pembaruan Aplikasi"
+
+#: src/bz-preferences-dialog.blp:33
+msgid ""
+"Auto-updates will pause on metered networks or when power saving is on to "
+"save data and battery."
+msgstr ""
+"Pembaruan otomatis akan dijeda pada jaringan berbayar atau saat penghemat "
+"daya aktif untuk menghemat data dan baterai."
+
+#: src/bz-preferences-dialog.blp:36
+msgid "_Automatic"
+msgstr "_Otomatis"
+
+#: src/bz-preferences-dialog.blp:37
+msgid "Automatically check for and download app updates"
+msgstr "Otomatis memeriksa dan mengunduh pembaruan aplikasi"
+
+#: src/bz-preferences-dialog.blp:49
+msgid "_Manual"
+msgstr "_Manual"
+
+#: src/bz-preferences-dialog.blp:50
+msgid "Checking for and downloading app updates must be done manually"
+msgstr ""
+"Pemeriksaan dan pengunduhan pembaruan aplikasi harus dilakukan secara manual"
+
+#: src/bz-preferences-dialog.blp:69
+msgid "Automatic Update _Notifications"
+msgstr "_Notifikasi Pembaruan Otomatis"
+
+#: src/bz-preferences-dialog.blp:70
+msgid "Notify when updates have been automatically installed"
+msgstr "Beri tahu saat pembaruan telah dipasang secara otomatis"
+
+#: src/bz-preferences-dialog.blp:78
+msgid "_Free Software Only"
+msgstr "_Hanya Perangkat Lunak Bebas"
+
+#: src/bz-preferences-dialog.blp:84
+msgid "F_lathub Results Only"
+msgstr "Hanya Hasil F_lathub"
+
+#: src/bz-preferences-dialog.blp:90
+msgid "_Verified Results Only"
+msgstr "_Hanya Hasil Terverifikasi"
+
+#: src/bz-preferences-dialog.blp:96
+msgid "Hide _End-of-Life Apps"
+msgstr "Sembunyikan Aplikasi _Akhir Masa Pakai"
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "_Kontrol Jendela Desktop"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"Gunakan tombol minimalkan, maksimalkan, dan tutup milik desktop. Berlaku "
+"pada saat Toko dimulai berikutnya"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr ""
+"Toko Nodalix perlu berjalan di latar belakang untuk memeriksa pembaruan "
+"aplikasi"
+
+#: src/bz-safety-dialog.blp:47
+msgid ""
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
+"\n"
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
+msgstr ""
+"Aplikasi ini memiliki izin yang secara tidak langsung memungkinkannya "
+"memberikan <b>izin lain yang diinginkannya</b> kepada dirinya sendiri, "
+"melewati sandbox Flatpak.\n"
+"\n"
+"Dengan demikian, aplikasi ini dapat melakukan apa pun yang dapat dilakukan "
+"aplikasi istimewa tanpa sandbox, seperti mengakses semua berkas Anda dan "
+"terhubung ke internet.\n"
+"\n"
+"Melihat izin lainnya tetap dapat memberi gambaran yang lebih baik tentang "
+"apa yang kemungkinan dilakukan aplikasi ini."
+
+#: src/bz-transaction-tile.blp:211
+msgid "Finishing Up"
+msgstr "Menyelesaikan"
+
+#: src/bz-update-history-dialog.blp:5 src/bz-update-history-dialog.blp:11
+msgid "Installed Updates"
+msgstr "Pembaruan Terpasang"
+
+#: src/bz-update-history-dialog.blp:128 src/bz-update-history-dialog.c:99
+msgid "Release Notes"
+msgstr "Catatan Rilis"
+
+#: src/bz-update-history-dialog.blp:143
+msgid "No Release Info"
+msgstr "Tidak ada info rilis"
+
+#: src/bz-user-data-page.blp:32
+msgid "No Leftover User Data Found"
+msgstr "Tidak ada data pengguna sisa yang ditemukan"
+
+#: src/bz-user-data-page.blp:33
+msgid "Personal data left behind by apps that were removed will show up here"
+msgstr ""
+"Data pribadi yang ditinggalkan oleh aplikasi yang telah dihapus akan muncul "
+"di sini"
+
+#: src/bz-user-data-page.c:230
+#, c-format
+msgid "Trashed User Data for %u App"
+msgid_plural "Trashed User Data for %u Apps"
+msgstr[0] "Data Pengguna yang Dibuang untuk %u Aplikasi"
+
+#: src/bz-user-data-tile.blp:91
+msgid "Open User Data Folder"
+msgstr "Buka Folder Data Pengguna"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "Jelajahi"
+
+#: src/bz-window.blp:221
+msgid ""
+"You have a network connection but are viewing a cached version of Flathub"
+msgstr ""
+"Anda terhubung ke jaringan tetapi sedang melihat versi Flathub yang di-cache"
+
+#: src/bz-window.c:847
+msgid "Could not open link"
+msgstr "Tidak dapat membuka tautan"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "Anda tidak dapat menghapus Toko Nodalix dari Toko Nodalix!"
+
+#: src/bz-window.c:1439 src/bz-window.c:1473
+msgid "Can't do that right now!"
+msgstr "Tidak bisa melakukan itu sekarang!"
+
+#: src/context-tile-callbacks.c:139
+#, c-format
+msgid "+%s Runtime"
+msgstr "+%s Runtime"
+
+#: src/context-tile-callbacks.c:166
+#, c-format
+msgid "Installed size of %s"
+msgstr "Ukuran terpasang %s"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "Keluar dari Toko"
+
+#: src/transaction-notification.c:133
+#, c-format
+msgid "%s Installed"
+msgstr "%s Terpasang"
+
+#: src/transaction-notification.c:135
+msgid "The app is ready to be used"
+msgstr "Aplikasi siap digunakan"
+
+#: src/update-worker.c:278
+msgid "Updates Are Out of Date"
+msgstr "Pembaruan Sudah Usang"
+
+#: src/update-worker.c:279
+msgid "Please check for available updates"
+msgstr "Silakan periksa pembaruan yang tersedia"
+
+#: src/update-worker.c:535
+#, c-format
+msgid "%u App Updated"
+msgid_plural "%u Apps Updated"
+msgstr[0] "%u Aplikasi Diperbarui"
+
+#: src/update-worker.c:538
+#, c-format
+msgid "%s has been updated."
+msgstr "%s telah diperbarui."
+
+#: src/update-worker.c:541
+#, c-format
+msgid "%s and %s have been updated."
+msgstr "%s dan %s telah diperbarui."
+
+#: src/update-worker.c:545
+#, c-format
+msgid "Includes %s, %s and %s."
+msgstr "Mencakup %s, %s, dan %s."
+
+#: data/os.nodalix.Store.desktop.in:6
+msgid "App Store"
+msgstr "Toko Aplikasi"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "Cari, pasang, dan perbarui perangkat lunak di Nodalix OS"
+
+#: data/os.nodalix.Store.desktop.in:13
+msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
+msgstr "Sistem;Paket;Manajer;Jelajahi;Flatpak;Perangkat Lunak;Aplikasi;Toko;"
+
+#: src/bz-cosmic-place-applet-dialog.vala:25
+msgid "Place Applet"
+msgstr "Tempatkan Applet"
+
+#: src/bz-cosmic-place-applet-dialog.vala:26
+msgid "Choose where to add this applet."
+msgstr "Pilih lokasi untuk menambahkan applet ini."
+
+#: src/bz-cosmic-place-applet-dialog.vala:30
+msgid "Panel"
+msgstr "Panel"
+
+#: src/bz-cosmic-place-applet-dialog.vala:31
+msgid "Dock"
+msgstr "Dok"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "New Year, New Workflows"
+msgstr "Tahun Baru, Alur Kerja Baru"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "Apps to take notes, track tasks, and make plans"
+msgstr "Aplikasi untuk membuat catatan, melacak tugas, dan menyusun rencana"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Staff Picks"
+msgstr "Pilihan Staf"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Apps we love right now"
+msgstr "Aplikasi yang kami sukai saat ini"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Get Creative"
+msgstr "Jadi Kreatif"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Essential apps for drawing, editing photos, and digital design"
+msgstr "Aplikasi penting untuk menggambar, menyunting foto, dan desain digital"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Build Native Apps"
+msgstr "Bangun Aplikasi Native"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Develop apps that feel at home on your system"
+msgstr "Kembangkan aplikasi yang terasa nyaman di sistem Anda"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Stay in Touch"
+msgstr "Tetap Terhubung"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Essential collaboration and communication apps"
+msgstr "Aplikasi kolaborasi dan komunikasi yang penting"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Ready for Vacations"
+msgstr "Siap untuk Liburan"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Maps, transit, weather, and trip planning apps"
+msgstr "Aplikasi peta, transportasi, cuaca, dan perencanaan perjalanan"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Smarter Every Day"
+msgstr "Lebih Pintar Setiap Hari"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Apps to help you study, research, and write"
+msgstr "Aplikasi untuk membantu Anda belajar, meneliti, dan menulis"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Get Cozy"
+msgstr "Bersantai"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Great apps for reading, watching movies, and playing games"
+msgstr "Aplikasi hebat untuk membaca, menonton film, dan bermain game"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Web Developer Essentials"
+msgstr "Esensial Pengembang Web"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Making websites is more fun with these apps"
+msgstr "Membuat situs web lebih menyenangkan dengan aplikasi ini"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Take Better Notes"
+msgstr "Buat Catatan Lebih Baik"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Find your new favorite note taking tool"
+msgstr "Temukan alat catatan favorit baru Anda"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Get Focused"
+msgstr "Tetap Fokus"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Great apps for task management"
+msgstr "Aplikasi hebat untuk manajemen tugas"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Make Some Noise"
+msgstr "Buat Suara"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Apps for creating and producing music"
+msgstr "Aplikasi untuk membuat dan memproduksi musik"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Get To Work"
+msgstr "Mulai Bekerja"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Essential office apps"
+msgstr "Aplikasi kantor yang penting"
+
+#: src/bz-new-permissions-dialog.vala:30
+msgid "New Permissions"
+msgstr "Izin Baru"
+
+#: src/bz-new-permissions-dialog.vala:51
+msgid "_Accept"
+msgstr "_Terima"
+
+#: src/bz-new-permissions-dialog.vala:103
+#, c-format
+msgid "New Permission for %s"
+msgid_plural "New Permissions for %s"
+msgstr[0] "Izin Baru untuk %s"
+
+#: src/bz-new-permissions-dialog.vala:108
+msgid "This update requires the following additional permission"
+msgid_plural "This update requires the following additional permissions"
+msgstr[0] "Pembaruan ini memerlukan izin tambahan berikut"
+
+#: src/bz-other-sources-list.vala:57
+msgid "Beta"
+msgstr "Beta"
+
+#: src/bz-other-sources-list.vala:60
+msgid "End-Of-Life"
+msgstr "Akhir Masa Pakai"
+
+#: src/bz-updates-card.vala:159
+msgid "This update requests new permissions"
+msgstr "Pembaruan ini meminta izin baru"
+
+#: data/os.nodalix.Store.metainfo.xml.in:63
+msgid "App page for Exhibit"
+msgstr "Halaman aplikasi untuk Exhibit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "Jelajahi dan pasang aplikasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Toko aplikasi baru untuk Linux yang berfokus pada penemuan dan pemasangan "
+"aplikasi serta add-on dari remote Flatpak, khususnya Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:29 src/bz-application.c:703
+msgid "Adam Masciola"
+msgstr "Adam Masciola"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Toko aplikasi baru untuk GNOME yang berfokus pada penemuan dan pemasangan "
+"aplikasi serta add-on dari remote Flatpak, khususnya Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "Halaman aplikasi Nucleus"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "Jelajahi dan kelola aplikasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"Toko aplikasi yang cepat dan modern untuk Linux yang berfokus pada penemuan "
+"dan pemasangan aplikasi serta add-on Flatpak, khususnya dari Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>Fitur Baru</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "Ditambahkan bagian «Aplikasi Serupa»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>Perbaikan Bug</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr "Memperbaiki kerusakan saat membuka jendela kedua saat sedang masuk"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "Mulai di bagian Kurasi hanya jika tidak kosong"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr ""
+"Carousel tidak lagi mengubah tata letak saat tangkapan layar sedang dimuat"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "Terima kasih telah membaca, dan semoga hari Anda menyenangkan!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "Ditambahkan tiga tab baru di bagian «Kami Suka Game»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "Tautan aplikasi sekarang dapat membentang dua kolom"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "Meningkatkan waktu startup aplikasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "Meningkatkan animasi pembukaan penampil gambar"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "Membuat banyak peningkatan aksesibilitas"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr ""
+"Memperbaiki masalah saat halaman aplikasi kadang tidak diperbarui saat "
+"sedang sibuk menyegarkan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>Rilis Pemeliharaan</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "Tambahkan filter pencarian seluler"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr "Perbaiki pengambilan tak terbatas ukuran folder data pengguna"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "Tambahkan subkategori Jaringan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "Hapus daftar tag yang bersifat SEO"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "Rancang ulang beberapa komponen UI"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"Perbaikan cepat untuk masalah pembaruan yang tidak tampil. Juga menambahkan "
+"tombol batal pada kartu aplikasi di halaman pencarian."
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>Perbaikan Lainnya</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr "Perbaiki grafik SVG halaman Flathub yang dirender dengan isian padat"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr "Nonaktifkan grafik rusak untuk aplikasi Flathub yang sangat baru"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr ""
+"Tambahkan solusi sementara untuk KRunner yang mengirim ID aplikasi rusak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "Tambahkan dukungan untuk memasang paket (.flatpak)"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "Indikator kemajuan baru"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr "Kemampuan untuk melihat dan menghapus cache aplikasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>Perbaikan</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr ""
+"Perbaiki kartu konteks unduhan yang tidak menampilkan label untuk aplikasi "
+"non-Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "Kurangi penggunaan RAM saat tidak ada jendela yang terbuka"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr ""
+"Perbaiki masalah saat jendela dapat terbuka dengan ukuran yang salah selama "
+"transaksi berjalan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "Banyak perbaikan bug lainnya"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "Tambahkan dukungan untuk pratinjau berkas metainfo"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr "Tampilkan jumlah total aplikasi terpasang di tampilan pustaka"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr ""
+"Buat ukuran ikon aplikasi penyedia pencarian desktop yang diekspor dapat "
+"disesuaikan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr "Perbaiki grafik linimasa unduhan yang dirender ulang terlalu sering"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr "Perbaiki tanda widget beranimasi yang tidak sinkron dengan FPS"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr "Perbaiki animasi kemajuan untuk garis bendera kebanggaan vertikal"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "Rancang ulang dialog add-on"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "Tambahkan gradasi di bawah linimasa unduhan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "Tambahkan tombol filter ke halaman pencarian"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr "Tambahkan tombol untuk menampilkan EULA beberapa aplikasi berpemilik"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr "Buat nama pengembang terverifikasi menjadi tautan yang dapat diklik"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "Perbaiki warna kartu pembaruan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "Buat banner pembaruan mengikuti warna aksen"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>Perubahan</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "Perbarui ke Runtime GNOME 50"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "Paksa tema ikon Adwaita untuk memastikan konsistensi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr ""
+"Tambahkan dukungan untuk tautan yang dapat diklik di deskripsi aplikasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr ""
+"Tambahkan cache bertahan waktu ke tekstur asinkron, sehingga mengurangi "
+"kedipan gambar"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr ""
+"Tambahkan kemampuan mengurutkan aplikasi terpasang berdasarkan ukuran di "
+"tampilan pustaka"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "Perbaiki bayangan ganda di sekitar kartu pembaruan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr ""
+"Perbaiki tombol kemajuan global yang menampilkan cincin fokus saat tidak "
+"terlihat"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr "Perbaiki ukuran total yang salah ditampilkan pada tugas pembaruan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr "Perbaiki UI kosong saat Flathub belum selesai disinkronkan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "Terima kasih telah membaca dan semoga hari Anda menyenangkan!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr ""
+"Rilis ini berisi banyak peningkatan teknis. Catatan perubahan ini "
+"mencerminkan sekitar 2 minggu kerja."
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "Hormati pengaturan kontrol orang tua sistem"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr ""
+"Tutup pekerja unduhan saat semua jendela ditutup, sehingga mengurangi total "
+"penggunaan memori"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "Tambahkan mnemonik ke tampilan aplikasi lengkap"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "Banyak pembaruan terjemahan bahasa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr ""
+"Perbaiki halaman pustaka yang rusak saat model aplikasi terpasang cadangan "
+"kosong"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr ""
+"Perbaiki bug konversi integer yang menyebabkan RetroDeck tampil sebagai 18,4 "
+"exabyte"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr "Buat halaman kategori «semua aplikasi» menghormati filter global"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "Perbaiki beberapa masalah pembungkusan teks"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr ""
+"Rilis ini memperbaiki beberapa bug dan sangat meningkatkan fungsi pencarian."
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"Jika Anda melewatkan rilis sebelumnya: pada 0.7.9 kami juga menambahkan "
+"kemampuan untuk membatalkan transaksi di tampilan pustaka, carousel "
+"tangkapan layar yang sepenuhnya baru, tombol saran pencarian, dan informasi "
+"ukuran runtime aplikasi. Anda juga sekarang dapat melewati dialog konfirmasi "
+"dengan menahan Shift saat memulai transaksi."
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "Terima kasih telah membaca!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**Fitur Baru**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "Pil saran pencarian"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "Transaksi **batal pemasangan**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "Lewati dialog dengan menekan Shift"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr "Info ukuran runtime pada halaman aplikasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**Diperbarui**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "Dialog «Yang Baru» yang dirancang ulang"
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr ""
+"Hasil pencarian yang ditingkatkan dengan memanfaatkan peringkat Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "Carousel tangkapan layar yang ditingkatkan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"Rilis ini memungkinkan Anda melihat dan menghapus aplikasi terpasang khusus "
+"pengguna dari halaman pustaka di versi Flatpak aplikasi. Pemasangan dari "
+"remote pengguna belum didukung."
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "Rilis ini hadir dengan peningkatan berikut:"
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr ""
+"Menggabungkan sidebar tugas dan halaman pemasangan ke dalam halaman pustaka"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr ""
+"Tambahkan nomor versi terpasang untuk setiap aplikasi di halaman pustaka dan "
+"aplikasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "Tambahkan dialog donasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr "Perbaiki deteksi add-on dan akhir masa pakai runtime yang rusak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "Tambahkan kunci `enable-bulk-install` ke bagian kurasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr "Tambahkan daftar string `override-eol-markings` pada konfigurasi utama"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "Tingkatkan dialog konteks"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "Perbaiki bilah data sisa yang ditampilkan terlalu dini"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "Tambahkan sakelar rotasi untuk bendera"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "Tingkatkan tooltip statistik unduhan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "Tambahkan dukungan baca untuk bundel flatpak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr "Perbaiki keluaran kritis yang kadang muncul selama transaksi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr "Perbaiki popover kesalahan yang tidak mau muncul di sidebar transaksi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "Rilis perbaikan bug kecil"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr ""
+"Perbaiki masalah saat halaman terpasang kosong ketika membuka jendela kedua"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "Perbaiki kedipan tangkapan layar pada hasil pencarian"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr ""
+"Perbaiki bendera kebanggaan yang kadang tidak tampil di locale tertentu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "Tambahkan «Pasang semua» ke halaman favorit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "Pindahkan data pengguna ke tempat sampah alih-alih menghapusnya"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "Penyesuaian pada dialog izin"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr "Perbaiki penyaringan EOL yang rusak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "Tambahkan filter teks ke halaman terpasang"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr ""
+"Tambahkan pemetaan terjemahan opsional untuk properti string dalam "
+"konfigurasi YAML"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "Sembunyikan aplikasi EOL secara default"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "Banyak perbaikan bug kecil dan peningkatan lainnya"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr ""
+"Rilis kecil ini memastikan ikon baru dirender dengan benar di KDE Plasma."
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "Ikon lapak pasar baru"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "Hapus gaya Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "Tambahkan versi horizontal bendera kebanggaan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr "Pemilihan teks pada deskripsi aplikasi dapat melintasi jeda paragraf"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr "Dukung anchor dan alias YAML dalam parsing konfigurasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr ""
+"Kurangi drastis penulisan cache disk seiring waktu dengan melewati entri "
+"yang tidak berubah"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "Tampilkan status latar belakang di popover"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "Tambahkan sistem izin aplikasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "Tambahkan kembali URL rilis"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr "Perbaiki aksi sync-remotes di dialog pintasan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "Perbaiki gangguan visual pada animasi komet"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "Dukungan akun Flathub dengan kemampuan mengelola penanda"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr ""
+"Penanda Flathub menggantikan jumlah bintang; Anda dapat menambah atau "
+"menghapus penanda dari halaman aplikasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "Opsi «Hanya Tampilkan Terverifikasi»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "Halaman kategori lengkap untuk sebagian besar kategori"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr ""
+"Kategori «Adwaita» atau «KDE» ditampilkan berdasarkan lingkungan desktop"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr "Indikator terpasang yang diperbarui pada kartu aplikasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "3 opsi bendera baru"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr ""
+"Memperbaiki penyedia pencarian GNOME agar menampilkan halaman aplikasi alih-"
+"alih pencarian"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr ""
+"Memperbaiki masalah saat URI flatpakref tidak terbuka ketika aplikasi tidak "
+"berjalan di latar belakang"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr ""
+"Memperbaiki masalah saat beberapa aplikasi berpemilik ditandai sebagai "
+"«Lisensi Khusus»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr "Memperbaiki masalah saat grafik tidak berfungsi dengan layar sentuh"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr ""
+"Rilis cepat lain untuk mengembalikan pengurutan alfabetis di halaman "
+"terpasang"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr ""
+"Rilis cepat untuk mengizinkan penyegaran manual jika Flathub bermasalah"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr ""
+"Perbaiki penulisan disk yang sering; frekuensi penyegaran diubah dari 1 jam "
+"menjadi 1 hari"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr "Tambahkan opsi «Hapus Data Pengguna» saat menghapus aplikasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr ""
+"Pemuatan dikerjakan ulang sehingga jauh lebih cepat setelah peluncuran "
+"pertama melalui pemuatan asinkron"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "Bagian permainan di halaman Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr "UI yang ditingkatkan di seluler, terutama di halaman aplikasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr "Lencana terverifikasi di sebagian besar tempat aplikasi ditampilkan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr "Popover yang menjelaskan arti verifikasi dan non-verifikasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr ""
+"Halaman «aplikasi lain oleh» untuk saat pengembang memiliki lebih dari 6 "
+"aplikasi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr "Tag yang menampilkan aplikasi lain dengan tag yang sama saat ditekan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "Dialog peringkat usia"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "Filter pencarian diubah menjadi filter konten global"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "5 bendera kebanggaan baru"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "Buat ringkasan lebih pendek, antara 10 dan 35 karakter"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "Tanpa deskripsi"
 
 #~ msgid "User Data Size"
 #~ msgstr "Ukuran Data Pengguna"
@@ -3382,9 +4698,6 @@ msgstr "_Tutup Toko"
 #~ msgctxt "shortcut window"
 #~ msgid "Quit"
 #~ msgstr "Keluar"
-
-#~ msgid "Nucleus app page"
-#~ msgstr "Tampilan halaman detail aplikasi"
 
 #~ msgid "Close"
 #~ msgstr "Tutup"
@@ -3588,13 +4901,15 @@ msgstr "_Tutup Toko"
 #~ msgstr "Sinkronisasi"
 
 #~ msgid ""
-#~ "The ability to inspect and install local .flatpak bundle files is coming soon! In the meantime, try running\n"
+#~ "The ability to inspect and install local .flatpak bundle files is coming "
+#~ "soon! In the meantime, try running\n"
 #~ "\n"
 #~ "flatpak install --bundle your-bundle.flatpak\n"
 #~ "\n"
 #~ "on the command line."
 #~ msgstr ""
-#~ "Kemampuan membuka dan memasang file .flatpak secara lokal segera hadir! Saat ini, coba jalankan\n"
+#~ "Kemampuan membuka dan memasang file .flatpak secara lokal segera hadir! "
+#~ "Saat ini, coba jalankan\n"
 #~ "\n"
 #~ "flatpak install --bundle your-bundle.flatpak\n"
 #~ "\n"
@@ -3615,9 +4930,6 @@ msgstr "_Tutup Toko"
 
 #~ msgid "Whether to show the animated icon background on the home page"
 #~ msgstr "Tampilkan animasi ikon latar belakang pada halaman utama"
-
-#~ msgid "Keep the summary shorter, between 10 and 35 characters"
-#~ msgstr "Buat ringkasan pendek berkisar antara 10-35 karakter"
 
 #~ msgid "This flatpak is verified by the original developers of the software."
 #~ msgstr "Flatpak ini telah diverifikasi oleh pengembang perangkat lunak asli"
@@ -3665,8 +4977,8 @@ msgstr "_Tutup Toko"
 #~ "The number of downloads in the last 30 days. Click to view this "
 #~ "application's download statistics."
 #~ msgstr ""
-#~ "Jumlah unduhan pada 30 hari terakhir. Klik untuk melihat statistik unduhan "
-#~ "aplikasi ini."
+#~ "Jumlah unduhan pada 30 hari terakhir. Klik untuk melihat statistik "
+#~ "unduhan aplikasi ini."
 
 #~ msgid "Remote repo name"
 #~ msgstr "Nama repo remote"

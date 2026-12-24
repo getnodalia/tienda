@@ -19,11 +19,12 @@ msgstr ""
 
 #: data/os.nodalix.Store.desktop.in:4
 msgid "App Store"
-msgstr ""
+msgstr "Programbutikk"
 
 #: data/os.nodalix.Store.desktop.in:5
 msgid "Add, remove or update flatpak software on this computer"
 msgstr ""
+"Legg til, fjern eller oppdater Flatpak-programvare på denne datamaskinen"
 
 #: data/os.nodalix.Store.desktop.in:11
 msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
@@ -42,8 +43,8 @@ msgid ""
 "A fast and modern app store for Linux with a focus on discovering and "
 "installing Flatpak apps and add-ons, particularly from Flathub."
 msgstr ""
-"En rask og moderne appbutikk for Linux med fokus på å oppdage og installere"
-" Flatpak apper og tillegg. Spesielt fra Flathub."
+"En rask og moderne appbutikk for Linux med fokus på å oppdage og installere "
+"Flatpak apper og tillegg. Spesielt fra Flathub."
 
 #: data/os.nodalix.Store.metainfo.xml.in:16
 msgid "Queue multiple installs and keep browsing"
@@ -63,15 +64,15 @@ msgstr "Søk etter apper direkte fra GNOME skrivebordet"
 
 #: data/os.nodalix.Store.metainfo.xml.in:59
 msgid "The home page displaying Flathub apps"
-msgstr ""
+msgstr "Startsiden som viser Flathub-programmer"
 
 #: data/os.nodalix.Store.metainfo.xml.in:63
 msgid "App page for Exhibit"
-msgstr ""
+msgstr "Programside for Exhibit"
 
 #: data/os.nodalix.Store.metainfo.xml.in:67
 msgid "Library page"
-msgstr ""
+msgstr "Bibliotekside"
 
 #: data/os.nodalix.Store.metainfo.xml.in:71
 msgid "Search page"
@@ -84,7 +85,7 @@ msgstr "Kategoriside"
 #: src/bz-addon-tile.blp:63 src/bz-installed-tile.blp:54
 #: src/bz-rich-app-tile.blp:143
 msgid "Stopped Receiving Updates"
-msgstr ""
+msgstr "Slutter å motta oppdateringer"
 
 #: src/bz-addon-tile.c:168 src/bz-favorites-tile.c:155
 msgctxt "Install Controls"
@@ -105,35 +106,39 @@ msgstr "Tillegg"
 #: src/bz-addons-dialog.blp:15 src/bz-addons-dialog.blp:22
 #: src/bz-addons-dialog.blp:71 src/bz-installed-tile.blp:94
 msgid "Manage Add-Ons"
-msgstr ""
+msgstr "Administrer tillegg"
 
 #: src/bz-addons-dialog.blp:81
 msgid "No Add-Ons Visible"
-msgstr ""
+msgstr "Ingen tillegg synlige"
 
 #: src/bz-addons-dialog.blp:82
 msgid ""
-"Your current filter preferences are hiding all known add-ons. Try adjusting"
-" them."
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
 msgstr ""
+"Gjeldende filterinnstillinger skjuler alle kjente tillegg. Prøv å justere "
+"dem."
 
 #: src/bz-addons-dialog.blp:89
 msgid "Add-on Page"
-msgstr ""
+msgstr "Tilleggsside"
 
 #: src/bz-addons-dialog.blp:203 src/bz-full-view.blp:406
 msgid "Downloads/Month"
-msgstr ""
+msgstr "Nedlastinger per måned"
 
 #: src/bz-addons-dialog.blp:229 src/bz-full-view.blp:441
 msgid "Stopped Receiving Core Updates"
-msgstr ""
+msgstr "Slutter å motta kjerneoppdateringer"
 
 #: src/bz-addons-dialog.blp:243
 msgid ""
 "This add-on uses a runtime that no longer receives updates or security "
 "fixes. It may become unsafe to use."
 msgstr ""
+"Dette tillegget bruker en kjøretid som ikke lenger mottar oppdateringer "
+"eller sikkerhetsrettelser. Det kan bli utrygt å bruke."
 
 #: src/bz-addons-dialog.blp:328 src/bz-full-view.blp:602
 msgid "Other Sources"
@@ -142,81 +147,80 @@ msgstr "Andre kilder"
 #: src/bz-addons-dialog.c:351
 #, c-format
 msgid "Add-on for %s"
-msgstr ""
+msgstr "Tillegg for %s"
 
 #: src/bz-addons-dialog.c:365 src/bz-full-view.c:616
 msgid "Show Less"
 msgstr "Vis mindre"
 
-#: src/bz-addons-dialog.c:365 src/bz-full-view.c:616
-#: src/bz-section-view.blp:72
+#: src/bz-addons-dialog.c:365 src/bz-full-view.c:616 src/bz-section-view.blp:72
 msgid "Show More"
 msgstr "Vis mer"
 
 #: src/bz-addons-dialog.c:415
 msgid "Download Stats"
-msgstr ""
+msgstr "Nedlastingsstatistikk"
 
 #: src/bz-age-rating-dialog.blp:7 src/bz-age-rating-dialog.blp:31
 #: src/bz-age-rating-dialog.c:737 src/context-tile-callbacks.c:194
 #: src/context-tile-callbacks.c:201
 msgid "Age Rating"
-msgstr ""
+msgstr "Aldersgrense"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:88
 msgid "Cartoon Violence"
-msgstr ""
+msgstr "Tegneserieaktig vold"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:90
 msgid "No information regarding cartoon violence"
-msgstr ""
+msgstr "Ingen opplysninger om tegneserieaktig vold"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:94
 msgid "Fantasy Violence"
-msgstr ""
+msgstr "Fantasyvold"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:96
 msgid "No information regarding fantasy violence"
-msgstr ""
+msgstr "Ingen opplysninger om fantasyvold"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:100
 msgid "Realistic Violence"
-msgstr ""
+msgstr "Realistisk vold"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:102
 msgid "No information regarding realistic violence"
-msgstr ""
+msgstr "Ingen opplysninger om realistisk vold"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:106
 msgid "Violence Depicting Bloodshed"
-msgstr ""
+msgstr "Vold med blodsutgytelse"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:108
 msgid "No information regarding bloodshed"
-msgstr ""
+msgstr "Ingen opplysninger om blodsutgytelse"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:112
 msgid "Sexual Violence"
-msgstr ""
+msgstr "Seksuell vold"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:114
 msgid "No information regarding sexual violence"
-msgstr ""
+msgstr "Ingen opplysninger om seksuell vold"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:118
@@ -227,7 +231,7 @@ msgstr "Alkohol"
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:120
 msgid "No information regarding references to alcohol"
-msgstr ""
+msgstr "Ingen opplysninger om henvisninger til alkohol"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:124
@@ -238,7 +242,7 @@ msgstr "Narkotika"
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:126
 msgid "No information regarding references to illicit drugs"
-msgstr ""
+msgstr "Ingen opplysninger om henvisninger til ulovlige rusmidler"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:130
@@ -249,7 +253,7 @@ msgstr "Tobakk"
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:132
 msgid "No information regarding references to tobacco products"
-msgstr ""
+msgstr "Ingen opplysninger om henvisninger til tobakksprodukter"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:136 src/bz-age-rating-dialog.c:475
@@ -260,7 +264,7 @@ msgstr "Nakenhet"
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:138
 msgid "No information regarding nudity of any sort"
-msgstr ""
+msgstr "Ingen opplysninger om nakenhet av noe slag"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:142
@@ -272,99 +276,100 @@ msgstr "Seksuelle tema"
 #: src/bz-age-rating-dialog.c:144
 msgid "No information regarding references to or depictions of sexual nature"
 msgstr ""
+"Ingen opplysninger om henvisninger til eller skildringer av seksuell art"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:148
 msgid "Profanity"
-msgstr ""
+msgstr "Banning"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:150
 msgid "No information regarding profanity of any kind"
-msgstr ""
+msgstr "Ingen opplysninger om banning av noe slag"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:154
 msgid "Inappropriate Humor"
-msgstr ""
+msgstr "Upassende humor"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:156
 msgid "No information regarding inappropriate humor"
-msgstr ""
+msgstr "Ingen opplysninger om upassende humor"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:160
 msgid "Discrimination"
-msgstr ""
+msgstr "Diskriminering"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:162
 msgid "No information regarding discriminatory language of any kind"
-msgstr ""
+msgstr "Ingen opplysninger om diskriminerende språk av noe slag"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:166
 msgid "Advertising"
-msgstr ""
+msgstr "Reklame"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:168
 msgid "No information regarding advertising of any kind"
-msgstr ""
+msgstr "Ingen opplysninger om reklame av noe slag"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:172
 msgid "Gambling"
-msgstr ""
+msgstr "Gambling"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:174
 msgid "No information regarding gambling of any kind"
-msgstr ""
+msgstr "Ingen opplysninger om gambling av noe slag"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:178
 msgid "Purchasing"
-msgstr ""
+msgstr "Kjøp i appen"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:180
 msgid "No information regarding the ability to spend money"
-msgstr ""
+msgstr "Ingen opplysninger om muligheten til å bruke penger"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:184
 msgid "Chat Between Users"
-msgstr ""
+msgstr "Chat mellom brukere"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:186
 msgid "No information regarding ways to chat with other users"
-msgstr ""
+msgstr "Ingen opplysninger om måter å chatte med andre brukere på"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:190
 msgid "Audio Chat Between Users"
-msgstr ""
+msgstr "Lydchat mellom brukere"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:192
 msgid "No information regarding ways to talk with other users"
-msgstr ""
+msgstr "Ingen opplysninger om måter å snakke med andre brukere på"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:196
 msgid "Contact Details"
-msgstr ""
+msgstr "Kontaktopplysninger"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
@@ -373,400 +378,402 @@ msgid ""
 "No information regarding sharing of social network usernames or email "
 "addresses"
 msgstr ""
+"Ingen opplysninger om deling av brukernavn i sosiale nettverk eller e-"
+"postadresser"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:202
 msgid "Identifying Information"
-msgstr ""
+msgstr "Identifiserende opplysninger"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:204
-msgid ""
-"No information regarding sharing of user information with third parties"
-msgstr ""
+msgid "No information regarding sharing of user information with third parties"
+msgstr "Ingen opplysninger om deling av brukeropplysninger med tredjeparter"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:208
 msgid "Location Sharing"
-msgstr ""
+msgstr "Posisjonsdeling"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:210
-msgid ""
-"No information regarding sharing of physical location with other users"
-msgstr ""
+msgid "No information regarding sharing of physical location with other users"
+msgstr "Ingen opplysninger om deling av fysisk posisjon med andre brukere"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:214
 msgid "Prostitution"
-msgstr ""
+msgstr "Prostitusjon"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:216
 msgid "No information regarding references to prostitution"
-msgstr ""
+msgstr "Ingen opplysninger om henvisninger til prostitusjon"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:220
 msgid "Adultery"
-msgstr ""
+msgstr "Utroskap"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:222
 msgid "No information regarding references to adultery"
-msgstr ""
+msgstr "Ingen opplysninger om henvisninger til utroskap"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:226
 msgid "Sexualized Characters"
-msgstr ""
+msgstr "Seksualiserte figurer"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:228
 msgid "No information regarding sexualized characters"
-msgstr ""
+msgstr "Ingen opplysninger om seksualiserte figurer"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:232
 msgid "Desecration"
-msgstr ""
+msgstr "Vanhelligelse"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:234
 msgid "No information regarding references to desecration"
-msgstr ""
+msgstr "Ingen opplysninger om henvisninger til vanhelligelse"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:238
 msgid "Human Remains"
-msgstr ""
+msgstr "Menneskelige levninger"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:240
 msgid "No information regarding visible dead human remains"
-msgstr ""
+msgstr "Ingen opplysninger om synlige døde menneskelige levninger"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:244
 msgid "Slavery"
-msgstr ""
+msgstr "Slaveri"
 
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:246
 msgid "No information regarding references to slavery"
-msgstr ""
+msgstr "Ingen opplysninger om henvisninger til slaveri"
 
 #: src/bz-age-rating-dialog.c:424
 msgid "Does not include references to drugs"
-msgstr ""
+msgstr "Inneholder ikke henvisninger til narkotika"
 
 #: src/bz-age-rating-dialog.c:426
 msgid ""
 "Does not include swearing, profanity, and other kinds of strong language"
-msgstr ""
+msgstr "Inneholder ikke banning, sverting og annet sterkt språk"
 
 #: src/bz-age-rating-dialog.c:428
 msgid "Does not include ads or monetary transactions"
-msgstr ""
+msgstr "Inneholder ikke reklame eller pengetransaksjoner"
 
 #: src/bz-age-rating-dialog.c:430
 msgid "Does not include sex or nudity"
-msgstr ""
+msgstr "Inneholder ikke sex eller nakenhet"
 
 #: src/bz-age-rating-dialog.c:432
 msgid "Does not include uncontrolled chat functionality"
-msgstr ""
+msgstr "Inneholder ikke ukontrollert chatfunksjonalitet"
 
 #: src/bz-age-rating-dialog.c:434
 msgid "Does not include violence"
-msgstr ""
+msgstr "Inneholder ikke vold"
 
 #: src/bz-age-rating-dialog.c:469
 msgid "Drugs"
-msgstr ""
+msgstr "Narkotika"
 
 #: src/bz-age-rating-dialog.c:471
 msgid "Strong Language"
-msgstr ""
+msgstr "Sterkt språk"
 
 #: src/bz-age-rating-dialog.c:473
 msgid "Money"
-msgstr ""
+msgstr "Penger"
 
 #: src/bz-age-rating-dialog.c:477
 msgid "Social"
-msgstr ""
+msgstr "Sosialt"
 
 #: src/bz-age-rating-dialog.c:479
 msgid "Violence"
-msgstr ""
+msgstr "Vold"
 
 #. Translators: Age rating format, e.g. "12+" for ages 12 and up
 #: src/bz-age-rating-dialog.c:686 src/context-tile-callbacks.c:184
 #, c-format
 msgid "%d+"
-msgstr ""
+msgstr "%d+"
 
 #: src/bz-age-rating-dialog.c:712
 msgctxt "Age rating"
 msgid "All"
-msgstr ""
+msgstr "Alle"
 
 #: src/bz-age-rating-dialog.c:748
 #, c-format
 msgid "%s has an unknown age rating"
-msgstr ""
+msgstr "%s har en ukjent aldersgrense"
 
 #: src/bz-age-rating-dialog.c:754
 #, c-format
 msgid "%s is suitable for everyone"
-msgstr ""
+msgstr "%s er egnet for alle"
 
 #: src/bz-age-rating-dialog.c:757
 #, c-format
 msgid "%s is suitable for young children"
-msgstr ""
+msgstr "%s er egnet for små barn"
 
 #: src/bz-age-rating-dialog.c:760
 #, c-format
 msgid "%s is suitable for children"
-msgstr ""
+msgstr "%s er egnet for barn"
 
 #: src/bz-age-rating-dialog.c:763
 #, c-format
 msgid "%s is suitable for teenagers"
-msgstr ""
+msgstr "%s er egnet for tenåringer"
 
 #: src/bz-age-rating-dialog.c:766
 #, c-format
 msgid "%s is suitable for adults"
-msgstr ""
+msgstr "%s er egnet for voksne"
 
 #: src/bz-age-rating-dialog.c:769
 #, c-format
 msgid "%s is suitable for %s"
-msgstr ""
+msgstr "%s er egnet for %s"
 
 #: src/bz-age-rating-dialog.c:868
 #, c-format
 msgid "%s • %s"
-msgstr ""
+msgstr "%s • %s"
 
 #: src/bz-app-permissions.c:160
 #, c-format
 msgid "System folder %s"
-msgstr ""
+msgstr "Systemmappe %s"
 
 #: src/bz-app-permissions.c:162
 #, c-format
 msgid "Home subfolder %s"
-msgstr ""
+msgstr "Undermappe i hjemmemappen: %s"
 
 #: src/bz-app-permissions.c:164
 msgid "Host system folders"
-msgstr ""
+msgstr "Vertssystemmapper"
 
 #: src/bz-app-permissions.c:166
 msgid "Host system configuration from /etc"
-msgstr ""
+msgstr "Vertssystemkonfigurasjon fra /etc"
 
 #: src/bz-app-permissions.c:169
 #, c-format
 msgid "Desktop subfolder %s"
-msgstr ""
+msgstr "Undermappe på skrivebordet: %s"
 
 #: src/bz-app-permissions.c:170
 msgid "Desktop folder"
-msgstr ""
+msgstr "Skrivebordsmappe"
 
 #: src/bz-app-permissions.c:173
 #, c-format
 msgid "Documents subfolder %s"
-msgstr ""
+msgstr "Undermappe i dokumenter: %s"
 
 #: src/bz-app-permissions.c:174
 msgid "Documents folder"
-msgstr ""
+msgstr "Dokumentmappe"
 
 #: src/bz-app-permissions.c:177
 #, c-format
 msgid "Music subfolder %s"
-msgstr ""
+msgstr "Undermappe i musikk: %s"
 
 #: src/bz-app-permissions.c:178
 msgid "Music folder"
-msgstr ""
+msgstr "Musikkmappe"
 
 #: src/bz-app-permissions.c:181
 #, c-format
 msgid "Pictures subfolder %s"
-msgstr ""
+msgstr "Undermappe i bilder: %s"
 
 #: src/bz-app-permissions.c:182
 msgid "Pictures folder"
-msgstr ""
+msgstr "Bildemappe"
 
 #: src/bz-app-permissions.c:185
 #, c-format
 msgid "Public Share subfolder %s"
-msgstr ""
+msgstr "Undermappe i offentlig deling: %s"
 
 #: src/bz-app-permissions.c:186
 msgid "Public Share folder"
-msgstr ""
+msgstr "Mappe for offentlig deling"
 
 #: src/bz-app-permissions.c:189
 #, c-format
 msgid "Videos subfolder %s"
-msgstr ""
+msgstr "Undermappe i videoer: %s"
 
 #: src/bz-app-permissions.c:190
 msgid "Videos folder"
-msgstr ""
+msgstr "Videomappe"
 
 #: src/bz-app-permissions.c:193
 #, c-format
 msgid "Templates subfolder %s"
-msgstr ""
+msgstr "Undermappe i maler: %s"
 
 #: src/bz-app-permissions.c:194
 msgid "Templates folder"
-msgstr ""
+msgstr "Malmappe"
 
 #: src/bz-app-permissions.c:197
 #, c-format
 msgid "User cache subfolder %s"
-msgstr ""
+msgstr "Undermappe for brukerbuffer: %s"
 
 #: src/bz-app-permissions.c:198
 msgid "User cache folder"
-msgstr ""
+msgstr "Mappe for brukerbuffer"
 
 #: src/bz-app-permissions.c:201
 #, c-format
 msgid "User configuration subfolder %s"
-msgstr ""
+msgstr "Undermappe for brukerkonfigurasjon: %s"
 
 #: src/bz-app-permissions.c:202
 msgid "User configuration folder"
-msgstr ""
+msgstr "Mappe for brukerkonfigurasjon"
 
 #: src/bz-app-permissions.c:205
 #, c-format
 msgid "User data subfolder %s"
-msgstr ""
+msgstr "Undermappe for brukerdata: %s"
 
 #: src/bz-app-permissions.c:206
 msgid "User data folder"
-msgstr ""
+msgstr "Mappe for brukerdata"
 
 #: src/bz-app-permissions.c:209
 #, c-format
 msgid "User runtime subfolder %s"
-msgstr ""
+msgstr "Undermappe for brukerkjøretid: %s"
 
 #: src/bz-app-permissions.c:210
 msgid "User runtime folder"
-msgstr ""
+msgstr "Mappe for brukerkjøretid"
 
 #: src/bz-app-permissions.c:212
 #, c-format
 msgid "Filesystem access to %s"
-msgstr ""
+msgstr "Filsystemtilgang til %s"
 
 #: src/bz-app-permissions.c:214
 msgid "Unknown filesystem path"
-msgstr ""
+msgstr "Ukjent filsystemsti"
 
 #: src/bz-app-size-dialog.blp:30 src/bz-app-size-dialog.blp:71
 msgid "Download Size"
-msgstr ""
+msgstr "Nedlastingsstørrelse"
 
 #: src/bz-app-size-dialog.blp:40 src/bz-app-size-dialog.blp:99
 msgid "Installed Size"
-msgstr ""
+msgstr "Installert størrelse"
 
 #: src/bz-app-size-dialog.blp:72
 msgid "Amount to download from the internet"
-msgstr ""
+msgstr "Mengde som lastes ned fra internett"
 
 #: src/bz-app-size-dialog.blp:100
 msgid "Size on Disk"
-msgstr ""
+msgstr "Størrelse på disk"
 
 #: src/bz-app-size-dialog.blp:202
 msgid "Open user data folder"
-msgstr ""
+msgstr "Åpne mappe for brukerdata"
 
 #: src/bz-app-size-dialog.blp:212
 msgid "Your User Data"
-msgstr ""
+msgstr "Dine brukerdata"
 
 #: src/bz-app-size-dialog.blp:213
 msgid "Caches, settings, and other app data"
-msgstr ""
+msgstr "Buffere, innstillinger og andre appdata"
 
 #: src/bz-app-size-dialog.blp:233
 msgid "Cache"
-msgstr ""
+msgstr "Buffer"
 
 #: src/bz-app-size-dialog.blp:234
 msgid "Temporary cached data"
-msgstr ""
+msgstr "Midlertidige bufrede data"
 
 #: src/bz-app-size-dialog.blp:246
 msgid "Clear Cache"
-msgstr ""
+msgstr "Tøm buffer"
 
 #: src/bz-app-size-dialog.c:99
 msgid "Installed Runtime Size"
-msgstr ""
+msgstr "Størrelse på installert kjøretid"
 
 #: src/bz-app-size-dialog.c:99
 msgid "Runtime Download Size"
-msgstr ""
+msgstr "Nedlastingsstørrelse for kjøretid"
 
 #: src/bz-app-size-dialog.c:111 src/bz-bundle-install-dialog.c:185
 #: src/context-tile-callbacks.c:104 src/context-tile-callbacks.c:401
 #: src/context-tile-callbacks.c:423
 msgid "N/A"
-msgstr ""
+msgstr "Ikke relevant"
 
 #: src/bz-app-size-dialog.c:195 src/bz-app-size-dialog.c:208
 msgid "Storage"
-msgstr ""
+msgstr "Lagring"
 
 #: src/bz-app-tile.blp:56 src/bz-developer-badge.c:98
 #: src/bz-rich-app-tile.blp:107 src/bz-rich-app-tile.c:444
 msgid "Verified"
-msgstr ""
+msgstr "Bekreftet"
 
 #. Translators: As in 'The app is installed'.
 #: src/bz-app-tile.blp:87 src/bz-full-view.blp:282 src/bz-releases-list.c:204
 msgid "Installed"
-msgstr ""
+msgstr "Installert"
 
 #. Translators: Put one translator per line, in the form NAME <EMAIL>, YEAR1,
 #. YEAR2
 #: src/bz-application.c:757
 msgid "translator-credits"
 msgstr ""
+"Kjartan Maraas <kmaraas@gnome.org>\n"
+"Torstein Adolf Winterseth <kvikende@fsfe.org>"
 
 #: src/bz-application.c:767
 msgid "Special Thanks"
-msgstr ""
+msgstr "Spesiell takk"
 
 #: src/bz-application.c:825
 msgid "Logged Out Successfully!"
-msgstr ""
+msgstr "Logget ut"
 
 #: src/bz-application.c:1057
 msgid "Notice for Ubuntu Users"
@@ -778,7 +785,7 @@ msgstr ""
 
 #: src/bz-application.c:1084
 msgid "Performing setup…"
-msgstr ""
+msgstr "Utfører oppsett…"
 
 #: src/bz-application.c:1183
 msgid "Set Up System Flathub?"
@@ -786,189 +793,193 @@ msgstr ""
 
 #: src/bz-application.c:1193
 msgid "Set Up Flathub?"
-msgstr ""
+msgstr "Sette opp Flathub?"
 
 #: src/bz-application.c:1202
 msgid "Later"
-msgstr ""
+msgstr "Senere"
 
 #: src/bz-application.c:1203
 msgid "Set Up Flathub"
-msgstr ""
+msgstr "Sett opp Flathub"
 
 #: src/bz-application.c:1723
 msgid "A backend error occurred"
-msgstr ""
+msgstr "Det oppstod en feil i tjenesten"
 
 #: src/bz-application.c:1930 src/bz-application.c:4251
 msgid "Refreshing…"
-msgstr ""
+msgstr "Oppdaterer…"
 
 #: src/bz-application.c:2089
 #, c-format
 msgid "Loading %d apps…"
-msgstr ""
+msgstr "Laster inn %d programmer…"
 
 #: src/bz-application.c:2148 src/bz-application.c:2225
 msgid "Failed to open file"
-msgstr ""
+msgstr "Kunne ikke åpne filen"
 
 #: src/bz-application.c:2239
 msgid "Failed to load metainfo"
-msgstr ""
+msgstr "Kunne ikke laste metainfo"
 
 #: src/bz-application.c:2362
 msgid "An initialization error occurred"
-msgstr ""
+msgstr "Det oppstod en feil under initialisering"
 
 #: src/bz-application.c:2770
 msgid "Checking for updates…"
-msgstr ""
+msgstr "Ser etter oppdateringer…"
 
 #: src/bz-application.c:2826
 msgid "Failed to check for updates"
-msgstr ""
+msgstr "Kunne ikke se etter oppdateringer"
 
 #: src/bz-application.c:4028
 msgid "Could not find app"
-msgstr ""
+msgstr "Fant ikke programmet"
 
 #: src/bz-application.c:4248
 #, c-format
 msgid "Loading %d app…"
 msgid_plural "Loading %d apps…"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Laster inn %d program…"
+msgstr[1] "Laster inn %d programmer…"
 
 #: src/bz-application.c:4253
 msgid "Writing to cache…"
-msgstr ""
+msgstr "Skriver til buffer…"
 
 #: src/bz-apps-page.blp:97 src/bz-full-view.c:217
 msgid "Show All"
-msgstr ""
+msgstr "Vis alle"
 
 #: src/bz-apps-page.c:214
 #, c-format
 msgid "All \"%s\""
-msgstr ""
+msgstr "Alle «%s»"
 
 #: src/bz-apps-page.c:462 src/bz-subcategory-list.c:88
 #, c-format
 msgid "%d Applications"
-msgstr ""
+msgstr "%d programmer"
 
 #: src/bz-article.blp:86
 msgid "Failed to Load Article"
-msgstr ""
+msgstr "Kunne ikke laste artikkelen"
 
 #: src/bz-bulk-install-dialog.c:87
 msgid "All apps are already installed"
-msgstr ""
+msgstr "Alle programmene er allerede installert"
 
 #: src/bz-bulk-install-dialog.c:89
 msgid "_OK"
-msgstr ""
+msgstr "_OK"
 
 #: src/bz-bulk-install-dialog.c:105
 #, c-format
 msgid "Install %u App?"
 msgid_plural "Install %u Apps?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Installere %u program?"
+msgstr[1] "Installere %u programmer?"
 
 #: src/bz-bulk-install-dialog.c:113
 msgid ""
 "The following will be installed. Additional shared components may also be "
 "installed"
 msgstr ""
+"Følgende blir installert. Ytterligere delte komponenter kan også bli "
+"installert"
 
 #: src/bz-bulk-install-dialog.c:114
 #, c-format
 msgid "%d addons will be installed."
-msgstr ""
+msgstr "%d tillegg blir installert."
 
 #: src/bz-bulk-install-dialog.c:115
 msgid "Additionally, addons will be installed."
-msgstr ""
+msgstr "I tillegg blir tillegg installert."
 
 #: src/bz-bulk-install-dialog.c:116 src/bz-transaction-dialog.c:200
 #: src/bz-transaction-dialog.c:245
 msgid "_Cancel"
-msgstr ""
+msgstr "A_vbryt"
 
 #: src/bz-bulk-install-dialog.c:117
 msgid "_Install All"
-msgstr ""
+msgstr "_Installer alle"
 
 #: src/bz-bundle-install-dialog.blp:20 src/bz-bundle-install-dialog.blp:26
 msgid "Bundle Installation"
-msgstr ""
+msgstr "Installasjon av pakke"
 
 #: src/bz-bundle-install-dialog.blp:198
 msgid "Additional dependencies may take extra space"
-msgstr ""
+msgstr "Ekstra avhengigheter kan ta mer plass"
 
 #: src/bz-bundle-install-dialog.blp:414
 msgid "Successfully Installed!"
-msgstr ""
+msgstr "Installert!"
 
 #. TRANSLATORS: Button to launch an installed app
 #: src/bz-bundle-install-dialog.blp:440 src/bz-bundle-install-dialog.blp:526
 #: src/bz-rich-app-tile.blp:200 src/bz-transaction-tile.blp:300
 msgid "Open"
-msgstr ""
+msgstr "Åpne"
 
 #: src/bz-bundle-install-dialog.blp:450 src/bz-bundle-install-dialog.blp:536
 msgid "Show App Details"
-msgstr ""
+msgstr "Vis programdetaljer"
 
 #: src/bz-bundle-install-dialog.blp:501
 msgid "Already Installed"
-msgstr ""
+msgstr "Allerede installert"
 
 #: src/bz-bundle-install-dialog.blp:548
 msgid "Installation Failed"
-msgstr ""
+msgstr "Installasjonen mislyktes"
 
 #: src/bz-bundle-install-dialog.c:168
 msgid "Unknown install size"
-msgstr ""
+msgstr "Ukjent installasjonsstørrelse"
 
 #: src/bz-bundle-install-dialog.c:171
 #, c-format
 msgid "About %s to install"
-msgstr ""
+msgstr "Ca. %s må installeres"
 
 #: src/bz-bundle-install-dialog.c:214
 msgid "No special permissions"
-msgstr ""
+msgstr "Ingen spesielle tillatelser"
 
 #: src/bz-curated-view.blp:27
 msgid "No Curation"
-msgstr ""
+msgstr "Ingen kuratering"
 
 #: src/bz-curated-view.blp:29
 msgid ""
 "There is no curation information provided on this system. You can still "
 "browse apps on Flathub"
 msgstr ""
+"Det finnes ingen kureringsinformasjon på dette systemet. Du kan fortsatt bla "
+"gjennom programmer på Flathub"
 
 #: src/bz-curated-view.blp:33
 msgid "Browse Flathub"
-msgstr ""
+msgstr "Bla gjennom Flathub"
 
 #: src/bz-curated-view.blp:49
 msgid "Offline"
-msgstr ""
+msgstr "Frakoblet"
 
 #: src/bz-developer-badge.c:94 src/bz-developer-badge.c:98
 msgid "Not Verified"
-msgstr ""
+msgstr "Ikke bekreftet"
 
 #: src/bz-developer-badge.c:213
 msgid "Developer information not available."
-msgstr ""
+msgstr "Utviklerinformasjon er ikke tilgjengelig."
 
 #: src/bz-developer-badge.c:219 src/bz-developer-badge.c:233
 #, c-format
@@ -976,6 +987,8 @@ msgid ""
 "The ownership of the %s app ID has not been verified and it may be a "
 "community package."
 msgstr ""
+"Eierskapet til program-ID-en %s er ikke bekreftet, og det kan være en pakke "
+"fra fellesskapet."
 
 #: src/bz-developer-badge.c:237
 #, c-format
@@ -983,6 +996,7 @@ msgid ""
 "The ownership of the %s app ID has been manually verified by the Flathub "
 "team."
 msgstr ""
+"Eierskapet til program-ID-en %s er bekreftet manuelt av Flathub-teamet."
 
 #: src/bz-developer-badge.c:253
 #, c-format
@@ -990,16 +1004,18 @@ msgid ""
 "The ownership of the %1$s app ID has been verified by <b>%2$s</b> on "
 "<b>%3$s</b>."
 msgstr ""
+"Eierskapet til program-ID-en %1$s er bekreftet av <b>%2$s</b> den <b>%3$s</"
+"b>."
 
 #: src/bz-developer-badge.c:260
 #, c-format
 msgid "The ownership of the %1$s app ID has been verified using %2$s."
-msgstr ""
+msgstr "Eierskapet til program-ID-en %1$s er bekreftet ved hjelp av %2$s."
 
 #: src/bz-developer-badge.c:264
 #, c-format
 msgid "The ownership of the %s app ID has been verified."
-msgstr ""
+msgstr "Eierskapet til program-ID-en %s er bekreftet."
 
 #: src/bz-donations-dialog.blp:77
 msgid "Full Release Notes"
@@ -1024,96 +1040,98 @@ msgstr ""
 
 #: src/bz-entry-group-util.c:73
 msgid "Choose an Installation"
-msgstr ""
+msgstr "Velg en installasjon"
 
 #: src/bz-entry-group-util.c:76
 msgid ""
 "You have multiple versions of this app installed. Which one would you like "
 "to proceed with?"
 msgstr ""
+"Du har flere versjoner av dette programmet installert. Hvilken vil du "
+"fortsette med?"
 
 #: src/bz-entry-group-util.c:80 src/bz-rich-app-tile.blp:232
 msgid "Cancel"
-msgstr ""
+msgstr "Avbryt"
 
 #: src/bz-error-dialog.blp:36 src/bz-safety-dialog.blp:100 src/error.c:69
 #: src/error.c:88 src/update-worker.c:473
 msgid "Details"
-msgstr ""
+msgstr "Detaljer"
 
 #. TRANSLATORS: tooltip for a button that copies text to the clipboard
 #: src/bz-error-dialog.blp:48
 msgid "Copy"
-msgstr ""
+msgstr "Kopier"
 
 #: src/bz-error-dialog.c:56 src/bz-screenshot-page.c:461
 #: src/bz-share-list.c:364
 msgid "Copied!"
-msgstr ""
+msgstr "Kopiert!"
 
 #: src/bz-favorite-button.blp:13
 msgid "Favorite Count"
-msgstr ""
+msgstr "Antall favoritter"
 
 #: src/bz-favorite-button.c:388
 msgid "Failed to update favorite"
-msgstr ""
+msgstr "Kunne ikke oppdatere favoritt"
 
 #: src/bz-favorite-button.c:434
 msgid "Log in with Flathub to manage favorites"
-msgstr ""
+msgstr "Logg inn med Flathub for å administrere favoritter"
 
 #: src/bz-favorite-button.c:440
 msgid "Log In"
-msgstr ""
+msgstr "Logg inn"
 
 #: src/bz-favorites-page.blp:5 src/bz-window.blp:350
 msgid "Favorites"
-msgstr ""
+msgstr "Favoritter"
 
 #: src/bz-favorites-page.blp:16 src/bz-section-view.blp:87
 msgid "Install All"
-msgstr ""
+msgstr "Installer alle"
 
 #: src/bz-favorites-page.blp:46
 msgid "No Favorites"
-msgstr ""
+msgstr "Ingen favoritter"
 
 #: src/bz-favorites-page.blp:47
 msgid "Applications you mark as favorite will appear here"
-msgstr ""
+msgstr "Programmer du merker som favoritter, vises her"
 
 #: src/bz-favorites-tile.blp:58
 msgid "Support This Application"
-msgstr ""
+msgstr "Støtt dette programmet"
 
 #: src/bz-favorites-tile.blp:105
 msgid "Remove From Favorites"
-msgstr ""
+msgstr "Fjern fra favoritter"
 
 #: src/bz-favorites-tile.c:353
 msgid "Failed to remove favorite"
-msgstr ""
+msgstr "Kunne ikke fjerne favoritt"
 
 #: src/bz-featured-carousel.blp:32
 msgid "Previous"
-msgstr ""
+msgstr "Forrige"
 
 #: src/bz-featured-carousel.blp:55
 msgid "Next"
-msgstr ""
+msgstr "Neste"
 
 #: src/bz-flathub-category.c:95
 msgid "Editing"
-msgstr ""
+msgstr "Redigering"
 
 #: src/bz-flathub-category.c:96
 msgid "Midi"
-msgstr ""
+msgstr "Midi"
 
 #: src/bz-flathub-category.c:97
 msgid "Mixer"
-msgstr ""
+msgstr "Miksepult"
 
 #. Translators: Search suggestion: the english text will be used for the
 #. search regardless of what you put here, so don't worry about the string
@@ -1121,644 +1139,652 @@ msgstr ""
 #. etc
 #: src/bz-flathub-category.c:98 src/bz-search-pill-list.c:77
 msgid "Music"
-msgstr ""
+msgstr "Musikk"
 
 #: src/bz-flathub-category.c:99
 msgid "Player"
-msgstr ""
+msgstr "Avspiller"
 
 #: src/bz-flathub-category.c:100
 msgid "Recorder"
-msgstr ""
+msgstr "Opptaker"
 
 #: src/bz-flathub-category.c:101
 msgid "Sequencer"
-msgstr ""
+msgstr "Sekvenser"
 
 #: src/bz-flathub-category.c:102
 msgid "Tuner"
-msgstr ""
+msgstr "Tuner"
 
 #: src/bz-flathub-category.c:103
 msgid "TV"
-msgstr ""
+msgstr "TV"
 
 #: src/bz-flathub-category.c:108
 msgid "Emulation"
-msgstr ""
+msgstr "Emulering"
 
 #: src/bz-flathub-category.c:109
 msgid "Action"
-msgstr ""
+msgstr "Handling"
 
 #: src/bz-flathub-category.c:110
 msgid "Adventure"
-msgstr ""
+msgstr "Eventyr"
 
 #: src/bz-flathub-category.c:111
 msgid "Arcade"
-msgstr ""
+msgstr "Arkade"
 
 #: src/bz-flathub-category.c:112
 msgid "Blocks"
-msgstr ""
+msgstr "Blokker"
 
 #: src/bz-flathub-category.c:113
 msgid "Board"
-msgstr ""
+msgstr "Tavle"
 
 #: src/bz-flathub-category.c:114
 msgid "Card"
-msgstr ""
+msgstr "Kort"
 
 #: src/bz-flathub-category.c:115
 msgid "Kids"
-msgstr ""
+msgstr "Barn"
 
 #: src/bz-flathub-category.c:116
 msgid "Logic"
-msgstr ""
+msgstr "Logikk"
 
 #: src/bz-flathub-category.c:117
 msgid "Role Playing"
-msgstr ""
+msgstr "Rollespill"
 
 #: src/bz-flathub-category.c:118
 msgid "Shooter"
-msgstr ""
+msgstr "Skytespill"
 
 #: src/bz-flathub-category.c:119
 msgid "Simulation"
-msgstr ""
+msgstr "Simulering"
 
 #: src/bz-flathub-category.c:120
 msgid "Sports"
-msgstr ""
+msgstr "Sport"
 
 #: src/bz-flathub-category.c:121
 msgid "Strategy"
-msgstr ""
+msgstr "Strategi"
 
 #: src/bz-flathub-category.c:126
 msgid "Browsers"
-msgstr ""
+msgstr "Nettlesere"
 
 #: src/bz-flathub-category.c:127
 msgid "Chat"
-msgstr ""
+msgstr "Chat"
 
 #: src/bz-flathub-category.c:128
 msgid "Mail"
-msgstr ""
+msgstr "E-post"
 
 #: src/bz-flathub-category.c:129
 msgid "File Sharing"
-msgstr ""
+msgstr "Fildeling"
 
 #: src/bz-flathub-category.c:134
 msgid "Audio & Video"
-msgstr ""
+msgstr "Lyd og video"
 
 #: src/bz-flathub-category.c:134
 msgid "Media"
-msgstr ""
+msgstr "Medier"
 
 #: src/bz-flathub-category.c:134
 msgid "More Audio & Video"
-msgstr ""
+msgstr "Mer lyd og video"
 
 #: src/bz-flathub-category.c:135
 msgid "Developer Tools"
-msgstr ""
+msgstr "Utviklingsverktøy"
 
 #: src/bz-flathub-category.c:135
 msgid "Develop"
-msgstr ""
+msgstr "Utvikling"
 
 #: src/bz-flathub-category.c:135
 msgid "More Developer Tools"
-msgstr ""
+msgstr "Flere utviklingsverktøy"
 
 #: src/bz-flathub-category.c:136
 msgid "Education"
-msgstr ""
+msgstr "Utdanning"
 
 #: src/bz-flathub-category.c:136
 msgid "Learn"
-msgstr ""
+msgstr "Lær"
 
 #: src/bz-flathub-category.c:136
 msgid "More Education"
-msgstr ""
+msgstr "Mer utdanning"
 
 #: src/bz-flathub-category.c:137
 msgid "Gaming"
-msgstr ""
+msgstr "Spill"
 
 #: src/bz-flathub-category.c:137
 msgid "Play"
-msgstr ""
+msgstr "Spill av"
 
 #: src/bz-flathub-category.c:137
 msgid "More Gaming"
-msgstr ""
+msgstr "Mer spill"
 
 #: src/bz-flathub-category.c:138
 msgid "Graphics & Photography"
-msgstr ""
+msgstr "Grafikk og fotografi"
 
 #: src/bz-flathub-category.c:138
 msgid "Create"
-msgstr ""
+msgstr "Opprett"
 
 #: src/bz-flathub-category.c:138
 msgid "More Graphics & Photography"
-msgstr ""
+msgstr "Mer grafikk og fotografi"
 
 #: src/bz-flathub-category.c:139
 msgid "Networking"
-msgstr ""
+msgstr "Nettverk"
 
 #: src/bz-flathub-category.c:139
 msgid "Internet"
-msgstr ""
+msgstr "Internett"
 
 #: src/bz-flathub-category.c:139
 msgid "More Networking"
-msgstr ""
+msgstr "Mer nettverk"
 
 #: src/bz-flathub-category.c:140
 msgid "Productivity"
-msgstr ""
+msgstr "Produktivitet"
 
 #: src/bz-flathub-category.c:140
 msgid "Work"
-msgstr ""
+msgstr "Arbeid"
 
 #: src/bz-flathub-category.c:140
 msgid "More Productivity"
-msgstr ""
+msgstr "Mer produktivitet"
 
 #: src/bz-flathub-category.c:141
 msgid "Science"
-msgstr ""
+msgstr "Vitenskap"
 
 #: src/bz-flathub-category.c:141
 msgid "More Science"
-msgstr ""
+msgstr "Mer vitenskap"
 
 #: src/bz-flathub-category.c:142
 msgid "System"
-msgstr ""
+msgstr "System"
 
 #: src/bz-flathub-category.c:142
 msgid "More System"
-msgstr ""
+msgstr "Mer system"
 
 #: src/bz-flathub-category.c:143
 msgid "Utilities"
-msgstr ""
+msgstr "Verktøy"
 
 #: src/bz-flathub-category.c:143 src/bz-flathub-page.blp:436
 msgid "Tools"
-msgstr ""
+msgstr "Verktøy"
 
 #: src/bz-flathub-category.c:143
 msgid "More Utilities"
-msgstr ""
+msgstr "Flere verktøy"
 
 #: src/bz-flathub-category.c:144 src/bz-flathub-page.blp:106
 #: src/bz-flathub-page.blp:138
 msgid "Trending"
-msgstr ""
+msgstr "Trender"
 
 #: src/bz-flathub-category.c:144
 msgid "More Trending"
-msgstr ""
+msgstr "Flere trender"
 
 #: src/bz-flathub-category.c:145 src/bz-flathub-page.blp:112
 #: src/bz-flathub-page.blp:171
 msgid "Popular"
-msgstr ""
+msgstr "Populære"
 
 #: src/bz-flathub-category.c:145
 msgid "More Popular"
-msgstr ""
+msgstr "Flere populære"
 
 #: src/bz-flathub-category.c:146 src/bz-flathub-page.blp:160
 msgid "Recently Added"
-msgstr ""
+msgstr "Nylig lagt til"
 
 #: src/bz-flathub-category.c:146 src/bz-flathub-page.blp:118
 msgid "New"
-msgstr ""
+msgstr "Ny"
 
 #: src/bz-flathub-category.c:146
 msgid "More New"
-msgstr ""
+msgstr "Flere nye"
 
 #: src/bz-flathub-category.c:147 src/bz-flathub-page.blp:149
 msgid "Recently Updated"
-msgstr ""
+msgstr "Nylig oppdatert"
 
 #: src/bz-flathub-category.c:147 src/bz-flathub-page.blp:124
 msgid "Updated"
-msgstr ""
+msgstr "Oppdatert"
 
 #: src/bz-flathub-category.c:147
 msgid "More Updated"
-msgstr ""
+msgstr "Flere oppdaterte"
 
 #: src/bz-flathub-category.c:148
 msgid "Mobile"
-msgstr ""
+msgstr "Mobil"
 
 #: src/bz-flathub-category.c:148
 msgid "More Mobile"
-msgstr ""
+msgstr "Flere mobilprogrammer"
 
 #: src/bz-flathub-category.c:149
 msgid "Adwaita"
-msgstr ""
+msgstr "Adwaita"
 
 #: src/bz-flathub-category.c:149
 msgid "More Adwaita"
-msgstr ""
+msgstr "Flere Adwaita-programmer"
 
 #: src/bz-flathub-category.c:150
 msgid "KDE Apps"
-msgstr ""
+msgstr "KDE-programmer"
 
 #: src/bz-flathub-category.c:150
 msgid "More KDE Apps"
-msgstr ""
+msgstr "Flere KDE-programmer"
 
 #: src/bz-flathub-category.c:151 src/bz-flathub-page.blp:418
 msgid "Games"
-msgstr ""
+msgstr "Spill"
 
 #: src/bz-flathub-category.c:151 src/bz-flathub-page.blp:475
 msgid "More Games"
-msgstr ""
+msgstr "Flere spill"
 
 #: src/bz-flathub-category.c:152 src/bz-flathub-page.blp:424
 msgid "Emulators"
-msgstr ""
+msgstr "Emulatorer"
 
 #: src/bz-flathub-category.c:152
 msgid "More Emulators"
-msgstr ""
+msgstr "Flere emulatorer"
 
 #: src/bz-flathub-category.c:153 src/bz-flathub-page.blp:430
 msgid "Launchers"
-msgstr ""
+msgstr "Oppstartsprogrammer"
 
 #: src/bz-flathub-category.c:153
 msgid "More Game Launchers"
-msgstr ""
+msgstr "Flere oppstartsprogrammer for spill"
 
 #: src/bz-flathub-category.c:154
 msgid "Game Tools"
-msgstr ""
+msgstr "Spillverktøy"
 
 #: src/bz-flathub-category.c:154
 msgid "More Game Tools"
-msgstr ""
+msgstr "Flere spillverktøy"
 
 #: src/bz-flathub-curated-section.vala:41
 msgid "New Year, New Workflows"
-msgstr ""
+msgstr "Nytt år, nye arbeidsflyter"
 
 #: src/bz-flathub-curated-section.vala:41
 msgid "Apps to take notes, track tasks, and make plans"
-msgstr ""
+msgstr "Programmer for å ta notater, følge oppgaver og lage planer"
 
 #: src/bz-flathub-curated-section.vala:42
 msgid "Staff Picks"
-msgstr ""
+msgstr "Utvalgt av redaksjonen"
 
 #: src/bz-flathub-curated-section.vala:42
 msgid "Apps we love right now"
-msgstr ""
+msgstr "Programmer vi elsker akkurat nå"
 
 #: src/bz-flathub-curated-section.vala:43
 msgid "Get Creative"
-msgstr ""
+msgstr "Vær kreativ"
 
 #: src/bz-flathub-curated-section.vala:43
 msgid "Essential apps for drawing, editing photos, and digital design"
-msgstr ""
+msgstr "Viktige programmer for tegning, bilderedigering og digital design"
 
 #: src/bz-flathub-curated-section.vala:44
 msgid "Build Native Apps"
-msgstr ""
+msgstr "Bygg innfødte programmer"
 
 #: src/bz-flathub-curated-section.vala:44
 msgid "Develop apps that feel at home on your system"
-msgstr ""
+msgstr "Utvikle programmer som føles hjemme i systemet ditt"
 
 #: src/bz-flathub-curated-section.vala:45
 msgid "Stay in Touch"
-msgstr ""
+msgstr "Hold kontakten"
 
 #: src/bz-flathub-curated-section.vala:45
 msgid "Essential collaboration and communication apps"
-msgstr ""
+msgstr "Viktige programmer for samarbeid og kommunikasjon"
 
 #: src/bz-flathub-curated-section.vala:46
 msgid "Ready for Vacations"
-msgstr ""
+msgstr "Klar for ferie"
 
 #: src/bz-flathub-curated-section.vala:46
 msgid "Maps, transit, weather, and trip planning apps"
-msgstr ""
+msgstr "Programmer for kart, kollektivtrafikk, vær og reiseplanlegging"
 
 #: src/bz-flathub-curated-section.vala:47
 msgid "Smarter Every Day"
-msgstr ""
+msgstr "Smartere hver dag"
 
 #: src/bz-flathub-curated-section.vala:47
 msgid "Apps to help you study, research, and write"
-msgstr ""
+msgstr "Programmer som hjelper deg å studere, forske og skrive"
 
 #: src/bz-flathub-curated-section.vala:48
 msgid "Get Cozy"
-msgstr ""
+msgstr "Gjør det koselig"
 
 #: src/bz-flathub-curated-section.vala:48
 msgid "Great apps for reading, watching movies, and playing games"
-msgstr ""
+msgstr "Gode programmer for lesing, filmer og spill"
 
 #: src/bz-flathub-curated-section.vala:49
 msgid "Web Developer Essentials"
-msgstr ""
+msgstr "Viktige programmer for webutviklere"
 
 #: src/bz-flathub-curated-section.vala:49
 msgid "Making websites is more fun with these apps"
-msgstr ""
+msgstr "Å lage nettsider er morsommere med disse programmene"
 
 #: src/bz-flathub-curated-section.vala:50
 msgid "Take Better Notes"
-msgstr ""
+msgstr "Ta bedre notater"
 
 #: src/bz-flathub-curated-section.vala:50
 msgid "Find your new favorite note taking tool"
-msgstr ""
+msgstr "Finn ditt nye favorittverktøy for notater"
 
 #: src/bz-flathub-curated-section.vala:51
 msgid "Get Focused"
-msgstr ""
+msgstr "Bli fokusert"
 
 #: src/bz-flathub-curated-section.vala:51
 msgid "Great apps for task management"
-msgstr ""
+msgstr "Gode programmer for oppgavehåndtering"
 
 #: src/bz-flathub-curated-section.vala:52
 msgid "Make Some Noise"
-msgstr ""
+msgstr "Lag litt støy"
 
 #: src/bz-flathub-curated-section.vala:52
 msgid "Apps for creating and producing music"
-msgstr ""
+msgstr "Programmer for å lage og produsere musikk"
 
 #: src/bz-flathub-curated-section.vala:53
 msgid "Get To Work"
-msgstr ""
+msgstr "Kom i gang"
 
 #: src/bz-flathub-curated-section.vala:53
 msgid "Essential office apps"
-msgstr ""
+msgstr "Viktige kontorprogrammer"
 
 #: src/bz-flathub-page.blp:22
 msgid "Flathub Not Added"
-msgstr ""
+msgstr "Flathub er ikke lagt til"
 
 #: src/bz-flathub-page.blp:23
 msgid "The Flathub remote was not found on any of your Flatpak installations"
-msgstr ""
+msgstr "Flathub-kilden ble ikke funnet i noen av Flatpak-installasjonene dine"
 
 #: src/bz-flathub-page.blp:32
 msgid "Can't Reach Flathub"
-msgstr ""
+msgstr "Kan ikke nå Flathub"
 
 #: src/bz-flathub-page.blp:33
 msgid "You can still manage and search for apps."
-msgstr ""
+msgstr "Du kan fortsatt administrere og søke etter programmer."
 
 #: src/bz-flathub-page.blp:39
 msgid "Search Apps"
-msgstr ""
+msgstr "Søk etter programmer"
 
 #: src/bz-flathub-page.blp:50
 msgid "Reconnect"
-msgstr ""
+msgstr "Koble til på nytt"
 
 #: src/bz-flathub-page.blp:204
 msgid "App of the Day"
-msgstr ""
+msgstr "Dagens program"
 
 #: src/bz-flathub-page.blp:267
 msgid "On the Go"
-msgstr ""
+msgstr "Underveis"
 
 #: src/bz-flathub-page.blp:279
 msgid "Apps for your Linux phones and tablets"
-msgstr ""
+msgstr "Programmer for Linux-telefoner og -nettbrett"
 
 #: src/bz-flathub-page.blp:290 src/bz-flathub-page.blp:322
 msgid "More Mobile Apps"
-msgstr ""
+msgstr "Flere mobilprogrammer"
 
 #: src/bz-flathub-page.blp:380
 msgid "We​ ♥​ Games"
-msgstr ""
+msgstr "Vi ♥ spill"
 
 #: src/bz-flathub-page.blp:393
 msgid "Games and apps to run your favorite titles"
-msgstr ""
+msgstr "Spill og programmer for å kjøre dine favorittspill"
 
 #: src/bz-full-view.blp:93
 msgid ""
 "This is a local preview, some details may differ from the published listing"
 msgstr ""
+"Dette er en lokal forhåndsvisning, og noen detaljer kan avvike fra den "
+"publiserte oppføringen"
 
 #: src/bz-full-view.blp:96
 msgid "Preview Store Appearance"
-msgstr ""
+msgstr "Forhåndsvis utseendet i butikken"
 
 #: src/bz-full-view.blp:222
 msgid "_Support"
-msgstr ""
+msgstr "_Støtt"
 
 #: src/bz-full-view.blp:455
 msgid ""
 "This app uses a runtime that no longer receives updates or security fixes. "
 "It may become unsafe to use."
 msgstr ""
+"Dette programmet bruker en kjøretid som ikke lenger mottar oppdateringer "
+"eller sikkerhetsrettelser. Det kan bli utrygt å bruke."
 
 #: src/bz-full-view.blp:533
 msgid "Trash Data"
-msgstr ""
+msgstr "Slett data"
 
 #: src/bz-full-view.blp:630
 msgid "Add-ons"
-msgstr ""
+msgstr "Tillegg"
 
 #: src/bz-full-view.blp:665
 msgid "More Add-Ons"
-msgstr ""
+msgstr "Flere tillegg"
 
 #: src/bz-full-view.blp:676
 msgid "Links"
-msgstr ""
+msgstr "Koblinger"
 
 #: src/bz-full-view.blp:707
 msgid "Similar Apps"
-msgstr ""
+msgstr "Lignende programmer"
 
 #: src/bz-full-view.c:184
 msgid "No URL"
-msgstr ""
+msgstr "Ingen nettadresse"
 
 #: src/bz-full-view.c:202
 msgid ""
 "This app has a FLOSS license, meaning the source code can be audited for "
 "safety."
 msgstr ""
+"Dette programmet har en FLOSS-lisens, noe som betyr at kildekoden kan "
+"kontrolleres for sikkerhet."
 
 #: src/bz-full-view.c:203
 msgid ""
 "This app has a proprietary license, meaning the source code is developed "
 "privately and cannot be audited by an independent third party."
 msgstr ""
+"Dette programmet har en proprietær lisens, noe som betyr at kildekoden "
+"utvikles privat og ikke kan kontrolleres av en uavhengig tredjepart."
 
 #: src/bz-full-view.c:210
 msgid "Other Apps From This Developer"
-msgstr ""
+msgstr "Andre programmer fra denne utvikleren"
 
 #: src/bz-full-view.c:211
 #, c-format
 msgid "Other Apps From %s"
-msgstr ""
+msgstr "Andre programmer fra %s"
 
 #: src/bz-full-view.c:226
 #, c-format
 msgid "%s is not installed, but it still has <b>%s</b> of data present."
-msgstr ""
+msgstr "%s er ikke installert, men det finnes fortsatt <b>%s</b> med data."
 
 #: src/bz-full-view.c:309
 #, c-format
 msgid "Apps by %s"
-msgstr ""
+msgstr "Programmer fra %s"
 
 #: src/bz-full-view.c:311
 msgid "Apps by This Developer"
-msgstr ""
+msgstr "Programmer fra denne utvikleren"
 
 #: src/bz-full-view.c:313
 #, c-format
 msgid "%d Application"
 msgid_plural "%d Applications"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d program"
+msgstr[1] "%d programmer"
 
 #: src/bz-full-view.c:468 src/bz-user-data-tile.c:160
 msgid "Failed to Remove User Data"
-msgstr ""
+msgstr "Kunne ikke fjerne brukerdata"
 
 #: src/bz-hardware-support-dialog.blp:7 src/bz-hardware-support-dialog.blp:31
 msgid "Hardware Support"
-msgstr ""
+msgstr "Maskinvarestøtte"
 
 #: src/bz-hardware-support-dialog.c:62
 msgid "Keyboard support"
-msgstr ""
+msgstr "Tastaturstøtte"
 
 #: src/bz-hardware-support-dialog.c:64
 msgid "Requires keyboards"
-msgstr ""
+msgstr "Krever tastaturer"
 
 #: src/bz-hardware-support-dialog.c:65
 msgid "Recommends keyboards"
-msgstr ""
+msgstr "Anbefaler tastaturer"
 
 #: src/bz-hardware-support-dialog.c:66
 msgid "Supports keyboards"
-msgstr ""
+msgstr "Støtter tastaturer"
 
 #: src/bz-hardware-support-dialog.c:67
 msgid "Unknown support for keyboards"
-msgstr ""
+msgstr "Ukjent støtte for tastaturer"
 
 #: src/bz-hardware-support-dialog.c:69
 msgid "Mouse support"
-msgstr ""
+msgstr "Musestøtte"
 
 #: src/bz-hardware-support-dialog.c:71
 msgid "Requires mice or pointing devices"
-msgstr ""
+msgstr "Krever mus eller pekeenheter"
 
 #: src/bz-hardware-support-dialog.c:72
 msgid "Recommends mice or pointing devices"
-msgstr ""
+msgstr "Anbefaler mus eller pekeenheter"
 
 #: src/bz-hardware-support-dialog.c:73
 msgid "Supports mice or pointing devices"
-msgstr ""
+msgstr "Støtter mus eller pekeenheter"
 
 #: src/bz-hardware-support-dialog.c:74
 msgid "Unknown support for mice or pointing devices"
-msgstr ""
+msgstr "Ukjent støtte for mus eller pekeenheter"
 
 #: src/bz-hardware-support-dialog.c:76
 msgid "Touchscreen support"
-msgstr ""
+msgstr "Støtte for berøringsskjerm"
 
 #: src/bz-hardware-support-dialog.c:78
 msgid "Requires touchscreens"
-msgstr ""
+msgstr "Krever berøringsskjermer"
 
 #: src/bz-hardware-support-dialog.c:79
 msgid "Recommends touchscreens"
-msgstr ""
+msgstr "Anbefaler berøringsskjermer"
 
 #: src/bz-hardware-support-dialog.c:80
 msgid "Supports touchscreens"
-msgstr ""
+msgstr "Støtter berøringsskjermer"
 
 #: src/bz-hardware-support-dialog.c:81
 msgid "Unknown support for touchscreens"
-msgstr ""
+msgstr "Ukjent støtte for berøringsskjermer"
 
 #: src/bz-hardware-support-dialog.c:160
 msgid "Mobile support"
-msgstr ""
+msgstr "Mobilstøtte"
 
 #: src/bz-hardware-support-dialog.c:161
 msgid "Works on mobile devices"
-msgstr ""
+msgstr "Fungerer på mobile enheter"
 
 #: src/bz-hardware-support-dialog.c:161
 msgid "May not work well on mobile devices"
-msgstr ""
+msgstr "Fungerer kanskje ikke godt på mobile enheter"
 
 #: src/bz-hardware-support-dialog.c:166
 msgid "Desktop support"
-msgstr ""
+msgstr "Skrivebordsstøtte"
 
 #: src/bz-hardware-support-dialog.c:167
 msgid "Works well on large screens"
-msgstr ""
+msgstr "Fungerer godt på store skjermer"
 
 #: src/bz-hardware-support-dialog.c:201
 #, c-format
 msgid "%s works best on specific hardware"
-msgstr ""
+msgstr "%s fungerer best på spesifikk maskinvare"
 
 #: src/bz-hardware-support-dialog.c:209
 #, c-format
 msgid "%s works on most devices"
-msgstr ""
+msgstr "%s fungerer på de fleste enheter"
 
 #: src/bz-inspector.blp:22
 msgid "Inspector Menu"
@@ -1766,146 +1792,146 @@ msgstr ""
 
 #: src/bz-install-controls.blp:58
 msgid "_Open"
-msgstr ""
+msgstr "_Åpne"
 
 #: src/bz-install-controls.blp:72 src/bz-install-controls.blp:126
 msgid "Uninstall Application"
-msgstr ""
+msgstr "Avinstaller program"
 
 #: src/bz-install-controls.blp:82 src/bz-transaction-dialog.c:201
 msgid "_Remove"
-msgstr ""
+msgstr "Fje_rn"
 
 #: src/bz-install-controls.blp:114 src/bz-updates-card.c:168
 #: src/bz-updates-card.c:187
 msgid "Update"
-msgstr ""
+msgstr "Oppdater"
 
 #: src/bz-install-controls.blp:136 src/bz-installed-tile.blp:107
 msgid "Remove"
-msgstr ""
+msgstr "Fjern"
 
 #: src/bz-install-controls.c:669
 #, c-format
 msgid "Install %s from %s"
-msgstr ""
+msgstr "Installer %s fra %s"
 
 #: src/bz-install-controls.c:671
 #, c-format
 msgid "Install %s"
-msgstr ""
+msgstr "Installer %s"
 
 #: src/bz-install-controls.wdgt:32
 msgctxt "Install Controls"
 msgid "Cancel"
-msgstr ""
+msgstr "Avbryt"
 
 #: src/bz-install-controls.wdgt:35
 msgctxt "Install Controls"
 msgid "Cancelling"
-msgstr ""
+msgstr "Avbryter"
 
 #: src/bz-installed-tile.blp:78
 msgid "Donate"
-msgstr ""
+msgstr "Doner"
 
 #: src/bz-library-page.blp:17
 msgid "Search installed apps"
-msgstr ""
+msgstr "Søk i installerte programmer"
 
 #: src/bz-library-page.blp:32
 msgid "No Apps Found"
-msgstr ""
+msgstr "Fant ingen programmer"
 
 #: src/bz-library-page.blp:49
 msgid "Search Store Instead"
-msgstr ""
+msgstr "Søk i butikken i stedet"
 
 #: src/bz-library-page.blp:86
 msgid "Pending Updates"
-msgstr ""
+msgstr "Ventende oppdateringer"
 
 #: src/bz-library-page.blp:113
 msgid "Downloads"
-msgstr ""
+msgstr "Nedlastinger"
 
 #: src/bz-library-page.blp:156
 msgid "Recently Uninstalled"
-msgstr ""
+msgstr "Nylig avinstallert"
 
 #: src/bz-library-page.blp:207
 msgid "Clear Finished Tasks"
-msgstr ""
+msgstr "Tøm fullførte oppgaver"
 
 #: src/bz-library-page.blp:234
 msgid "Sort Options"
-msgstr ""
+msgstr "Sorteringsalternativer"
 
 #: src/bz-library-page.blp:293
 msgid "Sort By"
-msgstr ""
+msgstr "Sorter etter"
 
 #: src/bz-library-page.blp:307
 msgid "Name"
-msgstr ""
+msgstr "Navn"
 
 #: src/bz-library-page.blp:313
 msgid "Size"
-msgstr ""
+msgstr "Størrelse"
 
 #: src/bz-library-page.c:181
 #, c-format
 msgid "No matches found for \"%s\" in the list of installed apps"
-msgstr ""
+msgstr "Fant ingen treff for «%s» i listen over installerte programmer"
 
 #: src/bz-library-page.c:194 src/bz-updates-card.c:437
 #, c-format
 msgid "%u Available Update"
 msgid_plural "%u Available Updates"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%u tilgjengelig oppdatering"
+msgstr[1] "%u tilgjengelige oppdateringer"
 
 #: src/bz-library-page.c:204
 #, c-format
 msgid "%u Installed App"
 msgid_plural "%u Installed Apps"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%u installert program"
+msgstr[1] "%u installerte programmer"
 
 #: src/bz-library-page.c:629 src/bz-search-page.c:820
 msgid "No applications found"
-msgstr ""
+msgstr "Fant ingen programmer"
 
 #: src/bz-library-page.c:629 src/bz-search-page.c:822
 #, c-format
 msgid "One application found"
 msgid_plural "%u applications found"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ett program funnet"
+msgstr[1] "%u programmer funnet"
 
 #: src/bz-license-dialog.blp:87
 msgid "Get Involved"
-msgstr ""
+msgstr "Bli med"
 
 #: src/bz-license-dialog.blp:114
 msgid "Learn More"
-msgstr ""
+msgstr "Lær mer"
 
 #: src/bz-license-dialog.c:127
 msgid "Unknown License"
-msgstr ""
+msgstr "Ukjent lisens"
 
 #: src/bz-license-dialog.c:130
 msgid "Community Built"
-msgstr ""
+msgstr "Bygget av fellesskapet"
 
 #: src/bz-license-dialog.c:133 src/context-tile-callbacks.c:296
 msgid "Proprietary"
-msgstr ""
+msgstr "Proprietær"
 
 #: src/bz-license-dialog.c:135 src/context-tile-callbacks.c:298
 msgid "Special License"
-msgstr ""
+msgstr "Spesiell lisens"
 
 #: src/bz-license-dialog.c:203
 msgid ""
@@ -1913,25 +1939,40 @@ msgid ""
 "\n"
 "You can participate and help make it even better."
 msgstr ""
+"Dette programmet utvikles åpent av et internasjonalt fellesskap.\n"
+"\n"
+"Du kan delta og bidra til å gjøre det enda bedre."
 
 #: src/bz-license-dialog.c:206
 msgid "The license of this app is not known"
-msgstr ""
+msgstr "Lisensen for dette programmet er ukjent"
 
 #: src/bz-license-dialog.c:212
 #, c-format
 msgid ""
-"This app is developed in the open by an international community, and released under the %s license.\n"
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
 "\n"
 "You can participate and help make it even better."
 msgstr ""
+"Dette programmet utvikles åpent av et internasjonalt fellesskap og er utgitt "
+"under lisensen %s.\n"
+"\n"
+"Du kan delta og bidra til å gjøre det enda bedre."
 
 #: src/bz-license-dialog.c:220
 msgid ""
-"This app is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
 "\n"
 "You may or may not be able to contribute to this app."
 msgstr ""
+"Dette programmet utvikles ikke åpent, så bare utviklerne vet hvordan det "
+"fungerer. Det kan være utrygt på måter som er vanskelige å oppdage, og det "
+"kan endres uten kontroll.\n"
+"\n"
+"Det er kanskje mulig for deg å bidra til dette programmet, eller ikke."
 
 #: src/bz-license-dialog.c:226
 #, c-format
@@ -1940,431 +1981,456 @@ msgid ""
 "\n"
 "You may or may not be able to contribute to this app."
 msgstr ""
+"Dette programmet er utviklet under den spesielle lisensen %s.\n"
+"\n"
+"Det er kanskje mulig for deg å bidra til dette programmet, eller ikke."
 
 #: src/bz-license-dialog.c:346 src/bz-license-dialog.c:365
 #: src/bz-safety-dialog.blp:103
 msgid "License"
-msgstr ""
+msgstr "Lisens"
 
 #: src/bz-login-page.blp:6 src/bz-login-page.blp:45
 msgid "Connect to Flathub"
-msgstr ""
+msgstr "Koble til Flathub"
 
 #: src/bz-login-page.blp:35
 msgid "Something Went Wrong"
-msgstr ""
+msgstr "Noe gikk galt"
 
 #: src/bz-login-page.blp:46
 msgid "Log in to sync your favorited apps across devices"
 msgstr ""
+"Logg inn for å synkronisere de favorittmerkede programmene dine på tvers av "
+"enheter"
 
 #: src/bz-login-page.blp:113
 msgid "Finish"
-msgstr ""
+msgstr "Fullfør"
 
 #: src/bz-login-page.c:665
 #, c-format
 msgid "Hello, %s!"
-msgstr ""
+msgstr "Hei, %s!"
 
 #: src/bz-metainfo-preview.c:105
 msgid "Add Icon to Metainfo Preview?"
-msgstr ""
+msgstr "Legge til ikon i forhåndsvisning av metainfo?"
 
 #: src/bz-metainfo-preview.c:108
 msgid ""
 "Metainfo files don't include app icons by themselves. Would you like to "
 "select one manually?"
 msgstr ""
+"Metainfo-filer inkluderer ikke programikoner av seg selv. Vil du velge ett "
+"manuelt?"
 
 #: src/bz-metainfo-preview.c:111
 msgid "Skip"
-msgstr ""
+msgstr "Hopp over"
 
 #: src/bz-metainfo-preview.c:112 src/bz-metainfo-preview.c:163
 msgid "Select Icon"
-msgstr ""
+msgstr "Velg ikon"
 
 #: src/bz-metainfo-preview.c:166
 msgid "Image Files"
-msgstr ""
+msgstr "Bildefiler"
 
 #: src/bz-other-sources-list.vala:52
 msgid "User"
-msgstr ""
+msgstr "Bruker"
 
 #: src/bz-other-sources-list.vala:55
 msgid "Beta"
-msgstr ""
+msgstr "Beta"
 
 #: src/bz-other-sources-list.vala:58
 msgid "End-Of-Life"
-msgstr ""
+msgstr "Slutt på livssyklus"
 
 #. Translators: As in, "1 Install" / "100 Installs"
 #: src/bz-other-sources-list.vala:76 src/bz-world-map.c:604
 msgid "Install"
 msgid_plural "Installs"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Installering"
+msgstr[1] "Installeringer"
 
 #: src/bz-preferences-dialog.blp:19
 msgid "Preferences"
-msgstr ""
+msgstr "Innstillinger"
 
 #: src/bz-preferences-dialog.blp:25
-msgid ""
-"Network connection is metered — automatic store data refresh is paused"
+msgid "Network connection is metered — automatic store data refresh is paused"
 msgstr ""
+"Nettverkstilkoblingen er målt. Automatisk oppdatering av butikkdata er satt "
+"på pause"
 
-#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:244
-#: src/bz-window.blp:255
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:244 src/bz-window.blp:255
 msgid "Refresh Manually"
-msgstr ""
+msgstr "Oppdater manuelt"
 
 #: src/bz-preferences-dialog.blp:31
 msgid "App Updates"
-msgstr ""
+msgstr "Programoppdateringer"
 
 #: src/bz-preferences-dialog.blp:33
 msgid ""
 "Auto-updates will pause on metered networks or when power saving is on to "
 "save data and battery."
 msgstr ""
+"Automatiske oppdateringer settes på pause på målte nettverk, eller når "
+"strømsparing er på, for å spare data og batteri."
 
 #: src/bz-preferences-dialog.blp:36
 msgid "_Automatic"
-msgstr ""
+msgstr "_Automatisk"
 
 #: src/bz-preferences-dialog.blp:37
 msgid "Automatically check for and download app updates"
-msgstr ""
+msgstr "Se etter og last ned programoppdateringer automatisk"
 
 #: src/bz-preferences-dialog.blp:49
 msgid "_Manual"
-msgstr ""
+msgstr "_Manuell"
 
 #: src/bz-preferences-dialog.blp:50
 msgid "Checking for and downloading app updates must be done manually"
-msgstr ""
+msgstr "Søk etter og last ned programoppdateringer må gjøres manuelt"
 
 #: src/bz-preferences-dialog.blp:69
 msgid "Automatic Update _Notifications"
-msgstr ""
+msgstr "Varsler om automatiske _oppdateringer"
 
 #: src/bz-preferences-dialog.blp:70
 msgid "Notify when updates have been automatically installed"
-msgstr ""
+msgstr "Varsle når oppdateringer er installert automatisk"
 
 #: src/bz-preferences-dialog.blp:75
 msgid "Content Filters"
-msgstr ""
+msgstr "Innholdsfiltre"
 
 #: src/bz-preferences-dialog.blp:78
 msgid "_Free Software Only"
-msgstr ""
+msgstr "Bare _fri programvare"
 
 #: src/bz-preferences-dialog.blp:79
 msgid "Hide proprietary apps when browsing and searching"
-msgstr ""
+msgstr "Skjul proprietære programmer når du blar og søker"
 
 #: src/bz-preferences-dialog.blp:84
 msgid "F_lathub Results Only"
-msgstr ""
+msgstr "Bare resultater fra F_lathub"
 
 #: src/bz-preferences-dialog.blp:85
 msgid "Limit search and browse results to apps only available on Flathub"
 msgstr ""
+"Begrens søk- og blaresultater til programmer som bare finnes på Flathub"
 
 #: src/bz-preferences-dialog.blp:90
 msgid "_Verified Results Only"
-msgstr ""
+msgstr "Bare _verifiserte resultater"
 
 #: src/bz-preferences-dialog.blp:91
 msgid "Hide results that are not verified on Flathub"
-msgstr ""
+msgstr "Skjul resultater som ikke er verifisert på Flathub"
 
 #: src/bz-preferences-dialog.blp:96
 msgid "Hide _End-of-Life Apps"
-msgstr ""
+msgstr "Skjul programmer ved _slutt av livssyklus"
 
 #: src/bz-preferences-dialog.blp:97
 msgid "Hide apps which are no longer supported by their developers"
-msgstr ""
+msgstr "Skjul programmer som ikke lenger støttes av utviklerne"
 
 #: src/bz-preferences-dialog.blp:103
 msgid "Progress Bar Theme"
-msgstr ""
+msgstr "Fargetema for fremdriftslinje"
 
 #: src/bz-preferences-dialog.c:42
 msgid "Accent Color"
-msgstr ""
+msgstr "Aksentfarge"
 
 #: src/bz-preferences-dialog.c:43
 msgid "Pride Colors"
-msgstr ""
+msgstr "Stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:44
 msgid "Lesbian Pride Colors"
-msgstr ""
+msgstr "Lesbiske stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:45
 msgid "Male Homosexual Pride Colors"
-msgstr ""
+msgstr "Homofile menns stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:46
 msgid "Transgender Pride Colors"
-msgstr ""
+msgstr "Transkjønnede stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:47
 msgid "Nonbinary Pride Colors"
-msgstr ""
+msgstr "Ikke-binære stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:48
 msgid "Bisexual Pride Colors"
-msgstr ""
+msgstr "Biseksuelle stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:49
 msgid "Asexual Pride Colors"
-msgstr ""
+msgstr "Aseksuelle stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:50
 msgid "Pansexual Pride Colors"
-msgstr ""
+msgstr "Pansexuelle stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:51
 msgid "Aromantic Pride Colors"
-msgstr ""
+msgstr "Aromantiske stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:52
 msgid "Genderfluid Pride Colors"
-msgstr ""
+msgstr "Genderfluid stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:53
 msgid "Polysexual Pride Colors"
-msgstr ""
+msgstr "Polyseksuelle stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:54
 msgid "Omnisexual Pride Colors"
-msgstr ""
+msgstr "Omniseksuelle stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:55
 msgid "Aroace Pride Colors"
-msgstr ""
+msgstr "Aroace stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:56
 msgid "Agender Pride Colors"
-msgstr ""
+msgstr "Agender stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:57
 msgid "Genderqueer Pride Colors"
-msgstr ""
+msgstr "Genderqueer stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:58
 msgid "Intersex Pride Colors"
-msgstr ""
+msgstr "Interkjønnede stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:59
 msgid "Demigender Pride Colors"
-msgstr ""
+msgstr "Demigender stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:60
 msgid "Biromantic Pride Colors"
-msgstr ""
+msgstr "Biromantiske stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:61
 msgid "Disability Pride Colors"
-msgstr ""
+msgstr "Funksjonshemningsstolthetsfarger"
 
 #: src/bz-preferences-dialog.c:62
 msgid "Femboy Pride Colors"
-msgstr ""
+msgstr "Femboy stolthetsfarger"
 
 #: src/bz-preferences-dialog.c:63
 msgid "Neutrois Pride Colors"
-msgstr ""
+msgstr "Neutrois stolthetsfarger"
 
 #: src/bz-releases-dialog.blp:5 src/bz-updates-card.c:159
 msgid "Version History"
-msgstr ""
+msgstr "Versjonshistorikk"
 
 #: src/bz-releases-preview.blp:30
 msgid "_Version History"
-msgstr ""
+msgstr "_Versjonshistorikk"
 
 #. Translators: something happened less than a day ago
 #: src/bz-releases-list.c:120
 msgid "Today"
-msgstr ""
+msgstr "I dag"
 
 #. Translators: something happened more than a day ago but less than 2 days
 #. ago
 #: src/bz-releases-list.c:123
 msgid "Yesterday"
-msgstr ""
+msgstr "I går"
 
 #. Translators: something happened days ago
 #: src/bz-releases-list.c:126
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d dag siden"
+msgstr[1] "%d dager siden"
 
 #. Translators: something happened weeks ago
 #: src/bz-releases-list.c:129
 #, c-format
 msgid "%d week ago"
 msgid_plural "%d weeks ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d uke siden"
+msgstr[1] "%d uker siden"
 
 #. Translators: something happened months ago
 #: src/bz-releases-list.c:132
 #, c-format
 msgid "%d month ago"
 msgid_plural "%d months ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d måned siden"
+msgstr[1] "%d måneder siden"
 
 #. Translators: something happened years ago
 #: src/bz-releases-list.c:135
 #, c-format
 msgid "%d year ago"
 msgid_plural "%d years ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d år siden"
+msgstr[1] "%d år siden"
 
 #. TRANSLATORS: This is the date string with: day number, month name, year.
 #. i.e. "22 March 2026"
 #: src/bz-releases-list.c:153
 msgid "%e %B %Y"
-msgstr ""
+msgstr "%e. %B %Y"
 
 #: src/bz-releases-list.c:194
 #, c-format
 msgid "Version %s"
-msgstr ""
+msgstr "Versjon %s"
 
 #: src/bz-releases-list.c:249
 msgid "No details for this release"
-msgstr ""
+msgstr "Ingen detaljer for denne utgivelsen"
 
 #: src/bz-releases-list.c:262
 msgid "Get More Information"
-msgstr ""
+msgstr "Få mer informasjon"
 
 #: src/bz-rich-app-tile.blp:218
 msgid "Uninstall"
-msgstr ""
+msgstr "Avinstaller"
 
 #. Translators: If you can't find a short enough translation, use "/" to use
 #. an icon instead.
 #: src/bz-rich-app-tile.c:384
 msgid "Get"
-msgstr ""
+msgstr "Hent"
 
 #: src/bz-safety-dialog.blp:32 src/bz-safety-dialog.c:307
 #: src/safety-calculator.c:161
 msgid "Arbitrary Permissions"
-msgstr ""
+msgstr "Vilkårlige tillatelser"
 
 #: src/bz-safety-dialog.blp:49
 msgid ""
-"This app has a permission that indirectly allows it to grant itself <b>any other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
 "\n"
-"It can therefore do anything a privileged, non-sandboxed application can do, such as accessing all your files and connecting to the internet.\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
 "\n"
-"Viewing the other permissions may still give a better idea of what the app is likely to do."
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
 msgstr ""
+"Dette programmet har en tillatelse som indirekte gjør at det kan gi seg selv "
+"<b>enhver annen tillatelse det ønsker</b>, og dermed omgå Flatpak-"
+"sandkassen.\n"
+"\n"
+"Det kan derfor gjøre alt et privilegert program utenfor sandkassen kan "
+"gjøre, for eksempel få tilgang til alle filene dine og koble seg til "
+"internett.\n"
+"\n"
+"Å se de andre tillatelsene kan likevel gi en bedre idé om hva programmet "
+"sannsynligvis gjør."
 
 #: src/bz-safety-dialog.blp:53
 msgid "View Other Permissions"
-msgstr ""
+msgstr "Vis andre tillatelser"
 
 #. TRANSLATORS: short app safety rating label
 #: src/bz-safety-dialog.blp:81 src/context-tile-callbacks.c:409
 msgid "Safe"
-msgstr ""
+msgstr "Trygt"
 
 #: src/bz-safety-dialog.blp:114
 msgid "App ID"
-msgstr ""
+msgstr "Program-ID"
 
 #: src/bz-safety-dialog.blp:124
 msgid "SDK"
-msgstr ""
+msgstr "SDK"
 
 #: src/bz-safety-dialog.blp:157
 msgid ""
 "This app uses an outdated version of the software platform (SDK) and might "
 "contain bugs or security vulnerabilities which will not be fixed."
 msgstr ""
+"Dette programmet bruker en utdatert versjon av programvareplattformen (SDK) "
+"og kan inneholde feil eller sikkerhetshull som ikke vil bli rettet."
 
 #: src/bz-safety-dialog.c:293 src/bz-safety-dialog.c:326
 msgid "Safety"
-msgstr ""
+msgstr "Sikkerhet"
 
 #: src/bz-safety-dialog.c:386
 #, c-format
 msgid "%s is Safe"
-msgstr ""
+msgstr "%s er trygt"
 
 #: src/bz-safety-dialog.c:391
 #, c-format
 msgid "%s has no Unsafe Permissions"
-msgstr ""
+msgstr "%s har ingen utrygge tillatelser"
 
 #: src/bz-safety-dialog.c:396
 #, c-format
 msgid "%s is Probably Safe"
-msgstr ""
+msgstr "%s er trolig trygt"
 
 #: src/bz-safety-dialog.c:401
 #, c-format
 msgid "%s is Possibly Unsafe"
-msgstr ""
+msgstr "%s er muligens utrygt"
 
 #: src/bz-safety-dialog.c:406
 #, c-format
 msgid "%s is Unsafe"
-msgstr ""
+msgstr "%s er utrygt"
 
 #: src/bz-screenshot-page.blp:73
 msgid "Back"
-msgstr ""
+msgstr "Tilbake"
 
 #: src/bz-screenshot-page.blp:103
 msgid "Previous Screenshot"
-msgstr ""
+msgstr "Forrige skjermbilde"
 
 #: src/bz-screenshot-page.blp:113
 msgid "Next Screenshot"
-msgstr ""
+msgstr "Neste skjermbilde"
 
 #: src/bz-screenshot-page.blp:129
 msgid "Copy Image"
-msgstr ""
+msgstr "Kopier bilde"
 
 #: src/bz-screenshot-page.blp:192
 msgid "Reset View"
-msgstr ""
+msgstr "Tilbakestill visning"
 
 #: src/bz-screenshot-page.blp:203
 msgid "Zoom Out"
-msgstr ""
+msgstr "Zoom ut"
 
 #: src/bz-screenshot-page.blp:213
 msgid "Zoom In"
-msgstr ""
+msgstr "Zoom inn"
 
 #: src/bz-screenshots-carousel.blp:6
 msgid "Screenshots Carousel"
-msgstr ""
+msgstr "Karusell med skjermbilder"
 
 #: src/bz-screenshots-carousel.blp:104
 msgid "No Screenshots"
-msgstr ""
+msgstr "Ingen skjermbilder"
 
 #: src/bz-screenshots-carousel.blp:128
 msgid "Open Screenshot Viewer"
@@ -2373,73 +2439,73 @@ msgstr ""
 #: src/bz-screenshots-carousel.c:310
 #, c-format
 msgid "Screenshot %u %s"
-msgstr ""
+msgstr "Skjermbilde %u %s"
 
 #: src/bz-screenshots-carousel.c:312
 #, c-format
 msgid "Screenshot %u"
-msgstr ""
+msgstr "Skjermbilde %u"
 
 #: src/bz-search-bar.blp:47 src/bz-search-bar.blp:57
 msgid "Clear Search"
-msgstr ""
+msgstr "Tøm søk"
 
 #: src/bz-search-filter-popover.blp:18 src/bz-search-page.blp:66
 msgid "Filters"
-msgstr ""
+msgstr "Filtre"
 
 #: src/bz-search-filter-popover.blp:35
 msgid "_Verified"
-msgstr ""
+msgstr "_Verifisert"
 
 #: src/bz-search-filter-popover.blp:42
 msgid "_Free/Open"
-msgstr ""
+msgstr "_Fri/åpen"
 
 #: src/bz-search-filter-popover.blp:49
 msgid "Non-_EOL"
-msgstr ""
+msgstr "Ikke-_EOL"
 
 #: src/bz-search-filter-popover.blp:52
 msgid "Filter out End-of-Life apps"
-msgstr ""
+msgstr "Filtrer bort programmer ved slutt av livssyklus"
 
 #: src/bz-search-filter-popover.blp:57
 msgid "_Mobile Friendly"
-msgstr ""
+msgstr "_Mobilvennlig"
 
 #: src/bz-search-filter-popover.blp:64
 msgid "Categories"
-msgstr ""
+msgstr "Kategorier"
 
 #: src/bz-search-page.blp:45
 msgid "Search Apps, Games, Software"
-msgstr ""
+msgstr "Søk etter programmer, spill og programvare"
 
 #: src/bz-search-page.blp:52
 msgid "Search Filters"
-msgstr ""
+msgstr "Søkefiltre"
 
 #: src/bz-search-page.blp:171
 msgid "Browse Categories"
-msgstr ""
+msgstr "Bla gjennom kategorier"
 
 #: src/bz-search-page.blp:207
 msgid "Categories Unavailable"
-msgstr ""
+msgstr "Kategoriene er utilgjengelige"
 
 #: src/bz-search-page.blp:208
 msgid "Search for apps using the search bar above."
-msgstr ""
+msgstr "Søk etter programmer med søkefeltet ovenfor."
 
 #: src/bz-search-page.blp:326
 msgid "No Applications Found"
-msgstr ""
+msgstr "Fant ingen programmer"
 
 #: src/bz-search-page.c:253
 #, c-format
 msgid "No results found for \"%s\" in Flathub"
-msgstr ""
+msgstr "Fant ingen resultater for «%s» på Flathub"
 
 #. Translators: Search suggestion: the english text will be used for the
 #. search regardless of what you put here, so don't worry about the string
@@ -2447,7 +2513,7 @@ msgstr ""
 #. etc
 #: src/bz-search-pill-list.c:67
 msgid "Browser"
-msgstr ""
+msgstr "Nettleser"
 
 #. Translators: Search suggestion: the english text will be used for the
 #. search regardless of what you put here, so don't worry about the string
@@ -2455,7 +2521,7 @@ msgstr ""
 #. etc
 #: src/bz-search-pill-list.c:72
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #. Translators: Search suggestion: the english text will be used for the
 #. search regardless of what you put here, so don't worry about the string
@@ -2463,7 +2529,7 @@ msgstr ""
 #. etc
 #: src/bz-search-pill-list.c:82
 msgid "Office"
-msgstr ""
+msgstr "Kontorprogrammer"
 
 #. Translators: Search suggestion: the english text will be used for the
 #. search regardless of what you put here, so don't worry about the string
@@ -2471,7 +2537,7 @@ msgstr ""
 #. etc
 #: src/bz-search-pill-list.c:87
 msgid "PDF"
-msgstr ""
+msgstr "PDF"
 
 #. Translators: Search suggestion: the english text will be used for the
 #. search regardless of what you put here, so don't worry about the string
@@ -2479,7 +2545,7 @@ msgstr ""
 #. etc
 #: src/bz-search-pill-list.c:92
 msgid "Calendar"
-msgstr ""
+msgstr "Kalender"
 
 #. Translators: Search suggestion: the english text will be used for the
 #. search regardless of what you put here, so don't worry about the string
@@ -2487,7 +2553,7 @@ msgstr ""
 #. etc
 #: src/bz-search-pill-list.c:97
 msgid "Messaging"
-msgstr ""
+msgstr "Meldinger"
 
 #. Translators: Search suggestion: the english text will be used for the
 #. search regardless of what you put here, so don't worry about the string
@@ -2495,7 +2561,7 @@ msgstr ""
 #. etc
 #: src/bz-search-pill-list.c:102
 msgid "Paint"
-msgstr ""
+msgstr "Maling"
 
 #. Translators: Search suggestion: the english text will be used for the
 #. search regardless of what you put here, so don't worry about the string
@@ -2503,7 +2569,7 @@ msgstr ""
 #. etc
 #: src/bz-search-pill-list.c:107
 msgid "VPN"
-msgstr ""
+msgstr "VPN"
 
 #. Translators: Search suggestion: the english text will be used for the
 #. search regardless of what you put here, so don't worry about the string
@@ -2511,7 +2577,7 @@ msgstr ""
 #. etc
 #: src/bz-search-pill-list.c:112
 msgid "Torrent"
-msgstr ""
+msgstr "Torrent"
 
 #. Translators: Search suggestion: the english text will be used for the
 #. search regardless of what you put here, so don't worry about the string
@@ -2519,291 +2585,313 @@ msgstr ""
 #. etc
 #: src/bz-search-pill-list.c:117
 msgid "Emulator"
-msgstr ""
+msgstr "Emulator"
 
 #: src/bz-share-list.c:58
 msgctxt "Project URL Type"
 msgid "Flathub Page"
-msgstr ""
+msgstr "Flathub-side"
 
 #: src/bz-share-list.c:59
 msgctxt "Project URL Type"
 msgid "Project Website"
-msgstr ""
+msgstr "Prosjektets nettsted"
 
 #: src/bz-share-list.c:60
 msgctxt "Project URL Type"
 msgid "Issue Tracker"
-msgstr ""
+msgstr "Feilsporer"
 
 #: src/bz-share-list.c:61
 msgctxt "Project URL Type"
 msgid "FAQ"
-msgstr ""
+msgstr "Ofte stilte spørsmål"
 
 #: src/bz-share-list.c:62
 msgctxt "Project URL Type"
 msgid "Help"
-msgstr ""
+msgstr "Hjelp"
 
 #: src/bz-share-list.c:63
 msgctxt "Project URL Type"
 msgid "Donate"
-msgstr ""
+msgstr "Doner"
 
 #: src/bz-share-list.c:64
 msgctxt "Project URL Type"
 msgid "Translate"
-msgstr ""
+msgstr "Oversett"
 
 #: src/bz-share-list.c:65
 msgctxt "Project URL Type"
 msgid "Contact"
-msgstr ""
+msgstr "Kontakt"
 
 #: src/bz-share-list.c:66
 msgctxt "Project URL Type"
 msgid "Source Code"
-msgstr ""
+msgstr "Kildekode"
 
 #: src/bz-share-list.c:67
 msgctxt "Project URL Type"
 msgid "Contribute"
-msgstr ""
+msgstr "Bidra"
 
 #: src/bz-share-list.c:68
 msgctxt "Project URL Type"
 msgid "Manifest"
-msgstr ""
+msgstr "Manifest"
 
 #: src/bz-share-list.c:326
 msgid "Copy Link"
-msgstr ""
+msgstr "Kopier lenke"
 
 #. TRANSLATORS: page in the statistics dialog
 #: src/bz-stats-dialog.blp:28
 msgid "Timeline"
-msgstr ""
+msgstr "Tidslinje"
 
 #. TRANSLATORS: label prefix shown in graph tooltips, for example: "Installs:
 #. 42"
 #: src/bz-stats-dialog.blp:48
 msgid "Installs:"
-msgstr ""
+msgstr "Installeringer:"
 
 #. TRANSLATORS: page in the statistics dialog
 #: src/bz-stats-dialog.blp:58
 msgid "World"
-msgstr ""
+msgstr "Verden"
 
 #: src/bz-stats-dialog.blp:72
 msgid "Since 4/15/2024"
-msgstr ""
+msgstr "Siden 15.4.2024"
 
 #. Translators: M is the suffix for millions
 #: src/bz-stats-dialog.c:126
 #, c-format
 msgid "%.2fM Total Installs"
-msgstr ""
+msgstr "%.2f M totale installeringer"
 
 #. Translators: K is the suffix for thousands
 #: src/bz-stats-dialog.c:129
 #, c-format
 msgid "%.2fK Total Installs"
-msgstr ""
+msgstr "%.2f k totale installeringer"
 
 #: src/bz-stats-dialog.c:131
 #, c-format
 msgid "%'d Total Installs"
-msgstr ""
+msgstr "%'d totale installeringer"
 
 #: src/bz-subcategory-list.c:77
 msgid "No Results Found"
-msgstr ""
+msgstr "Fant ingen resultater"
 
 #: src/bz-subcategory-list.c:99
 msgid "Search failed"
-msgstr ""
+msgstr "Søket mislyktes"
 
 #: src/bz-transaction-dialog.c:118 src/context-tile-callbacks.c:251
 #: src/context-tile-callbacks.c:256 src/context-tile-callbacks.c:284
 #: src/context-tile-callbacks.c:293
 msgid "Unknown"
-msgstr ""
+msgstr "Ukjent"
 
 #: src/bz-transaction-dialog.c:148
 msgid "Keep User Data"
-msgstr ""
+msgstr "Behold brukerdata"
 
 #: src/bz-transaction-dialog.c:149
 msgid "Allow restoring personal settings &amp; content"
-msgstr ""
+msgstr "Tillat gjenoppretting av personlige innstillinger &amp; innhold"
 
 #: src/bz-transaction-dialog.c:158
 msgid "Delete All Data"
-msgstr ""
+msgstr "Slett alle data"
 
 #: src/bz-transaction-dialog.c:159
 msgid "Permanently erase user data to save space"
-msgstr ""
+msgstr "Slett brukerdata permanent for å spare plass"
 
 #: src/bz-transaction-dialog.c:189
 #, c-format
 msgid "Remove %s?"
-msgstr ""
+msgstr "Fjerne %s?"
 
 #: src/bz-transaction-dialog.c:192
 msgid "Select which version to remove."
-msgstr ""
+msgstr "Velg hvilken versjon som skal fjernes."
 
 #: src/bz-transaction-dialog.c:194
 #, c-format
 msgid "It will not be possible to use %s after it is uninstalled."
-msgstr ""
+msgstr "Det blir ikke mulig å bruke %s etter at det er avinstallert."
 
 #: src/bz-transaction-dialog.c:217
 #, c-format
 msgid "“%s” is High Risk"
-msgstr ""
+msgstr "«%s» har høy risiko"
 
 #: src/bz-transaction-dialog.c:221
 msgid ""
-"This app has full access to your system, including all <b>your files, browser history, saved passwords</b>, and more. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
+"Dette programmet har full tilgang til systemet ditt, inkludert <b>alle "
+"filene dine, nettleserhistorikken din, lagrede passord</b> og mer. Det har "
+"også tilgang til internett, noe som betyr at det kan sende dataene dine til "
+"eksterne parter.\n"
+"\n"
+"Siden programmet er proprietært, kan det ikke kontrolleres for hva det gjør "
+"med disse tillatelsene."
 
 #: src/bz-transaction-dialog.c:230
 msgid ""
-"This app uses the legacy X11 windowing system, which allows it to <b>record all keystrokes, capture screenshots, and monitor other applications</b>. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
+"Dette programmet bruker det eldre X11-vindussystemet, som gjør det mulig å "
+"<b>registrere alle tastetrykk, ta skjermbilder og overvåke andre programmer</"
+"b>. Det har også tilgang til internett, noe som betyr at det kan sende "
+"dataene dine til eksterne parter.\n"
+"\n"
+"Siden programmet er proprietært, kan det ikke kontrolleres for hva det gjør "
+"med disse tillatelsene."
 
 #: src/bz-transaction-dialog.c:246
 msgid "_Install Anyway"
-msgstr ""
+msgstr "_Installer likevel"
 
 #: src/bz-transaction-dialog.c:300 src/bz-transaction-dialog.c:329
 msgid "Failed to load transaction dialog"
-msgstr ""
+msgstr "Kunne ikke laste inn transaksjonsdialogen"
 
 #: src/bz-transaction-manager.c:796
 #, c-format
 msgid "Finished in %.02f seconds"
-msgstr ""
+msgstr "Fullført på %.02f sekunder"
 
 #: src/bz-transaction-tile.blp:130
 msgid "App Add-On"
-msgstr ""
+msgstr "Tillegg til program"
 
 #: src/bz-transaction-tile.blp:159
 msgid "Runtime"
-msgstr ""
+msgstr "Kjøretid"
 
 #: src/bz-transaction-tile.blp:183
 msgid "In Queue"
-msgstr ""
+msgstr "I kø"
 
 #: src/bz-transaction-tile.blp:207
 msgid "Done"
-msgstr ""
+msgstr "Ferdig"
 
 #: src/bz-transaction-tile.blp:231
 msgid "Cancelled"
-msgstr ""
+msgstr "Avbrutt"
 
 #: src/bz-transaction-tile.blp:255
 msgid "Error"
-msgstr ""
+msgstr "Feil"
 
 #: src/bz-transaction-tile.blp:313
 msgid "Cancel Transaction"
-msgstr ""
+msgstr "Avbryt transaksjon"
 
 #: src/bz-transaction-tile.blp:323
 msgid "Show Details"
-msgstr ""
+msgstr "Vis detaljer"
 
 #: src/bz-transaction-tile.blp:436
 msgid "Show Error Info"
-msgstr ""
+msgstr "Vis feilinformasjon"
 
 #: src/bz-transaction-tile.c:107
 #, c-format
 msgid "%s Freed"
-msgstr ""
+msgstr "%s frigjort"
 
 #: src/bz-transaction-tile.c:360 src/bz-transaction-tile.c:363
 msgid "Transaction Error"
-msgstr ""
+msgstr "Transaksjonsfeil"
 
 #: src/bz-transaction.c:344
 msgid "Pending"
-msgstr ""
+msgstr "Venter"
 
 #: src/bz-updates-card.blp:23
 msgid "_Update All"
-msgstr ""
+msgstr "_Oppdater alle"
 
 #: src/bz-updates-card.c:215
 #, c-format
 msgid "%u Runtime Update"
 msgid_plural "%u Runtime Updates"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%u kjøretidsoppdatering"
+msgstr[1] "%u kjøretidsoppdateringer"
 
 #: src/bz-update-history-dialog.blp:5 src/bz-update-history-dialog.blp:11
 msgid "Installed Updates"
-msgstr ""
+msgstr "Installerte oppdateringer"
 
 #: src/bz-update-history-dialog.blp:128 src/bz-update-history-dialog.c:99
 msgid "Release Notes"
-msgstr ""
+msgstr "Utgivelsesmerknader"
 
 #: src/bz-update-history-dialog.blp:143
 msgid "No Release Info"
-msgstr ""
+msgstr "Ingen informasjon om utgivelsen"
 
 #: src/bz-user-data-page.blp:5
 msgid "Manage Leftover User Data"
-msgstr ""
+msgstr "Administrer gjenværende brukerdata"
 
 #: src/bz-user-data-page.blp:32
 msgid "No Leftover User Data Found"
-msgstr ""
+msgstr "Fant ingen gjenværende brukerdata"
 
 #: src/bz-user-data-page.blp:33
 msgid "Personal data left behind by apps that were removed will show up here"
 msgstr ""
+"Personlige data som er etterlatt av programmer som er fjernet, vises her"
 
 #: src/bz-user-data-page.c:229
 #, c-format
 msgid "Trashed User Data for %u App"
 msgid_plural "Trashed User Data for %u Apps"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Slettede brukerdata for %u program"
+msgstr[1] "Slettede brukerdata for %u programmer"
 
 #: src/bz-user-data-page.c:233
 #, c-format
 msgid "Trashed User Data for %s"
-msgstr ""
+msgstr "Slettede brukerdata for %s"
 
 #: src/bz-user-data-tile.blp:91
 msgid "Open User Data Folder"
-msgstr ""
+msgstr "Åpne mappe for brukerdata"
 
 #: src/bz-user-data-tile.blp:102
 msgid "Trash User Data"
-msgstr ""
+msgstr "Flytt brukerdata til papirkurven"
 
 #: src/bz-window.blp:80
 msgid "Refreshing"
-msgstr ""
+msgstr "Oppdaterer"
 
 #: src/bz-window.blp:98
 msgid "Curated"
-msgstr ""
+msgstr "Utvalgt"
 
 #: src/bz-window.blp:110
 msgid "Explore"
@@ -2812,15 +2900,15 @@ msgstr ""
 #. Translators: .
 #: src/bz-window.blp:122
 msgid "Library"
-msgstr ""
+msgstr "Bibliotek"
 
 #: src/bz-window.blp:137
 msgid "Search"
-msgstr ""
+msgstr "Søk"
 
 #: src/bz-window.blp:223
 msgid "Main Menu"
-msgstr ""
+msgstr "Hovedmeny"
 
 #: src/bz-window.blp:236
 msgid "See What's New"
@@ -2829,558 +2917,562 @@ msgstr ""
 #: src/bz-window.blp:243
 msgid ""
 "You have a network connection but are viewing a cached version of Flathub"
-msgstr ""
+msgstr "Du har en nettverkstilkobling, men ser en bufret versjon av Flathub"
 
 #: src/bz-window.blp:254
 msgid "Network connection is metered — automatic refreshes disabled"
-msgstr ""
+msgstr "Nettverkstilkoblingen er målt. Automatiske oppdateringer er slått av"
 
 #: src/bz-window.blp:297
 msgid "_Refresh"
-msgstr ""
+msgstr "_Oppdater"
 
 #: src/bz-window.blp:301
 msgid "_Login With Flathub"
-msgstr ""
+msgstr "_Logg inn med Flathub"
 
 #: src/bz-window.blp:307
 msgid "_Manage Leftover User Data"
-msgstr ""
+msgstr "_Administrer gjenværende brukerdata"
 
 #: src/bz-window.blp:313
 msgid "_Preferences"
-msgstr ""
+msgstr "_Innstillinger"
 
 #: src/bz-window.blp:318
 msgid "_Keyboard Shortcuts"
-msgstr ""
+msgstr "_Tastatursnarveier"
 
 #: src/bz-window.blp:357
 msgid "Log Out"
-msgstr ""
+msgstr "Logg ut"
 
 #: src/bz-window.c:661 src/bz-window.c:699
 msgid "Failed to launch application"
-msgstr ""
+msgstr "Kunne ikke starte programmet"
 
 #: src/bz-window.c:778
 msgid "Could not open link"
-msgstr ""
+msgstr "Kunne ikke åpne lenken"
 
 #: src/bz-window.c:1371 src/bz-window.c:1405
 msgid "Can't do that right now!"
-msgstr ""
+msgstr "Dette kan du ikke gjøre akkurat nå!"
 
 #: src/context-tile-callbacks.c:68
 msgid "---"
-msgstr ""
+msgstr "---"
 
 #. Translators: M is the suffix for millions
 #: src/context-tile-callbacks.c:75
 #, c-format
 msgid "%.*fM"
-msgstr ""
+msgstr "%.*f M"
 
 #. Translators: K is the suffix for thousands
 #: src/context-tile-callbacks.c:82
 #, c-format
 msgid "%.*fK"
-msgstr ""
+msgstr "%.*f k"
 
 #: src/context-tile-callbacks.c:92
 #, c-format
 msgid "%d downloads in the last month"
-msgstr ""
+msgstr "%d nedlastinger den siste måneden"
 
 #. TRANSLATORS: %s is a formatted file size, for example: "128 MB"
 #: src/context-tile-callbacks.c:139
 #, c-format
 msgid "+%s Runtime"
-msgstr ""
+msgstr "+%s kjøretid"
 
 #: src/context-tile-callbacks.c:142
 msgid "Download"
-msgstr ""
+msgstr "Last ned"
 
 #: src/context-tile-callbacks.c:151 src/context-tile-callbacks.c:163
 msgid "Size information unavailable"
-msgstr ""
+msgstr "Informasjon om størrelse er utilgjengelig"
 
 #: src/context-tile-callbacks.c:154
 #, c-format
 msgid "Download size of %s"
-msgstr ""
+msgstr "Nedlastingsstørrelse for %s"
 
 #: src/context-tile-callbacks.c:166
 #, c-format
 msgid "Installed size of %s"
-msgstr ""
+msgstr "Installert størrelse for %s"
 
 #: src/context-tile-callbacks.c:199
 msgid "All Ages"
-msgstr ""
+msgstr "Alle aldre"
 
 #: src/context-tile-callbacks.c:211
 msgid "Age rating information unavailable"
-msgstr ""
+msgstr "Informasjon om aldersgrense er utilgjengelig"
 
 #: src/context-tile-callbacks.c:216
 msgid "Suitable for all ages"
-msgstr ""
+msgstr "Egnet for alle aldre"
 
 #: src/context-tile-callbacks.c:218
 #, c-format
 msgid "Suitable for ages %d and up"
-msgstr ""
+msgstr "Egnet for %d år og eldre"
 
 #: src/context-tile-callbacks.c:261
 #, c-format
 msgid "Free software licensed under %s"
-msgstr ""
+msgstr "Fri programvare lisensiert under %s"
 
 #: src/context-tile-callbacks.c:266
 msgid "Free software"
-msgstr ""
+msgstr "Fri programvare"
 
 #: src/context-tile-callbacks.c:269
 msgid "Proprietary Software"
-msgstr ""
+msgstr "Proprietær programvare"
 
 #: src/context-tile-callbacks.c:272
 #, c-format
 msgid "Special License: %s"
-msgstr ""
+msgstr "Spesiell lisens: %s"
 
 #. TRANSLATORS: You can omit the "software" part if your translation makes it
 #. obvious we're talking about "libre" and not "gratis"
 #: src/context-tile-callbacks.c:290
 msgid "Free Software"
-msgstr ""
+msgstr "Fri programvare"
 
 #: src/context-tile-callbacks.c:318
 msgid "Adaptive"
-msgstr ""
+msgstr "Tilpasningsdyktig"
 
 #: src/context-tile-callbacks.c:318
 msgid "Desktop Only"
-msgstr ""
+msgstr "Bare skrivebord"
 
 #: src/context-tile-callbacks.c:324
 msgid "Works on desktop, tablets, and phones"
-msgstr ""
+msgstr "Fungerer på skrivebord, nettbrett og telefoner"
 
 #: src/context-tile-callbacks.c:325
 msgid "May not work on mobile devices"
-msgstr ""
+msgstr "Fungerer kanskje ikke på mobile enheter"
 
 #. TRANSLATORS: short app safety rating label
 #: src/context-tile-callbacks.c:412 src/context-tile-callbacks.c:415
 msgid "Low Risk"
-msgstr ""
+msgstr "Lav risiko"
 
 #. TRANSLATORS: short app safety rating label
 #: src/context-tile-callbacks.c:418
 msgid "Medium Risk"
-msgstr ""
+msgstr "Middels risiko"
 
 #. TRANSLATORS: short app safety rating label
 #: src/context-tile-callbacks.c:421
 msgid "High Risk"
-msgstr ""
+msgstr "Høy risiko"
 
 #: src/safety-calculator.c:87
 msgid "Unknown Permissions"
-msgstr ""
+msgstr "Ukjente tillatelser"
 
 #: src/safety-calculator.c:88
 msgid "Permissions are missing for this app."
-msgstr ""
+msgstr "Tillatelser mangler for dette programmet."
 
 #: src/safety-calculator.c:101
 msgid "No Permissions"
-msgstr ""
+msgstr "Ingen tillatelser"
 
 #: src/safety-calculator.c:102
 msgid "App is fully sandboxed"
-msgstr ""
+msgstr "Programmet er fullt sandkassebeskyttet"
 
 #: src/safety-calculator.c:108
 msgid "Network Access"
-msgstr ""
+msgstr "Nettverkstilgang"
 
 #: src/safety-calculator.c:109
 msgid "Can access the internet"
-msgstr ""
+msgstr "Kan få tilgang til internett"
 
 #: src/safety-calculator.c:111
 msgid "No Network Access"
-msgstr ""
+msgstr "Ingen nettverkstilgang"
 
 #: src/safety-calculator.c:112
 msgid "Cannot access the internet"
-msgstr ""
+msgstr "Kan ikke få tilgang til internett"
 
 #: src/safety-calculator.c:117
 msgid "User Device Access"
-msgstr ""
+msgstr "Tilgang til brukerenheter"
 
 #: src/safety-calculator.c:118
 msgid "Can access devices such as webcams or gaming controllers"
-msgstr ""
+msgstr "Kan få tilgang til enheter som webkamera eller spillkontrollere"
 
 #: src/safety-calculator.c:120
 msgid "No User Device Access"
-msgstr ""
+msgstr "Ingen tilgang til brukerenheter"
 
 #: src/safety-calculator.c:121
 msgid "Cannot access devices such as webcams or gaming controllers"
-msgstr ""
+msgstr "Kan ikke få tilgang til enheter som webkamera eller spillkontrollere"
 
 #: src/safety-calculator.c:126
 msgid "Input Device Access"
-msgstr ""
+msgstr "Tilgang til inndataenheter"
 
 #: src/safety-calculator.c:127
 msgid "Can access input devices"
-msgstr ""
+msgstr "Kan få tilgang til inndataenheter"
 
 #: src/safety-calculator.c:133
 msgid "Microphone Access and Audio Playback"
-msgstr ""
+msgstr "Mikrofontilgang og lydavspilling"
 
 #: src/safety-calculator.c:134
 msgid "Can listen using microphones and play audio without asking permission"
-msgstr ""
+msgstr "Kan lytte med mikrofoner og spille av lyd uten å spørre om tillatelse"
 
 #: src/safety-calculator.c:140
 msgid "System Device Access"
-msgstr ""
+msgstr "Tilgang til systemenheter"
 
 #: src/safety-calculator.c:141
 msgid "Can access system devices which require elevated permissions"
-msgstr ""
+msgstr "Kan få tilgang til systemenheter som krever utvidede tillatelser"
 
 #: src/safety-calculator.c:147
 msgid "Screen Contents Access"
-msgstr ""
+msgstr "Tilgang til skjerminnhold"
 
 #: src/safety-calculator.c:148
 msgid "Can access the contents of the screen or other windows"
-msgstr ""
+msgstr "Kan få tilgang til innholdet på skjermen eller i andre vinduer"
 
 #: src/safety-calculator.c:154
 msgid "Legacy Windowing System"
-msgstr ""
+msgstr "Eldre vindussystem"
 
 #: src/safety-calculator.c:155
 msgid "Always uses a legacy windowing system (X11)"
-msgstr ""
+msgstr "Bruker alltid et eldre vindussystem (X11)"
 
 #: src/safety-calculator.c:162
 msgid "Can acquire arbitrary permissions"
-msgstr ""
+msgstr "Kan skaffe seg vilkårlige tillatelser"
 
 #: src/safety-calculator.c:168
 msgid "User Settings"
-msgstr ""
+msgstr "Brukerinnstillinger"
 
 #: src/safety-calculator.c:169
 msgid "Can access and change user settings"
-msgstr ""
+msgstr "Kan få tilgang til og endre brukerinnstillinger"
 
 #: src/safety-calculator.c:175
 msgid "Full File System Read/Write Access"
-msgstr ""
+msgstr "Full lese- og skrivetilgang til filsystemet"
 
 #: src/safety-calculator.c:176
 msgid "Can read and write all data on the file system"
-msgstr ""
+msgstr "Kan lese og skrive alle data på filsystemet"
 
 #: src/safety-calculator.c:183
 msgid "Home Folder Read/Write Access"
-msgstr ""
+msgstr "Lese- og skrivetilgang til hjemmemappen"
 
 #: src/safety-calculator.c:184
 msgid "Can read and write all data in your home directory"
-msgstr ""
+msgstr "Kan lese og skrive alle data i hjemmekatalogen din"
 
 #: src/safety-calculator.c:191
 msgid "Full File System Read Access"
-msgstr ""
+msgstr "Full lesetilgang til filsystemet"
 
 #: src/safety-calculator.c:192
 msgid "Can read all data on the file system"
-msgstr ""
+msgstr "Kan lese alle data på filsystemet"
 
 #: src/safety-calculator.c:200
 msgid "Home Folder Read Access"
-msgstr ""
+msgstr "Lesetilgang til hjemmemappen"
 
 #: src/safety-calculator.c:201
 msgid "Can read all data in your home directory"
-msgstr ""
+msgstr "Kan lese alle data i hjemmekatalogen din"
 
 #: src/safety-calculator.c:209
 msgid "Download Folder Read/Write Access"
-msgstr ""
+msgstr "Lese- og skrivetilgang til nedlastingsmappen"
 
 #: src/safety-calculator.c:210
 msgid "Can read and write all data in your downloads directory"
-msgstr ""
+msgstr "Kan lese og skrive alle data i nedlastingskatalogen din"
 
 #: src/safety-calculator.c:220
 msgid "Download Folder Read Access"
-msgstr ""
+msgstr "Lesetilgang til nedlastingsmappen"
 
 #: src/safety-calculator.c:221
 msgid "Can read all data in your downloads directory"
-msgstr ""
+msgstr "Kan lese alle data i nedlastingskatalogen din"
 
 #: src/safety-calculator.c:242
 msgid "Can read and write all data in the directory"
-msgstr ""
+msgstr "Kan lese og skrive alle data i katalogen"
 
 #: src/safety-calculator.c:266
 msgid "Can read all data in the directory"
-msgstr ""
+msgstr "Kan lese alle data i katalogen"
 
 #: src/safety-calculator.c:281
 msgid "No File System Access"
-msgstr ""
+msgstr "Ingen tilgang til filsystemet"
 
 #: src/safety-calculator.c:282
 msgid "Cannot access the file system at all"
-msgstr ""
+msgstr "Kan ikke få tilgang til filsystemet i det hele tatt"
 
 #: src/safety-calculator.c:289
 msgid "Uses System Services"
-msgstr ""
+msgstr "Bruker systemtjenester"
 
 #: src/safety-calculator.c:290
 msgid "Can request data from non-portal system services"
-msgstr ""
+msgstr "Kan be om data fra systemtjenester som ikke går via portal"
 
 #: src/safety-calculator.c:296
 msgid "Uses Session Services"
-msgstr ""
+msgstr "Bruker sesjonstjenester"
 
 #: src/safety-calculator.c:297
 msgid "Can request data from non-portal session services"
-msgstr ""
+msgstr "Kan be om data fra sesjonstjenester som ikke går via portal"
 
 #: src/safety-calculator.c:345
 msgid "No Service Access"
-msgstr ""
+msgstr "Ingen tjenestetilgang"
 
 #: src/safety-calculator.c:346
 msgid "Cannot access non-portal session or system services at all"
 msgstr ""
+"Kan ikke få tilgang til sesjons- eller systemtjenester som ikke går via "
+"portal i det hele tatt"
 
 #: src/safety-calculator.c:354
 msgid "Verified App Developer"
-msgstr ""
+msgstr "Verifisert programutvikler"
 
 #: src/safety-calculator.c:355
-msgid ""
-"The developer of this app has been verified to be who they say they are"
-msgstr ""
+msgid "The developer of this app has been verified to be who they say they are"
+msgstr "Utvikleren av dette programmet er verifisert som den de sier de er"
 
 #: src/safety-calculator.c:364
 msgid "Proprietary Code"
-msgstr ""
+msgstr "Proprietær kode"
 
 #: src/safety-calculator.c:365
 msgid ""
 "The source code is not public, so it cannot be independently audited and "
 "might be unsafe"
 msgstr ""
+"Kildekoden er ikke offentlig, så den kan ikke kontrolleres uavhengig og kan "
+"være utrygg"
 
 #: src/safety-calculator.c:375
 msgid "Auditable Code"
-msgstr ""
+msgstr "Kontrollerbar kode"
 
 #: src/safety-calculator.c:376
 msgid ""
-"The source code is public and can be independently audited, which makes the"
-" app more likely to be safe"
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
 msgstr ""
+"Kildekoden er offentlig og kan kontrolleres uavhengig, noe som gjør "
+"programmet mer sannsynlig å være trygt"
 
 #: src/safety-calculator.c:516
 #, c-format
 msgid "Use the %s System Service"
-msgstr ""
+msgstr "Bruk systemtjenesten %s"
 
 #: src/safety-calculator.c:520
 #, c-format
 msgid "Use the %s Session Service"
-msgstr ""
+msgstr "Bruk sesjonstjenesten %s"
 
 #: src/safety-calculator.c:524
 #, c-format
 msgid "Use the %s Service"
-msgstr ""
+msgstr "Bruk tjenesten %s"
 
 #: src/safety-calculator.c:534
 msgid "Can see the non-portal service"
-msgstr ""
+msgstr "Kan se tjenesten som ikke går via portal"
 
 #: src/safety-calculator.c:536
 msgid "Can talk to the non-portal service"
-msgstr ""
+msgstr "Kan snakke med tjenesten som ikke går via portal"
 
 #: src/safety-calculator.c:538
 msgid "Can own the non-portal service"
-msgstr ""
+msgstr "Kan eie tjenesten som ikke går via portal"
 
 #: src/safety-calculator.c:553
 msgid "Global Menu Integration"
-msgstr ""
+msgstr "Integrasjon med global meny"
 
 #: src/safety-calculator.c:554
 msgid "Can display its menus in a global menu bar"
-msgstr ""
+msgstr "Kan vise menyene sine i en global menylinje"
 
 #: src/safety-calculator.c:559
 msgid "KDE Settings Integration"
-msgstr ""
+msgstr "Integrasjon med KDE-innstillinger"
 
 #: src/safety-calculator.c:560
 msgid "Can detect when KDE desktop settings change"
-msgstr ""
+msgstr "Kan oppdage når KDE-skrivebordsinnstillinger endres"
 
 #: src/safety-calculator.c:565
 msgid "KDE Global Settings"
-msgstr ""
+msgstr "KDEs globale innstillinger"
 
 #: src/safety-calculator.c:566
 msgid "Can read KDE desktop preferences like fonts and colors"
-msgstr ""
+msgstr "Kan lese KDE-skrivebordsinnstillinger som skrifter og farger"
 
 #: src/safety-calculator.c:571
 msgid "Secret Storage Service"
-msgstr ""
+msgstr "Tjeneste for hemmelighetslagring"
 
 #: src/safety-calculator.c:572
 msgid "Can store and retrieve its own passwords using the system keyring"
-msgstr ""
+msgstr "Kan lagre og hente sine egne passord ved hjelp av systemets nøkkelring"
 
 #: src/safety-calculator.c:577
 msgid "Desktop Notifications Service"
-msgstr ""
+msgstr "Tjeneste for skrivebordsvarsler"
 
 #: src/safety-calculator.c:578
 msgid "Can send desktop notifications"
-msgstr ""
+msgstr "Kan sende skrivebordsvarsler"
 
 #: src/safety-calculator.c:584
 msgid "System Tray Integration"
-msgstr ""
+msgstr "Integrasjon med systemstatusfeltet"
 
 #: src/safety-calculator.c:585
 msgid "Can display an icon in the system tray"
-msgstr ""
+msgstr "Kan vise et ikon i systemstatusfeltet"
 
 #: src/safety-calculator.c:590
 msgid "KDE Connect Integration"
-msgstr ""
+msgstr "Integrasjon med KDE Connect"
 
 #: src/safety-calculator.c:591
 msgid "Can interact with devices paired via KDE Connect"
-msgstr ""
+msgstr "Kan samhandle med enheter koblet til via KDE Connect"
 
 #: src/shortcuts-dialog.blp:5
 msgctxt "shortcut window"
 msgid "Navigation"
-msgstr ""
+msgstr "Navigasjon"
 
 #: src/shortcuts-dialog.blp:8
 msgctxt "shortcut window"
 msgid "Open Explore Page"
-msgstr ""
+msgstr "Åpne siden Utforsk"
 
 #: src/shortcuts-dialog.blp:14
 msgctxt "shortcut window"
 msgid "Open Library Page"
-msgstr ""
+msgstr "Åpne siden Bibliotek"
 
 #: src/shortcuts-dialog.blp:20
 msgctxt "shortcut window"
 msgid "Open Search Page"
-msgstr ""
+msgstr "Åpne søkesiden"
 
 #: src/shortcuts-dialog.blp:25
 msgctxt "shortcut window"
 msgid "Remotes"
-msgstr ""
+msgstr "Eksterne kilder"
 
 #: src/shortcuts-dialog.blp:27
 msgctxt "shortcut window"
 msgid "Sync Remotes"
-msgstr ""
+msgstr "Synkroniser eksterne kilder"
 
 #: src/shortcuts-dialog.blp:33
 msgctxt "shortcut window"
 msgid "General"
-msgstr ""
+msgstr "Generelt"
 
 #: src/shortcuts-dialog.blp:36
 msgctxt "shortcut window"
 msgid "Open Preferences"
-msgstr ""
+msgstr "Åpne innstillinger"
 
 #: src/shortcuts-dialog.blp:41
 msgctxt "shortcut window"
 msgid "Show Shortcuts"
-msgstr ""
+msgstr "Vis snarveier"
 
 #: src/shortcuts-dialog.blp:46
 msgctxt "shortcut window"
 msgid "Close Window"
-msgstr ""
+msgstr "Lukk vindu"
 
 #: src/transaction-notification.c:133
 #, c-format
 msgid "%s Installed"
-msgstr ""
+msgstr "%s er installert"
 
 #: src/transaction-notification.c:135
 msgid "The app is ready to be used"
-msgstr ""
+msgstr "Programmet er klart til bruk"
 
 #: src/update-worker.c:266
 msgid "Updates Are Out of Date"
-msgstr ""
+msgstr "Oppdateringene er utdaterte"
 
 #: src/update-worker.c:267
 msgid "Please check for available updates"
-msgstr ""
+msgstr "Se etter tilgjengelige oppdateringer"
 
 #: src/update-worker.c:513
 #, c-format
 msgid "%u App Updated"
 msgid_plural "%u Apps Updated"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%u program oppdatert"
+msgstr[1] "%u programmer oppdatert"
 
 #: src/update-worker.c:516
 #, c-format
 msgid "%s has been updated."
-msgstr ""
+msgstr "%s er oppdatert."
 
 #: src/update-worker.c:519
 #, c-format
 msgid "%s and %s have been updated."
-msgstr ""
+msgstr "%s og %s er oppdatert."
 
 #: src/update-worker.c:523
 #, c-format
 msgid "Includes %s, %s and %s."
-msgstr ""
+msgstr "Inkluderer %s, %s og %s."
 
 #: data/os.nodalix.Store.desktop.in:5 data/os.nodalix.Store.metainfo.xml.in:8
-#: src/bz-application.c:816 src/bz-donations-dialog.blp:8
-#: src/bz-window.blp:55 src/bz-window.blp:201 src/bz-window.c:435
-#: src/bz-window.c:436
+#: src/bz-application.c:816 src/bz-donations-dialog.blp:8 src/bz-window.blp:55
+#: src/bz-window.blp:201 src/bz-window.c:435 src/bz-window.c:436
 msgid "Store"
 msgstr "Butikk"
 
@@ -3388,3 +3480,948 @@ msgstr "Butikk"
 #, c-format
 msgid "Store — %s"
 msgstr "Butikk — %s"
+
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "Oppdateringer"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "Vindu"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "Avslutt butikken"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "Finn, installer og oppdater programvare på Nodalix OS"
+
+#: src/bz-cosmic-place-applet-dialog.vala:25
+msgid "Place Applet"
+msgstr "Plasser miniprogram"
+
+#: src/bz-cosmic-place-applet-dialog.vala:26
+msgid "Choose where to add this applet."
+msgstr "Velg hvor dette miniprogrammet skal legges til."
+
+#: src/bz-cosmic-place-applet-dialog.vala:30
+msgid "Panel"
+msgstr "Panel"
+
+#: src/bz-cosmic-place-applet-dialog.vala:31
+msgid "Dock"
+msgstr "Dokk"
+
+#: src/bz-new-permissions-dialog.vala:30
+msgid "New Permissions"
+msgstr "Nye tillatelser"
+
+#: src/bz-new-permissions-dialog.vala:51
+msgid "_Accept"
+msgstr "_Godta"
+
+#: src/bz-new-permissions-dialog.vala:103
+#, c-format
+msgid "New Permission for %s"
+msgid_plural "New Permissions for %s"
+msgstr[0] "Ny tillatelse for %s"
+msgstr[1] "Nye tillatelser for %s"
+
+#: src/bz-new-permissions-dialog.vala:108
+msgid "This update requires the following additional permission"
+msgid_plural "This update requires the following additional permissions"
+msgstr[0] "Denne oppdateringen krever følgende tilleggstillatelse"
+msgstr[1] "Denne oppdateringen krever følgende tilleggstillatelser"
+
+#: src/bz-updates-card.vala:159
+msgid "This update requests new permissions"
+msgstr "Denne oppdateringen ber om nye tillatelser"
+
+#: data/os.nodalix.Store.desktop.in:9
+msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
+msgstr "GTK;System;PakkeHåndterer;Oppdag;Flatpak;Programvare;Butikk;"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "Exhibit app page"
+msgstr "Programside for Exhibit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "Oppdag og installer programmer"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"En ny programbutikk for Linux med fokus på å oppdage og installere "
+"programmer og tillegg fra Flatpak-kilder, særlig Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:29 src/bz-application.c:703
+msgid "Adam Masciola"
+msgstr "Adam Masciola"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"En ny programbutikk for GNOME med fokus på å oppdage og installere "
+"programmer og tillegg fra Flatpak-kilder, særlig Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "Programside for Nucleus"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "Oppdag og administrer programmer"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"En rask og moderne programbutikk for Linux med fokus på å oppdage og "
+"installere Flatpak-programmer og tillegg, særlig fra Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>Nye funksjoner</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "Lagt til en seksjon «Lignende programmer»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>Feilrettinger</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr "Rettet en krasj ved åpning av et andre vindu når du er logget inn"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "Start bare på seksjonen Utvalgt hvis den ikke er tom"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr "Stoppet karusellen fra å endre oppsettet mens skjermbilder lastes"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "Takk for at du leste, og ha en flott dag!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "Lagt til tre nye faner i seksjonen «Vi ❤️ spill»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "Programlenker kan nå strekke seg over to kolonner"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "Forbedret oppstartstiden for programmene"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "Forbedret animasjonen når bildevisningen åpnes"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "Gjort mange tilgjengelighetsforbedringer"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr ""
+"Rettet et problem der programsiden noen ganger ikke ble oppdatert under "
+"oppfriskning"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>Vedlikeholdsutgivelse</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "Lagt til mobilt søkefilter"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr "Rettet uendelig henting av størrelsen på mappen med brukerdata"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "Lagt til undergrupper for nettverk"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "Fjernet SEO-preget taliste over merkelapper"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "Omarbeidet noen brukergrensesnittkomponenter"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"Hurtigrettelse for et problem der oppdateringer ikke ble vist. Legger også "
+"til en avbrytknapp på programflisene på søkesiden."
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>Andre rettelser</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr "Rettet at SVG-grafikk på Flathub-siden ble vist med solid fyll"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr "Slått av ødelagte grafer for svært nye Flathub-programmer"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr "Lagt til en løsning for at KRunner sender ødelagte program-ID-er"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "Lagt til støtte for installasjon av (.flatpak)-pakker"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "Nye fremdriftsindikatorer"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr "Muligheten til å se og slette bufre for programmer"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>Rettelser</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr ""
+"Rettet at nedlastingsflisen ikke viste en etikett for programmer som ikke er "
+"fra Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "Redusert RAM-bruk når ingen vinduer er åpne"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr ""
+"Rettet et problem der et vindu kunne åpne seg i feil størrelse mens en "
+"transaksjon kjørte"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "Mange andre feilrettinger"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "Lagt til støtte for forhåndsvisning av metainfo-filer"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr "Vis totalt antall installerte programmer i bibliotekvisningen"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr ""
+"Gjør størrelsen på ikonene for eksporterte søkeleverandører for skrivebordet "
+"justerbar"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr "Rettet at grafen for nedlastingstidslinjen tegnes om for ofte"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr ""
+"Rettet at animerte merker for widgeter ikke var synkronisert med "
+"bildefrekvensen"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr "Rettet fremdriftsanimasjonen for vertikale stolthetsflaggstriper"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "Omarbeidet dialogen for tillegg"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "Lagt til en gradient under nedlastingstidslinjen"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "Lagt til en filterknapp på søkesiden"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr "Lagt til en knapp som viser EULA for noen proprietære programmer"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr "Gjort navnene på verifiserte utviklere til klikkbare lenker"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "Rettet fargene på oppdateringskortet"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "Fikk oppdateringsbanneret til å følge aksentfargen"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>Endringer</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "Oppdatert til GNOME 50-kjøretiden"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "Tvinger ikonstemaet Adwaita for å sikre konsistens"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr "Lagt til støtte for klikkbare lenker i programbeskrivelser"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr ""
+"Lagt til en tidsbestemt bufferlevetid for asynkrone teksturer, for å "
+"redusere bildeflimring"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr ""
+"Lagt til muligheten til å sortere installerte programmer etter størrelse i "
+"bibliotekvisningen"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "Rettet dobbel skygge rundt oppdateringskort"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr ""
+"Rettet at den globale fremdriftsknappen viste en fokusring når den var "
+"usynlig"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr "Rettet feil samlet størrelse som vises for oppdateringsoppgaver"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr "Rettet tomt brukergrensesnitt når Flathub ikke er ferdig synkronisert"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "Takk for at du leste, og ha en flott dag!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr ""
+"Denne utgivelsen inneholder mange tekniske forbedringer. Endringsloggen "
+"dekker omtrent 2 ukers arbeid."
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "Respekterer innstillingene for foreldrekontroll i systemet"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr ""
+"Avslutter nedlastingsarbeidere når alle vinduer er lukket, noe som reduserer "
+"total minnebruk"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "Lagt til hurtigtaster i fullvisningen av alle programmer"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "Mange oppdateringer av språkoversettelser"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr ""
+"Rettet ødelagt bibliotekside når modellen for installerte programmer er tom"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr ""
+"Rettet feil i heltallskonvertering som gjorde at RetroDeck så ut til å være "
+"18,4 exabyte"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr "Gjort at kategorisidene «alle programmer» følger de globale filtrene"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "Rettet noen problemer med tekstbryting"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr "Denne utgivelsen retter noen feil og forbedrer søkefunksjonen mye."
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"Hvis du gikk glipp av forrige utgivelse: I 0.7.9 la vi også til muligheten "
+"til å avbryte transaksjoner i bibliotekvisningen, et helt nytt karusell med "
+"skjermbilder, forslagsknapper for søk og informasjon om størrelsen på "
+"kjøretiden for programmer. Du kan nå også hoppe over bekreftelsesdialoger "
+"ved å holde nede shift når du starter en transaksjon."
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "Takk for at du leste!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**Nye funksjoner**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "Forslagsknapper for søk"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "**Avbryt installasjon**-transaksjoner"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "Hopp over dialoger ved å trykke shift"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr "Informasjon om størrelsen på kjøretiden for programsider"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**Oppdatert**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "Omarbeidet dialogen «Hva er nytt»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr "Forbedret søkeresultater ved å bruke rangeringene fra Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "Forbedret karusell med skjermbilder"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"Denne utgivelsen lar deg vise og fjerne brukerinstallerte programmer fra "
+"bibliotekssiden i Flatpak-versjonen av programmet. Installering fra "
+"brukerkilder støttes ikke ennå."
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "Denne utgivelsen kommer med følgende forbedringer:"
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr ""
+"Slår sammen oppgavesidefeltet og installasjonssiden inn i bibliotekssiden"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr ""
+"Legg til versjonsnumre for hvert program på bibliotek- og programsidene"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "Legg til donasjonsdialog"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr ""
+"Rettet oppdagelse av ødelagte tillegg og kjøretid ved slutt av livssyklus"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "Legg til nøkkelen `enable-bulk-install` i kuraterte seksjoner"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr "Legg til strengliste i hovedkonfigurasjonen `override-eol-markings`"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "Forbedret kontekstdialoger"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "Rettet at linjen for gjenværende data vises for tidlig"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "Lagt til en bryterknapp for rotasjon av flagg"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "Forbedret verktøytips for nedlastingsstatistikk"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "Lagt til leseståtte for Flatpak-pakker"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr "Rettet kritisk utdata som noen ganger vises under transaksjoner"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr "Rettet at feilpopoveren ikke kunne vises i transaksjonssidefeltet"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "Mindre feilrettingsutgivelse"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr ""
+"Rettet problem der den installerte siden er tom når et andre vindu åpnes"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "Rettet skjermbildeflimring i søkeresultater"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr ""
+"Rettet at pride-flagg noen ganger ikke vises på enkelte språkinnstillinger"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "Lagt til «Installer alle» på favorittsiden"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "Legg brukerdata i papirkurven i stedet for å slette dem"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "Justeringer i tillatelsesdialogen"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr "Rettet ødelagt filtrering av programmer ved slutt av livssyklus"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "Lagt til tekstfilter på den installerte siden"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr ""
+"Lagt til valgfrie oversettelsesavbildninger for strengegenskaper i YAML-"
+"konfigurasjoner"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "Skjul programmer ved slutt av livssyklus som standard"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "Mange andre mindre feilrettinger og forbedringer"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr ""
+"Denne lille utgivelsen sørger for at det nye ikonet vises riktig i KDE "
+"Plasma."
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "Nytt ikon for markedsstand"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "Fjernet Flathub-stil"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "Lagt til horisontale versjoner av pride-flagg"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr "Tekstmarkering i programbeskrivelser kan gjøres over avsnittsskift"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr "Støtter YAML-ankere og -alias i konfigurasjonsanalyse"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr ""
+"Reduserte diskbufferskrivinger kraftig over tid ved å hoppe over uendrede "
+"oppføringer"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "Vis bakgrunnsstatus i popover"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "Lagt til et tillatelsessystem for programmer"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "Lagt tilbake utgivelsesadresser"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr "Rettet synkroniser-eksterne-kilder-handlingen i snarveisdialogen"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "Rettet visuelle hakk i kometanimasjoner"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "Støtte for Flathub-konto med mulighet til å administrere bokmerker"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr ""
+"Flathub-bokmerker erstatter stjerneantallet; du kan legge til eller fjerne "
+"bokmerker fra programsider"
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "Et alternativ «Vis bare verifiserte»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "Fullstendige kategorisider for de fleste kategoriene"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr "En kategori «Adwaita» eller «KDE» vises avhengig av skrivebordsmiljøet"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr "Oppdatert indikator for installerte programmer på programflisene"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "3 nye flaggvalg"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr ""
+"Rettet GNOME-søkeleverandøren slik at den viser programsiden i stedet for søk"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr ""
+"Rettet at flatpakref-URI-er ikke åpnet seg når programmet ikke kjørte i "
+"bakgrunnen"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr "Rettet at noen proprietære programmer ble merket som «Spesiell lisens»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr "Rettet at grafer ikke fungerte med berøring"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr ""
+"Nok en rask utgivelse for å gjenopprette alfabetisk sortering på den "
+"installerte siden"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr ""
+"Rask utgivelse som gjør det mulig å oppfriske manuelt hvis Flathub er ustabil"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr ""
+"Rettet hyppige diskskrivinger; satt oppfriskningsfrekvensen til 1 dag i "
+"stedet for 1 time"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr "Lagt til alternativet «Slett brukerdata» når et program avinstalleres"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr ""
+"Omarbeidet innlasting slik at den er vesentlig raskere etter første "
+"oppstart, ved asynkron innlasting"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "En spillseksjon på Flathub-siden"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr "Forbedret brukergrensesnitt på mobil, særlig på programsider"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr "Verifiserte merker ved siden av de fleste steder der programmer vises"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr ""
+"En popover som forklarer hva verifisering og manglende verifisering betyr"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr ""
+"En side «flere programmer av» for når en utvikler har mer enn 6 programmer"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr ""
+"Merkelapper som viser andre programmer med samme merkelapp når de trykkes på"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "En dialog for aldersgrense"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "Endret søkefiltre til globale innholdsfiltre"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "5 nye pride-flagg"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "Hold sammendraget kortere, mellom 10 og 35 tegn"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "Ingen beskrivelse"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"Flathub er ikke satt opp på dette systemet. Du kan ikke bla gjennom og "
+"installere programmer i butikken mens den er utilgjengelig.\n"
+"\n"
+"Du kan fortsatt bruke butikken til å bla gjennom og fjerne programmer som "
+"allerede er installert."
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"Installering av dette programmet kan kreve at du legger til en ny "
+"programkilde. Andre programmer fra denne kilden vises i butikken.\n"
+"\n"
+"Legg bare til denne kilden hvis du er sikker på at du stoler på den."
+
+#: src/bz-flathub-category.c:151
+msgid "Made for COSMIC™"
+msgstr "Laget for COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "For COSMIC™"
+msgstr "For COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "More COSMIC Apps"
+msgstr "Flere COSMIC-programmer"
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "Søk etter Flatpak-, Nodalia- og offisielle pakker"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "Oppdater oppdateringer"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "Oppdater offisielle pakker"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "Bruk de ventende oppdateringene fra de offisielle pakkekildene samlet"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "Sjekker programvare"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "Spør NXPM etter oppdateringer for Flatpak og offisielle pakkekilder."
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "Programvaren er oppdatert"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr ""
+"Flatpak-programmer, Nodalia-programmer og offisielle pakker har ingen "
+"ventende oppdateringer."
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM er utilgjengelig"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "Venter på NXPM …"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "NXPM er ikke tilkoblet."
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "Ber om operasjonen …"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "oppdatering tilgjengelig"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "Fant ingenting"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "NXPM har ingen Nodalia-programmer å tilby."
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM fant ingen installert programvare."
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "_Skrivebordets vindusknapper"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"Bruk skrivebordets egne knapper for minimering, maksimering og lukking. Trer "
+"i kraft neste gang butikken starter"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr ""
+"Nodalix Butikk må kjøre i bakgrunnen for å se etter programoppdateringer"
+
+#: src/bz-transaction-tile.blp:211
+msgid "Finishing Up"
+msgstr "Fullfører"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "Oppdag"
+
+#. Translators: Menu entry; "Store" is the translated name of the application.
+#: src/bz-window.blp:295
+msgid "_About Store"
+msgstr "_Om butikken"
+
+#. Translators: "Store" is the translated name of the application.
+#: src/bz-window.blp:302
+msgid "_Quit Store"
+msgstr "_Avslutt butikken"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "Du kan ikke fjerne Nodalix Butikk fra Nodalix Butikk!"

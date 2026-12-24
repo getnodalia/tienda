@@ -1,0 +1,4188 @@
+#
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/bz-addons-dialog.blp:172 src/bz-full-view.blp:266
+#: src/context-tile-callbacks.c:142
+msgid "Download"
+msgstr "הורדה"
+
+#. Translators: As in 'The app is installed'.
+#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:361 src/bz-full-view.blp:281
+#: src/bz-nxpm-page.blp:21 src/bz-releases-list.c:203
+msgid "Installed"
+msgstr "מותקן"
+
+#: src/bz-addons-dialog.c:346 src/bz-full-view.c:607 src/bz-section-view.blp:72
+msgid "Show More"
+msgstr "להציג עוד"
+
+#: src/bz-app-size-dialog.c:111 src/bz-bundle-install-dialog.c:183
+#: src/context-tile-callbacks.c:104 src/context-tile-callbacks.c:401
+#: src/context-tile-callbacks.c:423
+msgid "N/A"
+msgstr "לא זמין"
+
+#: src/bz-application.c:1105
+msgid "Later"
+msgstr "מאוחר יותר"
+
+#: src/bz-apps-page.blp:97 src/bz-full-view.c:212
+msgid "Show All"
+msgstr "הצג הכול"
+
+#: src/bz-bulk-install-dialog.c:117 src/bz-transaction-dialog.c:199
+#: src/bz-transaction-dialog.c:244
+msgid "_Cancel"
+msgstr "_ביטול"
+
+#: src/bz-bundle-install-dialog.blp:440 src/bz-bundle-install-dialog.blp:526
+#: src/bz-rich-app-tile.blp:199 src/bz-transaction-tile.blp:328
+msgid "Open"
+msgstr "פתח"
+
+#: src/bz-curated-view.blp:49
+msgid "Offline"
+msgstr "לא מחובר"
+
+#: src/bz-entry-group-util.c:80 src/bz-nxpm-page.blp:144
+#: src/bz-rich-app-tile.blp:231
+msgid "Cancel"
+msgstr "ביטול"
+
+#: src/bz-error-dialog.blp:36 src/bz-safety-dialog.blp:100 src/error.c:69
+#: src/error.c:88 src/update-worker.c:495
+msgid "Details"
+msgstr "פרטים"
+
+#: src/bz-error-dialog.blp:48
+msgid "Copy"
+msgstr "העתק"
+
+#: src/bz-favorites-page.blp:5 src/bz-window.blp:311
+msgid "Favorites"
+msgstr "מועדפים"
+
+#: src/bz-featured-carousel.blp:33
+msgid "Previous"
+msgstr "הקודם"
+
+#: src/bz-featured-carousel.blp:57
+msgid "Next"
+msgstr "הבא"
+
+#: src/bz-flathub-category.c:95
+msgid "Editing"
+msgstr "עריכה"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-flathub-category.c:98 src/bz-search-pill-list.c:77
+msgid "Music"
+msgstr "מוזיקה"
+
+#: src/bz-flathub-category.c:109
+msgid "Action"
+msgstr "פעולה"
+
+#: src/bz-flathub-category.c:112
+msgid "Blocks"
+msgstr "בלוקים"
+
+#: src/bz-flathub-category.c:113
+msgid "Board"
+msgstr "לוח"
+
+#: src/bz-flathub-category.c:119
+msgid "Simulation"
+msgstr "סימולציה"
+
+#: src/bz-flathub-category.c:128
+msgid "Mail"
+msgstr "דואר"
+
+#: src/bz-flathub-category.c:134
+msgid "Media"
+msgstr "מדיה"
+
+#: src/bz-flathub-category.c:136
+msgid "Learn"
+msgstr "למד"
+
+#: src/bz-flathub-category.c:137
+msgid "Play"
+msgstr "נגן"
+
+#: src/bz-flathub-category.c:138
+msgid "Create"
+msgstr "יצירה"
+
+#: src/bz-flathub-category.c:142
+msgid "System"
+msgstr "מערכת"
+
+#: src/bz-flathub-category.c:143
+msgid "Utilities"
+msgstr "כלי עזר"
+
+#: src/bz-flathub-category.c:143 src/bz-flathub-page.blp:434
+msgid "Tools"
+msgstr "כלים"
+
+#: src/bz-flathub-category.c:146 src/bz-flathub-page.blp:161
+msgid "Recently Added"
+msgstr "נוספו לאחרונה"
+
+#: src/bz-flathub-category.c:146 src/bz-flathub-page.blp:118
+msgid "New"
+msgstr "חדש"
+
+#: src/bz-flathub-category.c:147 src/bz-flathub-page.blp:149
+msgid "Recently Updated"
+msgstr "עודכנו לאחרונה"
+
+#: src/bz-flathub-category.c:148
+msgid "Mobile"
+msgstr "נייד"
+
+#: src/bz-full-view.blp:673
+msgid "Links"
+msgstr "קישורים"
+
+#: src/bz-install-controls.blp:94
+msgid "_Open"
+msgstr "_פתיחה"
+
+#: src/bz-install-controls.blp:117 src/bz-transaction-dialog.c:200
+msgid "_Remove"
+msgstr "_הסרה"
+
+#: src/bz-install-controls.blp:148 src/bz-nxpm-page.c:249
+msgid "Update"
+msgstr "עדכון"
+
+#: src/bz-install-controls.blp:170 src/bz-installed-tile.blp:106
+#: src/bz-nxpm-page.c:254
+msgid "Remove"
+msgstr "הסרה"
+
+#: src/bz-library-page.blp:113
+msgid "Downloads"
+msgstr "הורדות"
+
+#: src/bz-library-page.blp:312
+msgid "Name"
+msgstr "שם"
+
+#: src/bz-library-page.blp:318
+msgid "Size"
+msgstr "גודל"
+
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "עדכונים"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:19
+msgid "Preferences"
+msgstr "העדפות"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "חלון"
+
+#. Translators: something happened less than a day ago
+#: src/bz-releases-list.c:119
+msgid "Today"
+msgstr "היום"
+
+#. Translators: something happened more than a day ago but less than 2 days
+#. ago
+#: src/bz-releases-list.c:122
+msgid "Yesterday"
+msgstr "אתמול"
+
+#: src/bz-releases-list.c:193
+#, c-format
+msgid "Version %s"
+msgstr "גרסה %s"
+
+#: src/bz-screenshot-page.blp:73
+msgid "Back"
+msgstr "אחורה"
+
+#: src/bz-screenshot-page.blp:201
+msgid "Zoom Out"
+msgstr "הקטנה"
+
+#: src/bz-screenshot-page.blp:211
+msgid "Zoom In"
+msgstr "הגדלה"
+
+#: src/bz-search-filter-popover.blp:18 src/bz-search-page.blp:66
+msgid "Filters"
+msgstr "מסננים"
+
+#: src/bz-search-filter-popover.blp:64
+msgid "Categories"
+msgstr "קטגוריות"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:67
+msgid "Browser"
+msgstr "דפדפן"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:72
+msgid "Video"
+msgstr "וידאו"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:92
+msgid "Calendar"
+msgstr "לוח שנה"
+
+#: src/bz-stats-dialog.blp:28
+msgid "Timeline"
+msgstr "ציר זמן"
+
+#: src/bz-subcategory-list.c:77
+msgid "No Results Found"
+msgstr "לא נמצאו תוצאות"
+
+#: src/bz-transaction-dialog.c:117 src/context-tile-callbacks.c:251
+#: src/context-tile-callbacks.c:256 src/context-tile-callbacks.c:284
+#: src/context-tile-callbacks.c:293
+msgid "Unknown"
+msgstr "לא ידוע"
+
+#: src/bz-transaction-tile.blp:235
+msgid "Done"
+msgstr "בוצע"
+
+#: src/bz-transaction-tile.blp:283
+msgid "Error"
+msgstr "שגיאה"
+
+#: src/bz-transaction-tile.blp:351
+msgid "Show Details"
+msgstr "הצג פרטים"
+
+#. Translators: .
+#: src/bz-window.blp:122
+msgid "Library"
+msgstr "ספרייה"
+
+#: src/bz-window.blp:137
+msgid "Search"
+msgstr "חיפוש"
+
+#: src/bz-window.blp:213
+msgid "Main Menu"
+msgstr "תפריט ראשי"
+
+#: src/bz-window.blp:284
+msgid "_Preferences"
+msgstr "_העדפות"
+
+#: src/bz-window.blp:289
+msgid "_Keyboard Shortcuts"
+msgstr "_צירופי מקשים"
+
+#: data/os.nodalix.Store.desktop.in:20
+msgid "New Window"
+msgstr "חלון חדש"
+
+#: src/bz-other-sources-list.vala:54
+msgid "User"
+msgstr "משתמש"
+
+#: src/bz-hardware-support-dialog.c:76
+msgid "Touchscreen support"
+msgstr "תמיכה במסך מגע"
+
+#: src/bz-hardware-support-dialog.c:78
+msgid "Requires touchscreens"
+msgstr "דורש מסכי מגע"
+
+#: src/bz-hardware-support-dialog.c:79
+msgid "Recommends touchscreens"
+msgstr "ממליץ על מסכי מגע"
+
+#: src/bz-hardware-support-dialog.c:80
+msgid "Supports touchscreens"
+msgstr "תומך במסכי מגע"
+
+#: src/bz-hardware-support-dialog.c:81
+msgid "Unknown support for touchscreens"
+msgstr "תמיכה לא ידועה במסכי מגע"
+
+#: src/bz-hardware-support-dialog.c:160
+msgid "Mobile support"
+msgstr "תמיכה בנייד"
+
+#: src/bz-hardware-support-dialog.c:161
+msgid "Works on mobile devices"
+msgstr "פועל במכשירים ניידים"
+
+#: src/bz-hardware-support-dialog.c:161
+msgid "May not work well on mobile devices"
+msgstr "עלול לא לפעול היטב במכשירים ניידים"
+
+#: src/bz-hardware-support-dialog.c:166
+msgid "Desktop support"
+msgstr "תמיכה במחשב שולחני"
+
+#: src/bz-hardware-support-dialog.c:167
+msgid "Works well on large screens"
+msgstr "פועל היטב במסכים גדולים"
+
+#: src/bz-hardware-support-dialog.c:201
+#, c-format
+msgid "%s works best on specific hardware"
+msgstr "%s פועל הכי טוב בחומרה מסוימת"
+
+#: src/bz-hardware-support-dialog.c:209
+#, c-format
+msgid "%s works on most devices"
+msgstr "%s פועל ברוב המכשירים"
+
+#: src/bz-install-controls.blp:57
+msgctxt "Install Controls"
+msgid "Cancel"
+msgstr "ביטול"
+
+#: src/bz-install-controls.blp:65
+msgctxt "Install Controls"
+msgid "Cancelling"
+msgstr "מבטל"
+
+#: src/bz-install-controls.blp:107 src/bz-install-controls.blp:160
+msgid "Uninstall Application"
+msgstr "הסרת יישום"
+
+#: src/bz-installed-tile.blp:77
+msgid "Donate"
+msgstr "תרומה"
+
+#: src/bz-library-page.blp:17
+msgid "Search installed apps"
+msgstr "חיפוש ביישומים מותקנים"
+
+#: src/bz-library-page.blp:32
+msgid "No Apps Found"
+msgstr "לא נמצאו יישומים"
+
+#: src/bz-library-page.blp:49
+msgid "Search Store Instead"
+msgstr "חיפוש בחנות במקום"
+
+#: src/bz-library-page.blp:86
+msgid "Pending Updates"
+msgstr "עדכונים ממתינים"
+
+#: src/bz-library-page.blp:156
+msgid "Recently Uninstalled"
+msgstr "הוסרו לאחרונה"
+
+#: src/bz-library-page.blp:207
+msgid "Clear Finished Tasks"
+msgstr "ניקוי משימות שהסתיימו"
+
+#: src/bz-library-page.blp:234
+msgid "Sort Options"
+msgstr "אפשרויות מיון"
+
+#: src/bz-library-page.blp:298
+msgid "Sort By"
+msgstr "מיון לפי"
+
+#: src/bz-library-page.c:184
+#, c-format
+msgid "No matches found for \"%s\" in the list of installed apps"
+msgstr "לא נמצאו התאמות ל-\"%s\" ברשימת היישומים המותקנים"
+
+#: src/bz-library-page.c:197
+#, c-format
+msgid "%u Available Update"
+msgid_plural "%u Available Updates"
+msgstr[0] "%u עדכון זמין"
+msgstr[1] "%u עדכונים זמינים"
+
+#: src/bz-library-page.c:207
+#, c-format
+msgid "%u Installed App"
+msgid_plural "%u Installed Apps"
+msgstr[0] "%u יישום מותקן"
+msgstr[1] "%u יישומים מותקנים"
+
+#: src/bz-library-page.c:664 src/bz-search-page.c:815
+msgid "No applications found"
+msgstr "לא נמצאו יישומים"
+
+#: src/bz-library-page.c:664 src/bz-search-page.c:818
+#, c-format
+msgid "One application found"
+msgid_plural "%u applications found"
+msgstr[0] "נמצא יישום אחד"
+msgstr[1] "נמצאו %u יישומים"
+
+#: src/bz-license-dialog.blp:87
+msgid "Get Involved"
+msgstr "היו שותפים"
+
+#: src/bz-license-dialog.blp:114
+msgid "Learn More"
+msgstr "למידע נוסף"
+
+#: src/bz-license-dialog.c:127
+msgid "Unknown License"
+msgstr "רישיון לא ידוע"
+
+#: src/bz-license-dialog.c:130
+msgid "Community Built"
+msgstr "נבנה על ידי הקהילה"
+
+#: src/bz-license-dialog.c:133 src/context-tile-callbacks.c:296
+msgid "Proprietary"
+msgstr "קנייני"
+
+#: src/bz-license-dialog.c:135 src/context-tile-callbacks.c:298
+msgid "Special License"
+msgstr "רישיון מיוחד"
+
+#: src/bz-license-dialog.c:203
+msgid ""
+"This app is developed in the open by an international community.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"היישום מפותח בפתיחות על ידי קהילה בינלאומית.\n"
+"\n"
+"אפשר להשתתף ולעזור לשפר אותו עוד יותר."
+
+#: src/bz-license-dialog.c:206
+msgid "The license of this app is not known"
+msgstr "הרישיון של יישום זה אינו ידוע"
+
+#: src/bz-license-dialog.c:212
+#, c-format
+msgid ""
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"היישום מפותח בפתיחות על ידי קהילה בינלאומית ומופץ ברישיון %s.\n"
+"\n"
+"אפשר להשתתף ולעזור לשפר אותו עוד יותר."
+
+#: src/bz-license-dialog.c:220
+msgid ""
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"היישום אינו מפותח בפתיחות, ולכן רק מפתחיו יודעים כיצד הוא פועל. ייתכן שהוא "
+"לא בטוח בדרכים שקשה לזהות, והוא עלול להשתנות ללא פיקוח.\n"
+"\n"
+"ייתכן שתוכלו לתרום ליישום זה, וייתכן שלא."
+
+#: src/bz-license-dialog.c:226
+#, c-format
+msgid ""
+"This app is developed under the special license %s.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"היישום מפותח ברישיון המיוחד %s.\n"
+"\n"
+"ייתכן שתוכלו לתרום ליישום זה, וייתכן שלא."
+
+#: src/bz-license-dialog.c:346 src/bz-license-dialog.c:365
+#: src/bz-safety-dialog.blp:103
+msgid "License"
+msgstr "רישיון"
+
+#: src/bz-login-page.blp:6 src/bz-login-page.blp:45
+msgid "Connect to Flathub"
+msgstr "התחברות ל-Flathub"
+
+#: src/bz-login-page.blp:35
+msgid "Something Went Wrong"
+msgstr "משהו השתבש"
+
+#: src/bz-login-page.blp:46
+msgid "Log in to sync your favorited apps across devices"
+msgstr "היכנסו כדי לסנכרן את היישומים המועדפים בין מכשירים"
+
+#: src/bz-login-page.blp:113
+msgid "Finish"
+msgstr "סיום"
+
+#: src/bz-login-page.c:665
+#, c-format
+msgid "Hello, %s!"
+msgstr "שלום, %s!"
+
+#: src/bz-metainfo-preview.c:105
+msgid "Add Icon to Metainfo Preview?"
+msgstr "להוסיף סמל לתצוגה המקדימה של Metainfo?"
+
+#: src/bz-metainfo-preview.c:108
+msgid ""
+"Metainfo files don't include app icons by themselves. Would you like to "
+"select one manually?"
+msgstr ""
+"קבצי Metainfo אינם כוללים סמלי יישומים בעצמם. האם תרצו לבחור סמל ידנית?"
+
+#: src/bz-metainfo-preview.c:111
+msgid "Skip"
+msgstr "דילוג"
+
+#: src/bz-metainfo-preview.c:112 src/bz-metainfo-preview.c:163
+msgid "Select Icon"
+msgstr "בחירת סמל"
+
+#: src/bz-metainfo-preview.c:166
+msgid "Image Files"
+msgstr "קובצי תמונה"
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "חיפוש חבילות Flatpak, Nodalia ורשמיות"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "רענון עדכונים"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "עדכון חבילות רשמיות"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "החלת עדכוני המאגר הרשמי הממתינים יחד"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "בודק תוכנה"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "שואל את NXPM לגבי עדכוני Flatpak ומאגר רשמי."
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "התוכנה מעודכנת"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr "ליישומי Flatpak, ליישומי Nodalia ולחבילות הרשמיות אין עדכונים ממתינים."
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM אינו זמין"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "ממתין ל-NXPM…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "NXPM אינו מחובר."
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "מבקש את הפעולה…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "עדכון זמין"
+
+#. Translators: As in, "1 Install" / "100 Installs"
+#: src/bz-nxpm-page.c:259 src/bz-world-map.c:603
+msgid "Install"
+msgid_plural "Installs"
+msgstr[0] "התקנה"
+msgstr[1] "התקנות"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "לא נמצא דבר"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "ל-NXPM אין יישומי Nodalia להציע."
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM לא מצא תוכנה מותקנת."
+
+#: src/bz-preferences-dialog.blp:25
+msgid "Network connection is metered — automatic store data refresh is paused"
+msgstr "חיבור הרשת מוגבל בנפח — רענון אוטומטי של נתוני החנות מושהה"
+
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:222 src/bz-window.blp:233
+msgid "Refresh Manually"
+msgstr "רענון ידני"
+
+#: src/bz-preferences-dialog.blp:31
+msgid "App Updates"
+msgstr "עדכוני יישומים"
+
+#: src/bz-preferences-dialog.blp:33
+msgid ""
+"Auto-updates will pause on metered networks or when power saving is on to "
+"save data and battery."
+msgstr ""
+"עדכונים אוטומטיים ייעצרו ברשתות מוגבלות בנפח או כשחיסכון בחשמל פעיל, כדי "
+"לחסוך בנתונים ובסוללה."
+
+#: src/bz-preferences-dialog.blp:36
+msgid "_Automatic"
+msgstr "_אוטומטי"
+
+#: src/bz-preferences-dialog.blp:37
+msgid "Automatically check for and download app updates"
+msgstr "בדיקה והורדה אוטומטית של עדכוני יישומים"
+
+#: src/bz-preferences-dialog.blp:49
+msgid "_Manual"
+msgstr "_ידני"
+
+#: src/bz-preferences-dialog.blp:50
+msgid "Checking for and downloading app updates must be done manually"
+msgstr "בדיקה והורדה של עדכוני יישומים חייבות להתבצע ידנית"
+
+#: src/bz-preferences-dialog.blp:69
+msgid "Automatic Update _Notifications"
+msgstr "_הודעות על עדכונים אוטומטיים"
+
+#: src/bz-preferences-dialog.blp:70
+msgid "Notify when updates have been automatically installed"
+msgstr "התראה כשעדכונים הותקנו אוטומטית"
+
+#: src/bz-preferences-dialog.blp:75
+msgid "Content Filters"
+msgstr "מסנני תוכן"
+
+#: src/bz-preferences-dialog.blp:78
+msgid "_Free Software Only"
+msgstr "תוכנה _חופשית בלבד"
+
+#: src/bz-preferences-dialog.blp:79
+msgid "Hide proprietary apps when browsing and searching"
+msgstr "הסתרת יישומים קנייניים בזמן עיון וחיפוש"
+
+#: src/bz-preferences-dialog.blp:84
+msgid "F_lathub Results Only"
+msgstr "תוצאות _Flathub בלבד"
+
+#: src/bz-preferences-dialog.blp:85
+msgid "Limit search and browse results to apps only available on Flathub"
+msgstr "הגבלת תוצאות החיפוש והעיון ליישומים הזמינים רק ב-Flathub"
+
+#: src/bz-preferences-dialog.blp:90
+msgid "_Verified Results Only"
+msgstr "תוצאות _מאומתות בלבד"
+
+#: src/bz-preferences-dialog.blp:91
+msgid "Hide results that are not verified on Flathub"
+msgstr "הסתרת תוצאות שאינן מאומתות ב-Flathub"
+
+#: src/bz-preferences-dialog.blp:96
+msgid "Hide _End-of-Life Apps"
+msgstr "הסתרת יישומים _שהגיעו לסוף תמיכה"
+
+#: src/bz-preferences-dialog.blp:97
+msgid "Hide apps which are no longer supported by their developers"
+msgstr "הסתרת יישומים שהמפתחים שלהם אינם מספקים להם תמיכה עוד"
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "פקדי חלון _שולחן עבודה"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"שימוש בכפתורי המזעור, ההגדלה והסגירה של שולחן העבודה. השינוי ייכנס לתוקף "
+"בהפעלה הבאה של החנות"
+
+#: src/bz-preferences-dialog.blp:113
+msgid "Progress Bar Theme"
+msgstr "ערכת עיצוב של סרגל התקדמות"
+
+#: src/bz-preferences-dialog.c:43
+msgid "Accent Color"
+msgstr "צבע הדגשה"
+
+#: src/bz-preferences-dialog.c:44
+msgid "Pride Colors"
+msgstr "צבעי גאווה"
+
+#: src/bz-preferences-dialog.c:45
+msgid "Lesbian Pride Colors"
+msgstr "צבעי גאווה לסביות"
+
+#: src/bz-preferences-dialog.c:46
+msgid "Male Homosexual Pride Colors"
+msgstr "צבעי גאווה הומוסקסואלים גברים"
+
+#: src/bz-preferences-dialog.c:47
+msgid "Transgender Pride Colors"
+msgstr "צבעי גאווה טרנסג'נדר"
+
+#: src/bz-preferences-dialog.c:48
+msgid "Nonbinary Pride Colors"
+msgstr "צבעי גאווה לא-בינאריים"
+
+#: src/bz-preferences-dialog.c:49
+msgid "Bisexual Pride Colors"
+msgstr "צבעי גאווה דו-מיניים"
+
+#: src/bz-preferences-dialog.c:50
+msgid "Asexual Pride Colors"
+msgstr "צבעי גאווה א-מיניים"
+
+#: src/bz-preferences-dialog.c:51
+msgid "Pansexual Pride Colors"
+msgstr "צבעי גאווה פאן-מיניים"
+
+#: src/bz-preferences-dialog.c:52
+msgid "Aromantic Pride Colors"
+msgstr "צבעי גאווה א-רומנטיים"
+
+#: src/bz-preferences-dialog.c:53
+msgid "Genderfluid Pride Colors"
+msgstr "צבעי גאווה ג'נדר-פלואיד"
+
+#: src/bz-preferences-dialog.c:54
+msgid "Polysexual Pride Colors"
+msgstr "צבעי גאווה פוליסקסואלים"
+
+#: src/bz-preferences-dialog.c:55
+msgid "Omnisexual Pride Colors"
+msgstr "צבעי גאווה אומניסקסואלים"
+
+#: src/bz-preferences-dialog.c:56
+msgid "Aroace Pride Colors"
+msgstr "צבעי גאווה ארואייס"
+
+#: src/bz-preferences-dialog.c:57
+msgid "Agender Pride Colors"
+msgstr "צבעי גאווה א-מגדריים"
+
+#: src/bz-preferences-dialog.c:58
+msgid "Genderqueer Pride Colors"
+msgstr "צבעי גאווה ג'נדרקוויר"
+
+#: src/bz-preferences-dialog.c:59
+msgid "Intersex Pride Colors"
+msgstr "צבעי גאווה אינטרסקס"
+
+#: src/bz-preferences-dialog.c:60
+msgid "Demigender Pride Colors"
+msgstr "צבעי גאווה דמי-מגדריים"
+
+#: src/bz-preferences-dialog.c:61
+msgid "Biromantic Pride Colors"
+msgstr "צבעי גאווה דו-רומנטיים"
+
+#: src/bz-preferences-dialog.c:62
+msgid "Disability Pride Colors"
+msgstr "צבעי גאווה מוגבלות"
+
+#: src/bz-preferences-dialog.c:63
+msgid "Femboy Pride Colors"
+msgstr "צבעי גאווה פמבוי"
+
+#: src/bz-preferences-dialog.c:64
+msgid "Neutrois Pride Colors"
+msgstr "צבעי גאווה ניוטרויס"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr "חנות Nodalix צריכה לפעול ברקע כדי לבדוק עדכוני יישומים"
+
+#: src/bz-releases-dialog.blp:5
+msgid "Version History"
+msgstr "היסטוריית גרסאות"
+
+#. Translators: something happened days ago
+#: src/bz-releases-list.c:125
+#, c-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "לפני %d יום"
+msgstr[1] "לפני %d ימים"
+
+#. Translators: something happened weeks ago
+#: src/bz-releases-list.c:128
+#, c-format
+msgid "%d week ago"
+msgid_plural "%d weeks ago"
+msgstr[0] "לפני %d שבוע"
+msgstr[1] "לפני %d שבועות"
+
+#. Translators: something happened months ago
+#: src/bz-releases-list.c:131
+#, c-format
+msgid "%d month ago"
+msgid_plural "%d months ago"
+msgstr[0] "לפני %d חודש"
+msgstr[1] "לפני %d חודשים"
+
+#. Translators: something happened years ago
+#: src/bz-releases-list.c:134
+#, c-format
+msgid "%d year ago"
+msgid_plural "%d years ago"
+msgstr[0] "לפני %d שנה"
+msgstr[1] "לפני %d שנים"
+
+#: src/bz-releases-list.c:152
+msgid "%e %B %Y"
+msgstr "%e %B %Y"
+
+#: src/bz-releases-list.c:248
+msgid "No details for this release"
+msgstr "אין פרטים לגרסה זו"
+
+#: src/bz-releases-list.c:261
+msgid "Get More Information"
+msgstr "קבלת מידע נוסף"
+
+#: src/bz-releases-preview.blp:30
+msgid "_Version History"
+msgstr "_היסטוריית גרסאות"
+
+#: src/bz-rich-app-tile.blp:217
+msgid "Uninstall"
+msgstr "הסרה"
+
+#. Translators: If you can't find a short enough translation, use "/" to use
+#. an icon instead.
+#: src/bz-rich-app-tile.c:381
+msgid "Get"
+msgstr "התקנה"
+
+#: src/bz-safety-dialog.blp:30 src/bz-safety-dialog.c:237
+#: src/safety-calculator.c:158
+msgid "Arbitrary Permissions"
+msgstr "הרשאות שרירותיות"
+
+#: src/bz-safety-dialog.blp:47
+msgid ""
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
+"\n"
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
+msgstr ""
+"ליישום יש הרשאה שמאפשרת לו בעקיפין להעניק לעצמו <b>כל הרשאה אחרת שהוא רוצה</"
+"b>, תוך עקיפת הארגז החול של Flatpak.\n"
+"\n"
+"לכן הוא יכול לעשות כל מה שיישום פריבילגי ללא ארגז חול יכול לעשות, כגון גישה "
+"לכל הקבצים שלכם וחיבור לאינטרנט.\n"
+"\n"
+"צפייה בהרשאות האחרות עשויה עדיין לתת מושג טוב יותר על מה שהיישום עלול לעשות."
+
+#: src/bz-safety-dialog.blp:51
+msgid "View Other Permissions"
+msgstr "הצגת הרשאות אחרות"
+
+#: src/bz-safety-dialog.blp:81 src/context-tile-callbacks.c:409
+msgid "Safe"
+msgstr "בטוח"
+
+#: src/bz-safety-dialog.blp:114
+msgid "App ID"
+msgstr "מזהה יישום"
+
+#: src/bz-safety-dialog.blp:124
+msgid "SDK"
+msgstr "SDK"
+
+#: src/bz-safety-dialog.blp:157
+msgid ""
+"This app uses an outdated version of the software platform (SDK) and might "
+"contain bugs or security vulnerabilities which will not be fixed."
+msgstr ""
+"היישום משתמש בגרסה מיושנת של פלטפורמת התוכנה (SDK) ועלול להכיל באגים או "
+"פרצות אבטחה שלא יתוקנו."
+
+#: src/bz-safety-dialog.c:228 src/bz-safety-dialog.c:256
+msgid "Safety"
+msgstr "בטיחות"
+
+#: src/bz-safety-dialog.c:316
+#, c-format
+msgid "%s is Safe"
+msgstr "%s בטוח"
+
+#: src/bz-safety-dialog.c:321
+#, c-format
+msgid "%s has no Unsafe Permissions"
+msgstr "ל-%s אין הרשאות לא בטוחות"
+
+#: src/bz-safety-dialog.c:326
+#, c-format
+msgid "%s is Probably Safe"
+msgstr "%s ככל הנראה בטוח"
+
+#: src/bz-safety-dialog.c:331
+#, c-format
+msgid "%s is Possibly Unsafe"
+msgstr "%s עלול להיות לא בטוח"
+
+#: src/bz-safety-dialog.c:336
+#, c-format
+msgid "%s is Unsafe"
+msgstr "%s אינו בטוח"
+
+#: src/bz-screenshot-page.blp:101
+msgid "Previous Screenshot"
+msgstr "צילום מסך קודם"
+
+#: src/bz-screenshot-page.blp:112
+msgid "Next Screenshot"
+msgstr "צילום מסך הבא"
+
+#: src/bz-screenshot-page.blp:129
+msgid "Copy Image"
+msgstr "העתקת תמונה"
+
+#: src/bz-screenshot-page.blp:190
+msgid "Reset View"
+msgstr "איפוס תצוגה"
+
+#: src/bz-screenshots-carousel.blp:6
+msgid "Screenshots Carousel"
+msgstr "קרוסלת צילומי מסך"
+
+#: src/bz-screenshots-carousel.blp:108
+msgid "No Screenshots"
+msgstr "אין צילומי מסך"
+
+#: src/bz-screenshots-carousel.c:304
+#, c-format
+msgid "Screenshot %u %s"
+msgstr "צילום מסך %u %s"
+
+#: src/bz-screenshots-carousel.c:306
+#, c-format
+msgid "Screenshot %u"
+msgstr "צילום מסך %u"
+
+#: src/bz-search-bar.blp:47 src/bz-search-bar.blp:57
+msgid "Clear Search"
+msgstr "ניקוי חיפוש"
+
+#: src/bz-search-filter-popover.blp:35
+msgid "_Verified"
+msgstr "_מאומת"
+
+#: src/bz-search-filter-popover.blp:42
+msgid "_Free/Open"
+msgstr "_חופשי/פתוח"
+
+#: src/bz-search-filter-popover.blp:49
+msgid "Non-_EOL"
+msgstr "_לא בסוף תמיכה"
+
+#: src/bz-search-filter-popover.blp:52
+msgid "Filter out End-of-Life apps"
+msgstr "סינון יישומים שהגיעו לסוף תמיכה"
+
+#: src/bz-search-filter-popover.blp:57
+msgid "_Mobile Friendly"
+msgstr "_מותאם לנייד"
+
+#: src/bz-search-page.blp:45
+msgid "Search Apps, Games, Software"
+msgstr "חיפוש יישומים, משחקים, תוכנה"
+
+#: src/bz-search-page.blp:52
+msgid "Search Filters"
+msgstr "מסנני חיפוש"
+
+#: src/bz-search-page.blp:174
+msgid "Browse Categories"
+msgstr "עיון בקטגוריות"
+
+#: src/bz-search-page.blp:210
+msgid "Categories Unavailable"
+msgstr "הקטגוריות אינן זמינות"
+
+#: src/bz-search-page.blp:211
+msgid "Search for apps using the search bar above."
+msgstr "חפשו יישומים באמצעות שורת החיפוש שלמעלה."
+
+#: src/bz-search-page.blp:329
+msgid "No Applications Found"
+msgstr "לא נמצאו יישומים"
+
+#: src/bz-search-page.c:253
+#, c-format
+msgid "No results found for \"%s\" in Flathub"
+msgstr "לא נמצאו תוצאות ל-\"%s\" ב-Flathub"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:82
+msgid "Office"
+msgstr "משרד"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:87
+msgid "PDF"
+msgstr "PDF"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:97
+msgid "Messaging"
+msgstr "הודעות"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:102
+msgid "Paint"
+msgstr "ציור"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:107
+msgid "VPN"
+msgstr "VPN"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:112
+msgid "Torrent"
+msgstr "טורנט"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:117
+msgid "Emulator"
+msgstr "אמולטור"
+
+#: src/bz-stats-dialog.blp:48
+msgid "Installs:"
+msgstr "התקנות:"
+
+#: src/bz-stats-dialog.blp:58
+msgid "World"
+msgstr "עולמי"
+
+#: src/bz-stats-dialog.blp:72
+msgid "Since 4/15/2024"
+msgstr "מאז 15/4/2024"
+
+#. Translators: M is the suffix for millions
+#: src/bz-stats-dialog.c:126
+#, c-format
+msgid "%.2fM Total Installs"
+msgstr "%.2f מיליון התקנות בסך הכול"
+
+#. Translators: K is the suffix for thousands
+#: src/bz-stats-dialog.c:129
+#, c-format
+msgid "%.2fK Total Installs"
+msgstr "%.2f אלף התקנות בסך הכול"
+
+#: src/bz-stats-dialog.c:131
+#, c-format
+msgid "%'d Total Installs"
+msgstr "%'d התקנות בסך הכול"
+
+#: src/bz-subcategory-list.c:99
+msgid "Search failed"
+msgstr "החיפוש נכשל"
+
+#: src/bz-transaction-dialog.c:147
+msgid "Keep User Data"
+msgstr "שמירת נתוני משתמש"
+
+#: src/bz-transaction-dialog.c:148
+msgid "Allow restoring personal settings &amp; content"
+msgstr "אפשר לשחזר הגדרות &amp; תוכן אישיים"
+
+#: src/bz-transaction-dialog.c:157
+msgid "Delete All Data"
+msgstr "מחיקת כל הנתונים"
+
+#: src/bz-transaction-dialog.c:158
+msgid "Permanently erase user data to save space"
+msgstr "מחיקה סופית של נתוני המשתמש כדי לחסוך מקום"
+
+#: src/bz-transaction-dialog.c:188
+#, c-format
+msgid "Remove %s?"
+msgstr "להסיר את %s?"
+
+#: src/bz-transaction-dialog.c:191
+msgid "Select which version to remove."
+msgstr "בחרו איזו גרסה להסיר."
+
+#: src/bz-transaction-dialog.c:193
+#, c-format
+msgid "It will not be possible to use %s after it is uninstalled."
+msgstr "לא יהיה אפשר להשתמש ב-%s לאחר ההסרה."
+
+#: src/bz-transaction-dialog.c:216
+#, c-format
+msgid "“%s” is High Risk"
+msgstr "“%s” בסיכון גבוה"
+
+#: src/bz-transaction-dialog.c:220
+msgid ""
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
+"\n"
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
+msgstr ""
+"ליישום יש גישה מלאה למערכת שלכם, כולל <b>כל הקבצים, היסטוריית הדפדפן "
+"והסיסמאות השמורות שלכם</b>, ועוד. יש לו גם גישה לאינטרנט, כלומר הוא עלול "
+"לשלוח את הנתונים שלכם לגורמים חיצוניים.\n"
+"\n"
+"מכיוון שהיישום קנייני, אי אפשר לבדוק מה הוא עושה בהרשאות האלה."
+
+#: src/bz-transaction-dialog.c:229
+msgid ""
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
+"\n"
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
+msgstr ""
+"היישום משתמש במערכת החלונות המיושנת X11, המאפשרת לו <b>להקליט כל הקשה על "
+"המקלדת, לצלם מסכים ולנטר יישומים אחרים</b>. יש לו גם גישה לאינטרנט, כלומר "
+"הוא עלול לשלוח את הנתונים שלכם לגורמים חיצוניים.\n"
+"\n"
+"מכיוון שהיישום קנייני, אי אפשר לבדוק מה הוא עושה בהרשאות האלה."
+
+#: src/bz-transaction-dialog.c:245
+msgid "_Install Anyway"
+msgstr "_התקנה בכל זאת"
+
+#: src/bz-transaction-dialog.c:297 src/bz-transaction-dialog.c:325
+msgid "Failed to load transaction dialog"
+msgstr "טעינת חלון הפעולה נכשלה"
+
+#: src/bz-transaction-manager.c:835
+#, c-format
+msgid "Finished in %.02f seconds"
+msgstr "הסתיים תוך %.02f שניות"
+
+#: src/bz-transaction-tile.blp:130
+msgid "App Add-On"
+msgstr "תוסף ליישום"
+
+#: src/bz-transaction-tile.blp:159
+msgid "Runtime"
+msgstr "סביבת ריצה"
+
+#: src/bz-transaction-tile.blp:183
+msgid "In Queue"
+msgstr "בתור"
+
+#: src/bz-transaction-tile.blp:211
+msgid "Finishing Up"
+msgstr "מסיים"
+
+#: src/bz-transaction-tile.blp:259
+msgid "Cancelled"
+msgstr "בוטל"
+
+#: src/bz-transaction-tile.blp:341
+msgid "Cancel Transaction"
+msgstr "ביטול הפעולה"
+
+#: src/bz-transaction-tile.blp:464
+msgid "Show Error Info"
+msgstr "הצגת מידע על השגיאה"
+
+#: src/bz-transaction-tile.c:107
+#, c-format
+msgid "%s Freed"
+msgstr "%s שוחררו"
+
+#: src/bz-transaction-tile.c:360 src/bz-transaction-tile.c:363
+msgid "Transaction Error"
+msgstr "שגיאה בפעולה"
+
+#: src/bz-transaction.c:345
+msgid "Pending"
+msgstr "ממתין"
+
+#: src/bz-update-history-dialog.blp:5 src/bz-update-history-dialog.blp:11
+msgid "Installed Updates"
+msgstr "עדכונים שהותקנו"
+
+#: src/bz-update-history-dialog.blp:128 src/bz-update-history-dialog.c:99
+msgid "Release Notes"
+msgstr "הערות שחרור"
+
+#: src/bz-update-history-dialog.blp:143
+msgid "No Release Info"
+msgstr "אין מידע על השחרור"
+
+#: src/bz-updates-card.blp:23
+msgid "_Update All"
+msgstr "_עדכון הכול"
+
+#: src/bz-user-data-page.blp:5
+msgid "Manage Leftover User Data"
+msgstr "ניהול נתוני משתמש שנותרו"
+
+#: src/bz-user-data-page.blp:32
+msgid "No Leftover User Data Found"
+msgstr "לא נמצאו נתוני משתמש שנותרו"
+
+#: src/bz-user-data-page.blp:33
+msgid "Personal data left behind by apps that were removed will show up here"
+msgstr "נתונים אישיים שנותרו מיישומים שהוסרו יופיעו כאן"
+
+#: src/bz-user-data-page.c:230
+#, c-format
+msgid "Trashed User Data for %u App"
+msgid_plural "Trashed User Data for %u Apps"
+msgstr[0] "נתוני משתמש שנמחקו של %u יישום"
+msgstr[1] "נתוני משתמש שנמחקו של %u יישומים"
+
+#: src/bz-user-data-page.c:234
+#, c-format
+msgid "Trashed User Data for %s"
+msgstr "נתוני משתמש שנמחקו של %s"
+
+#: src/bz-user-data-tile.blp:91
+msgid "Open User Data Folder"
+msgstr "פתיחת תיקיית נתוני המשתמש"
+
+#: src/bz-user-data-tile.blp:102
+msgid "Trash User Data"
+msgstr "העברת נתוני משתמש לאשפה"
+
+#: src/bz-window.blp:80
+msgid "Refreshing"
+msgstr "מרענן"
+
+#: src/bz-window.blp:98
+msgid "Curated"
+msgstr "נבחר"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "גילוי"
+
+#: src/bz-window.blp:221
+msgid ""
+"You have a network connection but are viewing a cached version of Flathub"
+msgstr "יש לכם חיבור לרשת, אך אתם צופים בגרסה שמורה במטמון של Flathub"
+
+#: src/bz-window.blp:232
+msgid "Network connection is metered — automatic refreshes disabled"
+msgstr "חיבור הרשת מוגבל בנפח — רענון אוטומטי מושבת"
+
+#: src/bz-window.blp:268
+msgid "_Refresh"
+msgstr "_רענון"
+
+#: src/bz-window.blp:272
+msgid "_Login With Flathub"
+msgstr "_כניסה עם Flathub"
+
+#: src/bz-window.blp:278
+msgid "_Manage Leftover User Data"
+msgstr "_ניהול נתוני משתמש שנותרו"
+
+#. Translators: Menu entry; "Store" is the translated name of the application.
+#: src/bz-window.blp:295
+msgid "_About Store"
+msgstr "_אודות החנות"
+
+#. Translators: "Store" is the translated name of the application.
+#: src/bz-window.blp:302
+msgid "_Quit Store"
+msgstr "_יציאה מהחנות"
+
+#: src/bz-window.blp:318
+msgid "Log Out"
+msgstr "התנתקות"
+
+#. Translators: %s is the title of the current page. The first word is the
+#. name of the application.
+#: src/bz-window.c:439
+#, c-format
+msgid "Store — %s"
+msgstr "חנות — %s"
+
+#: src/bz-window.c:719 src/bz-window.c:768
+msgid "Failed to launch application"
+msgstr "הפעלת היישום נכשלה"
+
+#: src/bz-window.c:847
+msgid "Could not open link"
+msgstr "לא ניתן לפתוח את הקישור"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "אי אפשר להסיר את חנות Nodalix מתוך חנות Nodalix!"
+
+#: src/bz-window.c:1439 src/bz-window.c:1473
+msgid "Can't do that right now!"
+msgstr "לא ניתן לעשות זאת כרגע!"
+
+#: src/context-tile-callbacks.c:68
+msgid "---"
+msgstr "---"
+
+#. Translators: M is the suffix for millions
+#: src/context-tile-callbacks.c:75
+#, c-format
+msgid "%.*fM"
+msgstr "%.*fM"
+
+#. Translators: K is the suffix for thousands
+#: src/context-tile-callbacks.c:82
+#, c-format
+msgid "%.*fK"
+msgstr "%.*fK"
+
+#: src/context-tile-callbacks.c:92
+#, c-format
+msgid "%d downloads in the last month"
+msgstr "%d הורדות בחודש האחרון"
+
+#: src/context-tile-callbacks.c:139
+#, c-format
+msgid "+%s Runtime"
+msgstr "+%s סביבת ריצה"
+
+#: src/context-tile-callbacks.c:151 src/context-tile-callbacks.c:163
+msgid "Size information unavailable"
+msgstr "מידע על הגודל אינו זמין"
+
+#: src/context-tile-callbacks.c:154
+#, c-format
+msgid "Download size of %s"
+msgstr "גודל ההורדה של %s"
+
+#: src/context-tile-callbacks.c:166
+#, c-format
+msgid "Installed size of %s"
+msgstr "גודל ההתקנה של %s"
+
+#: src/context-tile-callbacks.c:199
+msgid "All Ages"
+msgstr "לכל הגילאים"
+
+#: src/context-tile-callbacks.c:211
+msgid "Age rating information unavailable"
+msgstr "מידע על דירוג הגיל אינו זמין"
+
+#: src/context-tile-callbacks.c:216
+msgid "Suitable for all ages"
+msgstr "מתאים לכל הגילאים"
+
+#: src/context-tile-callbacks.c:218
+#, c-format
+msgid "Suitable for ages %d and up"
+msgstr "מתאים לגילאי %d ומעלה"
+
+#: src/context-tile-callbacks.c:261
+#, c-format
+msgid "Free software licensed under %s"
+msgstr "תוכנה חופשית ברישיון %s"
+
+#: src/context-tile-callbacks.c:266
+msgid "Free software"
+msgstr "תוכנה חופשית"
+
+#: src/context-tile-callbacks.c:269
+msgid "Proprietary Software"
+msgstr "תוכנה קניינית"
+
+#: src/context-tile-callbacks.c:272
+#, c-format
+msgid "Special License: %s"
+msgstr "רישיון מיוחד: %s"
+
+#: src/context-tile-callbacks.c:290
+msgid "Free Software"
+msgstr "תוכנה חופשית"
+
+#: src/context-tile-callbacks.c:318
+msgid "Adaptive"
+msgstr "מסתגל"
+
+#: src/context-tile-callbacks.c:318
+msgid "Desktop Only"
+msgstr "למחשב שולחני בלבד"
+
+#: src/context-tile-callbacks.c:324
+msgid "Works on desktop, tablets, and phones"
+msgstr "פועל במחשבים שולחניים, בטאבלטים ובטלפונים"
+
+#: src/context-tile-callbacks.c:325
+msgid "May not work on mobile devices"
+msgstr "עלול לא לפעול במכשירים ניידים"
+
+#: src/context-tile-callbacks.c:412 src/context-tile-callbacks.c:415
+msgid "Low Risk"
+msgstr "סיכון נמוך"
+
+#: src/context-tile-callbacks.c:418
+msgid "Medium Risk"
+msgstr "סיכון בינוני"
+
+#: src/context-tile-callbacks.c:421
+msgid "High Risk"
+msgstr "סיכון גבוה"
+
+#: src/safety-calculator.c:80
+msgid "Unknown Permissions"
+msgstr "הרשאות לא ידועות"
+
+#: src/safety-calculator.c:81
+msgid "Permissions are missing for this app."
+msgstr "חסרות הרשאות ליישום זה."
+
+#: src/safety-calculator.c:95
+msgid "No Permissions"
+msgstr "אין הרשאות"
+
+#: src/safety-calculator.c:96
+msgid "App is fully sandboxed"
+msgstr "היישום מוגבל בארגז חול במלואו"
+
+#: src/safety-calculator.c:103
+msgid "Network Access"
+msgstr "גישה לרשת"
+
+#: src/safety-calculator.c:104
+msgid "Can access the internet"
+msgstr "יכול לגשת לאינטרנט"
+
+#: src/safety-calculator.c:106
+msgid "No Network Access"
+msgstr "אין גישה לרשת"
+
+#: src/safety-calculator.c:107
+msgid "Cannot access the internet"
+msgstr "אינו יכול לגשת לאינטרנט"
+
+#: src/safety-calculator.c:114
+msgid "User Device Access"
+msgstr "גישה להתקני משתמש"
+
+#: src/safety-calculator.c:115
+msgid "Can access devices such as webcams or gaming controllers"
+msgstr "יכול לגשת להתקנים כגון מצלמות רשת או בקרי משחקים"
+
+#: src/safety-calculator.c:117
+msgid "No User Device Access"
+msgstr "אין גישה להתקני משתמש"
+
+#: src/safety-calculator.c:118
+msgid "Cannot access devices such as webcams or gaming controllers"
+msgstr "אינו יכול לגשת להתקנים כגון מצלמות רשת או בקרי משחקים"
+
+#: src/safety-calculator.c:123
+msgid "Input Device Access"
+msgstr "גישה להתקני קלט"
+
+#: src/safety-calculator.c:124
+msgid "Can access input devices"
+msgstr "יכול לגשת להתקני קלט"
+
+#: src/safety-calculator.c:130
+msgid "Microphone Access and Audio Playback"
+msgstr "גישה למיקרופון והשמעת שמע"
+
+#: src/safety-calculator.c:131
+msgid "Can listen using microphones and play audio without asking permission"
+msgstr "יכול להאזין באמצעות מיקרופונים ולהשמיע שמע ללא בקשת רשות"
+
+#: src/safety-calculator.c:137
+msgid "System Device Access"
+msgstr "גישה להתקני מערכת"
+
+#: src/safety-calculator.c:138
+msgid "Can access system devices which require elevated permissions"
+msgstr "יכול לגשת להתקני מערכת הדורשים הרשאות מוגברות"
+
+#: src/safety-calculator.c:144
+msgid "Screen Contents Access"
+msgstr "גישה לתוכן המסך"
+
+#: src/safety-calculator.c:145
+msgid "Can access the contents of the screen or other windows"
+msgstr "יכול לגשת לתוכן המסך או לחלונות אחרים"
+
+#: src/safety-calculator.c:151
+msgid "Legacy Windowing System"
+msgstr "מערכת חלונות מיושנת"
+
+#: src/safety-calculator.c:152
+msgid "Always uses a legacy windowing system (X11)"
+msgstr "תמיד משתמש במערכת חלונות מיושנת (X11)"
+
+#: src/safety-calculator.c:159
+msgid "Can acquire arbitrary permissions"
+msgstr "יכול לרכוש הרשאות שרירותיות"
+
+#: src/safety-calculator.c:165
+msgid "User Settings"
+msgstr "הגדרות משתמש"
+
+#: src/safety-calculator.c:166
+msgid "Can access and change user settings"
+msgstr "יכול לגשת ולשנות הגדרות משתמש"
+
+#: src/safety-calculator.c:172
+msgid "Full File System Read/Write Access"
+msgstr "גישת קריאה וכתיבה מלאה למערכת הקבצים"
+
+#: src/safety-calculator.c:173
+msgid "Can read and write all data on the file system"
+msgstr "יכול לקרוא ולכתוב את כל הנתונים במערכת הקבצים"
+
+#: src/safety-calculator.c:180
+msgid "Home Folder Read/Write Access"
+msgstr "גישת קריאה וכתיבה לתיקיית הבית"
+
+#: src/safety-calculator.c:181
+msgid "Can read and write all data in your home directory"
+msgstr "יכול לקרוא ולכתוב את כל הנתונים בתיקיית הבית שלכם"
+
+#: src/safety-calculator.c:188
+msgid "Full File System Read Access"
+msgstr "גישת קריאה מלאה למערכת הקבצים"
+
+#: src/safety-calculator.c:189
+msgid "Can read all data on the file system"
+msgstr "יכול לקרוא את כל הנתונים במערכת הקבצים"
+
+#: src/safety-calculator.c:197
+msgid "Home Folder Read Access"
+msgstr "גישת קריאה לתיקיית הבית"
+
+#: src/safety-calculator.c:198
+msgid "Can read all data in your home directory"
+msgstr "יכול לקרוא את כל הנתונים בתיקיית הבית שלכם"
+
+#: src/safety-calculator.c:206
+msgid "Download Folder Read/Write Access"
+msgstr "גישת קריאה וכתיבה לתיקיית ההורדות"
+
+#: src/safety-calculator.c:207
+msgid "Can read and write all data in your downloads directory"
+msgstr "יכול לקרוא ולכתוב את כל הנתונים בתיקיית ההורדות שלכם"
+
+#: src/safety-calculator.c:217
+msgid "Download Folder Read Access"
+msgstr "גישת קריאה לתיקיית ההורדות"
+
+#: src/safety-calculator.c:218
+msgid "Can read all data in your downloads directory"
+msgstr "יכול לקרוא את כל הנתונים בתיקיית ההורדות שלכם"
+
+#: src/safety-calculator.c:235
+msgid "Can read and write all data in the directory"
+msgstr "יכול לקרוא ולכתוב את כל הנתונים בתיקייה"
+
+#: src/safety-calculator.c:255
+msgid "Can read all data in the directory"
+msgstr "יכול לקרוא את כל הנתונים בתיקייה"
+
+#: src/safety-calculator.c:271
+msgid "No File System Access"
+msgstr "אין גישה למערכת הקבצים"
+
+#: src/safety-calculator.c:272
+msgid "Cannot access the file system at all"
+msgstr "אינו יכול לגשת למערכת הקבצים כלל"
+
+#: src/safety-calculator.c:279
+msgid "Uses System Services"
+msgstr "משתמש בשירותי מערכת"
+
+#: src/safety-calculator.c:280
+msgid "Can request data from non-portal system services"
+msgstr "יכול לבקש נתונים משירותי מערכת שאינם פורטל"
+
+#: src/safety-calculator.c:286
+msgid "Uses Session Services"
+msgstr "משתמש בשירותי סשן"
+
+#: src/safety-calculator.c:287
+msgid "Can request data from non-portal session services"
+msgstr "יכול לבקש נתונים משירותי סשן שאינם פורטל"
+
+#: src/safety-calculator.c:332
+msgid "No Service Access"
+msgstr "אין גישה לשירותים"
+
+#: src/safety-calculator.c:333
+msgid "Cannot access non-portal session or system services at all"
+msgstr "אינו יכול לגשת כלל לשירותי סשן או מערכת שאינם פורטל"
+
+#: src/safety-calculator.c:372
+msgid "Verified App Developer"
+msgstr "מפתח יישום מאומת"
+
+#: src/safety-calculator.c:373
+msgid "The developer of this app has been verified to be who they say they are"
+msgstr "זהותו של מפתח היישום אומתה"
+
+#: src/safety-calculator.c:382
+msgid "Proprietary Code"
+msgstr "קוד קנייני"
+
+#: src/safety-calculator.c:383
+msgid ""
+"The source code is not public, so it cannot be independently audited and "
+"might be unsafe"
+msgstr ""
+"קוד המקור אינו פומבי, ולכן אי אפשר לבדוק אותו באופן עצמאי, והוא עלול להיות "
+"לא בטוח"
+
+#: src/safety-calculator.c:393
+msgid "Auditable Code"
+msgstr "קוד הניתן לבדיקה"
+
+#: src/safety-calculator.c:394
+msgid ""
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
+msgstr "קוד המקור פומבי וניתן לבדיקה עצמאית, מה שהופך את היישום לבטוח יותר"
+
+#: src/safety-calculator.c:532
+#, c-format
+msgid "Use the %s System Service"
+msgstr "שימוש בשירות המערכת %s"
+
+#: src/bz-addon-tile.blp:62 src/bz-installed-tile.blp:53
+#: src/bz-rich-app-tile.blp:142
+msgid "Stopped Receiving Updates"
+msgstr "הפסיקה לקבל עדכונים"
+
+#: src/bz-addon-tile.c:168 src/bz-favorites-tile.c:155
+msgctxt "Install Controls"
+msgid "Uninstall"
+msgstr "הסרה"
+
+#: src/bz-addon-tile.c:170 src/bz-bundle-install-dialog.blp:148
+#: src/bz-bundle-install-dialog.blp:162 src/bz-favorites-tile.c:157
+#: src/bz-install-controls.blp:49
+msgctxt "Install Controls"
+msgid "Install"
+msgstr "התקנה"
+
+#: src/bz-addons-dialog.blp:7
+msgid "Add-on"
+msgstr "תוסף"
+
+#: src/bz-addons-dialog.blp:15 src/bz-addons-dialog.blp:22
+#: src/bz-addons-dialog.blp:71 src/bz-installed-tile.blp:93
+msgid "Manage Add-Ons"
+msgstr "ניהול תוספים"
+
+#: src/bz-addons-dialog.blp:81
+msgid "No Add-Ons Visible"
+msgstr "אין תוספים להצגה"
+
+#: src/bz-addons-dialog.blp:82
+msgid ""
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
+msgstr "העדפות הסינון הנוכחיות מסתירות את כל התוספים הידועים. נסו לשנות אותן."
+
+#: src/bz-addons-dialog.blp:89
+msgid "Add-on Page"
+msgstr "דף התוסף"
+
+#: src/bz-addons-dialog.blp:221 src/bz-full-view.blp:405
+msgid "Downloads/Month"
+msgstr "הורדות לחודש"
+
+#: src/bz-addons-dialog.blp:247 src/bz-full-view.blp:438
+msgid "Stopped Receiving Core Updates"
+msgstr "הפסיקה לקבל עדכוני ליבה"
+
+#: src/bz-addons-dialog.blp:261
+msgid ""
+"This add-on uses a runtime that no longer receives updates or security "
+"fixes. It may become unsafe to use."
+msgstr ""
+"התוסף משתמש בסביבת ריצה שאינה מקבלת עוד עדכונים או תיקוני אבטחה. ייתכן "
+"שהשימוש בו לא יהיה בטוח."
+
+#: src/bz-addons-dialog.blp:344 src/bz-full-view.blp:599
+msgid "Other Sources"
+msgstr "מקורות אחרים"
+
+#: src/bz-addons-dialog.c:332
+#, c-format
+msgid "Add-on for %s"
+msgstr "תוסף עבור %s"
+
+#: src/bz-addons-dialog.c:346 src/bz-full-view.c:607
+msgid "Show Less"
+msgstr "הצג פחות"
+
+#: src/bz-addons-dialog.c:396
+msgid "Download Stats"
+msgstr "סטטיסטיקות הורדה"
+
+#: src/bz-age-rating-dialog.blp:7 src/bz-age-rating-dialog.blp:31
+#: src/bz-age-rating-dialog.c:737 src/context-tile-callbacks.c:194
+#: src/context-tile-callbacks.c:201
+msgid "Age Rating"
+msgstr "דירוג גיל"
+
+#: src/bz-age-rating-dialog.c:88
+msgid "Cartoon Violence"
+msgstr "אלימות בסגנון קריקטורי"
+
+#: src/bz-age-rating-dialog.c:90
+msgid "No information regarding cartoon violence"
+msgstr "אין מידע על אלימות בסגנון קריקטורי"
+
+#: src/bz-age-rating-dialog.c:94
+msgid "Fantasy Violence"
+msgstr "אלימות פנטזיה"
+
+#: src/bz-age-rating-dialog.c:96
+msgid "No information regarding fantasy violence"
+msgstr "אין מידע על אלימות פנטזיה"
+
+#: src/bz-age-rating-dialog.c:100
+msgid "Realistic Violence"
+msgstr "אלימות ריאליסטית"
+
+#: src/bz-age-rating-dialog.c:102
+msgid "No information regarding realistic violence"
+msgstr "אין מידע על אלימות ריאליסטית"
+
+#: src/bz-age-rating-dialog.c:106
+msgid "Violence Depicting Bloodshed"
+msgstr "אלימות עם שפיכות דמים"
+
+#: src/bz-age-rating-dialog.c:108
+msgid "No information regarding bloodshed"
+msgstr "אין מידע על שפיכות דמים"
+
+#: src/bz-age-rating-dialog.c:112
+msgid "Sexual Violence"
+msgstr "אלימות מינית"
+
+#: src/bz-age-rating-dialog.c:114
+msgid "No information regarding sexual violence"
+msgstr "אין מידע על אלימות מינית"
+
+#: src/bz-age-rating-dialog.c:118
+msgid "Alcohol"
+msgstr "אלכוהול"
+
+#: src/bz-age-rating-dialog.c:120
+msgid "No information regarding references to alcohol"
+msgstr "אין מידע על התייחסויות לאלכוהול"
+
+#: src/bz-age-rating-dialog.c:124
+msgid "Narcotics"
+msgstr "סמים"
+
+#: src/bz-age-rating-dialog.c:126
+msgid "No information regarding references to illicit drugs"
+msgstr "אין מידע על התייחסויות לסמים לא חוקיים"
+
+#: src/bz-age-rating-dialog.c:130
+msgid "Tobacco"
+msgstr "טבק"
+
+#: src/bz-age-rating-dialog.c:132
+msgid "No information regarding references to tobacco products"
+msgstr "אין מידע על התייחסויות למוצרי טבק"
+
+#: src/bz-age-rating-dialog.c:136 src/bz-age-rating-dialog.c:475
+msgid "Nudity"
+msgstr "עירום"
+
+#: src/bz-age-rating-dialog.c:138
+msgid "No information regarding nudity of any sort"
+msgstr "אין מידע על עירום מכל סוג"
+
+#: src/bz-age-rating-dialog.c:142
+msgid "Sexual Themes"
+msgstr "נושאים מיניים"
+
+#: src/bz-age-rating-dialog.c:144
+msgid "No information regarding references to or depictions of sexual nature"
+msgstr "אין מידע על התייחסויות לתוכן מיני או תיאורים כאלה"
+
+#: src/bz-age-rating-dialog.c:148
+msgid "Profanity"
+msgstr "גסויות"
+
+#: src/bz-age-rating-dialog.c:150
+msgid "No information regarding profanity of any kind"
+msgstr "אין מידע על גסויות מכל סוג"
+
+#: src/bz-age-rating-dialog.c:154
+msgid "Inappropriate Humor"
+msgstr "הומור לא הולם"
+
+#: src/bz-age-rating-dialog.c:156
+msgid "No information regarding inappropriate humor"
+msgstr "אין מידע על הומור לא הולם"
+
+#: src/bz-age-rating-dialog.c:160
+msgid "Discrimination"
+msgstr "אפליה"
+
+#: src/bz-age-rating-dialog.c:162
+msgid "No information regarding discriminatory language of any kind"
+msgstr "אין מידע על לשון מפלה מכל סוג"
+
+#: src/bz-age-rating-dialog.c:166
+msgid "Advertising"
+msgstr "פרסום"
+
+#: src/bz-age-rating-dialog.c:168
+msgid "No information regarding advertising of any kind"
+msgstr "אין מידע על פרסום מכל סוג"
+
+#: src/bz-age-rating-dialog.c:172
+msgid "Gambling"
+msgstr "הימורים"
+
+#: src/bz-age-rating-dialog.c:174
+msgid "No information regarding gambling of any kind"
+msgstr "אין מידע על הימורים מכל סוג"
+
+#: src/bz-age-rating-dialog.c:178
+msgid "Purchasing"
+msgstr "רכישות"
+
+#: src/bz-age-rating-dialog.c:180
+msgid "No information regarding the ability to spend money"
+msgstr "אין מידע על האפשרות להוציא כסף"
+
+#: src/bz-age-rating-dialog.c:184
+msgid "Chat Between Users"
+msgstr "צ'אט בין משתמשים"
+
+#: src/bz-age-rating-dialog.c:186
+msgid "No information regarding ways to chat with other users"
+msgstr "אין מידע על דרכים לשוחח עם משתמשים אחרים"
+
+#: src/bz-age-rating-dialog.c:190
+msgid "Audio Chat Between Users"
+msgstr "צ'אט קולי בין משתמשים"
+
+#: src/bz-age-rating-dialog.c:192
+msgid "No information regarding ways to talk with other users"
+msgstr "אין מידע על דרכים לדבר עם משתמשים אחרים"
+
+#: src/bz-age-rating-dialog.c:196
+msgid "Contact Details"
+msgstr "פרטי קשר"
+
+#: src/bz-age-rating-dialog.c:198
+msgid ""
+"No information regarding sharing of social network usernames or email "
+"addresses"
+msgstr "אין מידע על שיתוף שמות משתמש ברשתות חברתיות או כתובות דוא\"ל"
+
+#: src/bz-age-rating-dialog.c:202
+msgid "Identifying Information"
+msgstr "מידע מזהה"
+
+#: src/bz-age-rating-dialog.c:204
+msgid "No information regarding sharing of user information with third parties"
+msgstr "אין מידע על שיתוף מידע משתמשים עם צדדים שלישיים"
+
+#: src/bz-age-rating-dialog.c:208
+msgid "Location Sharing"
+msgstr "שיתוף מיקום"
+
+#: src/bz-age-rating-dialog.c:210
+msgid "No information regarding sharing of physical location with other users"
+msgstr "אין מידע על שיתוף מיקום פיזי עם משתמשים אחרים"
+
+#: src/bz-age-rating-dialog.c:214
+msgid "Prostitution"
+msgstr "זנות"
+
+#: src/bz-age-rating-dialog.c:216
+msgid "No information regarding references to prostitution"
+msgstr "אין מידע על התייחסויות לזנות"
+
+#: src/bz-age-rating-dialog.c:220
+msgid "Adultery"
+msgstr "ניאוף"
+
+#: src/bz-age-rating-dialog.c:222
+msgid "No information regarding references to adultery"
+msgstr "אין מידע על התייחסויות לניאוף"
+
+#: src/bz-age-rating-dialog.c:226
+msgid "Sexualized Characters"
+msgstr "דמויות מסוקסות"
+
+#: src/bz-age-rating-dialog.c:228
+msgid "No information regarding sexualized characters"
+msgstr "אין מידע על דמויות מסוקסות"
+
+#: src/bz-age-rating-dialog.c:232
+msgid "Desecration"
+msgstr "חילול"
+
+#: src/bz-age-rating-dialog.c:234
+msgid "No information regarding references to desecration"
+msgstr "אין מידע על התייחסויות לחילול"
+
+#: src/bz-age-rating-dialog.c:238
+msgid "Human Remains"
+msgstr "שרידים אנושיים"
+
+#: src/bz-age-rating-dialog.c:240
+msgid "No information regarding visible dead human remains"
+msgstr "אין מידע על שרידים אנושיים גלויים"
+
+#: src/bz-age-rating-dialog.c:244
+msgid "Slavery"
+msgstr "עבדות"
+
+#: src/bz-age-rating-dialog.c:246
+msgid "No information regarding references to slavery"
+msgstr "אין מידע על התייחסויות לעבדות"
+
+#: src/bz-age-rating-dialog.c:424
+msgid "Does not include references to drugs"
+msgstr "אינו כולל התייחסויות לסמים"
+
+#: src/bz-age-rating-dialog.c:426
+msgid ""
+"Does not include swearing, profanity, and other kinds of strong language"
+msgstr "אינו כולל קללות, גסויות ושפה בוטה אחרת"
+
+#: src/bz-age-rating-dialog.c:428
+msgid "Does not include ads or monetary transactions"
+msgstr "אינו כולל פרסומות או עסקאות כספיות"
+
+#: src/bz-age-rating-dialog.c:430
+msgid "Does not include sex or nudity"
+msgstr "אינו כולל מין או עירום"
+
+#: src/bz-age-rating-dialog.c:432
+msgid "Does not include uncontrolled chat functionality"
+msgstr "אינו כולל אפשרות צ'אט לא מבוקרת"
+
+#: src/bz-age-rating-dialog.c:434
+msgid "Does not include violence"
+msgstr "אינו כולל אלימות"
+
+#: src/bz-age-rating-dialog.c:469
+msgid "Drugs"
+msgstr "סמים"
+
+#: src/bz-age-rating-dialog.c:471
+msgid "Strong Language"
+msgstr "שפה בוטה"
+
+#: src/bz-age-rating-dialog.c:473
+msgid "Money"
+msgstr "כסף"
+
+#: src/bz-age-rating-dialog.c:477
+msgid "Social"
+msgstr "חברתי"
+
+#: src/bz-age-rating-dialog.c:479
+msgid "Violence"
+msgstr "אלימות"
+
+#. Translators: Age rating format, e.g. "12+" for ages 12 and up
+#: src/bz-age-rating-dialog.c:686 src/context-tile-callbacks.c:184
+#, c-format
+msgid "%d+"
+msgstr "%d+"
+
+#: src/bz-age-rating-dialog.c:712
+msgctxt "Age rating"
+msgid "All"
+msgstr "הכול"
+
+#: src/bz-age-rating-dialog.c:748
+#, c-format
+msgid "%s has an unknown age rating"
+msgstr "לדירוג הגיל של %s אין מידע"
+
+#: src/bz-age-rating-dialog.c:754
+#, c-format
+msgid "%s is suitable for everyone"
+msgstr "%s מתאים לכול"
+
+#: src/bz-age-rating-dialog.c:757
+#, c-format
+msgid "%s is suitable for young children"
+msgstr "%s מתאים לילדים צעירים"
+
+#: src/bz-age-rating-dialog.c:760
+#, c-format
+msgid "%s is suitable for children"
+msgstr "%s מתאים לילדים"
+
+#: src/bz-age-rating-dialog.c:763
+#, c-format
+msgid "%s is suitable for teenagers"
+msgstr "%s מתאים למתבגרים"
+
+#: src/bz-age-rating-dialog.c:766
+#, c-format
+msgid "%s is suitable for adults"
+msgstr "%s מתאים למבוגרים"
+
+#: src/bz-age-rating-dialog.c:769
+#, c-format
+msgid "%s is suitable for %s"
+msgstr "%s מתאים ל-%s"
+
+#: src/bz-age-rating-dialog.c:868
+#, c-format
+msgid "%s • %s"
+msgstr "%s • %s"
+
+#: src/bz-app-permissions.c:175
+#, c-format
+msgid "System folder %s"
+msgstr "תיקיית מערכת %s"
+
+#: src/bz-app-permissions.c:177
+#, c-format
+msgid "Home subfolder %s"
+msgstr "תת-תיקייה בתיקיית הבית %s"
+
+#: src/bz-app-permissions.c:179
+msgid "Host system folders"
+msgstr "תיקיות מערכת המארח"
+
+#: src/bz-app-permissions.c:181
+msgid "Host system configuration from /etc"
+msgstr "תצורת מערכת המארח מתוך /etc"
+
+#: src/bz-app-permissions.c:184
+#, c-format
+msgid "Desktop subfolder %s"
+msgstr "תת-תיקייה בשולחן העבודה %s"
+
+#: src/bz-app-permissions.c:185
+msgid "Desktop folder"
+msgstr "תיקיית שולחן העבודה"
+
+#: src/bz-app-permissions.c:188
+#, c-format
+msgid "Documents subfolder %s"
+msgstr "תת-תיקייה במסמכים %s"
+
+#: src/bz-app-permissions.c:189
+msgid "Documents folder"
+msgstr "תיקיית המסמכים"
+
+#: src/bz-app-permissions.c:192
+#, c-format
+msgid "Music subfolder %s"
+msgstr "תת-תיקייה במוזיקה %s"
+
+#: src/bz-app-permissions.c:193
+msgid "Music folder"
+msgstr "תיקיית המוזיקה"
+
+#: src/bz-app-permissions.c:196
+#, c-format
+msgid "Pictures subfolder %s"
+msgstr "תת-תיקייה בתמונות %s"
+
+#: src/bz-app-permissions.c:197
+msgid "Pictures folder"
+msgstr "תיקיית התמונות"
+
+#: src/bz-app-permissions.c:200
+#, c-format
+msgid "Public Share subfolder %s"
+msgstr "תת-תיקייה בשיתוף ציבורי %s"
+
+#: src/bz-app-permissions.c:201
+msgid "Public Share folder"
+msgstr "תיקיית השיתוף הציבורי"
+
+#: src/bz-app-permissions.c:204
+#, c-format
+msgid "Videos subfolder %s"
+msgstr "תת-תיקייה בסרטונים %s"
+
+#: src/bz-app-permissions.c:205
+msgid "Videos folder"
+msgstr "תיקיית הסרטונים"
+
+#: src/bz-app-permissions.c:208
+#, c-format
+msgid "Templates subfolder %s"
+msgstr "תת-תיקייה בתבניות %s"
+
+#: src/bz-app-permissions.c:209
+msgid "Templates folder"
+msgstr "תיקיית התבניות"
+
+#: src/bz-app-permissions.c:212
+#, c-format
+msgid "User cache subfolder %s"
+msgstr "תת-תיקייה במטמון המשתמש %s"
+
+#: src/bz-app-permissions.c:213
+msgid "User cache folder"
+msgstr "תיקיית מטמון המשתמש"
+
+#: src/bz-app-permissions.c:216
+#, c-format
+msgid "User configuration subfolder %s"
+msgstr "תת-תיקייה בתצורת המשתמש %s"
+
+#: src/bz-app-permissions.c:217
+msgid "User configuration folder"
+msgstr "תיקיית תצורת המשתמש"
+
+#: src/bz-app-permissions.c:220
+#, c-format
+msgid "User data subfolder %s"
+msgstr "תת-תיקייה בנתוני המשתמש %s"
+
+#: src/bz-app-permissions.c:221
+msgid "User data folder"
+msgstr "תיקיית נתוני המשתמש"
+
+#: src/bz-app-permissions.c:224
+#, c-format
+msgid "User runtime subfolder %s"
+msgstr "תת-תיקייה בסביבת הריצה של המשתמש %s"
+
+#: src/bz-app-permissions.c:225
+msgid "User runtime folder"
+msgstr "תיקיית סביבת הריצה של המשתמש"
+
+#: src/bz-app-permissions.c:227
+#, c-format
+msgid "Filesystem access to %s"
+msgstr "גישה למערכת הקבצים עבור %s"
+
+#: src/bz-app-permissions.c:229
+msgid "Unknown filesystem path"
+msgstr "נתיב לא ידוע במערכת הקבצים"
+
+#: src/bz-app-size-dialog.blp:30 src/bz-app-size-dialog.blp:71
+msgid "Download Size"
+msgstr "גודל הורדה"
+
+#: src/bz-app-size-dialog.blp:40 src/bz-app-size-dialog.blp:99
+msgid "Installed Size"
+msgstr "גודל מותקן"
+
+#: src/bz-app-size-dialog.blp:72
+msgid "Amount to download from the internet"
+msgstr "כמות להורדה מהאינטרנט"
+
+#: src/bz-app-size-dialog.blp:100
+msgid "Size on Disk"
+msgstr "גודל בדיסק"
+
+#: src/bz-app-size-dialog.blp:202
+msgid "Open user data folder"
+msgstr "פתיחת תיקיית נתוני המשתמש"
+
+#: src/bz-app-size-dialog.blp:212
+msgid "Your User Data"
+msgstr "נתוני המשתמש שלכם"
+
+#: src/bz-app-size-dialog.blp:213
+msgid "Caches, settings, and other app data"
+msgstr "מטמונים, הגדרות ונתוני יישומים אחרים"
+
+#: src/bz-app-size-dialog.blp:233
+msgid "Cache"
+msgstr "מטמון"
+
+#: src/bz-app-size-dialog.blp:234
+msgid "Temporary cached data"
+msgstr "נתונים זמניים במטמון"
+
+#: src/bz-app-size-dialog.blp:246
+msgid "Clear Cache"
+msgstr "ניקוי המטמון"
+
+#: src/bz-app-size-dialog.c:99
+msgid "Installed Runtime Size"
+msgstr "גודל סביבת הריצה המותקנת"
+
+#: src/bz-app-size-dialog.c:99
+msgid "Runtime Download Size"
+msgstr "גודל ההורדה של סביבת הריצה"
+
+#: src/bz-app-size-dialog.c:195 src/bz-app-size-dialog.c:208
+msgid "Storage"
+msgstr "אחסון"
+
+#: src/bz-app-tile.blp:55 src/bz-developer-badge.c:98
+#: src/bz-rich-app-tile.blp:106 src/bz-rich-app-tile.c:441
+msgid "Verified"
+msgstr "מאומת"
+
+#. Translators: Name of the application; translate it (Spanish: "Tienda").
+#. Translators: This is the name of the application, like "App Store" or
+#. * "Mail" on other systems: translate it (Spanish: "Tienda").
+#: src/bz-application.c:799 src/bz-window.blp:55 src/bz-window.blp:201
+#: src/bz-window.c:436 src/bz-window.c:437
+msgid "Store"
+msgstr "חנות"
+
+#. Translators: Put one translator per line, in the form NAME <EMAIL>, YEAR1,
+#. YEAR2
+#: src/bz-application.c:804
+msgid "translator-credits"
+msgstr "translator-credits"
+
+#: src/bz-application.c:814
+msgid "Special Thanks"
+msgstr "תודות מיוחדות"
+
+#: src/bz-application.c:884
+msgid "Logged Out Successfully!"
+msgstr "היציאה מהחשבון הושלמה בהצלחה!"
+
+#: src/bz-application.c:1055
+msgid "Performing setup…"
+msgstr "מתבצעת הגדרה…"
+
+#: src/bz-application.c:1097
+msgid "Set Up Flathub?"
+msgstr "להגדיר את Flathub?"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"Flathub לא הוגדר במערכת הזו. בזמן שהוא לא זמין, לא תוכלו לעיין ביישומים "
+"ולהתקין אותם בחנות.\n"
+"\n"
+"אתם עדיין יכולים להשתמש בחנות כדי לעיין ולהסיר יישומים שכבר הותקנו."
+
+#: src/bz-application.c:1106
+msgid "Set Up Flathub"
+msgstr "הגדרת Flathub"
+
+#: src/bz-application.c:1728
+msgid "A backend error occurred"
+msgstr "אירעה שגיאה בשרת העורפי"
+
+#: src/bz-application.c:1935 src/bz-application.c:4344
+msgid "Refreshing…"
+msgstr "מתבצע רענון…"
+
+#: src/bz-application.c:2096
+#, c-format
+msgid "Loading %d apps…"
+msgstr "טוען %d יישומים…"
+
+#: src/bz-application.c:2157 src/bz-application.c:2234
+msgid "Failed to open file"
+msgstr "פתיחת הקובץ נכשלה"
+
+#: src/bz-application.c:2248
+msgid "Failed to load metainfo"
+msgstr "טעינת המטא-מידע נכשלה"
+
+#: src/bz-application.c:2374
+msgid "An initialization error occurred"
+msgstr "אירעה שגיאת אתחול"
+
+#: src/bz-application.c:2782
+msgid "Checking for updates…"
+msgstr "בודק עדכונים…"
+
+#: src/bz-application.c:2897
+msgid "Failed to check for updates"
+msgstr "בדיקת העדכונים נכשלה"
+
+#: src/bz-application.c:4117
+msgid "Could not find app"
+msgstr "לא ניתן היה למצוא את היישום"
+
+#: src/bz-application.c:4339
+#, c-format
+msgid "Loading %d app…"
+msgid_plural "Loading %d apps…"
+msgstr[0] "טוען יישום %d…"
+msgstr[1] "טוען %d יישומים…"
+
+#: src/bz-application.c:4346
+msgid "Writing to cache…"
+msgstr "כותב למטמון…"
+
+#: src/bz-apps-page.c:214
+#, c-format
+msgid "All \"%s\""
+msgstr "כל \"%s\""
+
+#: src/bz-apps-page.c:462 src/bz-subcategory-list.c:88
+#, c-format
+msgid "%d Applications"
+msgstr "%d יישומים"
+
+#: src/bz-article.blp:86
+msgid "Failed to Load Article"
+msgstr "טעינת המאמר נכשלה"
+
+#: src/bz-bulk-install-dialog.c:88
+msgid "All apps are already installed"
+msgstr "כל היישומים כבר מותקנים"
+
+#: src/bz-bulk-install-dialog.c:90
+msgid "_OK"
+msgstr "_אישור"
+
+#: src/bz-bulk-install-dialog.c:106
+#, c-format
+msgid "Install %u App?"
+msgid_plural "Install %u Apps?"
+msgstr[0] "להתקין יישום %u?"
+msgstr[1] "להתקין %u יישומים?"
+
+#: src/bz-bulk-install-dialog.c:114
+msgid ""
+"The following will be installed. Additional shared components may also be "
+"installed"
+msgstr "ייכללו ההתקנות הבאות. ייתכן שיותקנו גם רכיבים משותפים נוספים"
+
+#: src/bz-bulk-install-dialog.c:115
+#, c-format
+msgid "%d addons will be installed."
+msgstr "ייכללו %d תוספים בהתקנה."
+
+#: src/bz-bulk-install-dialog.c:116
+msgid "Additionally, addons will be installed."
+msgstr "בנוסף, יותקנו תוספים."
+
+#: src/bz-bulk-install-dialog.c:118
+msgid "_Install All"
+msgstr "_התקנה של הכול"
+
+#: src/bz-bundle-install-dialog.blp:20 src/bz-bundle-install-dialog.blp:26
+msgid "Bundle Installation"
+msgstr "התקנת חבילה"
+
+#: src/bz-bundle-install-dialog.blp:198
+msgid "Additional dependencies may take extra space"
+msgstr "תלויות נוספות עשויות לתפוס מקום נוסף"
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"התקנת היישום הזה עשויה לדרוש הוספת מקור תוכנה חדש. יישומים אחרים ממקור זה "
+"יופיעו בחנות.\n"
+"\n"
+"הוסיפו מקור זה רק אם אתם בטוחים שאתם סומכים עליו."
+
+#: src/bz-bundle-install-dialog.blp:414
+msgid "Successfully Installed!"
+msgstr "ההתקנה הושלמה בהצלחה!"
+
+#: src/bz-bundle-install-dialog.blp:450 src/bz-bundle-install-dialog.blp:536
+msgid "Show App Details"
+msgstr "הצגת פרטי היישום"
+
+#: src/bz-bundle-install-dialog.blp:501
+msgid "Already Installed"
+msgstr "כבר מותקן"
+
+#: src/bz-bundle-install-dialog.blp:548
+msgid "Installation Failed"
+msgstr "ההתקנה נכשלה"
+
+#: src/bz-bundle-install-dialog.c:166
+msgid "Unknown install size"
+msgstr "גודל ההתקנה לא ידוע"
+
+#: src/bz-bundle-install-dialog.c:169
+#, c-format
+msgid "About %s to install"
+msgstr "בערך %s להתקנה"
+
+#: src/bz-bundle-install-dialog.c:212
+msgid "No special permissions"
+msgstr "אין הרשאות מיוחדות"
+
+#: src/bz-curated-view.blp:27
+msgid "No Curation"
+msgstr "אין אוצרות"
+
+#: src/bz-curated-view.blp:29
+msgid ""
+"There is no curation information provided on this system. You can still "
+"browse apps on Flathub"
+msgstr "אין מידע על אוצרות במערכת הזו. עדיין אפשר לעיין ביישומים ב-Flathub"
+
+#: src/bz-curated-view.blp:33
+msgid "Browse Flathub"
+msgstr "עיון ב-Flathub"
+
+#: src/bz-developer-badge.c:94 src/bz-developer-badge.c:98
+msgid "Not Verified"
+msgstr "לא מאומת"
+
+#: src/bz-developer-badge.c:213
+msgid "Developer information not available."
+msgstr "מידע על המפתח אינו זמין."
+
+#: src/bz-developer-badge.c:219 src/bz-developer-badge.c:233
+#, c-format
+msgid ""
+"The ownership of the %s app ID has not been verified and it may be a "
+"community package."
+msgstr "הבעלות על מזהה היישום %s לא אומתה, וייתכן שמדובר בחבילה של קהילה."
+
+#: src/bz-developer-badge.c:237
+#, c-format
+msgid ""
+"The ownership of the %s app ID has been manually verified by the Flathub "
+"team."
+msgstr "הבעלות על מזהה היישום %s אומתה ידנית על ידי צוות Flathub."
+
+#: src/bz-developer-badge.c:253
+#, c-format
+msgid ""
+"The ownership of the %1$s app ID has been verified by <b>%2$s</b> on "
+"<b>%3$s</b>."
+msgstr "הבעלות על מזהה היישום %1$s אומתה על ידי <b>%2$s</b> ב-<b>%3$s</b>."
+
+#: src/bz-developer-badge.c:260
+#, c-format
+msgid "The ownership of the %1$s app ID has been verified using %2$s."
+msgstr "הבעלות על מזהה היישום %1$s אומתה באמצעות %2$s."
+
+#: src/bz-developer-badge.c:264
+#, c-format
+msgid "The ownership of the %s app ID has been verified."
+msgstr "הבעלות על מזהה היישום %s אומתה."
+
+#: src/bz-entry-group-util.c:73
+msgid "Choose an Installation"
+msgstr "בחירת התקנה"
+
+#: src/bz-entry-group-util.c:76
+msgid ""
+"You have multiple versions of this app installed. Which one would you like "
+"to proceed with?"
+msgstr "מותקנות אצלכם מספר גרסאות של היישום הזה. באיזו מהן תרצו להמשיך?"
+
+#: src/bz-error-dialog.c:56
+msgid "Copied!"
+msgstr "הועתק!"
+
+#: src/bz-favorite-button.blp:13
+msgid "Favorite Count"
+msgstr "מספר המועדפים"
+
+#: src/bz-favorite-button.c:391
+msgid "Failed to update favorite"
+msgstr "עדכון המועדף נכשל"
+
+#: src/bz-favorite-button.c:438
+msgid "Log in with Flathub to manage favorites"
+msgstr "התחברו עם Flathub כדי לנהל מועדפים"
+
+#: src/bz-favorite-button.c:444
+msgid "Log In"
+msgstr "התחברות"
+
+#: src/bz-favorites-page.blp:16 src/bz-section-view.blp:87
+msgid "Install All"
+msgstr "התקנה של הכול"
+
+#: src/bz-favorites-page.blp:46
+msgid "No Favorites"
+msgstr "אין מועדפים"
+
+#: src/bz-favorites-page.blp:47
+msgid "Applications you mark as favorite will appear here"
+msgstr "יישומים שתסמנו כמועדפים יופיעו כאן"
+
+#: src/bz-favorites-tile.blp:57
+msgid "Support This Application"
+msgstr "תמיכה ביישום הזה"
+
+#: src/bz-favorites-tile.blp:104
+msgid "Remove From Favorites"
+msgstr "הסרה מהמועדפים"
+
+#: src/bz-favorites-tile.c:353
+msgid "Failed to remove favorite"
+msgstr "הסרת המועדף נכשלה"
+
+#: src/bz-flathub-category.c:96
+msgid "Midi"
+msgstr "MIDI"
+
+#: src/bz-flathub-category.c:97
+msgid "Mixer"
+msgstr "מיקסר"
+
+#: src/bz-flathub-category.c:99
+msgid "Player"
+msgstr "נגן"
+
+#: src/bz-flathub-category.c:100
+msgid "Recorder"
+msgstr "מקליט"
+
+#: src/bz-flathub-category.c:101
+msgid "Sequencer"
+msgstr "רצף"
+
+#: src/bz-flathub-category.c:102
+msgid "Tuner"
+msgstr "מכוון"
+
+#: src/bz-flathub-category.c:103
+msgid "TV"
+msgstr "טלוויזיה"
+
+#: src/bz-flathub-category.c:108
+msgid "Emulation"
+msgstr "אמולציה"
+
+#: src/bz-flathub-category.c:110
+msgid "Adventure"
+msgstr "הרפתקאות"
+
+#: src/bz-flathub-category.c:111
+msgid "Arcade"
+msgstr "ארקייד"
+
+#: src/bz-flathub-category.c:114
+msgid "Card"
+msgstr "קלפים"
+
+#: src/bz-flathub-category.c:115
+msgid "Kids"
+msgstr "ילדים"
+
+#: src/bz-flathub-category.c:116
+msgid "Logic"
+msgstr "לוגיקה"
+
+#: src/bz-flathub-category.c:117
+msgid "Role Playing"
+msgstr "משחקי תפקידים"
+
+#: src/bz-flathub-category.c:118
+msgid "Shooter"
+msgstr "יריות"
+
+#: src/bz-flathub-category.c:120
+msgid "Sports"
+msgstr "ספורט"
+
+#: src/bz-flathub-category.c:121
+msgid "Strategy"
+msgstr "אסטרטגיה"
+
+#: src/bz-flathub-category.c:126
+msgid "Browsers"
+msgstr "דפדפנים"
+
+#: src/bz-flathub-category.c:127
+msgid "Chat"
+msgstr "צ'אט"
+
+#: src/bz-flathub-category.c:129
+msgid "File Sharing"
+msgstr "שיתוף קבצים"
+
+#: src/bz-flathub-category.c:134
+msgid "Audio & Video"
+msgstr "שמע ווידאו"
+
+#: src/bz-flathub-category.c:134
+msgid "More Audio & Video"
+msgstr "עוד יישומי שמע ווידאו"
+
+#: src/bz-flathub-category.c:135
+msgid "Developer Tools"
+msgstr "כלי פיתוח"
+
+#: src/bz-flathub-category.c:135
+msgid "Develop"
+msgstr "פיתוח"
+
+#: src/bz-flathub-category.c:135
+msgid "More Developer Tools"
+msgstr "עוד כלי פיתוח"
+
+#: src/bz-flathub-category.c:136
+msgid "Education"
+msgstr "חינוך"
+
+#: src/bz-flathub-category.c:136
+msgid "More Education"
+msgstr "עוד יישומי חינוך"
+
+#: src/bz-flathub-category.c:137
+msgid "Gaming"
+msgstr "משחקים"
+
+#: src/bz-flathub-category.c:137
+msgid "More Gaming"
+msgstr "עוד משחקים"
+
+#: src/bz-flathub-category.c:138
+msgid "Graphics & Photography"
+msgstr "גרפיקה וצילום"
+
+#: src/bz-flathub-category.c:138
+msgid "More Graphics & Photography"
+msgstr "עוד יישומי גרפיקה וצילום"
+
+#: src/bz-flathub-category.c:139
+msgid "Networking"
+msgstr "רשתות"
+
+#: src/bz-flathub-category.c:139
+msgid "Internet"
+msgstr "אינטרנט"
+
+#: src/bz-flathub-category.c:139
+msgid "More Networking"
+msgstr "עוד יישומי רשתות"
+
+#: src/bz-flathub-category.c:140
+msgid "Productivity"
+msgstr "פרודוקטיביות"
+
+#: src/bz-flathub-category.c:140
+msgid "Work"
+msgstr "עבודה"
+
+#: src/bz-flathub-category.c:140
+msgid "More Productivity"
+msgstr "עוד יישומי פרודוקטיביות"
+
+#: src/bz-flathub-category.c:141
+msgid "Science"
+msgstr "מדע"
+
+#: src/bz-flathub-category.c:141
+msgid "More Science"
+msgstr "עוד יישומי מדע"
+
+#: src/bz-flathub-category.c:142
+msgid "More System"
+msgstr "עוד יישומי מערכת"
+
+#: src/bz-flathub-category.c:143
+msgid "More Utilities"
+msgstr "עוד כלי עזר"
+
+#: src/bz-flathub-category.c:144 src/bz-flathub-page.blp:106
+#: src/bz-flathub-page.blp:138
+msgid "Trending"
+msgstr "נפוץ כעת"
+
+#: src/bz-flathub-category.c:144
+msgid "More Trending"
+msgstr "עוד נפוצים כעת"
+
+#: src/bz-flathub-category.c:145 src/bz-flathub-page.blp:112
+#: src/bz-flathub-page.blp:173
+msgid "Popular"
+msgstr "פופולרי"
+
+#: src/bz-flathub-category.c:145
+msgid "More Popular"
+msgstr "עוד פופולריים"
+
+#: src/bz-flathub-category.c:146
+msgid "More New"
+msgstr "עוד חדשים"
+
+#: src/bz-flathub-category.c:147 src/bz-flathub-page.blp:124
+msgid "Updated"
+msgstr "עודכן"
+
+#: src/bz-flathub-category.c:147
+msgid "More Updated"
+msgstr "עוד מעודכנים"
+
+#: src/bz-flathub-category.c:148
+msgid "More Mobile"
+msgstr "עוד לנייד"
+
+#: src/bz-flathub-category.c:149
+msgid "Adwaita"
+msgstr "Adwaita"
+
+#: src/bz-flathub-category.c:149
+msgid "More Adwaita"
+msgstr "עוד יישומי Adwaita"
+
+#: src/bz-flathub-category.c:150
+msgid "KDE Apps"
+msgstr "יישומי KDE"
+
+#: src/bz-flathub-category.c:150
+msgid "More KDE Apps"
+msgstr "עוד יישומי KDE"
+
+#: src/bz-flathub-category.c:151
+msgid "Made for COSMIC™"
+msgstr "נוצר עבור COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "For COSMIC™"
+msgstr "עבור COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "More COSMIC Apps"
+msgstr "עוד יישומי COSMIC"
+
+#: src/bz-flathub-category.c:152 src/bz-flathub-page.blp:416
+msgid "Games"
+msgstr "משחקים"
+
+#: src/bz-flathub-category.c:152 src/bz-flathub-page.blp:461
+msgid "More Games"
+msgstr "עוד משחקים"
+
+#: src/bz-flathub-category.c:153 src/bz-flathub-page.blp:422
+msgid "Emulators"
+msgstr "אמולטורים"
+
+#: src/bz-flathub-category.c:153
+msgid "More Emulators"
+msgstr "עוד אמולטורים"
+
+#: src/bz-flathub-category.c:154 src/bz-flathub-page.blp:428
+msgid "Launchers"
+msgstr "משגרים"
+
+#: src/bz-flathub-category.c:154
+msgid "More Game Launchers"
+msgstr "עוד משגרי משחקים"
+
+#: src/bz-flathub-category.c:155
+msgid "Game Tools"
+msgstr "כלי משחקים"
+
+#: src/bz-flathub-category.c:155
+msgid "More Game Tools"
+msgstr "עוד כלי משחקים"
+
+#: src/bz-flathub-page.blp:22
+msgid "Flathub Not Added"
+msgstr "Flathub לא נוסף"
+
+#: src/bz-flathub-page.blp:23
+msgid "The Flathub remote was not found on any of your Flatpak installations"
+msgstr "מאגר Flathub לא נמצא באף אחת מהתקנות Flatpak שלכם"
+
+#: src/bz-flathub-page.blp:32
+msgid "Can't Reach Flathub"
+msgstr "לא ניתן להתחבר ל-Flathub"
+
+#: src/bz-flathub-page.blp:33
+msgid "You can still manage and search for apps."
+msgstr "עדיין אפשר לנהל ולחפש יישומים."
+
+#: src/bz-flathub-page.blp:39
+msgid "Search Apps"
+msgstr "חיפוש יישומים"
+
+#: src/bz-flathub-page.blp:50
+msgid "Reconnect"
+msgstr "התחברות מחדש"
+
+#: src/bz-flathub-page.blp:207
+msgid "App of the Day"
+msgstr "יישום היום"
+
+#: src/bz-flathub-page.blp:272
+msgid "On the Go"
+msgstr "בדרך"
+
+#: src/bz-flathub-page.blp:284
+msgid "Apps for your Linux phones and tablets"
+msgstr "יישומים לטלפונים ולטאבלטים של לינוקס שלכם"
+
+#: src/bz-flathub-page.blp:295 src/bz-flathub-page.blp:318
+msgid "More Mobile Apps"
+msgstr "עוד יישומים לנייד"
+
+#: src/bz-flathub-page.blp:378
+msgid "We​ ♥​ Games"
+msgstr "אנחנו אוהבים משחקים"
+
+#: src/bz-flathub-page.blp:391
+msgid "Games and apps to run your favorite titles"
+msgstr "משחקים ויישומים להפעלת המשחקים האהובים עליכם"
+
+#: src/bz-full-view.blp:94
+msgid ""
+"This is a local preview, some details may differ from the published listing"
+msgstr "זוהי תצוגה מקדימה מקומית, ייתכן שחלק מהפרטים שונים מהרישום שפורסם"
+
+#: src/bz-full-view.blp:97
+msgid "Preview Store Appearance"
+msgstr "תצוגה מקדימה של מראה החנות"
+
+#: src/bz-full-view.blp:223
+msgid "_Support"
+msgstr "_תמיכה"
+
+#: src/bz-full-view.blp:452
+msgid ""
+"This app uses a runtime that no longer receives updates or security fixes. "
+"It may become unsafe to use."
+msgstr ""
+"היישום משתמש בסביבת ריצה שאינה מקבלת עוד עדכונים או תיקוני אבטחה. ייתכן "
+"שהשימוש בו לא יהיה בטוח."
+
+#: src/bz-full-view.blp:530
+msgid "Trash Data"
+msgstr "העברת נתונים לאשפה"
+
+#: src/bz-full-view.blp:627
+msgid "Add-ons"
+msgstr "תוספים"
+
+#: src/bz-full-view.blp:662
+msgid "More Add-Ons"
+msgstr "עוד תוספים"
+
+#: src/bz-full-view.blp:704
+msgid "Similar Apps"
+msgstr "יישומים דומים"
+
+#: src/bz-full-view.c:179
+msgid "No URL"
+msgstr "אין כתובת URL"
+
+#: src/bz-full-view.c:197
+msgid ""
+"This app has a FLOSS license, meaning the source code can be audited for "
+"safety."
+msgstr "ליישום זה רישיון FLOSS, כלומר ניתן לבדוק את קוד המקור שלו לאבטחה."
+
+#: src/bz-full-view.c:198
+msgid ""
+"This app has a proprietary license, meaning the source code is developed "
+"privately and cannot be audited by an independent third party."
+msgstr ""
+"ליישום זה רישיון קנייני: קוד המקור מפותח בפרטיות ואין אפשרות לבדוק אותו על "
+"ידי צד שלישי עצמאי."
+
+#: src/bz-full-view.c:205
+msgid "Other Apps From This Developer"
+msgstr "יישומים אחרים של מפתח זה"
+
+#: src/bz-full-view.c:206
+#, c-format
+msgid "Other Apps From %s"
+msgstr "יישומים אחרים מאת %s"
+
+#: src/bz-full-view.c:221
+#, c-format
+msgid "%s is not installed, but it still has <b>%s</b> of data present."
+msgstr "%s אינו מותקן, אך עדיין נמצאים <b>%s</b> של נתונים."
+
+#: src/bz-full-view.c:303
+#, c-format
+msgid "Apps by %s"
+msgstr "יישומים מאת %s"
+
+#: src/bz-full-view.c:305
+msgid "Apps by This Developer"
+msgstr "יישומים של מפתח זה"
+
+#: src/bz-full-view.c:307
+#, c-format
+msgid "%d Application"
+msgid_plural "%d Applications"
+msgstr[0] "יישום %d"
+msgstr[1] "%d יישומים"
+
+#: src/bz-full-view.c:462 src/bz-user-data-tile.c:160
+msgid "Failed to Remove User Data"
+msgstr "הסרת נתוני המשתמש נכשלה"
+
+#: src/bz-hardware-support-dialog.blp:7 src/bz-hardware-support-dialog.blp:31
+msgid "Hardware Support"
+msgstr "תמיכה בחומרה"
+
+#: src/bz-hardware-support-dialog.c:62
+msgid "Keyboard support"
+msgstr "תמיכה במקלדת"
+
+#: src/bz-hardware-support-dialog.c:64
+msgid "Requires keyboards"
+msgstr "דורש מקלדות"
+
+#: src/bz-hardware-support-dialog.c:65
+msgid "Recommends keyboards"
+msgstr "ממליץ על מקלדות"
+
+#: src/bz-hardware-support-dialog.c:66
+msgid "Supports keyboards"
+msgstr "תומך במקלדות"
+
+#: src/bz-hardware-support-dialog.c:67
+msgid "Unknown support for keyboards"
+msgstr "תמיכה לא ידועה במקלדות"
+
+#: src/bz-hardware-support-dialog.c:69
+msgid "Mouse support"
+msgstr "תמיכה בעכבר"
+
+#: src/bz-hardware-support-dialog.c:71
+msgid "Requires mice or pointing devices"
+msgstr "דורש עכברים או התקני הצבעה"
+
+#: src/bz-hardware-support-dialog.c:72
+msgid "Recommends mice or pointing devices"
+msgstr "ממליץ על עכברים או התקני הצבעה"
+
+#: src/bz-hardware-support-dialog.c:73
+msgid "Supports mice or pointing devices"
+msgstr "תומך בעכברים או בהתקני הצבעה"
+
+#: src/bz-hardware-support-dialog.c:74
+msgid "Unknown support for mice or pointing devices"
+msgstr "תמיכה לא ידועה בעכברים או בהתקני הצבעה"
+
+#: src/safety-calculator.c:536
+#, c-format
+msgid "Use the %s Session Service"
+msgstr "השתמש בשירות סשן %s"
+
+#: src/safety-calculator.c:540
+#, c-format
+msgid "Use the %s Service"
+msgstr "השתמש בשירות %s"
+
+#: src/safety-calculator.c:550
+msgid "Can see the non-portal service"
+msgstr "יכול לראות את השירות שאינו פורטל"
+
+#: src/safety-calculator.c:552
+msgid "Can talk to the non-portal service"
+msgstr "יכול לתקשר עם השירות שאינו פורטל"
+
+#: src/safety-calculator.c:554
+msgid "Can own the non-portal service"
+msgstr "יכול להיות בעלים של השירות שאינו פורטל"
+
+#: src/safety-calculator.c:569
+msgid "Global Menu Integration"
+msgstr "שילוב תפריט גלובלי"
+
+#: src/safety-calculator.c:570
+msgid "Can display its menus in a global menu bar"
+msgstr "יכול להציג את התפריטים שלו בשורת תפריטים גלובלית"
+
+#: src/safety-calculator.c:575
+msgid "KDE Settings Integration"
+msgstr "שילוב הגדרות KDE"
+
+#: src/safety-calculator.c:576
+msgid "Can detect when KDE desktop settings change"
+msgstr "יכול לזהות כשהגדרות שולחן העבודה של KDE משתנות"
+
+#: src/safety-calculator.c:581
+msgid "KDE Global Settings"
+msgstr "הגדרות גלובליות של KDE"
+
+#: src/safety-calculator.c:582
+msgid "Can read KDE desktop preferences like fonts and colors"
+msgstr "יכול לקרוא העדפות שולחן עבודה של KDE כגון גופנים וצבעים"
+
+#: src/safety-calculator.c:587
+msgid "Secret Storage Service"
+msgstr "שירות אחסון סודי"
+
+#: src/safety-calculator.c:588
+msgid "Can store and retrieve its own passwords using the system keyring"
+msgstr "יכול לאחסן ולאחזר את הסיסמאות שלו באמצעות מחזיק המפתחות של המערכת"
+
+#: src/safety-calculator.c:593
+msgid "Desktop Notifications Service"
+msgstr "שירות התראות שולחן עבודה"
+
+#: src/safety-calculator.c:594
+msgid "Can send desktop notifications"
+msgstr "יכול לשלוח התראות שולחן עבודה"
+
+#: src/safety-calculator.c:600
+msgid "System Tray Integration"
+msgstr "שילוב במגש המערכת"
+
+#: src/safety-calculator.c:601
+msgid "Can display an icon in the system tray"
+msgstr "יכול להציג סמל במגש המערכת"
+
+#: src/safety-calculator.c:606
+msgid "KDE Connect Integration"
+msgstr "שילוב KDE Connect"
+
+#: src/safety-calculator.c:607
+msgid "Can interact with devices paired via KDE Connect"
+msgstr "יכול לתקשר עם מכשירים מזווגים דרך KDE Connect"
+
+#: src/shortcuts-dialog.blp:5
+msgctxt "shortcut window"
+msgid "Navigation"
+msgstr "ניווט"
+
+#: src/shortcuts-dialog.blp:8
+msgctxt "shortcut window"
+msgid "Open Explore Page"
+msgstr "פתיחת דף חקירה"
+
+#: src/shortcuts-dialog.blp:14
+msgctxt "shortcut window"
+msgid "Open Library Page"
+msgstr "פתיחת דף הספרייה"
+
+#: src/shortcuts-dialog.blp:20
+msgctxt "shortcut window"
+msgid "Open Search Page"
+msgstr "פתיחת דף החיפוש"
+
+#: src/shortcuts-dialog.blp:25
+msgctxt "shortcut window"
+msgid "Remotes"
+msgstr "מאגרים מרוחקים"
+
+#: src/shortcuts-dialog.blp:27
+msgctxt "shortcut window"
+msgid "Sync Remotes"
+msgstr "סנכרון מאגרים מרוחקים"
+
+#: src/shortcuts-dialog.blp:33
+msgctxt "shortcut window"
+msgid "General"
+msgstr "כללי"
+
+#: src/shortcuts-dialog.blp:36
+msgctxt "shortcut window"
+msgid "Open Preferences"
+msgstr "פתיחת העדפות"
+
+#: src/shortcuts-dialog.blp:41
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "הצגת קיצורי מקלדת"
+
+#: src/shortcuts-dialog.blp:46
+msgctxt "shortcut window"
+msgid "Close Window"
+msgstr "סגירת חלון"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "יציאה מהחנות"
+
+#: src/transaction-notification.c:133
+#, c-format
+msgid "%s Installed"
+msgstr "%s הותקן"
+
+#: src/transaction-notification.c:135
+msgid "The app is ready to be used"
+msgstr "היישום מוכן לשימוש"
+
+#: src/update-worker.c:278
+msgid "Updates Are Out of Date"
+msgstr "העדכונים אינם עדכניים"
+
+#: src/update-worker.c:279
+msgid "Please check for available updates"
+msgstr "בדקו אם יש עדכונים זמינים"
+
+#: src/update-worker.c:535
+#, c-format
+msgid "%u App Updated"
+msgid_plural "%u Apps Updated"
+msgstr[0] "יישום %u עודכן"
+msgstr[1] "יישומים %u עודכנו"
+
+#: src/update-worker.c:538
+#, c-format
+msgid "%s has been updated."
+msgstr "%s עודכן."
+
+#: src/update-worker.c:541
+#, c-format
+msgid "%s and %s have been updated."
+msgstr "%s ו-%s עודכנו."
+
+#: src/update-worker.c:545
+#, c-format
+msgid "Includes %s, %s and %s."
+msgstr "כולל את %s, %s ו-%s."
+
+#: data/os.nodalix.Store.desktop.in:6
+msgid "App Store"
+msgstr "חנות יישומים"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "מציאה, התקנה ועדכון של תוכנה ב-Nodalix OS"
+
+#: data/os.nodalix.Store.desktop.in:13
+msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
+msgstr "מערכת;חבילה;מנהל;גילוי;Flatpak;תוכנה;יישום;חנות;"
+
+#: src/bz-cosmic-place-applet-dialog.vala:25
+msgid "Place Applet"
+msgstr "הצבת יישומון"
+
+#: src/bz-cosmic-place-applet-dialog.vala:26
+msgid "Choose where to add this applet."
+msgstr "בחרו היכן להוסיף יישומון זה."
+
+#: src/bz-cosmic-place-applet-dialog.vala:30
+msgid "Panel"
+msgstr "לוח"
+
+#: src/bz-cosmic-place-applet-dialog.vala:31
+msgid "Dock"
+msgstr "מעגן"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "New Year, New Workflows"
+msgstr "שנה חדשה, תהליכי עבודה חדשים"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "Apps to take notes, track tasks, and make plans"
+msgstr "יישומים לרישום הערות, מעקב משימות ותכנון"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Staff Picks"
+msgstr "בחירות הצוות"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Apps we love right now"
+msgstr "יישומים שאנחנו אוהבים כרגע"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Get Creative"
+msgstr "תנו לדמיון לפרוח"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Essential apps for drawing, editing photos, and digital design"
+msgstr "יישומים חיוניים לציור, עריכת תמונות ועיצוב דיגיטלי"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Build Native Apps"
+msgstr "בנו יישומים מקומיים"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Develop apps that feel at home on your system"
+msgstr "פתחו יישומים שמרגישים כמו בבית במערכת שלכם"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Stay in Touch"
+msgstr "הישארו בקשר"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Essential collaboration and communication apps"
+msgstr "יישומים חיוניים לשיתוף פעולה ותקשורת"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Ready for Vacations"
+msgstr "מוכנים לחופשה"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Maps, transit, weather, and trip planning apps"
+msgstr "יישומי מפות, תחבורה, מזג אוויר ותכנון טיולים"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Smarter Every Day"
+msgstr "חכמים יותר כל יום"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Apps to help you study, research, and write"
+msgstr "יישומים שיעזרו לכם ללמוד, לחקור ולכתוב"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Get Cozy"
+msgstr "התכרבלו"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Great apps for reading, watching movies, and playing games"
+msgstr "יישומים מצוינים לקריאה, צפייה בסרטים ומשחקים"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Web Developer Essentials"
+msgstr "היסודות למפתחי אינטרנט"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Making websites is more fun with these apps"
+msgstr "בניית אתרים מהנה יותר עם היישומים האלה"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Take Better Notes"
+msgstr "כתבו הערות טובות יותר"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Find your new favorite note taking tool"
+msgstr "מצאו את כלי הרישום החדש המועדף עליכם"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Get Focused"
+msgstr "התרכזו"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Great apps for task management"
+msgstr "יישומים מצוינים לניהול משימות"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Make Some Noise"
+msgstr "עשו קצת רעש"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Apps for creating and producing music"
+msgstr "יישומים ליצירה והפקה של מוזיקה"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Get To Work"
+msgstr "לעבודה"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Essential office apps"
+msgstr "יישומי משרד חיוניים"
+
+#: src/bz-install-controls.vala:306
+#, c-format
+msgid "Install %s from %s"
+msgstr "התקנת %s מ-%s"
+
+#: src/bz-install-controls.vala:306
+#, c-format
+msgid "Install %s"
+msgstr "התקנת %s"
+
+#: src/bz-new-permissions-dialog.vala:30
+msgid "New Permissions"
+msgstr "הרשאות חדשות"
+
+#: src/bz-new-permissions-dialog.vala:51
+msgid "_Accept"
+msgstr "_אישור"
+
+#: src/bz-new-permissions-dialog.vala:103
+#, c-format
+msgid "New Permission for %s"
+msgid_plural "New Permissions for %s"
+msgstr[0] "הרשאה חדשה עבור %s"
+msgstr[1] "הרשאות חדשות עבור %s"
+
+#: src/bz-new-permissions-dialog.vala:108
+msgid "This update requires the following additional permission"
+msgid_plural "This update requires the following additional permissions"
+msgstr[0] "העדכון דורש את ההרשאה הנוספת הבאה"
+msgstr[1] "העדכון דורש את ההרשאות הנוספות הבאות"
+
+#: src/bz-other-sources-list.vala:57
+msgid "Beta"
+msgstr "בטא"
+
+#: src/bz-other-sources-list.vala:60
+msgid "End-Of-Life"
+msgstr "סוף תמיכה"
+
+#: src/bz-runtime-updates-entry.vala:30 src/bz-updates-card.vala:199
+#, c-format
+msgid "%u Runtime Update"
+msgid_plural "%u Runtime Updates"
+msgstr[0] "עדכון סביבת הריצה %u"
+msgstr[1] "עדכוני סביבת ריצה %u"
+
+#: src/bz-share-list.vala:53
+msgid "Copy Link"
+msgstr "העתקת קישור"
+
+#: src/bz-share-list.vala:101
+msgctxt "Project URL Type"
+msgid "Flathub Page"
+msgstr "דף Flathub"
+
+#: src/bz-share-list.vala:102
+msgctxt "Project URL Type"
+msgid "Project Website"
+msgstr "אתר הפרויקט"
+
+#: src/bz-share-list.vala:103
+msgctxt "Project URL Type"
+msgid "Issue Tracker"
+msgstr "מעקב אחר תקלות"
+
+#: src/bz-share-list.vala:104
+msgctxt "Project URL Type"
+msgid "FAQ"
+msgstr "שאלות נפוצות"
+
+#: src/bz-share-list.vala:105
+msgctxt "Project URL Type"
+msgid "Help"
+msgstr "עזרה"
+
+#: src/bz-share-list.vala:106
+msgctxt "Project URL Type"
+msgid "Donate"
+msgstr "תרומה"
+
+#: src/bz-share-list.vala:107
+msgctxt "Project URL Type"
+msgid "Translate"
+msgstr "תרגום"
+
+#: src/bz-share-list.vala:108
+msgctxt "Project URL Type"
+msgid "Contact"
+msgstr "יצירת קשר"
+
+#: src/bz-share-list.vala:109
+msgctxt "Project URL Type"
+msgid "Source Code"
+msgstr "קוד מקור"
+
+#: src/bz-share-list.vala:110
+msgctxt "Project URL Type"
+msgid "Contribute"
+msgstr "תרומה לפיתוח"
+
+#: src/bz-share-list.vala:111
+msgctxt "Project URL Type"
+msgid "Manifest"
+msgstr "מניפסט"
+
+#: src/bz-updates-card.vala:159
+msgid "This update requests new permissions"
+msgstr "העדכון מבקש הרשאות חדשות"
+
+#: data/os.nodalix.Store.desktop.in:5
+msgid "Add, remove or update flatpak software on this computer"
+msgstr "הוספה, הסרה או עדכון של תוכנת Flatpak במחשב הזה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Discover and install apps"
+msgstr "גלו והתקינו יישומים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and add-ons, particularly from Flathub."
+msgstr ""
+"חנות יישומים מהירה ומודרנית ל-Linux, שמתמקדת בגילוי והתקנה של יישומי Flatpak "
+"ותוספים, במיוחד מ-Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:16
+msgid "Queue multiple installs and keep browsing"
+msgstr "הכניסו כמה התקנות לתור והמשיכו לגלוש"
+
+#: data/os.nodalix.Store.metainfo.xml.in:17
+msgid "Easily view app permissions"
+msgstr "צפו בקלות בהרשאות היישומים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:18
+msgid "Sign in to Flathub to view and manage your favorites"
+msgstr "היכנסו ל-Flathub כדי לצפות במועדפים ולנהל אותם"
+
+#: data/os.nodalix.Store.metainfo.xml.in:19
+msgid "Search apps directly from GNOME Shell"
+msgstr "חפשו יישומים ישירות מ-GNOME Shell"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "The home page displaying Flathub apps"
+msgstr "דף הבית המציג יישומי Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:63
+msgid "App page for Exhibit"
+msgstr "דף היישום של Exhibit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:67
+msgid "Library page"
+msgstr "דף הספרייה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:71
+msgid "Search page"
+msgstr "דף החיפוש"
+
+#: data/os.nodalix.Store.metainfo.xml.in:75
+msgid "Category page"
+msgstr "דף קטגוריה"
+
+#: data/os.nodalix.Store.desktop.in:9
+msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
+msgstr "GTK;מערכת;מנהל חבילות;גילוי;Flatpak;תוכנה;חנות;"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "Exhibit app page"
+msgstr "דף היישום Exhibit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "גלו והתקינו יישומים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"חנות יישומים חדשה ל-Linux, שמתמקדת בגילוי והתקנה של יישומים ותוספים ממאגרי "
+"Flatpak, במיוחד Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:29 src/bz-application.c:703
+msgid "Adam Masciola"
+msgstr "Adam Masciola"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"חנות יישומים חדשה ל-GNOME, שמתמקדת בגילוי והתקנה של יישומים ותוספים ממאגרי "
+"Flatpak, במיוחד Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "דף היישום Nucleus"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "גלו ונהלו יישומים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"חנות יישומים מהירה ומודרנית ל-Linux, שמתמקדת בגילוי והתקנה של יישומי Flatpak "
+"ותוספים, במיוחד מ-Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>תכונות חדשות</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "נוסף סעיף \"יישומים דומים\""
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>תיקוני באגים</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr "תוקנה קריסה בעת פתיחת חלון שני בזמן שהתחברתם"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "להתחיל בסעיף הנבחרים רק אם אינו ריק"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr "הקרוסלה לא משנה עוד את הפריסה בזמן טעינת צילומי מסך"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "תודה על הקריאה, ויום נעים!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "נוספו שלוש לשוניות חדשות לסעיף \"אנחנו אוהבים משחקים\""
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "קישורי יישומים יכולים כעת להשתרע על שתי עמודות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "שופר זמן ההפעלה של היישומים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "שופרה אנימציית הפתיחה של מציג התמונות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "נערכו שיפורי נגישות רבים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr "תוקנה תקלה שבה דף היישום לא התעדכן לפעמים בזמן רענון"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>גרסת תחזוקה</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "נוסף מסנן חיפוש לנייד"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr "תוקן אחזור אינסופי של גודל תיקיית נתוני המשתמש"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "נוספו תת-קטגוריות לרשת"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "הוסרה רשימת התגיות למטרות SEO"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "עיבוד מחדש של כמה רכיבי ממשק"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"תיקון חירום לבעיה שבה עדכונים לא הופיעו. נוסף גם כפתור ביטול לאריחי היישומים "
+"בדף החיפוש."
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>תיקונים נוספים</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr "תוקנו גרפיקות SVG בדף Flathub שהוצגו במילוי אחיד"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr "הושבתו גרפים לא תקינים ליישומי Flathub חדשים מאוד"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr "נוספה עקיפה לשליחת מזהי יישומים שבורים על ידי KRunner"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "נוספה תמיכה בהתקנת חבילות (.flatpak)"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "מציינים חדשים של התקדמות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr "האפשרות לצפות במטמוני יישומים ולמחוק אותם"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>תיקונים</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr "תוקן אריח ההקשר של ההורדות שלא הציג תווית ליישומים שאינם מ-Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "הופחת השימוש ב-RAM כשאין חלונות פתוחים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr "תוקנה תקלה שבה חלון יכול היה להיפתח בגודל שגוי בזמן שפעולה רצה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "תיקוני באגים רבים נוספים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "נוספה תמיכה בתצוגה מקדימה של קובצי metainfo"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr "הצגת מספר היישומים המותקנים הכולל בתצוגת הספרייה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr "אפשר לכוונן את גדלי הסמלים של ספק החיפוש המיוצא לשולחן העבודה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr "תוקן ציור מחדש מוגזם של גרף ציר הזמן של ההורדות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr "תוקן סנכרון של סימוני ווידג'טים מונפשים עם מספר הפריימים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr "תוקנה אנימציית התקדמות לפסים האנכיים של דגל הגאווה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "עיבוד מחדש של תיבת הדו-שיח של התוספים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "נוסף מעבר צבע מתחת לציר הזמן של ההורדות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "נוסף כפתור מסנן לדף החיפוש"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr "נוסף כפתור להצגת EULA לחלק מהיישומים הקנייניים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr "שמות מפתחים מאומתים הם כעת קישורים לחיצים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "תוקנו הצבעים של כרטיס העדכון"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "באנר העדכון עוקב אחר צבע ההדגשה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>שינויים</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "עדכון לסביבת הריצה GNOME 50"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "כפיית ערכת הסמלים Adwaita לשמירה על עקביות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr "נוספה תמיכה בקישורים לחיצים בתיאורי היישומים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr "נוסף מטמון זמני לטקסטורות אסינכרוניות, מה שמפחית הבהוב תמונות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr "נוספה אפשרות למיין את היישומים המותקנים לפי גודל בתצוגת הספרייה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "תוקן צל כפול סביב כרטיסי העדכון"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr "תוקן כפתור ההתקדמות הגלובלי שהציג טבעת מיקוד כשהוא נסתר"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr "תוקן גודל כולל שגוי שהוצג במשימות העדכון"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr "תוקן ממשק ריק כאשר Flathub עדיין לא סיים לסנכרן"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "תודה על הקריאה ויום נעים!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr ""
+"הגרסה כוללת שיפורים טכניים רבים. יומן השינויים משקף בערך שבועיים של עבודה."
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "כיבוד הגדרות הבקרה ההורית של המערכת"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr ""
+"סגירת עובדי ההורדה כשכל החלונות סגורים, מה שמפחית את השימוש הכולל בזיכרון"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "נוספו קיצורי מקשים (mnemonics) לתצוגת כל היישומים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "עדכונים רבים לתרגומי שפה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr "תוקן דף ספרייה שבור כשמודל היישומים המותקנים ריק"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr "תוקנה תקלת המרת מספר שלם שגרמה ל-RetroDeck להופיע כ-18.4 אקסה-בייט"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr "דפי הקטגוריה \"כל היישומים\" מכבדים את המסננים הגלובליים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "תוקנו כמה בעיות בגלישת טקסט"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr "הגרסה מתקנת כמה באגים ומשפרת מאוד את פונקציית החיפוש."
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"אם פספסתם את הגרסה הקודמת: ב-0.7.9 הוספנו גם את האפשרות לבטל פעולות בתצוגת "
+"הספרייה, קרוסלת צילומי מסך חדשה לגמרי, כפתורי הצעות חיפוש ומידע על גודל "
+"סביבת הריצה של היישומים. כעת אפשר גם לדלג על תיבות אישור בהחזקת Shift בתחילת "
+"פעולה."
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "תודה על הקריאה!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**תכונות חדשות**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "כפתורי הצעות חיפוש"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "פעולות **ביטול התקנה**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "דילוג על תיבות דו-שיח בלחיצה על Shift"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr "מידע על גודל סביבת הריצה בדפי היישומים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**עודכן**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "תיבת הדו-שיח \"מה חדש\" עוצבה מחדש"
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr "שופרו תוצאות החיפוש באמצעות דירוג Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "שופרה קרוסלת צילומי המסך"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"הגרסה מאפשרת לצפות ולהסיר יישומים מותקנים ברמת משתמש מדף הספרייה בגרסת "
+"Flatpak של היישום. התקנה ממאגרי משתמש עדיין אינה נתמכת."
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "הגרסה כוללת את השיפורים הבאים:"
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr "ממזג את סרגל הצד של המשימות ואת דף ההתקנה לתוך דף הספרייה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr "נוספו מספרי גרסה מותקנים של כל יישום בדפי הספרייה והיישום"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "נוספה תיבת דו-שיח לתרומות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr "תוקן זיהוי שגוי של סוף תמיכה לתוספים ולסביבות ריצה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "נוסף המפתח `enable-bulk-install` לסעיפים הנבחרים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr "נוספה רשימת מחרוזות `override-eol-markings` בהגדרות הראשיות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "שופרו תיבות דו-שיח הקשריות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "תוקן הצגה מוקדמת מדי של סרגל הנתונים שנותרו"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "נוסף מתג סיבוב לדגלים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "שופרו טיפים לסטטיסטיקות ההורדה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "נוספה תמיכה בקריאה של חבילות flatpak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr "תוקן פלט קריטי שהופיע לפעמים במהלך פעולות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr "תוקן חלון השגיאה שלא נפתח בסרגל הפעולות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "גרסת תיקונים קטנה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr "תוקנה תקלה שבה דף המותקנים היה ריק בפתיחת חלון שני"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "תוקן הבהוב צילומי המסך בתוצאות החיפוש"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr "תוקן מצב שבו דגלי גאווה לא הוצגו לפעמים בשפות מסוימות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "נוסף \"התקן הכול\" לדף המועדפים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "העברת נתוני משתמש לאשפה במקום מחיקה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "שינויים קטנים בתיבת הדו-שיח של ההרשאות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr "תוקן סינון שגוי של יישומים שהגיעו לסוף תמיכה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "נוסף מסנן טקסט לדף המותקנים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr "נוספו מיפויי תרגום אופציונליים לתכונות מחרוזת בתצורות YAML"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "הסתרת יישומים שהגיעו לסוף תמיכה כברירת מחדל"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "תיקוני באגים ושיפורים קטנים רבים נוספים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr "הגרסה הקטנה הזו מבטיחה שהסמל החדש יוצג כראוי ב-KDE Plasma."
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "סמל חדש של דוכן שוק"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "הסרת העיצוב של Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "נוספו גרסאות אופקיות של דגלי גאווה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr "ניתן לבחור טקסט בתיאורי היישומים גם על פני מעברי פסקאות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr "תמיכה ב-anchors ו-aliases של YAML בניתוח התצורה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr ""
+"הפחתה דרסטית של כתיבות למטמון הדיסק לאורך זמן, על ידי דילוג על רשומות שלא "
+"השתנו"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "הצגת סטטוס הרקע בחלון הקופץ"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "נוספה מערכת הרשאות יישומים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "נוספו שוב כתובות URL של הגרסאות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr "תוקנה פעולת סנכרון המאגרים בתיבת קיצורי המקלדת"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "תוקנו עיכובים חזותיים באנימציות הכוכב הזנב"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "תמיכה בחשבון Flathub עם האפשרות לנהל סימניות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr ""
+"סימניות Flathub מחליפות את ספירת הכוכבים; אפשר להוסיף או להסיר סימניות מדפי "
+"היישומים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "אפשרות \"הצג רק מאומתים\""
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "דפי קטגוריות מקיפים לרוב הקטגוריות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr "קטגוריית \"Adwaita\" או \"KDE\" מוצגת לפי סביבת שולחן העבודה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr "מחוון ההתקנה המעודכן לאריחי היישומים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "3 אפשרויות דגל חדשות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr "תוקן ספק החיפוש של GNOME כך שיציג את דף היישום במקום חיפוש"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr "תוקנה תקלה שבה כתובות flatpakref לא נפתחו כשהיישום לא פעל ברקע"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr "תוקנה תקלה שבה חלק מהיישומים הקנייניים סומנו כ\"רישיון מיוחד\""
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr "תוקנה תקלה שבה גרפים לא עבדו במגע"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr "עוד גרסה מהירה שמחזירה מיון אלפביתי בדף המותקנים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr "גרסה מהירה שמאפשרת רענון ידני כש-Flathub לא יציב"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr "תוקנו כתיבות תכופות לדיסק; תדירות הרענון הוגדרה ליום אחד במקום שעה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr "נוספה האפשרות \"מחיקת נתוני משתמש\" בעת הסרת יישום"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr ""
+"טעינה שעברה עיבוד מחדש ומהירה משמעותית לאחר ההפעלה הראשונה, באמצעות טעינה "
+"אסינכרונית"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "סעיף משחקים בדף Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr "שופר הממשק בנייד, במיוחד בדפי היישומים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr "תגי אימות ליד רוב המקומות שבהם מוצגים יישומים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr "חלון קופץ שמסביר מה משמעות אימות ואי-אימות"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr "דף \"יישומים נוספים של\" למפתח שיש לו יותר מ-6 יישומים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr "תגיות שמציגות יישומים נוספים עם אותה תגית בלחיצה"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "תיבת דו-שיח של דירוג גיל"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "מסנני החיפוש הפכו למסנני תוכן גלובליים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "5 דגלי גאווה חדשים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "שמרו על תקציר קצר יותר, בין 10 ל-35 תווים"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "אין תיאור"

@@ -30,6 +30,7 @@ msgstr "Flatpakのソフトウェアをこのコンピューターに追加、�
 #: data/os.nodalix.Store.desktop.in:11
 msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
 msgstr ""
+"システム;パッケージ;マネージャー;探す;Flatpak;ソフトウェア;アプリ;ストア;"
 
 #: data/os.nodalix.Store.desktop.in:18
 msgid "New Window"
@@ -44,8 +45,8 @@ msgid ""
 "A fast and modern app store for Linux with a focus on discovering and "
 "installing Flatpak apps and add-ons, particularly from Flathub."
 msgstr ""
-"Linux 用の高速でモダンなアプリストアです。Flatpak のアプリケーションやアドオンを検索、インストールすることに特化していて、主に "
-"Flathub を利用します。"
+"Linux 用の高速でモダンなアプリストアです。Flatpak のアプリケーションやアドオ"
+"ンを検索、インストールすることに特化していて、主に Flathub を利用します。"
 
 #: data/os.nodalix.Store.metainfo.xml.in:15
 msgid "Queue multiple installs and keep browsing"
@@ -93,7 +94,7 @@ msgstr "<em>新機能</em>"
 
 #: data/os.nodalix.Store.metainfo.xml.in:83
 msgid "Added a \"Similar Apps\" section"
-msgstr ""
+msgstr "「類似アプリ」セクションを追加しました"
 
 #: data/os.nodalix.Store.metainfo.xml.in:85
 #: data/os.nodalix.Store.metainfo.xml.in:111
@@ -105,15 +106,18 @@ msgstr "<em>バグ修正</em>"
 #: data/os.nodalix.Store.metainfo.xml.in:89
 msgid "Fixed a crash when opening a second window while logged in"
 msgstr ""
+"ログイン中に 2 つ目のウィンドウを開くとクラッシュする問題を修正しました"
 
 #: data/os.nodalix.Store.metainfo.xml.in:90
 msgid "Only start on the Curated section if it is not empty"
-msgstr ""
+msgstr "空でない場合にのみ「おすすめ」セクションから開始するようにしました"
 
 #: data/os.nodalix.Store.metainfo.xml.in:91
 msgid ""
 "Stopped the carousel from changing the layout while screenshots are loading"
 msgstr ""
+"スクリーンショットの読み込み中にカルーセルがレイアウトを変えないようにしまし"
+"た"
 
 #: data/os.nodalix.Store.metainfo.xml.in:93
 #: data/os.nodalix.Store.metainfo.xml.in:117
@@ -127,59 +131,61 @@ msgstr "読んでくれてありがとう! 良い一日を!"
 
 #: data/os.nodalix.Store.metainfo.xml.in:105
 msgid "Added three new tabs to the \"We ❤️ Games\" section"
-msgstr ""
+msgstr "「We ❤️ Games」セクションに新しいタブを 3 つ追加しました"
 
 #: data/os.nodalix.Store.metainfo.xml.in:106
 msgid "App links can now span two columns"
-msgstr ""
+msgstr "アプリのリンクが 2 列にまたがれるようになりました"
 
 #: data/os.nodalix.Store.metainfo.xml.in:107
 msgid "Improved the apps startup time"
-msgstr ""
+msgstr "アプリの起動時間を改善しました"
 
 #: data/os.nodalix.Store.metainfo.xml.in:108
 msgid "Improved the image viewer opening animation"
-msgstr ""
+msgstr "画像ビューアーの表示アニメーションを改善しました"
 
 #: data/os.nodalix.Store.metainfo.xml.in:109
 msgid "Made many accessibility improvements"
-msgstr ""
+msgstr "アクセシビリティを多数改善しました"
 
 #: data/os.nodalix.Store.metainfo.xml.in:115
 msgid ""
 "Fixed an issue where the app page would sometimes not update when busy "
 "refreshing"
-msgstr ""
+msgstr "再読み込み中にアプリページが更新されないことがある問題を修正しました"
 
 #: data/os.nodalix.Store.metainfo.xml.in:125
 msgid "<em>Maintenance Release</em>"
-msgstr ""
+msgstr "<em>メンテナンスリリース</em>"
 
 #: data/os.nodalix.Store.metainfo.xml.in:129
 msgid "Add mobile search filter"
-msgstr ""
+msgstr "モバイル向け検索フィルターを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:130
 msgid "Fix infinite fetching of user data folder size"
-msgstr ""
+msgstr "ユーザーデータフォルダーのサイズを無限に取得し続ける問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:131
 msgid "Add Network subcategories"
-msgstr ""
+msgstr "ネットワークのサブカテゴリーを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:132
 msgid "Remove tag list SEO-ism"
-msgstr ""
+msgstr "タグ一覧の SEO 向けの要素を削除"
 
 #: data/os.nodalix.Store.metainfo.xml.in:133
 msgid "Rework some UI components"
-msgstr ""
+msgstr "一部の UI コンポーネントを作り直し"
 
 #: data/os.nodalix.Store.metainfo.xml.in:143
 msgid ""
-"Hot fix for an issue where updates would not show. Also adds a cancel "
-"button to the app tiles on the search page."
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
 msgstr ""
+"更新が表示されない問題の緊急修正。検索ページのアプリタイルにキャンセルボタン"
+"も追加しました。"
 
 #: data/os.nodalix.Store.metainfo.xml.in:146
 msgid "<em>Other Fixes</em>"
@@ -187,27 +193,27 @@ msgstr "<em>その他の修正</em>"
 
 #: data/os.nodalix.Store.metainfo.xml.in:150
 msgid "Fix Flathub page svg graphics being rendered with a solid fill"
-msgstr ""
+msgstr "Flathub ページの SVG グラフィックが単色で塗りつぶされる問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:151
 msgid "Disable broken graphs for very new Flathub apps"
-msgstr ""
+msgstr "新しい Flathub アプリで壊れたグラフを無効化"
 
 #: data/os.nodalix.Store.metainfo.xml.in:152
 msgid "Add workaround for KRunner sending broken app IDs"
-msgstr ""
+msgstr "KRunner が壊れたアプリ ID を送る問題への回避策を追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:166
 msgid "Add support for installing (.flatpak) bundles"
-msgstr ""
+msgstr "(.flatpak) バンドルのインストールに対応"
 
 #: data/os.nodalix.Store.metainfo.xml.in:167
 msgid "New progress indicators"
-msgstr ""
+msgstr "新しい進捗表示"
 
 #: data/os.nodalix.Store.metainfo.xml.in:168
 msgid "The ability to view and delete app caches"
-msgstr ""
+msgstr "アプリのキャッシュを表示・削除する機能"
 
 #: data/os.nodalix.Store.metainfo.xml.in:170
 #: data/os.nodalix.Store.metainfo.xml.in:195
@@ -219,73 +225,77 @@ msgstr "<em>バグ修正</em>"
 msgid ""
 "Fix the download context tile not displaying a label for non-Flathub apps"
 msgstr ""
+"Flathub 以外のアプリで、ダウンロードのコンテキストタイルにラベルが表示されな"
+"い問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:175
 msgid "Reduce RAM usage when no windows are open"
-msgstr ""
+msgstr "ウィンドウが開いていないときのメモリ使用量を削減"
 
 #: data/os.nodalix.Store.metainfo.xml.in:176
 msgid ""
-"Fix an issue where a window could open at the wrong size while a "
-"transaction was running"
-msgstr ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr "処理の実行中にウィンドウが誤ったサイズで開くことがある問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:177
 #: data/os.nodalix.Store.metainfo.xml.in:202
 msgid "Many other bug fixes"
-msgstr ""
+msgstr "その他多数のバグを修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:191
 msgid "Add support for previewing metainfo files"
-msgstr ""
+msgstr "metainfo ファイルのプレビューに対応"
 
 #: data/os.nodalix.Store.metainfo.xml.in:192
 msgid "Show total installed apps number in the library view"
-msgstr ""
+msgstr "ライブラリ表示にインストール済みアプリの合計数を表示"
 
 #: data/os.nodalix.Store.metainfo.xml.in:193
 msgid "Make exported desktop search provider app icon sizes adjustable"
 msgstr ""
+"書き出されるデスクトップ検索プロバイダーのアプリアイコンサイズを調整可能に"
 
 #: data/os.nodalix.Store.metainfo.xml.in:199
 msgid "Fix download timeline graph rerendering too much"
-msgstr ""
+msgstr "ダウンロードタイムラインのグラフが過剰に再描画される問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:200
 msgid "Fix animated widget ticks not being in sync with fps"
 msgstr ""
+"アニメーションするウィジェットの刻みがフレームレートと同期しない問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:201
 msgid "Fix progress animation for vertical pride flag stripes"
-msgstr ""
+msgstr "縦型のプライドフラッグの縞模様の進捗アニメーションを修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:216
 msgid "Rework the add-ons dialog"
-msgstr ""
+msgstr "アドオンダイアログを作り直し"
 
 #: data/os.nodalix.Store.metainfo.xml.in:217
 msgid "Add a gradient under the download timeline"
-msgstr ""
+msgstr "ダウンロードタイムラインの下にグラデーションを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:218
 msgid "Add a filter button to the search page"
-msgstr ""
+msgstr "検索ページにフィルターボタンを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:219
 msgid "Add a button to show the EULA for some proprietary apps"
-msgstr ""
+msgstr "一部のプロプライエタリアプリの EULA を表示するボタンを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:220
 msgid "Make the names of verified developers clickable links"
-msgstr ""
+msgstr "認証済み開発元の名前をクリック可能なリンクに"
 
 #: data/os.nodalix.Store.metainfo.xml.in:226
 msgid "Fix the colours of the update card"
-msgstr ""
+msgstr "更新カードの色を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:227
 msgid "Make the update banner follow the accent colour"
-msgstr ""
+msgstr "更新バナーがアクセントカラーに従うように"
 
 #: data/os.nodalix.Store.metainfo.xml.in:237
 #: data/os.nodalix.Store.metainfo.xml.in:269
@@ -294,41 +304,43 @@ msgstr "<em>変更点</em>"
 
 #: data/os.nodalix.Store.metainfo.xml.in:241
 msgid "Update to GNOME 50 Runtime"
-msgstr ""
+msgstr "GNOME 50 ランタイムに更新"
 
 #: data/os.nodalix.Store.metainfo.xml.in:242
 msgid "Force Adwaita icon theme to ensure consistency"
-msgstr ""
+msgstr "一貫性を保つため Adwaita アイコンテーマを強制"
 
 #: data/os.nodalix.Store.metainfo.xml.in:243
 msgid "Add support for clickable links in app descriptions"
-msgstr ""
+msgstr "アプリの説明文でクリック可能なリンクに対応"
 
 #: data/os.nodalix.Store.metainfo.xml.in:244
 msgid ""
 "Add timed lingering cache to async textures, thereby reducing image "
 "flickering"
 msgstr ""
+"非同期テクスチャに一定時間保持するキャッシュを追加し、画像のちらつきを軽減"
 
 #: data/os.nodalix.Store.metainfo.xml.in:245
 msgid "Add ability to sort installed apps by size in library view"
-msgstr ""
+msgstr "ライブラリ表示でインストール済みアプリをサイズ順に並べ替える機能を追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:252
 msgid "Fix double shadow around update cards"
-msgstr ""
+msgstr "更新カードの周囲に二重の影が付く問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:253
 msgid "Fix global progress button displaying a focus ring when invisible"
 msgstr ""
+"非表示のときもグローバル進捗ボタンにフォーカスリングが表示される問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:254
 msgid "Fix incorrect total size displayed on update tasks"
-msgstr ""
+msgstr "更新タスクに表示される合計サイズの誤りを修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:255
 msgid "Fix empty UI when Flathub hasn't finished syncing yet"
-msgstr ""
+msgstr "Flathub の同期が完了していない間、UI が空になる問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:257
 #: data/os.nodalix.Store.metainfo.xml.in:287
@@ -340,47 +352,51 @@ msgid ""
 "This release contains many technical improvements. This changelog reflects "
 "roughly 2 weeks of work."
 msgstr ""
+"このリリースには多くの技術的な改善が含まれています。この変更履歴は約 2 週間分"
+"の作業を反映しています。"
 
 #: data/os.nodalix.Store.metainfo.xml.in:273
 msgid "Respect system parental controls settings"
-msgstr ""
+msgstr "システムのペアレンタルコントロール設定を尊重"
 
 #: data/os.nodalix.Store.metainfo.xml.in:274
 msgid ""
 "Reap download workers when all windows are closed, reducing total memory "
 "usage"
 msgstr ""
+"すべてのウィンドウを閉じたときにダウンロードワーカーを終了し、総メモリ使用量"
+"を削減"
 
 #: data/os.nodalix.Store.metainfo.xml.in:275
 msgid "Add mnemonics to full app view"
-msgstr ""
+msgstr "すべてのアプリ表示にメニューのアクセスキーを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:276
 msgid "Many updates to language translations"
-msgstr ""
+msgstr "翻訳を多数更新"
 
 #: data/os.nodalix.Store.metainfo.xml.in:282
 msgid "Fix broken library page when backing installed apps model is empty"
 msgstr ""
+"インストール済みアプリのモデルが空のとき、ライブラリページが壊れる問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:283
 msgid ""
-"Fix int casting bug that was causing RetroDeck to appear to be 18.4 "
-"exabytes"
-msgstr ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr "RetroDeck が 18.4 EB と表示されていた整数キャストのバグを修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:284
 msgid "Make \"all apps\" category pages respect global filters"
 msgstr ""
+"「すべてのアプリ」カテゴリーページでグローバルフィルターを適用するように"
 
 #: data/os.nodalix.Store.metainfo.xml.in:285
 msgid "Fix some text wrapping issues"
-msgstr ""
+msgstr "一部のテキストの折り返しの問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:295
-msgid ""
-"This release fixes some bugs and greatly improves search functionality."
-msgstr ""
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr "このリリースではいくつかのバグを修正し、検索機能を大幅に改善しました。"
 
 #: data/os.nodalix.Store.metainfo.xml.in:299
 msgid ""
@@ -389,6 +405,10 @@ msgid ""
 "search suggestion buttons, and app runtime size information. You can also "
 "now skip confirmation dialogs by holding shift as you start a transaction."
 msgstr ""
+"前回のリリースを見逃した場合のために: 0.7.9 では、ライブラリ表示での処理の"
+"キャンセル、新しいスクリーンショットカルーセル、検索候補ボタン、アプリのラン"
+"タイムサイズ情報も追加しました。また、処理の開始時に Shift キーを押すと確認ダ"
+"イアログを省略できるようになりました。"
 
 #: data/os.nodalix.Store.metainfo.xml.in:306
 msgid "Thanks for reading!"
@@ -400,20 +420,19 @@ msgstr "**新機能**"
 
 #: data/os.nodalix.Store.metainfo.xml.in:316
 msgid "Search suggestion pills"
-msgstr ""
+msgstr "検索候補のピル"
 
 #: data/os.nodalix.Store.metainfo.xml.in:317
-#, fuzzy
 msgid "**Cancel installation** transactions"
-msgstr "現在進行中のダウンロードを停止"
+msgstr "**インストールのキャンセル** 処理"
 
 #: data/os.nodalix.Store.metainfo.xml.in:318
 msgid "Skip dialogs by pressing shift"
-msgstr ""
+msgstr "Shift キーを押してダイアログを省略"
 
 #: data/os.nodalix.Store.metainfo.xml.in:319
 msgid "Runtime size info for app pages"
-msgstr ""
+msgstr "アプリページにランタイムのサイズ情報を表示"
 
 #: data/os.nodalix.Store.metainfo.xml.in:321
 msgid "**Updated**"
@@ -421,23 +440,25 @@ msgstr "**更新点**"
 
 #: data/os.nodalix.Store.metainfo.xml.in:323
 msgid "Redesigned \"What's New\" dialog"
-msgstr ""
+msgstr "「新機能」ダイアログをデザインし直し"
 
 #: data/os.nodalix.Store.metainfo.xml.in:324
 msgid "Improved search results by utilizing Flathub rankings"
-msgstr ""
+msgstr "Flathub のランキングを活用して検索結果を改善"
 
 #: data/os.nodalix.Store.metainfo.xml.in:325
-#, fuzzy
 msgid "Improved screenshots carousel"
-msgstr "スクリーンショット カルーセル"
+msgstr "スクリーンショットカルーセルを改善"
 
 #: data/os.nodalix.Store.metainfo.xml.in:332
 msgid ""
 "This release lets you view and remove user-scoped installed apps from the "
-"library page in the Flatpak version of the app. Installing from user "
-"remotes is not supported yet."
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
 msgstr ""
+"このリリースでは、Flatpak 版のライブラリページで、ユーザー単位でインストール"
+"されたアプリを表示・削除できます。ユーザーリモートからのインストールはまだ対"
+"応していません。"
 
 #: data/os.nodalix.Store.metainfo.xml.in:341
 #: data/os.nodalix.Store.metainfo.xml.in:355
@@ -452,99 +473,98 @@ msgstr "このリリースには以下の改善点が含まれています:"
 
 #: data/os.nodalix.Store.metainfo.xml.in:343
 msgid "Merges the task sidebar and install page into the library page"
-msgstr ""
+msgstr "タスクのサイドバーとインストールページをライブラリページに統合"
 
 #: data/os.nodalix.Store.metainfo.xml.in:344
-msgid ""
-"Add installed version numbers of each app on the library and app pages"
+msgid "Add installed version numbers of each app on the library and app pages"
 msgstr ""
+"ライブラリページとアプリページに、各アプリのインストール済みバージョン番号を"
+"追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:345
-#, fuzzy
 msgid "Add donations dialog"
-msgstr "年齢レーティングダイアログ"
+msgstr "寄付ダイアログを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:346
 msgid "Fix broken add-on and runtime eol detection"
-msgstr ""
+msgstr "アドオンとランタイムのサポート終了判定の不具合を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:347
 msgid "Add `enable-bulk-install` key to curated sections"
-msgstr ""
+msgstr "おすすめセクションに `enable-bulk-install` キーを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:348
 msgid "Add `override-eol-markings` main config string list"
-msgstr ""
+msgstr "メイン設定に `override-eol-markings` の文字列リストを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:357
 msgid "Improve context dialogs"
-msgstr ""
+msgstr "コンテキストダイアログを改善"
 
 #: data/os.nodalix.Store.metainfo.xml.in:358
 msgid "Fix leftover data bar being shown prematurely"
-msgstr ""
+msgstr "残りデータのバーが早すぎる時点で表示される問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:359
 msgid "Have a rotation toggle for flags"
-msgstr ""
+msgstr "フラッグの回転切り替えを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:361
-#, fuzzy
 msgid "Improve download statistics tooltips"
-msgstr "ダウンロードの統計"
+msgstr "ダウンロード統計のツールチップを改善"
 
 #: data/os.nodalix.Store.metainfo.xml.in:362
 msgid "Add read support for flatpak bundles"
-msgstr ""
+msgstr "flatpak バンドルの読み取りに対応"
 
 #: data/os.nodalix.Store.metainfo.xml.in:363
 msgid "Fix critical output sometimes during transactions"
-msgstr ""
+msgstr "処理中に重大な出力が出ることがある問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:364
 msgid "Fix error popover refusing to spawn in transaction sidebar"
-msgstr ""
+msgstr "処理サイドバーでエラーのポップオーバーが表示されない問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:371
 msgid "Minor bugfix release"
-msgstr ""
+msgstr "小規模なバグ修正リリース"
 
 #: data/os.nodalix.Store.metainfo.xml.in:379
 msgid "Fix issue where installed page is empty on opening second window"
-msgstr ""
+msgstr "2 つ目のウィンドウを開くとインストール済みページが空になる問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:380
 msgid "Fix screenshot flickering in search results"
-msgstr ""
+msgstr "検索結果でスクリーンショットがちらつく問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:381
 msgid "Fix pride flags sometimes not showing on certain locales"
-msgstr ""
+msgstr "一部のロケールでプライドフラッグが表示されない問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:382
 msgid "Add \"Install all\" to favorites page"
-msgstr ""
+msgstr "お気に入りページに「すべてインストール」を追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:391
 msgid "Trash user data instead of deleting"
-msgstr ""
+msgstr "ユーザーデータは削除せずゴミ箱に移動"
 
 #: data/os.nodalix.Store.metainfo.xml.in:392
 msgid "Tweaks to permissions dialog"
-msgstr ""
+msgstr "権限ダイアログを調整"
 
 #: data/os.nodalix.Store.metainfo.xml.in:393
 msgid "Fix broken EOL filtering"
-msgstr ""
+msgstr "サポート終了の絞り込みの不具合を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:394
 msgid "Add text filter to installed page"
-msgstr ""
+msgstr "インストール済みページにテキストフィルターを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:395
 msgid ""
 "Add optional translations mappings for string properties in YAML configs"
-msgstr ""
+msgstr "YAML 設定の文字列プロパティに、任意の翻訳マッピングを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:396
 msgid "Hide EOL apps by default"
@@ -552,157 +572,165 @@ msgstr "更新終了のアプリをデフォルトで非表示"
 
 #: data/os.nodalix.Store.metainfo.xml.in:397
 msgid "Many other minor bug fixes and improvements"
-msgstr ""
+msgstr "その他多数の小さなバグ修正と改善"
 
 #: data/os.nodalix.Store.metainfo.xml.in:404
 msgid ""
-"This small release ensures the new icon is rendered correctly on KDE "
-"Plasma."
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
 msgstr ""
+"この小規模リリースは、新しいアイコンが KDE Plasma で正しく表示されるようにす"
+"るものです。"
 
 #: data/os.nodalix.Store.metainfo.xml.in:412
 msgid "New market stall icon"
-msgstr ""
+msgstr "新しい市場の屋台アイコン"
 
 #: data/os.nodalix.Store.metainfo.xml.in:413
 msgid "Remove Flathub styling"
-msgstr ""
+msgstr "Flathub のスタイルを削除"
 
 #: data/os.nodalix.Store.metainfo.xml.in:414
 msgid "Add horizontal versions of pride flags"
-msgstr ""
+msgstr "横向きのプライドフラッグを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:415
-msgid ""
-"Text selection in app descriptions can be made across paragraph breaks"
-msgstr ""
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr "アプリの説明文で段落をまたいでテキストを選択できるように"
 
 #: data/os.nodalix.Store.metainfo.xml.in:416
 msgid "Support YAML anchors and aliases in config parsing"
-msgstr ""
+msgstr "設定の解析で YAML のアンカーとエイリアスに対応"
 
 #: data/os.nodalix.Store.metainfo.xml.in:417
 msgid ""
-"Drastically reduce disk cache writes over time by skipping unchanged "
-"entries"
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
 msgstr ""
+"変更のないエントリーを飛ばすことで、ディスクキャッシュへの書き込みを大幅に削"
+"減"
 
 #: data/os.nodalix.Store.metainfo.xml.in:418
 msgid "Show background status in popover"
-msgstr ""
+msgstr "ポップオーバーにバックグラウンドの状態を表示"
 
 #: data/os.nodalix.Store.metainfo.xml.in:419
 msgid "Add app permission system"
-msgstr ""
+msgstr "アプリの権限システムを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:420
 msgid "Add back release URLs"
-msgstr ""
+msgstr "リリース URL を復活"
 
 #: data/os.nodalix.Store.metainfo.xml.in:421
 msgid "Fix sync-remotes action in shortcut dialog"
-msgstr ""
+msgstr "ショートカットダイアログの sync-remotes 操作を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:422
 msgid "Fix visual hiccups in comet animations"
-msgstr ""
+msgstr "コメットアニメーションの表示のぎこちなさを修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:431
 msgid "Flathub account support with the ability to manage bookmarks"
-msgstr ""
+msgstr "ブックマークを管理できる Flathub アカウントに対応"
 
 #: data/os.nodalix.Store.metainfo.xml.in:432
 msgid ""
 "Flathub bookmarks replace star count; you can add or remove bookmarks from "
 "app pages"
 msgstr ""
+"Flathub のブックマークがスター数に代わりました。アプリページでブックマークを"
+"追加・削除できます"
 
 #: data/os.nodalix.Store.metainfo.xml.in:433
 msgid "An \"Only Show Verified\" option"
-msgstr ""
+msgstr "「認証済みのみ表示」オプション"
 
 #: data/os.nodalix.Store.metainfo.xml.in:434
 msgid "Exhaustive category pages for most categories"
-msgstr ""
+msgstr "ほとんどのカテゴリーに網羅的なカテゴリーページ"
 
 #: data/os.nodalix.Store.metainfo.xml.in:435
 msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
-msgstr ""
+msgstr "デスクトップ環境に応じて表示される「Adwaita」または「KDE」カテゴリー"
 
 #: data/os.nodalix.Store.metainfo.xml.in:436
 msgid "Updated installed indicator for app tiles"
-msgstr ""
+msgstr "アプリタイルのインストール済み表示を更新"
 
 #: data/os.nodalix.Store.metainfo.xml.in:437
 msgid "3 new flag options"
-msgstr ""
+msgstr "フラッグのオプションを 3 つ追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:438
 msgid "Fixed GNOME search provider to show the app page instead of search"
-msgstr ""
+msgstr "GNOME 検索プロバイダーが検索ではなくアプリページを表示するように修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:439
 msgid ""
 "Fixed issue where flatpakref URIs did not open when the app wasn't running "
 "in the background"
 msgstr ""
+"アプリがバックグラウンドで動作していない場合に flatpakref の URI が開かない問"
+"題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:440
 msgid ""
 "Fixed issue where some proprietary apps were marked as \"Special License\""
 msgstr ""
+"一部のプロプライエタリアプリが「特別なライセンス」と表示される問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:441
 msgid "Fixed issue where graphs did not work with touch"
-msgstr ""
+msgstr "タッチ操作でグラフが動作しない問題を修正"
 
 #: data/os.nodalix.Store.metainfo.xml.in:448
 msgid ""
 "Another quick release to restore alphabetical sorting on the installed page"
 msgstr ""
+"インストール済みページのアルファベット順の並べ替えを復元する、もう一つの緊急"
+"リリース"
 
 #: data/os.nodalix.Store.metainfo.xml.in:454
 msgid "Quick release to allow manual refresh if flathub is being flaky"
-msgstr ""
+msgstr "Flathub が不安定なときに手動で更新できるようにする緊急リリース"
 
 #: data/os.nodalix.Store.metainfo.xml.in:462
 msgid ""
 "Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
-msgstr ""
+msgstr "頻繁なディスク書き込みを修正。更新頻度を 1 時間ごとから 1 日ごとに変更"
 
 #: data/os.nodalix.Store.metainfo.xml.in:463
 msgid "Add \"Delete User Data\" option when uninstalling an app"
-msgstr ""
+msgstr "アプリのアンインストール時に「ユーザーデータを削除」オプションを追加"
 
 #: data/os.nodalix.Store.metainfo.xml.in:473
 msgid ""
 "Reworked loading to be substantially faster after first start via async "
 "loading"
-msgstr ""
+msgstr "非同期読み込みに変更し、初回起動後の読み込みを大幅に高速化"
 
 #: data/os.nodalix.Store.metainfo.xml.in:474
 msgid "A gaming section on the Flathub page"
-msgstr ""
+msgstr "Flathub ページにゲームのセクション"
 
 #: data/os.nodalix.Store.metainfo.xml.in:475
 msgid "Improved UI on mobile, especially on app pages"
-msgstr ""
+msgstr "モバイルの UI を改善(特にアプリページ)"
 
 #: data/os.nodalix.Store.metainfo.xml.in:476
 msgid "Verified badges next to most places where apps are shown"
-msgstr ""
+msgstr "アプリが表示される多くの場所に認証バッジを表示"
 
 #: data/os.nodalix.Store.metainfo.xml.in:477
 msgid "A popover that explains what verification and non-verification mean"
-msgstr ""
+msgstr "認証と未認証の意味を説明するポップオーバー"
 
 #: data/os.nodalix.Store.metainfo.xml.in:478
 msgid "An \"other apps by\" page for when a developer has more than 6 apps"
-msgstr ""
+msgstr "開発元のアプリが 6 件を超える場合の「この開発元の他のアプリ」ページ"
 
 #: data/os.nodalix.Store.metainfo.xml.in:479
 msgid "Tags that show other apps with the same tag when pressed"
-msgstr ""
+msgstr "押すと同じタグの他のアプリを表示するタグ"
 
 #: data/os.nodalix.Store.metainfo.xml.in:480
 msgid "An age rating dialog"
@@ -710,11 +738,11 @@ msgstr "年齢レーティングダイアログ"
 
 #: data/os.nodalix.Store.metainfo.xml.in:481
 msgid "Changed search filters into global content filters"
-msgstr ""
+msgstr "検索フィルターをグローバルのコンテンツフィルターに変更"
 
 #: data/os.nodalix.Store.metainfo.xml.in:482
 msgid "5 new pride flags"
-msgstr ""
+msgstr "プライドフラッグを 5 つ追加"
 
 #: src/bz-addon-tile.blp:64 src/bz-installed-tile.blp:55
 #: src/bz-rich-app-tile.blp:142
@@ -744,9 +772,11 @@ msgstr "表示できるアドオンがありません"
 
 #: src/bz-addons-dialog.blp:81
 msgid ""
-"Your current filter preferences are hiding all known add-ons. Try adjusting"
-" them."
-msgstr "現在のフィルターの設定では、全ての現存するアドオンが非表示になっています。設定を変更してもう一度お試しください。"
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
+msgstr ""
+"現在のフィルターの設定では、全ての現存するアドオンが非表示になっています。設"
+"定を変更してもう一度お試しください。"
 
 #: src/bz-addons-dialog.blp:88
 msgid "Add-on Page"
@@ -764,7 +794,9 @@ msgstr "コアアップデートの提供終了"
 msgid ""
 "This add-on uses a runtime that no longer receives updates or security "
 "fixes. It may become unsafe to use."
-msgstr "このアドオンは更新やセキュリティ修正の提供が終了したランタイムを使用しています。 将来的に使用することが安全でなくなる可能性があります。"
+msgstr ""
+"このアドオンは更新やセキュリティ修正の提供が終了したランタイムを使用していま"
+"す。 将来的に使用することが安全でなくなる可能性があります。"
 
 #: src/bz-addons-dialog.c:346
 #, c-format
@@ -775,8 +807,7 @@ msgstr "%s 用のアドオン"
 msgid "Show Less"
 msgstr "折り畳む"
 
-#: src/bz-addons-dialog.c:360 src/bz-full-view.c:618
-#: src/bz-section-view.blp:72
+#: src/bz-addons-dialog.c:360 src/bz-full-view.c:618 src/bz-section-view.blp:72
 msgid "Show More"
 msgstr "もっと見る"
 
@@ -999,7 +1030,9 @@ msgstr "連絡先"
 msgid ""
 "No information regarding sharing of social network usernames or email "
 "addresses"
-msgstr "SNS のユーザーネームや、e-メールアドレスを共有することについての情報はありません"
+msgstr ""
+"SNS のユーザーネームや、e-メールアドレスを共有することについての情報はありま"
+"せん"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:202
@@ -1009,8 +1042,7 @@ msgstr "特定可能な情報"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:204
-msgid ""
-"No information regarding sharing of user information with third parties"
+msgid "No information regarding sharing of user information with third parties"
 msgstr "ユーザーの情報を第三者と共有することに関しての情報はありません"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
@@ -1021,8 +1053,7 @@ msgstr "位置情報の共有"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:210
-msgid ""
-"No information regarding sharing of physical location with other users"
+msgid "No information regarding sharing of physical location with other users"
 msgstr "他のユーザーと物理的な位置情報を共有することについての情報はありません"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
@@ -1067,7 +1098,8 @@ msgstr "冒涜"
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:234
 msgid "No information regarding references to desecration"
-msgstr "冒涜的な描写が含まれているかの冒涜的な描写が含まれているかの情報はありません"
+msgstr ""
+"冒涜的な描写が含まれているかの冒涜的な描写が含まれているかの情報はありません"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:238
@@ -1140,7 +1172,7 @@ msgstr "暴力"
 #: src/bz-age-rating-dialog.c:686 src/context-tile-callbacks.c:177
 #, c-format
 msgid "%d+"
-msgstr ""
+msgstr "%d+"
 
 #: src/bz-age-rating-dialog.c:711
 msgctxt "Age rating"
@@ -1185,7 +1217,7 @@ msgstr "%s は %s のユーザーに適している"
 #: src/bz-age-rating-dialog.c:862
 #, c-format
 msgid "%s • %s"
-msgstr ""
+msgstr "%s • %s"
 
 #: src/bz-app-permissions.c:160
 #, c-format
@@ -1463,11 +1495,13 @@ msgstr "正常でないリンク"
 
 #: src/bz-application.c:3926
 msgid ""
-"The link used to open this app has incorrect capitalization and may stop working in the future.\n"
+"The link used to open this app has incorrect capitalization and may stop "
+"working in the future.\n"
 "\n"
 "This is most likely caused by KRunner sending incorrect app IDs"
 msgstr ""
-"このアプリを開くために使われたリンクは誤った箇所が大文字になっており、将来的に動作しなくなる可能性があります。\n"
+"このアプリを開くために使われたリンクは誤った箇所が大文字になっており、将来的"
+"に動作しなくなる可能性があります。\n"
 "\n"
 "これはおもに KRunner が誤ったアプリ ID を送信するために起こります"
 
@@ -1548,7 +1582,9 @@ msgstr "特選アプリなし"
 msgid ""
 "There is no curation information provided on this system. You can still "
 "browse apps on Flathub"
-msgstr "特選アプリの情報がこのシステム向けに提供されていません。ですが Flathub のアプリを閲覧することはできます"
+msgstr ""
+"特選アプリの情報がこのシステム向けに提供されていません。ですが Flathub のアプ"
+"リを閲覧することはできます"
 
 #: src/bz-curated-view.blp:33
 msgid "Browse Flathub"
@@ -1571,7 +1607,9 @@ msgstr "開発者に関する情報がありません。"
 msgid ""
 "The ownership of the %s app ID has not been verified and it may be a "
 "community package."
-msgstr "このアプリ ID、%s の所有権は検証されておらず、コミュニティのパッケージである可能性があります。"
+msgstr ""
+"このアプリ ID、%s の所有権は検証されておらず、コミュニティのパッケージである"
+"可能性があります。"
 
 #: src/bz-developer-badge.c:237
 #, c-format
@@ -1585,7 +1623,9 @@ msgstr "このアプリ ID、%s の所有権は Flathub のチームが手動で
 msgid ""
 "The ownership of the %1$s app ID has been verified by <b>%2$s</b> on "
 "<b>%3$s</b>."
-msgstr "このアプリ ID、%1$s の所有権は <b>%3$s</b> に所属する <b>%2$s</b> によって検証済みです。"
+msgstr ""
+"このアプリ ID、%1$s の所有権は <b>%3$s</b> に所属する <b>%2$s</b> によって検"
+"証済みです。"
 
 #: src/bz-developer-badge.c:260
 #, c-format
@@ -1626,7 +1666,9 @@ msgstr "インストールの選択"
 msgid ""
 "You have multiple versions of this app installed. Which one would you like "
 "to proceed with?"
-msgstr "あなたはこのアプリの複数のバージョンをインストールしています。どれを選択して続けますか?"
+msgstr ""
+"あなたはこのアプリの複数のバージョンをインストールしています。どれを選択して"
+"続けますか?"
 
 #: src/bz-entry-group-util.c:80 src/bz-rich-app-tile.blp:233
 msgid "Cancel"
@@ -2039,7 +2081,9 @@ msgstr "Flathub が見つかりません"
 
 #: src/bz-flathub-page.blp:23
 msgid "The Flathub remote was not found on any of your Flatpak installations"
-msgstr "このコンピューター上のどの Flatpak にも Flathub リモートレポジトリが見つかりませんでした"
+msgstr ""
+"このコンピューター上のどの Flatpak にも Flathub リモートレポジトリが見つかり"
+"ませんでした"
 
 #: src/bz-flathub-page.blp:32
 msgid "Can't Reach Flathub"
@@ -2075,7 +2119,7 @@ msgstr "モバイル対応アプリをもっと見る"
 
 #: src/bz-flathub-page.blp:378
 msgid "We​ ♥​ Games"
-msgstr ""
+msgstr "ゲームが大好き"
 
 #: src/bz-flathub-page.blp:391
 msgid "Games and apps to run your favorite titles"
@@ -2092,7 +2136,9 @@ msgstr "別の語句で検索してみてください"
 #: src/bz-full-view.blp:103
 msgid ""
 "This is a local preview, some details may differ from the published listing"
-msgstr "これはローカルのプレビューです。細かな部分は公開のリストのページと異なる可能性があります"
+msgstr ""
+"これはローカルのプレビューです。細かな部分は公開のリストのページと異なる可能"
+"性があります"
 
 #: src/bz-full-view.blp:106
 msgid "Preview Store Appearance"
@@ -2106,7 +2152,9 @@ msgstr "支援する(_S)"
 msgid ""
 "This app uses a runtime that no longer receives updates or security fixes. "
 "It may become unsafe to use."
-msgstr "このアプリは更新やセキュリティ修正の提供が終了したランタイムを使用しています。 将来的に使用することが安全でなくなる可能性があります。"
+msgstr ""
+"このアプリは更新やセキュリティ修正の提供が終了したランタイムを使用していま"
+"す。 将来的に使用することが安全でなくなる可能性があります。"
 
 #: src/bz-full-view.blp:536
 msgid "Trash Data"
@@ -2136,14 +2184,18 @@ msgstr "URL がありません"
 msgid ""
 "This app has a FLOSS license, meaning the source code can be audited for "
 "safety."
-msgstr "このアプリケーションはフリーの FLOSS ライセンスで公開されており、安全のためにソースコードを確認することができます。"
+msgstr ""
+"このアプリケーションはフリーの FLOSS ライセンスで公開されており、安全のために"
+"ソースコードを確認することができます。"
 
 #: src/bz-full-view.c:200
 msgid ""
 "This app has a proprietary license, meaning the source code is developed "
 "privately and cannot be audited by an independent third party."
 msgstr ""
-"このアプリケーションはプロプライエタリなライセンスで公開されており、ソースコードはプライベートで開発されているため、独立した第三者による検査を受けることができません。"
+"このアプリケーションはプロプライエタリなライセンスで公開されており、ソース"
+"コードはプライベートで開発されているため、独立した第三者による検査を受けるこ"
+"とができません。"
 
 #: src/bz-full-view.c:207
 msgid "More Apps"
@@ -2166,7 +2218,8 @@ msgstr "%s の別のアプリ"
 #: src/bz-full-view.c:226
 #, c-format
 msgid "%s is not installed, but it still has <b>%s</b> of data present."
-msgstr "%s はインストールされていませんが、<b>%s</b> のデータは残存しています。"
+msgstr ""
+"%s はインストールされていませんが、<b>%s</b> のデータは残存しています。"
 
 #: src/bz-full-view.c:311
 msgid "Other Apps"
@@ -2372,7 +2425,8 @@ msgstr "サイズ"
 #: src/bz-library-page.c:181
 #, c-format
 msgid "No matches found for \"%s\" in the list of installed apps"
-msgstr "インストール済みのアプリ一覧には、「%s」という単語は見つかりませんでした"
+msgstr ""
+"インストール済みのアプリ一覧には、「%s」という単語は見つかりませんでした"
 
 #: src/bz-library-page.c:194 src/bz-updates-card.c:437
 #, c-format
@@ -2394,7 +2448,7 @@ msgstr "アプリケーションが見つかりませんでした"
 #, c-format
 msgid "One application found"
 msgid_plural "%u applications found"
-msgstr[0] ""
+msgstr[0] "%u 件のアプリが見つかりました"
 
 #: src/bz-license-dialog.blp:87
 msgid "Get Involved"
@@ -2437,21 +2491,28 @@ msgstr "このアプリのライセンスは不明です"
 #: src/bz-license-dialog.c:212
 #, c-format
 msgid ""
-"This app is developed in the open by an international community, and released under the %s license.\n"
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
 "\n"
 "You can participate and help make it even better."
 msgstr ""
-"このアプリは国際的なコミュニティによってオープンに開発されていて、%s ライセンスのもとで公開されています。\n"
+"このアプリは国際的なコミュニティによってオープンに開発されていて、%s ライセン"
+"スのもとで公開されています。\n"
 "\n"
 "あなたは開発に参加して機能改善の手助けができます。"
 
 #: src/bz-license-dialog.c:220
 msgid ""
-"This app is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
 "\n"
 "You may or may not be able to contribute to this app."
 msgstr ""
-"このアプリはオープンソースとして開発されていないため、開発者しかどんな処理を行っているかを知ることができません。これによってセキュリティ上の脅威を発見することが難しくなったり、外部の監視無しに悪意のあるコードに変更される可能性があります。\n"
+"このアプリはオープンソースとして開発されていないため、開発者しかどんな処理を"
+"行っているかを知ることができません。これによってセキュリティ上の脅威を発見す"
+"ることが難しくなったり、外部の監視無しに悪意のあるコードに変更される可能性が"
+"あります。\n"
 "\n"
 "あなたはこのアプリに対しての貢献を行うことができないかもしれません。"
 
@@ -2498,7 +2559,8 @@ msgstr "アイコンをメタ情報のプレビューに追加しますか?"
 msgid ""
 "Metainfo files don't include app icons by themselves. Would you like to "
 "select one manually?"
-msgstr "メタ情報ファイル自体にはアプリアイコンが含まれていません。手動で選択しますか?"
+msgstr ""
+"メタ情報ファイル自体にはアプリアイコンが含まれていません。手動で選択しますか?"
 
 #: src/bz-metainfo-preview.c:111
 msgid "Skip"
@@ -2517,12 +2579,12 @@ msgid "Preferences"
 msgstr "設定"
 
 #: src/bz-preferences-dialog.blp:25
-msgid ""
-"Network connection is metered — automatic store data refresh is paused"
-msgstr "従量課金のネットワークに接続しています — ストア情報の自動読み込みは一時停止されています"
+msgid "Network connection is metered — automatic store data refresh is paused"
+msgstr ""
+"従量課金のネットワークに接続しています — ストア情報の自動読み込みは一時停止さ"
+"れています"
 
-#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:236
-#: src/bz-window.blp:247
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:236 src/bz-window.blp:247
 msgid "Refresh Manually"
 msgstr "手動で同期する"
 
@@ -2532,11 +2594,13 @@ msgstr "アプリの更新"
 
 #: src/bz-preferences-dialog.blp:46
 msgid ""
-"Checking for and downloading app updates uses data and power. Automatic app"
-" update features are therefore paused when on metered network connections "
-"and when power saver is on."
+"Checking for and downloading app updates uses data and power. Automatic app "
+"update features are therefore paused when on metered network connections and "
+"when power saver is on."
 msgstr ""
-"自動でアプリの更新を確認してダウンロードするのは通信量と電力を使用します。そのため、アプリの自動更新機能は従量課金制のネットワークに接続しているときや、省電力機能がオンになっているときには一時停止されます。"
+"自動でアプリの更新を確認してダウンロードするのは通信量と電力を使用します。そ"
+"のため、アプリの自動更新機能は従量課金制のネットワークに接続しているときや、"
+"省電力機能がオンになっているときには一時停止されます。"
 
 #: src/bz-preferences-dialog.blp:52
 msgid "_Automatic"
@@ -2772,15 +2836,21 @@ msgstr "任意の権限"
 
 #: src/bz-safety-dialog.blp:48
 msgid ""
-"This app has a permission that indirectly allows it to grant itself <b>any other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
 "\n"
-"It can therefore do anything a normal, non-sandboxed application can do, such as accessing all your files and connecting to the internet.\n"
+"It can therefore do anything a normal, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
 "\n"
-"Viewing the other permissions may still give a better idea of what the app is likely to do."
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
 msgstr ""
-"このアプリは Flatpak のサンドボックスを迂回して、<b>任意の取得したい権限</b>を自らに付与できる権限を持っています。\n"
+"このアプリは Flatpak のサンドボックスを迂回して、<b>任意の取得したい権限</b>"
+"を自らに付与できる権限を持っています。\n"
 "\n"
-"そのため、このアプリはサンドボックス化されていない他のアプリができる通常のことがすべてできます。例えば、あなたのシステムのすべてのファイルにアクセスしたり、インターネットに接続したりなどです。\n"
+"そのため、このアプリはサンドボックス化されていない他のアプリができる通常のこ"
+"とがすべてできます。例えば、あなたのシステムのすべてのファイルにアクセスした"
+"り、インターネットに接続したりなどです。\n"
 "\n"
 "権限の一覧を見ることで、このアプリが何をするかを予測する助けになります。"
 
@@ -2806,7 +2876,8 @@ msgid ""
 "This app uses an outdated version of the software platform (SDK) and might "
 "contain bugs or security vulnerabilities which will not be fixed."
 msgstr ""
-"このアプリは古いバージョンのソフトウェア開発キット (SDK) を使用しており、バグや脆弱性などの修正が提供されないままになっている可能性があります。"
+"このアプリは古いバージョンのソフトウェア開発キット (SDK) を使用しており、バグ"
+"や脆弱性などの修正が提供されないままになっている可能性があります。"
 
 #: src/bz-safety-dialog.c:287
 msgid "Safety"
@@ -3156,7 +3227,9 @@ msgstr "%s をインストールしますか?"
 #: src/bz-transaction-dialog.c:195
 msgid ""
 "Select which version to install. May install additional shared components"
-msgstr "どのバージョンをインストールするかを選択してください。追加の共有のコンポーネントがインストールされることがあります"
+msgstr ""
+"どのバージョンをインストールするかを選択してください。追加の共有のコンポーネ"
+"ントがインストールされることがあります"
 
 #: src/bz-transaction-dialog.c:197
 msgid "May install additional shared components"
@@ -3192,23 +3265,38 @@ msgstr "「%s」は高リスクです"
 
 #: src/bz-transaction-dialog.c:250
 msgid ""
-"This app has full access to your system, including all <b>your files, browser history, saved passwords</b>, and more. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"このアプリはあなたのシステムに完全なアクセスが可能であり、これは<b>あなたのファイル、ブラウザの閲覧履歴、保存したパスワード</b> にアクセス可能なうえ、インターネットに接続して第三者へあなたのデータを送信可能であることを意味します。\n"
+"このアプリはあなたのシステムに完全なアクセスが可能であり、これは<b>あなたの"
+"ファイル、ブラウザの閲覧履歴、保存したパスワード</b> にアクセス可能なうえ、イ"
+"ンターネットに接続して第三者へあなたのデータを送信可能であることを意味しま"
+"す。\n"
 "\n"
-"このアプリはプロプライエタリであり、取得した権限で何を行っているかを検査することができません。"
+"このアプリはプロプライエタリであり、取得した権限で何を行っているかを検査する"
+"ことができません。"
 
 #: src/bz-transaction-dialog.c:259
 msgid ""
-"This app uses the legacy X11 windowing system, which allows it to <b>record all keystrokes, capture screenshots, and monitor other applications</b>. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"このアプリは古い X11 ウィンドウシステムを使用しており、<b>全てのキーストロークを記録したり、スクリーンショットを撮ったり、他のアプリケーションを監視する</b>ことができます。さらに、インターネットに接続可能なため、第三者にあなたのデータを送信可能なことを意味します。\n"
+"このアプリは古い X11 ウィンドウシステムを使用しており、<b>全てのキーストロー"
+"クを記録したり、スクリーンショットを撮ったり、他のアプリケーションを監視する"
+"</b>ことができます。さらに、インターネットに接続可能なため、第三者にあなたの"
+"データを送信可能なことを意味します。\n"
 "\n"
-"このアプリはプロプライエタリであり、取得した権限で何を行っているかを検査することができません。"
+"このアプリはプロプライエタリであり、取得した権限で何を行っているかを検査する"
+"ことができません。"
 
 #: src/bz-transaction-dialog.c:275
 msgid "_Install Anyway"
@@ -3236,7 +3324,9 @@ msgstr[0] "%u 個のアプリをインストールしますか?"
 msgid ""
 "The following will be installed. Additional shared components may also be "
 "installed"
-msgstr "以下のものがインストールされます。追加の共有コンポーネントがインストールされることがあります"
+msgstr ""
+"以下のものがインストールされます。追加の共有コンポーネントがインストールされ"
+"ることがあります"
 
 #: src/bz-transaction-dialog.c:574
 #, c-format
@@ -3377,11 +3467,14 @@ msgstr "変更点を見る"
 #: src/bz-window.blp:235
 msgid ""
 "You have a network connection but are viewing a cached version of Flathub"
-msgstr "ネットワークに接続されていますが、キャッシュされた Flathub を表示しています"
+msgstr ""
+"ネットワークに接続されていますが、キャッシュされた Flathub を表示しています"
 
 #: src/bz-window.blp:246
 msgid "Network connection is metered — automatic refreshes disabled"
-msgstr "従量課金のネットワークに接続しています — ストア情報の自動読み込みは一時停止されています"
+msgstr ""
+"従量課金のネットワークに接続しています — ストア情報の自動読み込みは一時停止さ"
+"れています"
 
 #: src/bz-window.blp:298
 msgid "_Refresh"
@@ -3423,19 +3516,19 @@ msgstr[0] "件のインストール"
 
 #: src/context-tile-callbacks.c:68
 msgid "---"
-msgstr ""
+msgstr "---"
 
 #. Translators: M is the suffix for millions
 #: src/context-tile-callbacks.c:75
 #, c-format
 msgid "%.*fM"
-msgstr ""
+msgstr "%.*fM"
 
 #. Translators: K is the suffix for thousands
 #: src/context-tile-callbacks.c:82
 #, c-format
 msgid "%.*fK"
-msgstr ""
+msgstr "%.*fK"
 
 #: src/context-tile-callbacks.c:92
 #, c-format
@@ -3584,7 +3677,8 @@ msgstr "ユーザーデバイスへのアクセスなし"
 
 #: src/safety-calculator.c:121
 msgid "Cannot access devices such as webcams or gaming controllers"
-msgstr "ウェブカメラやゲーム用コントローラーのようなデバイスにアクセスできません"
+msgstr ""
+"ウェブカメラやゲーム用コントローラーのようなデバイスにアクセスできません"
 
 #: src/safety-calculator.c:126
 msgid "Input Device Access"
@@ -3724,15 +3818,15 @@ msgstr "サービスへのアクセスなし"
 
 #: src/safety-calculator.c:346
 msgid "Cannot access non-portal session or system services at all"
-msgstr "Portal 以外のシステムやセッションのサービスへのアクセスを全く行いません"
+msgstr ""
+"Portal 以外のシステムやセッションのサービスへのアクセスを全く行いません"
 
 #: src/safety-calculator.c:354
 msgid "Verified App Developer"
 msgstr "検証済みアプリ開発者"
 
 #: src/safety-calculator.c:355
-msgid ""
-"The developer of this app has been verified to be who they say they are"
+msgid "The developer of this app has been verified to be who they say they are"
 msgstr "このアプリの開発者はなりすましではないことが確認されています"
 
 #: src/safety-calculator.c:364
@@ -3743,7 +3837,9 @@ msgstr "プロプライエタリなコード"
 msgid ""
 "The source code is not public, so it cannot be independently audited and "
 "might be unsafe"
-msgstr "ソースコードが公開されていないため、個別に監査することができず、脆弱である可能性があります"
+msgstr ""
+"ソースコードが公開されていないため、個別に監査することができず、脆弱である可"
+"能性があります"
 
 #: src/safety-calculator.c:375
 msgid "Auditable Code"
@@ -3751,9 +3847,11 @@ msgstr "検査可能なコード"
 
 #: src/safety-calculator.c:376
 msgid ""
-"The source code is public and can be independently audited, which makes the"
-" app more likely to be safe"
-msgstr "このアプリのソースコードは公開されており、自主的に検査可能なため、安全な可能性が高いです"
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
+msgstr ""
+"このアプリのソースコードは公開されており、自主的に検査可能なため、安全な可能"
+"性が高いです"
 
 #: src/safety-calculator.c:516
 #, c-format
@@ -3812,7 +3910,8 @@ msgstr "シークレット ストレージ サービス"
 
 #: src/safety-calculator.c:572
 msgid "Can store and retrieve its own passwords using the system keyring"
-msgstr "システムのキーリングを使用して、パスワードを保存または引き出すことができます"
+msgstr ""
+"システムのキーリングを使用して、パスワードを保存または引き出すことができます"
 
 #: src/safety-calculator.c:577
 msgid "Desktop Notifications Service"
@@ -3910,9 +4009,8 @@ msgid "Includes %s, %s and %s."
 msgstr "%s 、%s と %s を含む"
 
 #: data/os.nodalix.Store.desktop.in:5 data/os.nodalix.Store.metainfo.xml.in:8
-#: src/bz-application.c:816 src/bz-donations-dialog.blp:8
-#: src/bz-window.blp:55 src/bz-window.blp:201 src/bz-window.c:435
-#: src/bz-window.c:436
+#: src/bz-application.c:816 src/bz-donations-dialog.blp:8 src/bz-window.blp:55
+#: src/bz-window.blp:201 src/bz-window.c:435 src/bz-window.c:436
 msgid "Store"
 msgstr "ストア"
 
@@ -3928,6 +4026,489 @@ msgstr "ストアについて(_A)"
 #: src/bz-window.blp:321
 msgid "_Quit Store"
 msgstr "ストアを終了(_Q)"
+
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "アップデート"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "ウィンドウ"
+
+#: src/bz-other-sources-list.vala:54
+msgid "User"
+msgstr "ユーザー"
+
+#: src/bz-addons-dialog.blp:7
+msgid "Add-on"
+msgstr "アドオン"
+
+#: src/bz-addons-dialog.blp:344 src/bz-full-view.blp:599
+msgid "Other Sources"
+msgstr "その他のソース"
+
+#: src/bz-app-size-dialog.c:195 src/bz-app-size-dialog.c:208
+msgid "Storage"
+msgstr "ストレージ"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"このシステムでは Flathub が設定されていません。利用できない間は、ストアでアプ"
+"リを閲覧・インストールできません。\n"
+"\n"
+"インストール済みのアプリを閲覧・削除することは引き続きストアでできます。"
+
+#: src/bz-application.c:4339
+#, c-format
+msgid "Loading %d app…"
+msgid_plural "Loading %d apps…"
+msgstr[0] "%d 件のアプリを読み込んでいます…"
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"このアプリをインストールするには、新しいソフトウェアソースの追加が必要になる"
+"場合があります。このソースの他のアプリもストアに表示されます。\n"
+"\n"
+"信頼できるソースの場合にのみ追加してください。"
+
+#: src/bz-flathub-category.c:151
+msgid "Made for COSMIC™"
+msgstr "COSMIC™ 向け"
+
+#: src/bz-flathub-category.c:151
+msgid "For COSMIC™"
+msgstr "COSMIC™ 向け"
+
+#: src/bz-flathub-category.c:151
+msgid "More COSMIC Apps"
+msgstr "その他の COSMIC アプリ"
+
+#: src/bz-full-view.c:205
+msgid "Other Apps From This Developer"
+msgstr "この開発元の他のアプリ"
+
+#: src/bz-full-view.c:206
+#, c-format
+msgid "Other Apps From %s"
+msgstr "%s の他のアプリ"
+
+#: src/bz-full-view.c:303
+#, c-format
+msgid "Apps by %s"
+msgstr "%s のアプリ"
+
+#: src/bz-full-view.c:305
+msgid "Apps by This Developer"
+msgstr "この開発元のアプリ"
+
+#: src/bz-installed-tile.blp:77
+msgid "Donate"
+msgstr "寄付"
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "Flatpak、Nodalia、公式パッケージを検索"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "更新を再確認"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "公式パッケージを更新"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "保留中の公式リポジトリの更新をまとめて適用します"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "ソフトウェアを確認しています"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "NXPM に Flatpak と公式リポジトリの更新を問い合わせています。"
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "ソフトウェアは最新です"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr ""
+"Flatpak アプリ、Nodalia アプリ、公式パッケージに保留中の更新はありません。"
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM を利用できません"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "NXPM を待っています…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "NXPM に接続されていません。"
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "操作を要求しています…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "更新があります"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "見つかりませんでした"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "NXPM には提供できる Nodalia アプリがありません。"
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM でインストール済みのソフトウェアが見つかりませんでした。"
+
+#: src/bz-preferences-dialog.blp:33
+msgid ""
+"Auto-updates will pause on metered networks or when power saving is on to "
+"save data and battery."
+msgstr ""
+"データとバッテリーを節約するため、従量制ネットワーク上や省電力モードの間は自"
+"動更新を一時停止します。"
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "_デスクトップのウィンドウ操作"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"デスクトップ標準の最小化、最大化、閉じるボタンを使用します。次回ストアを起動"
+"したときに反映されます"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr ""
+"アプリの更新を確認するため、Nodalix ストアをバックグラウンドで実行する必要が"
+"あります"
+
+#: src/bz-safety-dialog.blp:47
+msgid ""
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
+"\n"
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
+msgstr ""
+"このアプリには、間接的に<b>他の任意の権限</b>を自分に付与できる権限があり、"
+"Flatpak サンドボックスを回避します。\n"
+"\n"
+"そのため、すべてのファイルへのアクセスやインターネット接続など、特権を持つサ"
+"ンドボックス外のアプリにできることは何でもできます。\n"
+"\n"
+"ほかの権限を確認すると、このアプリが何をする可能性が高いかをより正確に把握で"
+"きる場合があります。"
+
+#: src/bz-transaction-tile.blp:211
+msgid "Finishing Up"
+msgstr "仕上げ中"
+
+#: src/bz-update-history-dialog.blp:5 src/bz-update-history-dialog.blp:11
+msgid "Installed Updates"
+msgstr "インストール済みの更新"
+
+#: src/bz-update-history-dialog.blp:128 src/bz-update-history-dialog.c:99
+msgid "Release Notes"
+msgstr "リリースノート"
+
+#: src/bz-update-history-dialog.blp:143
+msgid "No Release Info"
+msgstr "リリース情報がありません"
+
+#: src/bz-user-data-page.c:230
+#, c-format
+msgid "Trashed User Data for %u App"
+msgid_plural "Trashed User Data for %u Apps"
+msgstr[0] "%u 件のアプリのユーザーデータをゴミ箱に移動しました"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "探す"
+
+#: src/bz-window.c:847
+msgid "Could not open link"
+msgstr "リンクを開けませんでした"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "Nodalix ストアを Nodalix ストアから削除することはできません!"
+
+#: src/context-tile-callbacks.c:139
+#, c-format
+msgid "+%s Runtime"
+msgstr "+%s ランタイム"
+
+#: src/context-tile-callbacks.c:166
+#, c-format
+msgid "Installed size of %s"
+msgstr "%s のインストール済みサイズ"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "ストアを終了"
+
+#: src/transaction-notification.c:133
+#, c-format
+msgid "%s Installed"
+msgstr "%s インストール済み"
+
+#: src/transaction-notification.c:135
+msgid "The app is ready to be used"
+msgstr "アプリを使用できます"
+
+#: src/update-worker.c:278
+msgid "Updates Are Out of Date"
+msgstr "更新が古くなっています"
+
+#: src/update-worker.c:279
+msgid "Please check for available updates"
+msgstr "利用可能な更新を確認してください"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "Nodalix OS でソフトウェアを検索、インストール、更新"
+
+#: src/bz-cosmic-place-applet-dialog.vala:25
+msgid "Place Applet"
+msgstr "アプレットを配置"
+
+#: src/bz-cosmic-place-applet-dialog.vala:26
+msgid "Choose where to add this applet."
+msgstr "このアプレットを追加する場所を選択してください。"
+
+#: src/bz-cosmic-place-applet-dialog.vala:30
+msgid "Panel"
+msgstr "パネル"
+
+#: src/bz-cosmic-place-applet-dialog.vala:31
+msgid "Dock"
+msgstr "ドック"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "New Year, New Workflows"
+msgstr "新年、新しいワークフロー"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "Apps to take notes, track tasks, and make plans"
+msgstr "メモ、タスク管理、計画に使えるアプリ"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Staff Picks"
+msgstr "編集部のおすすめ"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Apps we love right now"
+msgstr "今いちばんおすすめのアプリ"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Get Creative"
+msgstr "創造性を発揮"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Essential apps for drawing, editing photos, and digital design"
+msgstr "お絵かき、写真編集、デジタルデザインに欠かせないアプリ"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Build Native Apps"
+msgstr "ネイティブアプリを開発"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Develop apps that feel at home on your system"
+msgstr "システムになじむアプリを開発しましょう"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Stay in Touch"
+msgstr "つながりを保つ"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Essential collaboration and communication apps"
+msgstr "共同作業やコミュニケーションに欠かせないアプリ"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Ready for Vacations"
+msgstr "旅行の準備"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Maps, transit, weather, and trip planning apps"
+msgstr "地図、交通、天気、旅行計画のアプリ"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Smarter Every Day"
+msgstr "毎日をもっとスマートに"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Apps to help you study, research, and write"
+msgstr "学習、調べもの、執筆を助けるアプリ"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Get Cozy"
+msgstr "くつろぐ"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Great apps for reading, watching movies, and playing games"
+msgstr "読書、映画鑑賞、ゲームに便利なアプリ"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Web Developer Essentials"
+msgstr "Web 開発の必須アプリ"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Making websites is more fun with these apps"
+msgstr "これらのアプリでウェブサイト制作がもっと楽しくなります"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Take Better Notes"
+msgstr "もっと上手にメモを取る"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Find your new favorite note taking tool"
+msgstr "お気に入りのメモツールを見つけましょう"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Get Focused"
+msgstr "集中する"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Great apps for task management"
+msgstr "タスク管理に便利なアプリ"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Make Some Noise"
+msgstr "音を作ろう"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Apps for creating and producing music"
+msgstr "音楽の作成と制作のためのアプリ"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Get To Work"
+msgstr "仕事を始めよう"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Essential office apps"
+msgstr "オフィスに欠かせないアプリ"
+
+#: src/bz-new-permissions-dialog.vala:30
+msgid "New Permissions"
+msgstr "新しい権限"
+
+#: src/bz-new-permissions-dialog.vala:51
+msgid "_Accept"
+msgstr "_同意する"
+
+#: src/bz-new-permissions-dialog.vala:103
+#, c-format
+msgid "New Permission for %s"
+msgid_plural "New Permissions for %s"
+msgstr[0] "%s の新しい権限"
+
+#: src/bz-new-permissions-dialog.vala:108
+msgid "This update requires the following additional permission"
+msgid_plural "This update requires the following additional permissions"
+msgstr[0] "この更新には次の追加権限が必要です"
+
+#: src/bz-other-sources-list.vala:57
+msgid "Beta"
+msgstr "ベータ版"
+
+#: src/bz-other-sources-list.vala:60
+msgid "End-Of-Life"
+msgstr "サポート終了"
+
+#: src/bz-updates-card.vala:159
+msgid "This update requests new permissions"
+msgstr "この更新では新しい権限が要求されています"
+
+#: data/os.nodalix.Store.metainfo.xml.in:63
+msgid "App page for Exhibit"
+msgstr "Exhibit のアプリページ"
+
+#: data/os.nodalix.Store.desktop.in:9
+msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
+msgstr "GTK;システム;パッケージマネージャー;探す;Flatpak;ソフトウェア;ストア;"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "アプリを探してインストール"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Flatpak リモート、特に Flathub からアプリやアドオンを探してインストールするこ"
+"とに重点を置いた、Linux 向けの新しいアプリストアです。"
+
+#: data/os.nodalix.Store.metainfo.xml.in:29 src/bz-application.c:703
+msgid "Adam Masciola"
+msgstr "Adam Masciola"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Flatpak リモート、特に Flathub からアプリやアドオンを探してインストールするこ"
+"とに重点を置いた、GNOME 向けの新しいアプリストアです。"
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "Nucleus のアプリページ"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "アプリを探して管理"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"Flatpak アプリやアドオン、特に Flathub からのものを探してインストールすること"
+"に重点を置いた、高速でモダンな Linux 向けアプリストアです。"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "概要は 10〜35 文字の短めに保つ"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "説明はありません"
 
 #~ msgid "Free"
 #~ msgstr "フリー"
@@ -3984,7 +4565,8 @@ msgstr "ストアを終了(_Q)"
 #~ msgstr "Flathub への接続を再試行"
 
 #~ msgid "Installing .flatpak bundles is not yet supported"
-#~ msgstr ".flatpak 形式のバンドルをインストールする機能はまだサポートされていません"
+#~ msgstr ""
+#~ ".flatpak 形式のバンドルをインストールする機能はまだサポートされていません"
 
 #~ msgid "Tags:"
 #~ msgstr "タグ:"
@@ -3993,7 +4575,8 @@ msgstr "ストアを終了(_Q)"
 #~ msgstr "検索の遅延"
 
 #~ msgid "Improve results performance by debouncing search terms"
-#~ msgstr "入力から検索までをわずかに遅延させることで検索のパフォーマンスを向上させる"
+#~ msgstr ""
+#~ "入力から検索までをわずかに遅延させることで検索のパフォーマンスを向上させる"
 
 #~ msgid "Progress Bar"
 #~ msgstr "プログレスバー"
@@ -4094,9 +4677,6 @@ msgstr "ストアを終了(_Q)"
 #~ msgid "Quit"
 #~ msgstr "アプリを閉じる"
 
-#~ msgid "Nucleus app page"
-#~ msgstr "Nucleus アプリページ"
-
 #, fuzzy
 #~ msgid "Better track installed versions of apps"
 #~ msgstr "インストール済みのアプリを検索"
@@ -4134,13 +4714,17 @@ msgstr "ストアを終了(_Q)"
 #~ msgid ""
 #~ "The following applications are eligible for updates. Would you like to "
 #~ "install them?"
-#~ msgstr "以下のアプリケーションが更新の対象になっています。インストールしてもよろしいですか?"
+#~ msgstr ""
+#~ "以下のアプリケーションが更新の対象になっています。インストールしてもよろし"
+#~ "いですか?"
 
 #, c-format
 #~ msgid ""
 #~ "%d runtimes and/or addons are eligible for updates. Would you like to "
 #~ "install them?"
-#~ msgstr "%d 個のランタイムやアドオンが更新の対象になっています。インストールしてもよろしいですか?"
+#~ msgstr ""
+#~ "%d 個のランタイムやアドオンが更新の対象になっています。インストールしても"
+#~ "よろしいですか?"
 
 #, c-format
 #~ msgid "Additionally, %d runtimes and/or addons will be updated."
@@ -4220,13 +4804,15 @@ msgstr "ストアを終了(_Q)"
 #~ msgstr "フェムボーイ プライドカラー (水平)"
 
 #~ msgid ""
-#~ "The ability to inspect and install local .flatpak bundle files is coming soon! In the meantime, try running\n"
+#~ "The ability to inspect and install local .flatpak bundle files is coming "
+#~ "soon! In the meantime, try running\n"
 #~ "\n"
 #~ "flatpak install --bundle your-bundle.flatpak\n"
 #~ "\n"
 #~ "on the command line."
 #~ msgstr ""
-#~ "ローカルの flatpak バンドルファイルを表示、インストールする機能は近日追加予定です! しばらくの間は代わりに、\n"
+#~ "ローカルの flatpak バンドルファイルを表示、インストールする機能は近日追加"
+#~ "予定です! しばらくの間は代わりに、\n"
 #~ "\n"
 #~ "flatpak install --bundle バンドルファイル名.flatpak\n"
 #~ "\n"
@@ -4255,7 +4841,8 @@ msgstr "ストアを終了(_Q)"
 #~ msgstr "検索の遅延"
 
 #~ msgid "Add a delay before searching to prevent instant replies while typing"
-#~ msgstr "入力してから検索されるまでに遅延を設け、即座に結果が表示されないようにする"
+#~ msgstr ""
+#~ "入力してから検索されるまでに遅延を設け、即座に結果が表示されないようにする"
 
 #~ msgid "Describes the look of the global progress bar"
 #~ msgstr "全体のプログレスバーの見た目を変更する"
@@ -4297,7 +4884,9 @@ msgstr "ストアを終了(_Q)"
 #~ msgid ""
 #~ "This functionality is currently disabled. It is recommended you download "
 #~ "and install Flatseal to manage app permissions."
-#~ msgstr "この機能は現在無効になっています。アプリの権限を管理するためには、Flatseal をインストールすることを推奨します。"
+#~ msgstr ""
+#~ "この機能は現在無効になっています。アプリの権限を管理するためには、"
+#~ "Flatseal をインストールすることを推奨します。"
 
 #~ msgid "Serialize"
 #~ msgstr "シリアライズ"
@@ -4368,10 +4957,11 @@ msgstr "ストアを終了(_Q)"
 #~ msgstr "Flathub がシステムに登録されていません"
 
 #~ msgid ""
-#~ "Would you like to add Flathub as a remote? If you decline, the Flathub page"
-#~ " will not be available. You can change this later."
+#~ "Would you like to add Flathub as a remote? If you decline, the Flathub "
+#~ "page will not be available. You can change this later."
 #~ msgstr ""
-#~ "Flathub をリモートのリポジトリに追加しますか? 拒否した場合、Flathub ページは利用できません。これは、あとから変更可能です。"
+#~ "Flathub をリモートのリポジトリに追加しますか? 拒否した場合、Flathub ページ"
+#~ "は利用できません。これは、あとから変更可能です。"
 
 #~ msgid "Add Flathub"
 #~ msgstr "Flathub を追加"
@@ -4381,8 +4971,10 @@ msgstr "ストアを終了(_Q)"
 #~ msgstr "インストール済みのエントリを特定中..."
 
 #, c-format
-#~ msgid "Beginning remote entry retrieval while referencing %d blocklist(s)..."
-#~ msgstr "%d 件のブロックリストを参照しながらリモートのエントリの取得開始中..."
+#~ msgid ""
+#~ "Beginning remote entry retrieval while referencing %d blocklist(s)..."
+#~ msgstr ""
+#~ "%d 件のブロックリストを参照しながらリモートのエントリの取得開始中..."
 
 #, c-format
 #~ msgid "%'d of %'d"
@@ -4406,7 +4998,8 @@ msgstr "ストアを終了(_Q)"
 #~ msgstr "Git Forge のスター数"
 
 #~ msgid "Not having a GitHub access token may trigger rate limits"
-#~ msgstr "GitHub のアクセストークン無しではレート制限の原因となる可能性があります"
+#~ msgstr ""
+#~ "GitHub のアクセストークン無しではレート制限の原因となる可能性があります"
 
 #~ msgid "Show Only Flathub Apps"
 #~ msgstr "Flathub のアプリのみ表示"
@@ -4575,7 +5168,9 @@ msgstr "ストアを終了(_Q)"
 #~ msgid ""
 #~ "If you do not have an access token, turning this setting on may cause "
 #~ "GitHub to eventually rate limit you."
-#~ msgstr "あなたがアクセストークンを持っていない場合、この設定をオンにしていると Github からレート制限をされる恐れがあります。"
+#~ msgstr ""
+#~ "あなたがアクセストークンを持っていない場合、この設定をオンにしていると "
+#~ "Github からレート制限をされる恐れがあります。"
 
 #~ msgid "Type to filter"
 #~ msgstr "入力して検索"
