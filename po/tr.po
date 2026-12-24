@@ -42,8 +42,8 @@ msgid ""
 "A fast and modern app store for Linux with a focus on discovering and "
 "installing Flatpak apps and add-ons, particularly from Flathub."
 msgstr ""
-"Özellikle Flathubʼdan Flatpak uygulamalarını ve eklentilerini keşfetmeye ve"
-" kurmaya odaklanan, Linux için hızlı ve çağdaş uygulama mağazası."
+"Özellikle Flathubʼdan Flatpak uygulamalarını ve eklentilerini keşfetmeye ve "
+"kurmaya odaklanan, Linux için hızlı ve çağdaş uygulama mağazası."
 
 #: data/os.nodalix.Store.metainfo.xml.in:16
 msgid "Queue multiple installs and keep browsing"
@@ -113,8 +113,8 @@ msgstr "Görünür Eklenti Yok"
 
 #: src/bz-addons-dialog.blp:82
 msgid ""
-"Your current filter preferences are hiding all known add-ons. Try adjusting"
-" them."
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
 msgstr ""
 "Geçerli süzgeçleriniz, bilinen tüm eklentileri gizliyor. Süzgeç ayarlarını "
 "düzenleyin."
@@ -129,8 +129,8 @@ msgid "Download"
 msgstr "İndirme Boyutu"
 
 #. Translators: As in 'The app is installed'.
-#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:356
-#: src/bz-full-view.blp:281 src/bz-releases-list.c:204
+#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:356 src/bz-full-view.blp:281
+#: src/bz-releases-list.c:204
 msgid "Installed"
 msgstr "Kurulu"
 
@@ -163,8 +163,7 @@ msgstr "%s Eklentisi"
 msgid "Show Less"
 msgstr "Daha Az Göster"
 
-#: src/bz-addons-dialog.c:363 src/bz-full-view.c:610
-#: src/bz-section-view.blp:72
+#: src/bz-addons-dialog.c:363 src/bz-full-view.c:610 src/bz-section-view.blp:72
 msgid "Show More"
 msgstr "Daha Çok Göster"
 
@@ -391,8 +390,8 @@ msgid ""
 "No information regarding sharing of social network usernames or email "
 "addresses"
 msgstr ""
-"Sosyal ağ kullanıcı adlarının ya da e-posta adreslerinin paylaşımıyla "
-"ilgili bilgi yok"
+"Sosyal ağ kullanıcı adlarının ya da e-posta adreslerinin paylaşımıyla ilgili "
+"bilgi yok"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:202
@@ -402,8 +401,7 @@ msgstr "Tanımlayıcı Bilgiler"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:204
-msgid ""
-"No information regarding sharing of user information with third parties"
+msgid "No information regarding sharing of user information with third parties"
 msgstr "Üçüncü şahıslarla kullanıcı bilgisi paylaşımıyla ilgili bilgi yok"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
@@ -414,8 +412,7 @@ msgstr "Konum Paylaşımı"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:210
-msgid ""
-"No information regarding sharing of physical location with other users"
+msgid "No information regarding sharing of physical location with other users"
 msgstr "Diğer kullanıcılarla fiziksel konum paylaşımıyla ilgili bilgi yok"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
@@ -1497,8 +1494,7 @@ msgstr "Yaratıcı Ol"
 
 #: src/bz-flathub-curated-section.vala:43
 msgid "Essential apps for drawing, editing photos, and digital design"
-msgstr ""
-"Çizim, fotoğraf düzenleme ve sayısal tasarım için gerekli uygulamalar"
+msgstr "Çizim, fotoğraf düzenleme ve sayısal tasarım için gerekli uygulamalar"
 
 #: src/bz-flathub-curated-section.vala:44
 msgid "Build Native Apps"
@@ -1649,8 +1645,8 @@ msgid ""
 "This app uses a runtime that no longer receives updates or security fixes. "
 "It may become unsafe to use."
 msgstr ""
-"Bu uygulama, artık güncelleme ya da güvenlik düzeltmesi almayan bir çalışma"
-" zamanı kullanıyor. Kullanımı güvenli olmayabilir."
+"Bu uygulama, artık güncelleme ya da güvenlik düzeltmesi almayan bir çalışma "
+"zamanı kullanıyor. Kullanımı güvenli olmayabilir."
 
 #: src/bz-full-view.blp:530
 msgid "Trash Data"
@@ -1965,7 +1961,8 @@ msgid ""
 "\n"
 "You can participate and help make it even better."
 msgstr ""
-"Bu uygulama, uluslararası bir topluluk tarafından açık şekilde geliştirilmiştir. \n"
+"Bu uygulama, uluslararası bir topluluk tarafından açık şekilde "
+"geliştirilmiştir. \n"
 "\n"
 "Katılarak daha iyi olmasını sağlayabilirsiniz."
 
@@ -1976,21 +1973,27 @@ msgstr "Uygulamanın lisansı bilinmiyor"
 #: src/bz-license-dialog.c:212
 #, c-format
 msgid ""
-"This app is developed in the open by an international community, and released under the %s license.\n"
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
 "\n"
 "You can participate and help make it even better."
 msgstr ""
-"Bu uygulama, uluslararası bir topluluk tarafından açık şekilde geliştirilmiş ve %s lisansıyla dağıtılmıştır.\n"
+"Bu uygulama, uluslararası bir topluluk tarafından açık şekilde geliştirilmiş "
+"ve %s lisansıyla dağıtılmıştır.\n"
 "\n"
 "Katılarak daha iyi olmasını sağlayabilirsiniz."
 
 #: src/bz-license-dialog.c:220
 msgid ""
-"This app is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
 "\n"
 "You may or may not be able to contribute to this app."
 msgstr ""
-"Bu uygulama açık olarak geliştirilmemiştir, nasıl çalıştığını yalnızca kendi geliştiricileri bilir. Saptanması zor biçimde güvensiz olabilir ve gözetimsizce değişebilir.\n"
+"Bu uygulama açık olarak geliştirilmemiştir, nasıl çalıştığını yalnızca kendi "
+"geliştiricileri bilir. Saptanması zor biçimde güvensiz olabilir ve "
+"gözetimsizce değişebilir.\n"
 "\n"
 "Bu uygulamaya katkıda bulunabilir ya da bulunamayabilirsiniz."
 
@@ -2020,8 +2023,7 @@ msgstr "Bir Şeyler Yanlış Gitti"
 
 #: src/bz-login-page.blp:46
 msgid "Log in to sync your favorited apps across devices"
-msgstr ""
-"Gözde uygulamalarınızı aygıtlar arasında eşzamanlamak için oturum açın"
+msgstr "Gözde uygulamalarınızı aygıtlar arasında eşzamanlamak için oturum açın"
 
 #: src/bz-login-page.blp:113
 msgid "Finish"
@@ -2041,8 +2043,8 @@ msgid ""
 "Metainfo files don't include app icons by themselves. Would you like to "
 "select one manually?"
 msgstr ""
-"Metainfo dosyaları kendi başlarına uygulama simgeleri içermez. Elle bir "
-"tane seçmek ister misiniz?"
+"Metainfo dosyaları kendi başlarına uygulama simgeleri içermez. Elle bir tane "
+"seçmek ister misiniz?"
 
 #: src/bz-metainfo-preview.c:111
 msgid "Skip"
@@ -2098,14 +2100,12 @@ msgid "Preferences"
 msgstr "Tercihler"
 
 #: src/bz-preferences-dialog.blp:25
-msgid ""
-"Network connection is metered — automatic store data refresh is paused"
+msgid "Network connection is metered — automatic store data refresh is paused"
 msgstr ""
 "Ağ bağlantısı ölçülü — kendiliğinden mağaza verilerinin yenilenmesi "
 "duraklatıldı"
 
-#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:226
-#: src/bz-window.blp:237
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:226 src/bz-window.blp:237
 msgid "Refresh Manually"
 msgstr "Elle Yenile"
 
@@ -2359,17 +2359,23 @@ msgstr "İsteğe Bağlı İzinler"
 
 #: src/bz-safety-dialog.blp:49
 msgid ""
-"This app has a permission that indirectly allows it to grant itself <b>any other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
 "\n"
-"It can therefore do anything a privileged, non-sandboxed application can do, such as accessing all your files and connecting to the internet.\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
 "\n"
-"Viewing the other permissions may still give a better idea of what the app is likely to do."
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
 msgstr ""
-"Bu uygulamanın Flatpak korumalı alanını atlayarak <b>istediği herhangi bir izni</b> kullanma izni var.\n"
+"Bu uygulamanın Flatpak korumalı alanını atlayarak <b>istediği herhangi bir "
+"izni</b> kullanma izni var.\n"
 "\n"
-"Bu nedenle tüm dosyalarınıza erişmek ve internete bağlanmak gibi öncelikli, korumalı alanda çalışmayan bir uygulamanın yapabileceği her şeyi yapabilir.\n"
+"Bu nedenle tüm dosyalarınıza erişmek ve internete bağlanmak gibi öncelikli, "
+"korumalı alanda çalışmayan bir uygulamanın yapabileceği her şeyi yapabilir.\n"
 "\n"
-"Diğer izinleri görüntülemek uygulamanın yapabilecekleriyle ilgili daha iyi fikir verebilir."
+"Diğer izinleri görüntülemek uygulamanın yapabilecekleriyle ilgili daha iyi "
+"fikir verebilir."
 
 #: src/bz-safety-dialog.blp:53
 msgid "View Other Permissions"
@@ -2769,21 +2775,34 @@ msgstr "“%s” Çok Riskli"
 
 #: src/bz-transaction-dialog.c:220
 msgid ""
-"This app has full access to your system, including all <b>your files, browser history, saved passwords</b>, and more. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Bu uygulama, <b>tüm dosyalarınız, tarayıcı geçmişiniz, kaydedilmiş parolalarınız</b> ve daha fazlası üzerinde sisteminize tam erişimi var. Ayrıca internete de erişebilir, yani verilerinizi dış taraflara gönderebilir.\n"
+"Bu uygulama, <b>tüm dosyalarınız, tarayıcı geçmişiniz, kaydedilmiş "
+"parolalarınız</b> ve daha fazlası üzerinde sisteminize tam erişimi var. "
+"Ayrıca internete de erişebilir, yani verilerinizi dış taraflara "
+"gönderebilir.\n"
 "\n"
 "Uygulama sahipli olduğundan, bu izinlerle ne yaptığı denetlenemez."
 
 #: src/bz-transaction-dialog.c:229
 msgid ""
-"This app uses the legacy X11 windowing system, which allows it to <b>record all keystrokes, capture screenshots, and monitor other applications</b>. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Bu uygulama, <b>tüm tuş darbelerini kaydetmeye, ekran görüntülerini yakalamaya ve diğer uygulamaları izlemeye</b> izin veren eski X11 pencere sistemini kullanır. Ayrıca internete erişimi var, yani verilerinizi dış taraflara gönderebilir.\n"
+"Bu uygulama, <b>tüm tuş darbelerini kaydetmeye, ekran görüntülerini "
+"yakalamaya ve diğer uygulamaları izlemeye</b> izin veren eski X11 pencere "
+"sistemini kullanır. Ayrıca internete erişimi var, yani verilerinizi dış "
+"taraflara gönderebilir.\n"
 "\n"
 "Uygulama sahipli olduğundan, bu izinlerle ne yaptığı denetlenemez."
 
@@ -2886,8 +2905,7 @@ msgstr "Artık Kullanıcı Verisi Bulunamadı"
 #: src/bz-user-data-page.blp:33
 msgid "Personal data left behind by apps that were removed will show up here"
 msgstr ""
-"Kaldırılan uygulamalarca arkada bırakılan kişisel veriler burada "
-"görünecektir"
+"Kaldırılan uygulamalarca arkada bırakılan kişisel veriler burada görünecektir"
 
 #: src/bz-user-data-page.c:230
 #, c-format
@@ -2941,13 +2959,11 @@ msgstr "Neler Yeni Gör"
 msgid ""
 "You have a network connection but are viewing a cached version of Flathub"
 msgstr ""
-"Ağ bağlantınız var ancak Flathubʼın önbelleklenmiş sürümünü "
-"görüntülüyorsunuz"
+"Ağ bağlantınız var ancak Flathubʼın önbelleklenmiş sürümünü görüntülüyorsunuz"
 
 #: src/bz-window.blp:236
 msgid "Network connection is metered — automatic refreshes disabled"
-msgstr ""
-"Ağ bağlantısı ölçülü — kendiliğinden yenilenmeler devre dışı bırakıldı"
+msgstr "Ağ bağlantısı ölçülü — kendiliğinden yenilenmeler devre dışı bırakıldı"
 
 #: src/bz-window.blp:279
 msgid "_Refresh"
@@ -3294,8 +3310,7 @@ msgid "Verified App Developer"
 msgstr "Doğrulanmış Uygulama Geliştiricileri"
 
 #: src/safety-calculator.c:373
-msgid ""
-"The developer of this app has been verified to be who they say they are"
+msgid "The developer of this app has been verified to be who they say they are"
 msgstr "Bu uygulamanın geliştiricisinin söylediği kişi olduğu doğrulandı"
 
 #: src/safety-calculator.c:382
@@ -3316,8 +3331,8 @@ msgstr "Denetlenebilir Kod"
 
 #: src/safety-calculator.c:394
 msgid ""
-"The source code is public and can be independently audited, which makes the"
-" app more likely to be safe"
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
 msgstr ""
 "Kaynak kod halka açıktır ve bağımsızca denetlenebilir, bu uygulamayı daha "
 "güvenilir kılar"
@@ -3496,9 +3511,8 @@ msgid "Includes %s, %s and %s."
 msgstr "%s, %s ve %s içerir."
 
 #: data/os.nodalix.Store.desktop.in:5 data/os.nodalix.Store.metainfo.xml.in:8
-#: src/bz-application.c:816 src/bz-donations-dialog.blp:8
-#: src/bz-window.blp:55 src/bz-window.blp:201 src/bz-window.c:435
-#: src/bz-window.c:436
+#: src/bz-application.c:816 src/bz-donations-dialog.blp:8 src/bz-window.blp:55
+#: src/bz-window.blp:201 src/bz-window.c:435 src/bz-window.c:436
 msgid "Store"
 msgstr "Mağaza"
 
@@ -3506,6 +3520,906 @@ msgstr "Mağaza"
 #, c-format
 msgid "Store — %s"
 msgstr "Mağaza — %s"
+
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "Güncellemeler"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "Pencere"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"Flathub bu sistemde ayarlanmamış. Kullanılamadığı sürece Mağaza'da "
+"uygulamalara göz atamaz ve uygulama yükleyemezsiniz.\n"
+"\n"
+"Henüz yüklenmiş uygulamalara göz atmak ve bunları kaldırmak için Mağaza'yı "
+"kullanmaya devam edebilirsiniz."
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"Bu uygulamayı yüklemek yeni bir yazılım kaynağı eklemenizi gerektirebilir. "
+"Bu kaynaktaki diğer uygulamalar Mağaza'da görünür.\n"
+"\n"
+"Bu kaynağa yalnızca ona güvendiğinizden eminseniz ekleyin."
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "Flatpak, Nodalia ve resmî paketlerde ara"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "Güncellemeleri yenile"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "Resmî paketleri güncelle"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "Bekleyen resmî depo güncellemelerini birlikte uygula"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "Yazılım denetleniyor"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "NXPM'den Flatpak ve resmî depo güncellemeleri isteniyor."
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "Yazılım güncel"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr ""
+"Flatpak uygulamaları, Nodalia uygulamaları ve resmî paketlerin bekleyen "
+"güncellemesi yok."
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM kullanılamıyor"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "NXPM bekleniyor…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "NXPM bağlı değil."
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "İşlem isteniyor…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "güncelleme var"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "Hiçbir şey bulunamadı"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "NXPM'nin sunacak Nodalia uygulaması yok."
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM yüklü yazılım bulamadı."
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "_Masaüstü Pencere Denetimleri"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"Masaüstünün kendi küçültme, büyütme ve kapatma düğmelerini kullanın. "
+"Değişiklik Mağaza bir sonraki açılışta uygulanır"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr ""
+"Nodalix Mağaza'nın uygulama güncellemelerini denetlemek için arka planda "
+"çalışması gerekir"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "Keşfet"
+
+#. Translators: Menu entry; "Store" is the translated name of the application.
+#: src/bz-window.blp:295
+msgid "_About Store"
+msgstr "_Mağaza Hakkında"
+
+#. Translators: "Store" is the translated name of the application.
+#: src/bz-window.blp:302
+msgid "_Quit Store"
+msgstr "Mağazayı _Kapat"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "Nodalix Mağaza'yı Nodalix Mağaza'dan kaldıramazsınız!"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "Mağazayı kapat"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "Nodalix OS'te yazılımı bulun, yükleyin ve güncelleyin"
+
+#: data/os.nodalix.Store.desktop.in:13
+msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
+msgstr "Sistem;Paket;Yönetici;Keşfet;Flatpak;Yazılım;Uygulama;Mağaza;"
+
+#: data/os.nodalix.Store.desktop.in:9
+msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
+msgstr "GTK;Sistem;PackageManager;Keşfet;Flatpak;Yazılım;Mağaza;"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "Exhibit app page"
+msgstr "Exhibit uygulama sayfası"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "Uygulamaları keşfedin ve yükleyin"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Flatpak uzak depolarından, özellikle Flathub'dan uygulama ve eklentileri "
+"keşfetmeye ve yüklemeye odaklanan Linux için yeni bir uygulama mağazası."
+
+#: data/os.nodalix.Store.metainfo.xml.in:29 src/bz-application.c:703
+msgid "Adam Masciola"
+msgstr "Adam Masciola"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Flatpak uzak depolarından, özellikle Flathub'dan uygulama ve eklentileri "
+"keşfetmeye ve yüklemeye odaklanan GNOME için yeni bir uygulama mağazası."
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "Nucleus uygulama sayfası"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "Uygulamaları keşfedin ve yönetin"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"Flatpak uygulamalarını ve eklentilerini, özellikle Flathub'dan keşfetmeye ve "
+"yüklemeye odaklanan hızlı ve modern bir Linux uygulama mağazası."
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>Yeni Özellikler</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "\"Benzer Uygulamalar\" bölümü eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>Hata Düzeltmeleri</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr "Oturum açıkken ikinci pencere açıldığında oluşan çökme düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "Küratörlü bölüm boş değilse yalnızca orada başla"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr "Ekran görüntüleri yüklenirken karuselin düzeni değiştirmesi engellendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "Okuduğunuz için teşekkürler, iyi günler!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "\"Biz ❤️ Oyunlar\" bölümüne üç yeni sekme eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "Uygulama bağlantıları artık iki sütuna yayılabiliyor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "Uygulamaların başlangıç süresi iyileştirildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "Resim görüntüleyicinin açılış animasyonu iyileştirildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "Birçok erişilebilirlik iyileştirmesi yapıldı"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr ""
+"Yenileme sırasında uygulama sayfasının bazen güncellenmemesi sorunu "
+"düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>Bakım Sürümü</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "Mobil arama filtresi eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr ""
+"Kullanıcı verileri klasörü boyutunun sonsuz şekilde alınması düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "Ağ alt kategorileri eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "Etiket listesindeki SEO kullanımı kaldırıldı"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "Bazı kullanıcı arayüzü bileşenleri yeniden tasarlandı"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"Güncellemelerin görünmemesi sorununa hızlı düzeltme. Ayrıca arama "
+"sayfasındaki uygulama kutularına bir iptal düğmesi eklendi."
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>Diğer Düzeltmeler</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr "Flathub sayfasındaki SVG grafiklerin düz dolguyla çizilmesi düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr ""
+"Çok yeni Flathub uygulamaları için bozuk grafikler devre dışı bırakıldı"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr ""
+"KRunner'ın bozuk uygulama kimlikleri göndermesi için geçici çözüm eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "(.flatpak) paketlerinin yüklenmesi desteği eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "Yeni ilerleme göstergeleri"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr "Uygulama önbelleklerini görüntüleme ve silme özelliği"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>Düzeltmeler</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr ""
+"Flathub dışı uygulamalar için indirme bağlam kutusunda etiket görünmemesi "
+"düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "Hiçbir pencere açık değilken RAM kullanımı azaltıldı"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr ""
+"Bir işlem çalışırken bir pencerenin yanlış boyutta açılabilmesi sorunu "
+"düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "Diğer birçok hata düzeltmesi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "metainfo dosyalarının önizlemesi için destek eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr "Kitaplık görünümünde toplam yüklü uygulama sayısı gösteriliyor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr ""
+"Dışa aktarılan masaüstü arama sağlayıcısı uygulama simgesi boyutları "
+"ayarlanabilir hale getirildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr ""
+"İndirme zaman çizelgesi grafiğinin gereğinden fazla yeniden çizilmesi "
+"düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr ""
+"Animasyonlu bileşen işaretlerinin kare hızıyla senkronize olmaması düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr "Dikey pride bayrağı şeritleri için ilerleme animasyonu düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "Eklentiler iletişim kutusu yeniden tasarlandı"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "İndirme zaman çizelgesinin altına gradyan eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "Arama sayfasına filtre düğmesi eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr "Bazı tescilli uygulamalar için EULA gösteren bir düğme eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr ""
+"Doğrulanmış geliştiricilerin adları tıklanabilir bağlantılar haline getirildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "Güncelleme kartının renkleri düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "Güncelleme afişi vurgu rengini izleyecek şekilde değiştirildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>Değişiklikler</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "GNOME 50 çalışma zamanına güncellendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "Tutarlılık için Adwaita simge teması zorlanıyor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr "Uygulama açıklamalarında tıklanabilir bağlantı desteği eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr ""
+"Asenkron dokular için süreli önbellek eklendi; böylece görüntü titremesi "
+"azaltıldı"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr ""
+"Kitaplık görünümünde yüklü uygulamaları boyuta göre sıralama özelliği eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "Güncelleme kartlarının çift gölgesi düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr ""
+"Görünmezken genel ilerleme düğmesinin odak çerçevesi göstermesi düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr "Güncelleme görevlerinde yanlış toplam boyut gösterilmesi düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr "Flathub senkronizasyonu bitmeden boş arayüz görünmesi düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "Okuduğunuz için teşekkürler, iyi günler!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr ""
+"Bu sürüm birçok teknik iyileştirme içeriyor. Bu değişiklik günlüğü yaklaşık "
+"2 haftalık çalışmayı yansıtıyor."
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "Sistemin ebeveyn denetimi ayarlarına uyulur"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr ""
+"Tüm pencereler kapatıldığında indirme işçileri sonlandırılır, toplam bellek "
+"kullanımı azalır"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "Tam uygulama görünümüne mnemonik eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "Dil çevirilerinde birçok güncelleme"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr ""
+"Yüklü uygulamalar modeli boşken kitaplık sayfasının bozulması düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr ""
+"RetroDeck'in 18,4 exabayt görünmesine neden olan tam sayı dönüştürme hatası "
+"düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr ""
+"\"Tüm uygulamalar\" kategori sayfaları genel filtrelere uyacak şekilde "
+"değiştirildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "Bazı metin kaydırma sorunları düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr ""
+"Bu sürüm bazı hataları düzeltiyor ve arama işlevini büyük ölçüde "
+"iyileştiriyor."
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"Önceki sürümü kaçırdıysanız: 0.7.9'da kitaplık görünümünde işlemleri iptal "
+"etme, tamamen yeni bir ekran görüntüsü karuseli, arama önerisi düğmeleri ve "
+"uygulama çalışma zamanı boyutu bilgisi de eklenmişti. Artık bir işlemi "
+"başlatırken shift tuşunu basılı tutarak onay iletişim kutularını da "
+"atlayabilirsiniz."
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "Okuduğunuz için teşekkürler!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**Yeni Özellikler**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "Arama önerisi kapsülleri"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "**Yüklemeyi iptal et** işlemleri"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "Shift tuşuna basarak iletişim kutularını atla"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr "Uygulama sayfaları için çalışma zamanı boyutu bilgisi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**Güncellendi**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "Yeniden tasarlanan \"Yenilikler\" iletişim kutusu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr "Flathub sıralamalarından yararlanılarak arama sonuçları iyileştirildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "Geliştirilmiş ekran görüntüsü karuseli"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"Bu sürüm, uygulamanın Flatpak sürümünde kitaplık sayfasından kullanıcıya "
+"özel yüklü uygulamaları görüntülemenize ve kaldırmanıza olanak tanır. "
+"Kullanıcı depolarından yükleme henüz desteklenmiyor."
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "Bu sürüm şu iyileştirmeleri içerir:"
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr ""
+"Görev kenar çubuğu ve yükleme sayfası kitaplık sayfasında birleştirildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr ""
+"Kitaplık ve uygulama sayfalarında her uygulamanın yüklü sürüm numaraları "
+"eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "Bağış iletişim kutusu eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr "Bozuk eklenti ve çalışma zamanı EOL algılaması düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "Kürasyonlu bölümlere `enable-bulk-install` anahtarı eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr "Ana yapılandırmaya `override-eol-markings` dize listesi eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "Bağlam iletişim kutuları geliştirildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "Erken görüntülenen kalan veri çubuğu düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "Bayraklar için döndürme anahtarı eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "İndirme istatistikleri ipuçları geliştirildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "Flatpak paketleri için okuma desteği eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr "İşlemler sırasında bazen kritik çıktı görünmesi düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr "İşlem kenar çubuğunda hata açılır penceresinin açılmaması düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "Küçük hata düzeltme sürümü"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr "İkinci pencere açıldığında yüklü sayfanın boş olması düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "Arama sonuçlarında ekran görüntüsü titremesi düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr "Bazı yerel ayarlarda pride bayraklarının bazen görünmemesi düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "Favoriler sayfasına \"Tümünü yükle\" eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "Kullanıcı verileri silmek yerine çöp kutusuna taşınır"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "İzin iletişim kutusunda ince ayarlar yapıldı"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr "Bozuk EOL filtreleme düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "Yüklü sayfaya metin filtresi eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr ""
+"YAML yapılandırmalarındaki dize özellikleri için isteğe bağlı çeviri "
+"eşlemeleri eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "EOL uygulamalar varsayılan olarak gizlendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "Birçok diğer küçük hata düzeltmesi ve iyileştirme"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr ""
+"Bu küçük sürüm, yeni simgenin KDE Plasma'da doğru görüntülenmesini sağlar."
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "Yeni pazar tezgâhı simgesi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "Flathub stili kaldırıldı"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "Pride bayraklarının yatay sürümleri eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr ""
+"Uygulama açıklamalarında metin seçimi paragraf kesmelerinin üzerinden "
+"yapılabilir"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr "Yapılandırma ayrıştırmasında YAML çapaları ve takma adları desteklenir"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr ""
+"Değişmeyen girdiler atlanarak zaman içinde disk önbelleği yazmaları büyük "
+"ölçüde azaltıldı"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "Açılır pencerede arka plan durumu gösterilir"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "Uygulama izin sistemi eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "Sürüm URL'leri geri eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr ""
+"Kısayol iletişim kutusundaki uzak depoları senkronize et eylemi düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "Comet animasyonlarındaki görsel takılmalar düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "Yer imlerini yönetme özelliğiyle Flathub hesabı desteği"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr ""
+"Flathub yer imleri yıldız sayısının yerini aldı; uygulama sayfalarından yer "
+"imi ekleyebilir veya kaldırabilirsiniz"
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "\"Yalnızca Doğrulananları Göster\" seçeneği"
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "Çoğu kategori için kapsamlı kategori sayfaları"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr "Masaüstü ortamına göre gösterilen \"Adwaita\" veya \"KDE\" kategorisi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr "Uygulama kutuları için güncellenmiş yüklü göstergesi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "3 yeni bayrak seçeneği"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr ""
+"GNOME arama sağlayıcısı arama yerine uygulama sayfasını gösterecek şekilde "
+"düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr ""
+"Uygulama arka planda çalışmıyorsa flatpakref URI'lerinin açılmaması "
+"düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr ""
+"Bazı tescilli uygulamaların \"Özel Lisans\" olarak işaretlenmesi düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr "Grafiklerin dokunmatik ekranla çalışmaması düzeltildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr "Yüklü sayfada alfabetik sıralamayı geri getirmek için hızlı bir sürüm"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr "Flathub kararsızsa manuel yenilemeye izin veren hızlı sürüm"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr ""
+"Sık disk yazmaları düzeltildi; yenileme sıklığı 1 saat yerine 1 güne "
+"ayarlandı"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr ""
+"Bir uygulamayı kaldırırken \"Kullanıcı Verilerini Sil\" seçeneği eklendi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr ""
+"Eşzamansız yükleme sayesinde ilk başlatmadan sonra yükleme önemli ölçüde "
+"hızlandırıldı"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "Flathub sayfasında bir oyun bölümü"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr "Özellikle uygulama sayfalarında mobil arayüz iyileştirildi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr "Uygulamaların gösterildiği çoğu yerde yanında doğrulama rozetleri"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr ""
+"Doğrulama ve doğrulamama durumlarının anlamını açıklayan bir açılır pencere"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr ""
+"Bir geliştiricinin 6'dan fazla uygulaması olduğunda \"diğer uygulamaları\" "
+"sayfası"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr "Basıldığında aynı etikete sahip diğer uygulamaları gösteren etiketler"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "Yaş derecelendirme iletişim kutusu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "Arama filtreleri genel içerik filtrelerine dönüştürüldü"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "5 yeni pride bayrağı"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "Özeti 10 ile 35 karakter arasında daha kısa tutun"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "Açıklama yok"
 
 #~ msgid "Notice for Ubuntu Users"
 #~ msgstr "Ubuntu Kullanıcıları İçin Uyarı"

@@ -15,7 +15,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=n==1? 3 : n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=4; plural=n==1? 3 : n%10==1 && n%100!=11 ? 0 : "
+"n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Poedit 3.9\n"
 
 #: data/os.nodalix.Store.desktop.in:4
@@ -115,11 +116,11 @@ msgstr "Нема видљивих додатака"
 
 #: src/bz-addons-dialog.blp:82
 msgid ""
-"Your current filter preferences are hiding all known add-ons. Try adjusting"
-" them."
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
 msgstr ""
-"Ваше тренутне поставке филтера скривају све познате додатке. Покушајте да "
-"их прилагодите."
+"Ваше тренутне поставке филтера скривају све познате додатке. Покушајте да их "
+"прилагодите."
 
 #: src/bz-addons-dialog.blp:89
 msgid "Add-on Page"
@@ -154,8 +155,7 @@ msgstr "Додатак за %s"
 msgid "Show Less"
 msgstr "Прикажи мање"
 
-#: src/bz-addons-dialog.c:365 src/bz-full-view.c:616
-#: src/bz-section-view.blp:72
+#: src/bz-addons-dialog.c:365 src/bz-full-view.c:616 src/bz-section-view.blp:72
 msgid "Show More"
 msgstr "Прикажи више"
 
@@ -390,8 +390,7 @@ msgstr "Идентификујући подаци"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:204
-msgid ""
-"No information regarding sharing of user information with third parties"
+msgid "No information regarding sharing of user information with third parties"
 msgstr "Нема података о дељењу корисничких података са трећим странама"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
@@ -402,8 +401,7 @@ msgstr "Дељење локације"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:210
-msgid ""
-"No information regarding sharing of physical location with other users"
+msgid "No information regarding sharing of physical location with other users"
 msgstr "Нема података о дељењу стварне локације са другим корисницима"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
@@ -1031,8 +1029,7 @@ msgid ""
 "The ownership of the %1$s app ID has been verified by <b>%2$s</b> on "
 "<b>%3$s</b>."
 msgstr ""
-"Власништво над ИД-јем програма %1$s потврдио је <b>%2$s</b> дана "
-"<b>%3$s</b>."
+"Власништво над ИД-јем програма %1$s потврдио је <b>%2$s</b> дана <b>%3$s</b>."
 
 #: src/bz-developer-badge.c:260
 #, c-format
@@ -1487,8 +1484,7 @@ msgstr "Будите маштовити"
 
 #: src/bz-flathub-curated-section.vala:43
 msgid "Essential apps for drawing, editing photos, and digital design"
-msgstr ""
-"Неопходни програми за цртање, уређивање фотографија и дигитални дизајн"
+msgstr "Неопходни програми за цртање, уређивање фотографија и дигитални дизајн"
 
 #: src/bz-flathub-curated-section.vala:44
 msgid "Build Native Apps"
@@ -1577,8 +1573,7 @@ msgstr "Флетхаб није додат"
 #: src/bz-flathub-page.blp:23
 msgid "The Flathub remote was not found on any of your Flatpak installations"
 msgstr ""
-"Удаљени извор Флетхаба није пронађен ни у једној од ваших Флетпек "
-"инсталација"
+"Удаљени извор Флетхаба није пронађен ни у једној од ваших Флетпек инсталација"
 
 #: src/bz-flathub-page.blp:32
 msgid "Can't Reach Flathub"
@@ -1983,21 +1978,27 @@ msgstr "Дозвола овог програма није позната"
 #: src/bz-license-dialog.c:212
 #, c-format
 msgid ""
-"This app is developed in the open by an international community, and released under the %s license.\n"
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
 "\n"
 "You can participate and help make it even better."
 msgstr ""
-"Овај програм развија међународна заједница на отвореном и објављен је под %s дозволом.\n"
+"Овај програм развија међународна заједница на отвореном и објављен је под %s "
+"дозволом.\n"
 "\n"
 "Можете учествовати и помоћи да он буде још бољи."
 
 #: src/bz-license-dialog.c:220
 msgid ""
-"This app is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
 "\n"
 "You may or may not be able to contribute to this app."
 msgstr ""
-"Овај програм се не развија отворено, па само његови програмери знају како он ради. Може бити небезбедан на начине које је тешко открити, и може се мењати без надзора.\n"
+"Овај програм се не развија отворено, па само његови програмери знају како он "
+"ради. Може бити небезбедан на начине које је тешко открити, и може се мењати "
+"без надзора.\n"
 "\n"
 "Можда ћете моћи, а можда и нећете моћи да допринесете овом програму."
 
@@ -2027,8 +2028,7 @@ msgstr "Нешто је пошло наопако"
 
 #: src/bz-login-page.blp:46
 msgid "Log in to sync your favorited apps across devices"
-msgstr ""
-"Пријавите се да бисте ускладили своје омиљене програме међу уређајима"
+msgstr "Пријавите се да бисте ускладили своје омиљене програме међу уређајима"
 
 #: src/bz-login-page.blp:113
 msgid "Finish"
@@ -2089,14 +2089,12 @@ msgid "Preferences"
 msgstr "Поставке"
 
 #: src/bz-preferences-dialog.blp:25
-msgid ""
-"Network connection is metered — automatic store data refresh is paused"
+msgid "Network connection is metered — automatic store data refresh is paused"
 msgstr ""
 "Мрежна веза је ограничена - самостално освежавање података продавнице је "
 "паузирано"
 
-#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:244
-#: src/bz-window.blp:255
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:244 src/bz-window.blp:255
 msgid "Refresh Manually"
 msgstr "Освежи ручно"
 
@@ -2361,17 +2359,24 @@ msgstr "Додатна овлашћења"
 
 #: src/bz-safety-dialog.blp:49
 msgid ""
-"This app has a permission that indirectly allows it to grant itself <b>any other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
 "\n"
-"It can therefore do anything a privileged, non-sandboxed application can do, such as accessing all your files and connecting to the internet.\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
 "\n"
-"Viewing the other permissions may still give a better idea of what the app is likely to do."
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
 msgstr ""
-"Овај програм има овлашћење које му индиректно омогућава да себи омогући <b>било које друго овлашћење које жели</b>, заобилазећи Флетпек изолацију.\n"
+"Овај програм има овлашћење које му индиректно омогућава да себи омогући "
+"<b>било које друго овлашћење које жели</b>, заобилазећи Флетпек изолацију.\n"
 "\n"
-"Због тога он може да уради било шта што може овлашћен програм који није у изолацији, као што је приступ свим вашим датотекама и повезивање на интернет.\n"
+"Због тога он може да уради било шта што може овлашћен програм који није у "
+"изолацији, као што је приступ свим вашим датотекама и повезивање на "
+"интернет.\n"
 "\n"
-"Преглед осталих овлашћења и даље може дати бољу идеју о томе шта програм вероватно ради."
+"Преглед осталих овлашћења и даље може дати бољу идеју о томе шта програм "
+"вероватно ради."
 
 #: src/bz-safety-dialog.blp:53
 msgid "View Other Permissions"
@@ -2396,8 +2401,7 @@ msgid ""
 "contain bugs or security vulnerabilities which will not be fixed."
 msgstr ""
 "Овај програм користи застарело издање програмске платформе (СДК) и можда "
-"садржи програмске грешке или безбедносне пропусте који неће бити "
-"поправљени."
+"садржи програмске грешке или безбедносне пропусте који неће бити поправљени."
 
 #: src/bz-safety-dialog.c:293 src/bz-safety-dialog.c:326
 msgid "Safety"
@@ -2766,23 +2770,37 @@ msgstr "„%s“ је високо ризично"
 
 #: src/bz-transaction-dialog.c:221
 msgid ""
-"This app has full access to your system, including all <b>your files, browser history, saved passwords</b>, and more. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Овај програм има пун приступ вашем систему, укључујући све ваше <b>датотеке, историју прегледача, сачуване лозинке</b> и остало. Такође има приступ интернету, што значи да ваше податке може послати спољним странама.\n"
+"Овај програм има пун приступ вашем систему, укључујући све ваше <b>датотеке, "
+"историју прегледача, сачуване лозинке</b> и остало. Такође има приступ "
+"интернету, што значи да ваше податке може послати спољним странама.\n"
 "\n"
-"Зато што је програм власнички, не може се проверити шта он ради са овим овлашћењима."
+"Зато што је програм власнички, не може се проверити шта он ради са овим "
+"овлашћењима."
 
 #: src/bz-transaction-dialog.c:230
 msgid ""
-"This app uses the legacy X11 windowing system, which allows it to <b>record all keystrokes, capture screenshots, and monitor other applications</b>. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Овај програм користи застарели прозорски систем Икс-11, што му омогућава да <b>бележи све притиске тастатуре, прави снимке екрана и прати друге програме</b>. Такође има приступ интернету, што значи да ваше податке може послати спољним странама.\n"
+"Овај програм користи застарели прозорски систем Икс-11, што му омогућава да "
+"<b>бележи све притиске тастатуре, прави снимке екрана и прати друге "
+"програме</b>. Такође има приступ интернету, што значи да ваше податке може "
+"послати спољним странама.\n"
 "\n"
-"Зато што је програм власнички, не може се проверити шта он ради са овим овлашћењима."
+"Зато што је програм власнички, не може се проверити шта он ради са овим "
+"овлашћењима."
 
 #: src/bz-transaction-dialog.c:246
 msgid "_Install Anyway"
@@ -3134,8 +3152,7 @@ msgstr "Приступ корисничком уређају"
 
 #: src/safety-calculator.c:118
 msgid "Can access devices such as webcams or gaming controllers"
-msgstr ""
-"Може да приступи уређајима као што су веб камере или управљачи за игре"
+msgstr "Може да приступи уређајима као што су веб камере или управљачи за игре"
 
 #: src/safety-calculator.c:120
 msgid "No User Device Access"
@@ -3292,8 +3309,7 @@ msgid "Verified App Developer"
 msgstr "Потврђен програмер програма"
 
 #: src/safety-calculator.c:355
-msgid ""
-"The developer of this app has been verified to be who they say they are"
+msgid "The developer of this app has been verified to be who they say they are"
 msgstr "Програмер овог програма је потврђен као особа за коју се издаје"
 
 #: src/safety-calculator.c:364
@@ -3314,11 +3330,11 @@ msgstr "Проверљив код"
 
 #: src/safety-calculator.c:376
 msgid ""
-"The source code is public and can be independently audited, which makes the"
-" app more likely to be safe"
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
 msgstr ""
-"Изворни код је јаван и може се независно проверити, што чини вероватније да"
-" је програм безбедан"
+"Изворни код је јаван и може се независно проверити, што чини вероватније да "
+"је програм безбедан"
 
 #: src/safety-calculator.c:516
 #, c-format
@@ -3378,8 +3394,7 @@ msgstr "Услуга за тајно складиштење"
 
 #: src/safety-calculator.c:572
 msgid "Can store and retrieve its own passwords using the system keyring"
-msgstr ""
-"Може да смести и преузме сопствене лозинке помоћу системског привезка"
+msgstr "Може да смести и преузме сопствене лозинке помоћу системског привезка"
 
 #: src/safety-calculator.c:577
 msgid "Desktop Notifications Service"
@@ -3497,9 +3512,8 @@ msgid "Includes %s, %s and %s."
 msgstr "Укључује програме „%s“, „%s“ и „%s“."
 
 #: data/os.nodalix.Store.desktop.in:5 data/os.nodalix.Store.metainfo.xml.in:8
-#: src/bz-application.c:816 src/bz-donations-dialog.blp:8
-#: src/bz-window.blp:55 src/bz-window.blp:201 src/bz-window.c:435
-#: src/bz-window.c:436
+#: src/bz-application.c:816 src/bz-donations-dialog.blp:8 src/bz-window.blp:55
+#: src/bz-window.blp:201 src/bz-window.c:435 src/bz-window.c:436
 msgid "Store"
 msgstr "Продавница"
 
@@ -3507,3 +3521,948 @@ msgstr "Продавница"
 #, c-format
 msgid "Store — %s"
 msgstr "Продавница — %s"
+
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "Ажурирања"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "Прозор"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"Flathub није подешен на овом систему. Док је недоступан, нећете моћи да "
+"прегледате и инсталирате програме у продавници.\n"
+"\n"
+"И даље можете да користите продавницу за прегледање и уклањање већ "
+"инсталираних програма."
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"Инсталација овог програма може захтевати додавање новог извора софтвера. "
+"Други програми из овог извора ће се појавити у продавници.\n"
+"\n"
+"Додајте овај извор само ако сте сигурни да му верујете."
+
+#: src/bz-flathub-category.c:151
+msgid "Made for COSMIC™"
+msgstr "Направљено за COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "For COSMIC™"
+msgstr "За COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "More COSMIC Apps"
+msgstr "Више COSMIC програма"
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "Претражи Flatpak, Nodalia и званичне пакете"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "Освежи ажурирања"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "Ажурирај званичне пакете"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "Примени сва чекајућа ажурирања званичних спремишта заједно"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "Провера софтвера"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "Тражење ажурирања Flatpak и званичних спремишта од NXPM-а."
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "Софтвер је ажуран"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr ""
+"Flatpak програми, Nodalia програми и званични пакети немају чекајућих "
+"ажурирања."
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM није доступан"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "Чека се NXPM…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "NXPM није повезан."
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "Извршавање захтева…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "доступно ажурирање"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "Ништа није пронађено"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "NXPM нема Nodalia програма за понуду."
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM није пронашао инсталирани софтвер."
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "_Контроле прозора радне површине"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"Користите сопствена дугмад за минимизовање, максимизовање и затварање радне "
+"површине. Примениће се при следећем покретању продавнице"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr ""
+"Продавници Nodalix потребно је да ради у позадини да би проверавала "
+"ажурирања програма"
+
+#: src/bz-transaction-tile.blp:211
+msgid "Finishing Up"
+msgstr "Завршавање"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "Откриј"
+
+#. Translators: Menu entry; "Store" is the translated name of the application.
+#: src/bz-window.blp:295
+msgid "_About Store"
+msgstr "_О продавници"
+
+#. Translators: "Store" is the translated name of the application.
+#: src/bz-window.blp:302
+msgid "_Quit Store"
+msgstr "_Затвори продавницу"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "Не можете уклонити Nodalix продавницу из Nodalix продавнице!"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "Затвори продавницу"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "Пронађите, инсталирајте и ажурирајте софтвер на Nodalix OS-у"
+
+#: src/bz-new-permissions-dialog.vala:30
+msgid "New Permissions"
+msgstr "Нове дозволе"
+
+#: src/bz-new-permissions-dialog.vala:51
+msgid "_Accept"
+msgstr "_Прихвати"
+
+#: src/bz-new-permissions-dialog.vala:103
+#, c-format
+msgid "New Permission for %s"
+msgid_plural "New Permissions for %s"
+msgstr[0] "Нова дозвола за %s"
+msgstr[1] "Нове дозволе за %s"
+msgstr[2] "Нових дозвола за %s"
+msgstr[3] "Нових дозвола за %s"
+
+#: src/bz-new-permissions-dialog.vala:108
+msgid "This update requires the following additional permission"
+msgid_plural "This update requires the following additional permissions"
+msgstr[0] "Ово ажурирање захтева следећу додатну дозволу"
+msgstr[1] "Ово ажурирање захтева следеће додатне дозволе"
+msgstr[2] "Ово ажурирање захтева следећих додатних дозвола"
+msgstr[3] "Ово ажурирање захтева следећих додатних дозвола"
+
+#: src/bz-updates-card.vala:159
+msgid "This update requests new permissions"
+msgstr "Ово ажурирање захтева нове дозволе"
+
+#: data/os.nodalix.Store.desktop.in:9
+msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
+msgstr "GTK;Систем;Менаџер пакета;Откриј;Flatpak;Софтвер;Продавница;"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "Exhibit app page"
+msgstr "Страница програма Exhibit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "Откријте и инсталирајте програме"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Нова продавница програма за Linux, усмерена на откривање и инсталирање "
+"програма и додатака из Flatpak удаљених извора, посебно Flathub-а."
+
+#: data/os.nodalix.Store.metainfo.xml.in:29 src/bz-application.c:703
+msgid "Adam Masciola"
+msgstr "Adam Masciola"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Нова продавница програма за GNOME, усмерена на откривање и инсталирање "
+"програма и додатака из Flatpak удаљених извора, посебно Flathub-а."
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "Страница програма Nucleus"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "Откријте и управљајте програмима"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"Брза и савремена продавница програма за Linux, усмерена на откривање и "
+"инсталирање Flatpak програма и додатака, посебно из Flathub-а."
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>Нове функције</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "Додат је одељак „Слични програми”"
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>Исправке грешака</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr "Исправљен је пад при отварању другог прозора док сте пријављени"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "Почињите од одељка „Издвојено” само ако он није празан"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr "Спречено је да карусел мења распоред док се учитавају снимци екрана"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "Хвала на читању и леп дан вам желимо!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "Додата су три нова језичка у одељку „Волимо игре”"
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "Везе до програма сада могу да се протежу преко две колоне"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "Побољшано је време покретања програма"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "Побољшана је анимација отварања приказивача слика"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "Урађена су многа побољшања приступачности"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr ""
+"Исправљен је проблем због којег се страница програма понекад није ажурирала "
+"док је био заузет освежавањем"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>Одржавање</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "Додат је филтер претраге за мобилне уређаје"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr ""
+"Исправљено је бескрајно преузимање величине фасцикле корисничких података"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "Додате су подкатегорије мреже"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "Уклоњен је SEO поступак из списка ознака"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "Прерађене су неке компоненте корисничког интерфејса"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"Хитна исправка за проблем због којег се ажурирања нису приказивала. Такође "
+"је додато дугме за отказивање на плочицама програма на страници претраге."
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>Остале исправке</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr ""
+"Исправљено је да се SVG графика на страници Flathub-а приказује са пуном "
+"испуном"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr "Онемогућени су неисправни графикони за веома нове Flathub програме"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr ""
+"Додато је заобилазно решење за слање неисправних ID-ова програма из KRunner-а"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "Додата је подршка за инсталирање пакета (.flatpak)"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "Нови индикатори напретка"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr "Могућност прегледа и брисања кеша програма"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>Исправке</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr ""
+"Исправљено је да плочица контекста преузимања не приказује ознаку за "
+"програме који нису из Flathub-а"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "Смањена је употреба RAM меморије када нема отворених прозора"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr ""
+"Исправљен је проблем због којег се прозор могао отворити у погрешној "
+"величини док је трансакција била у току"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "Многе друге исправке грешака"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "Додата је подршка за преглед metainfo датотека"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr "Приказује укупан број инсталираних програма у приказу библиотеке"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr ""
+"Величине иконица извезеног провајдера претраге радне површине могу да се "
+"подесе"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr ""
+"Исправљено је да се графикон временске линије преузимања превише често "
+"исцртава"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr "Исправљено је да анимиране ознаке виџета нису синхронизоване са FPS-ом"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr "Исправљена је анимација напретка за вертикалне пруге pride заставе"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "Прерађен је дијалог додатака"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "Додат је градијент испод временске линије преузимања"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "Додато је дугме за филтер на страници претраге"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr "Додато је дугме за приказ EULA за неке власничке програме"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr "Имена проверених програмера сада су кликабилне везе"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "Исправљене су боје картице ажурирања"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "Трака ажурирања сада прати акцентну боју"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>Промене</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "Прелазак на GNOME 50 Runtime"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "Тема икона Adwaita је наметнута ради доследности"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr "Додата је подршка за кликабилне везе у описима програма"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr ""
+"Додат је временски ограничен кеш за асинхроне текстуре, чиме се смањује "
+"треперење слика"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr ""
+"Додата је могућност сортирања инсталираних програма по величини у приказу "
+"библиотеке"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "Исправљена је двострука сенка око картица ажурирања"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr ""
+"Исправљено је да дугме за укупан напредак приказује фокусни оквир кад је "
+"невидљиво"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr "Исправљена је нетачна укупна величина приказана у задацима ажурирања"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr "Исправљен је празан интерфејс док Flathub није завршио синхронизацију"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "Хвала на читању и леп дан вам желимо!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr ""
+"Ово издање садржи многа техничка побољшања. Овај дневник измена обухвата "
+"отприлике 2 недеље рада."
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "Поштује подешавања родитељске контроле система"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr ""
+"Радни процеси преузимања се затварају када су сви прозори затворени, чиме се "
+"смањује укупна употреба меморије"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "Додате су мнемонике у потпуном приказу програма"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "Многа ажурирања превода језика"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr ""
+"Исправљена је неисправна страница библиотеке када је модел инсталираних "
+"програма празан"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr ""
+"Исправљена је грешка при конверзији целих бројева због које се RetroDeck "
+"приказивао као 18,4 екабајта"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr "Странице категорије „Сви програми” сада поштују глобалне филтере"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "Исправљени су неки проблеми са преласком реда текста"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr "Ово издање исправља неке грешке и знатно побољшава претрагу."
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"Ако сте пропустили претходно издање: у верзији 0.7.9 додали смо и могућност "
+"отказивања трансакција у приказу библиотеке, потпуно нови карусел снимака "
+"екрана, дугмад за предлоге претраге и податке о величини извршног окружења "
+"програма. Сада такође можете да прескачете дијалоге за потврду држањем "
+"тастера Shift при покретању трансакције."
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "Хвала на читању!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**Нове функције**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "Пилуле са предлозима за претрагу"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "Трансакције **отказивања инсталације**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "Прескакање дијалога притиском на Shift"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr "Подаци о величини извршног окружења на страницама програма"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**Ажурирано**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "Редизајниран дијалог „Шта је ново”"
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr "Побољшани резултати претраге коришћењем Flathub рангирања"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "Побољшан карусел снимака екрана"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"Ово издање вам омогућава да прегледате и уклоните програме инсталиране за "
+"корисника са страница библиотеке у Flatpak верзији програма. Инсталација из "
+"корисничких удаљених извора још није подржана."
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "Ово издање доноси следећа побољшања:"
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr ""
+"Бочна трака задатака и страница за инсталацију спојени су у страницу "
+"библиотеке"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr ""
+"Додају се броеви инсталираних верзија сваког програма на страницама "
+"библиотеке и програма"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "Додат је дијалог за донације"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr "Исправљено је откривање EOL-а додатака и извршних окружења"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "Додат је кључ `enable-bulk-install` у одељцима издвојених програма"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr ""
+"Додата је листа стрингова `override-eol-markings` у главној конфигурацији"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "Побољшани су контекстуални дијалози"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "Исправљено је да трака преосталих података прерано приказује"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "Додато је дугме за ротацију застава"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "Побољшани су савети за статистику преузимања"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "Додата је подршка за читање flatpak пакета"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr ""
+"Исправљен је критичан излаз који се понекад појављивао током трансакција"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr ""
+"Исправљено је да се искачући прозор грешке не приказује у бочној траци "
+"трансакција"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "Мало издање са исправкама грешака"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr ""
+"Исправљено је да је страница инсталираних празна при отварању другог прозора"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "Исправљено је треперење снимака екрана у резултатима претраге"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr ""
+"Исправљено је да се pride заставе понекад не приказују у одређеним "
+"локалитетима"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "Додато је „Инсталирај све” на страницу омиљених"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "Подаци корисника се премештају у смеће уместо брисања"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "Измене у дијалогу дозвола"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr "Исправљено је неисправно EOL филтрирање"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "Додат је текстуални филтер на страницу инсталираних"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr ""
+"Додато је опционално мапирање превода за стрингове у YAML конфигурацијама"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "Програми са EOL-ом подразумевано су скривени"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "Многа друга мања исправљања грешака и побољшања"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr ""
+"Ово мало издање осигурава да се нова иконица правилно приказује у KDE Plasma."
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "Нова иконица тезге"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "Уклоњен је Flathub стил"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "Додате су хоризонталне верзије pride застава"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr "Избор текста у описима програма може да пређе преко прелома пасуса"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr "Подршка за YAML сидра и алијасе у обради конфигурације"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr ""
+"Знатно је смањено писање дисканог кеша током времена прескакањем "
+"непромењених уноса"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "Приказ статуса позадинских задатака у искачућем прозору"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "Додат је систем дозвола програма"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "Враћене су URL адресе издања"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr ""
+"Исправљено је дејство синхронизације удаљених извора у дијалогу пречица"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "Исправљена су визуелна трзања у анимацијама комете"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "Подршка за Flathub налог са могућношћу управљања обележивачима"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr ""
+"Flathub обележивачи замењују број звездица; обележиваче можете додати или "
+"уклонити са страница програма"
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "Опција „Прикажи само проверене”"
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "Потпуне странице категорија за већину категорија"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr ""
+"Категорија „Adwaita” или „KDE” приказује се у зависности од радног окружења"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr "Ажуриран индикатор инсталације на плочицама програма"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "3 нове опције застава"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr ""
+"Исправљен GNOME провајдер претраге да приказује страницу програма уместо "
+"претраге"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr ""
+"Исправљено је да flatpakref URI-ји нису отварани када програм није радио у "
+"позадини"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr ""
+"Исправљено је да су неки власнички програми били означени као „Посебна "
+"лиценца”"
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr "Исправљено је да графикони нису радили са додиром"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr ""
+"Још једно брзо издање за враћање абецедног сортирања на страници инсталираних"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr "Брзо издање које омогућава ручно освежавање ако је Flathub нестабилан"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr ""
+"Исправљено је често писање на диск; учестаност освежавања постављена је на 1 "
+"дан уместо 1 сат"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr ""
+"Додата је опција „Обриши корисничке податке” при деинсталацији програма"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr ""
+"Прерађено учитавање, знатно брже након првог покретања захваљујући "
+"асинхроном учитавању"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "Одељак за игре на страници Flathub-а"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr ""
+"Побољшан интерфејс на мобилним уређајима, посебно на страницама програма"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr "Значке верификације поред већине места где се програми приказују"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr "Искачући прозор који објашњава шта значе верификација и непотврђивање"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr "Страница „Још програма од” за програмере са више од 6 програма"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr "Ознаке које приказују друге програме са истом ознаком када се притисну"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "Дијалог за узрасну ограничења"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "Филтери претраге претворени су у глобалне филтере садржаја"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "5 нових pride застава"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "Сажетак држите краћим, између 10 и 35 знакова"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "Нема описа"

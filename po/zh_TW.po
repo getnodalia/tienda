@@ -34,7 +34,8 @@ msgstr "新增、移除或更新此電腦上的 Flatpak 軟體"
 #| msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
 msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
 msgstr ""
-"System;Package;Manager;Discover;Flatpak;Software;App;Store;套件管理;探索;軟體;商店;軟體包;"
+"System;Package;Manager;Discover;Flatpak;Software;App;Store;套件管理;探索;軟"
+"體;商店;軟體包;"
 
 #: data/os.nodalix.Store.desktop.in:18
 msgid "New Window"
@@ -48,7 +49,9 @@ msgstr "探索與安裝應用程式"
 msgid ""
 "A fast and modern app store for Linux with a focus on discovering and "
 "installing Flatpak apps and add-ons, particularly from Flathub."
-msgstr "為 Linux 打造的高效能現代應用程式商店，著重探索與安裝來自 Flatpak 遠端（特別是 Flathub）的應用程式與附加元件。"
+msgstr ""
+"為 Linux 打造的高效能現代應用程式商店，著重探索與安裝來自 Flatpak 遠端（特別"
+"是 Flathub）的應用程式與附加元件。"
 
 #: data/os.nodalix.Store.metainfo.xml.in:16
 msgid "Queue multiple installs and keep browsing"
@@ -119,8 +122,8 @@ msgstr "沒有可見的附加元件"
 
 #: src/bz-addons-dialog.blp:82
 msgid ""
-"Your current filter preferences are hiding all known add-ons. Try adjusting"
-" them."
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
 msgstr "您目前的過濾設定使得所有已知附加元件皆已被隱藏。請試著調整過濾設定。"
 
 #: src/bz-addons-dialog.blp:89
@@ -133,8 +136,8 @@ msgid "Download"
 msgstr "下載"
 
 #. Translators: As in 'The app is installed'.
-#: src/bz-addons-dialog.blp:187 src/bz-app-tile.blp:87
-#: src/bz-full-view.blp:282 src/bz-releases-list.c:204
+#: src/bz-addons-dialog.blp:187 src/bz-app-tile.blp:87 src/bz-full-view.blp:282
+#: src/bz-releases-list.c:204
 msgid "Installed"
 msgstr "已安裝"
 
@@ -150,7 +153,8 @@ msgstr "已停止接收核心更新"
 msgid ""
 "This add-on uses a runtime that no longer receives updates or security "
 "fixes. It may become unsafe to use."
-msgstr "此應用程式使用的執行環境已不再接收更新或安全修補，使用上可能存在安全風險。"
+msgstr ""
+"此應用程式使用的執行環境已不再接收更新或安全修補，使用上可能存在安全風險。"
 
 #: src/bz-addons-dialog.blp:346 src/bz-full-view.blp:602
 #| msgid "Other Apps"
@@ -166,8 +170,7 @@ msgstr "%s 的附加元件"
 msgid "Show Less"
 msgstr "顯示更少"
 
-#: src/bz-addons-dialog.c:365 src/bz-full-view.c:613
-#: src/bz-section-view.blp:72
+#: src/bz-addons-dialog.c:365 src/bz-full-view.c:613 src/bz-section-view.blp:72
 msgid "Show More"
 msgstr "顯示更多"
 
@@ -400,8 +403,7 @@ msgstr "可識別個人身分的資訊"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:204
-msgid ""
-"No information regarding sharing of user information with third parties"
+msgid "No information regarding sharing of user information with third parties"
 msgstr "未提供任何關於與第三方分享使用者資訊的資訊"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
@@ -412,8 +414,7 @@ msgstr "位置分享"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:210
-msgid ""
-"No information regarding sharing of physical location with other users"
+msgid "No information regarding sharing of physical location with other users"
 msgstr "未提供任何關於與其他使用者分享實際位置的資訊"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
@@ -1643,7 +1644,8 @@ msgstr "贊助(_S)"
 msgid ""
 "This app uses a runtime that no longer receives updates or security fixes. "
 "It may become unsafe to use."
-msgstr "此應用程式使用的執行環境已不再接收更新或安全修補，使用上可能存在安全風險。"
+msgstr ""
+"此應用程式使用的執行環境已不再接收更新或安全修補，使用上可能存在安全風險。"
 
 #: src/bz-full-view.blp:533
 msgid "Trash Data"
@@ -1674,7 +1676,9 @@ msgstr "沒有網址"
 msgid ""
 "This app has a FLOSS license, meaning the source code can be audited for "
 "safety."
-msgstr "此應用程式具有 FLOSS（自由且開源）授權，這意味著其原始碼可供審查以確保安全性。"
+msgstr ""
+"此應用程式具有 FLOSS（自由且開源）授權，這意味著其原始碼可供審查以確保安全"
+"性。"
 
 #: src/bz-full-view.c:203
 msgid ""
@@ -1978,7 +1982,8 @@ msgstr "此應用程式的授權資訊未知"
 #: src/bz-license-dialog.c:212
 #, c-format
 msgid ""
-"This app is developed in the open by an international community, and released under the %s license.\n"
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
 "\n"
 "You can participate and help make it even better."
 msgstr ""
@@ -1988,11 +1993,14 @@ msgstr ""
 
 #: src/bz-license-dialog.c:220
 msgid ""
-"This app is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
 "\n"
 "You may or may not be able to contribute to this app."
 msgstr ""
-"此應用程式並非以開放方式開發，因此只有開發者知道其運作方式。它可能存在難以察覺的安全風險，且可能在缺乏監督的情況下變更。\n"
+"此應用程式並非以開放方式開發，因此只有開發者知道其運作方式。它可能存在難以察"
+"覺的安全風險，且可能在缺乏監督的情況下變更。\n"
 "\n"
 "您可能可以，也可能無法對此應用程式做出貢獻。"
 
@@ -2081,12 +2089,10 @@ msgid "Preferences"
 msgstr "偏好設定"
 
 #: src/bz-preferences-dialog.blp:25
-msgid ""
-"Network connection is metered — automatic store data refresh is paused"
+msgid "Network connection is metered — automatic store data refresh is paused"
 msgstr "目前的網路連線為計量連線 —— 已暫停商店資料的自動重新整理"
 
-#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:244
-#: src/bz-window.blp:255
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:244 src/bz-window.blp:255
 msgid "Refresh Manually"
 msgstr "手動重新整理"
 
@@ -2341,21 +2347,29 @@ msgstr "任意權限"
 
 #: src/bz-safety-dialog.blp:49
 #| msgid ""
-#| "This app has a permission that indirectly allows it to grant itself <b>any other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+#| "This app has a permission that indirectly allows it to grant itself "
+#| "<b>any other permission it wants</b>, bypassing the Flatpak sandbox.\n"
 #| "\n"
-#| "It can therefore do anything a normal, non-sandboxed application can do, such as accessing all your files and connecting to the internet.\n"
+#| "It can therefore do anything a normal, non-sandboxed application can do, "
+#| "such as accessing all your files and connecting to the internet.\n"
 #| "\n"
-#| "Viewing the other permissions may still give a better idea of what the app is likely to do."
+#| "Viewing the other permissions may still give a better idea of what the "
+#| "app is likely to do."
 msgid ""
-"This app has a permission that indirectly allows it to grant itself <b>any other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
 "\n"
-"It can therefore do anything a privileged, non-sandboxed application can do, such as accessing all your files and connecting to the internet.\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
 "\n"
-"Viewing the other permissions may still give a better idea of what the app is likely to do."
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
 msgstr ""
-"這個應用程式的其中一個權限間接允許其提供自己<b>任何其他的權限</b>，並繞過 Flatpak 沙箱機制。\n"
+"這個應用程式的其中一個權限間接允許其提供自己<b>任何其他的權限</b>，並繞過 "
+"Flatpak 沙箱機制。\n"
 "\n"
-"因此它可以做任何非沙箱化應用程式能夠做的事情，像是存取您的所有檔案或是連線到網際網路。\n"
+"因此它可以做任何非沙箱化應用程式能夠做的事情，像是存取您的所有檔案或是連線到"
+"網際網路。\n"
 "\n"
 "其他它所明確要求的權限可能還是值得參考以得知它比較有可能會做的事情。"
 
@@ -2380,7 +2394,8 @@ msgstr "SDK"
 msgid ""
 "This app uses an outdated version of the software platform (SDK) and might "
 "contain bugs or security vulnerabilities which will not be fixed."
-msgstr "此應用程式使用過時的軟體平台（SDK），可能包含不會再修復的錯誤或安全漏洞。"
+msgstr ""
+"此應用程式使用過時的軟體平台（SDK），可能包含不會再修復的錯誤或安全漏洞。"
 
 #: src/bz-safety-dialog.c:308 src/bz-safety-dialog.c:341
 msgid "Safety"
@@ -2750,21 +2765,31 @@ msgstr "「%s」屬於高風險應用程式"
 
 #: src/bz-transaction-dialog.c:221
 msgid ""
-"This app has full access to your system, including all <b>your files, browser history, saved passwords</b>, and more. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"此應用程式對您的系統具有完整存取權限，包括所有<b>檔案、瀏覽紀錄、已儲存的密碼</b>等。同時也可存取網際網路，代表可能會將您的資料傳送給第三方。\n"
+"此應用程式對您的系統具有完整存取權限，包括所有<b>檔案、瀏覽紀錄、已儲存的密碼"
+"</b>等。同時也可存取網際網路，代表可能會將您的資料傳送給第三方。\n"
 "\n"
 "由於此應用程式為專有軟體，無法對其如何使用這些權限進行獨立審核。"
 
 #: src/bz-transaction-dialog.c:230
 msgid ""
-"This app uses the legacy X11 windowing system, which allows it to <b>record all keystrokes, capture screenshots, and monitor other applications</b>. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"此應用程式使用舊式的 X11 視窗系統，這使其能夠<b>記錄所有鍵盤輸入、擷取螢幕畫面，並監控其他應用程式</b>。同時也可存取網際網路，代表可能會將您的資料傳送給第三方。\n"
+"此應用程式使用舊式的 X11 視窗系統，這使其能夠<b>記錄所有鍵盤輸入、擷取螢幕畫"
+"面，並監控其他應用程式</b>。同時也可存取網際網路，代表可能會將您的資料傳送給"
+"第三方。\n"
 "\n"
 "由於此應用程式為專有軟體，無法對其如何使用這些權限進行獨立審核。"
 
@@ -3274,8 +3299,7 @@ msgid "Verified App Developer"
 msgstr "已驗證的應用程式開發者"
 
 #: src/safety-calculator.c:355
-msgid ""
-"The developer of this app has been verified to be who they say they are"
+msgid "The developer of this app has been verified to be who they say they are"
 msgstr "此應用程式的開發者身分已通過驗證，確認與其所聲稱的身分相符"
 
 #: src/safety-calculator.c:364
@@ -3294,8 +3318,8 @@ msgstr "可稽核的程式碼"
 
 #: src/safety-calculator.c:376
 msgid ""
-"The source code is public and can be independently audited, which makes the"
-" app more likely to be safe"
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
 msgstr "原始碼已公開，且可進行獨立稽核，使此應用程式更可能是安全的"
 
 #: src/safety-calculator.c:516
@@ -3475,9 +3499,8 @@ msgid "Includes %s, %s and %s."
 msgstr "包括《%s》、《%s》以及《%s》。"
 
 #: data/os.nodalix.Store.desktop.in:5 data/os.nodalix.Store.metainfo.xml.in:8
-#: src/bz-application.c:816 src/bz-donations-dialog.blp:8
-#: src/bz-window.blp:55 src/bz-window.blp:201 src/bz-window.c:435
-#: src/bz-window.c:436
+#: src/bz-application.c:816 src/bz-donations-dialog.blp:8 src/bz-window.blp:55
+#: src/bz-window.blp:201 src/bz-window.c:435 src/bz-window.c:436
 msgid "Store"
 msgstr "商店"
 
@@ -3494,14 +3517,856 @@ msgstr "關於商店(_A)"
 msgid "_Quit Store"
 msgstr "退出商店(_Q)"
 
-#~ msgid "Exhibit app page"
-#~ msgstr "展示應用程式頁面"
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "更新"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "視窗"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"本系統未設定 Flathub。在它無法使用時，您將無法在商店中瀏覽和安裝應用程式。\n"
+"\n"
+"您仍可使用商店瀏覽和移除已安裝的應用程式。"
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"安裝此應用程式可能需要新增軟體來源。此來源中的其他應用程式將顯示在商店中。\n"
+"\n"
+"僅在確定信任此來源時才新增。"
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "搜尋 Flatpak、Nodalia 與官方套件"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "重新整理更新"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "更新官方套件"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "一併套用待處理的官方軟體庫更新"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "正在檢查軟體"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "正在向 NXPM 查詢 Flatpak 與官方軟體庫的更新。"
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "軟體已是最新"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr "Flatpak 應用程式、Nodalia 應用程式與官方套件沒有待處理的更新。"
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM 無法使用"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "正在等待 NXPM…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "未連線到 NXPM。"
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "正在請求操作…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "有可用更新"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "找不到任何內容"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "NXPM 沒有可提供的 Nodalia 應用程式。"
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM 找不到已安裝的軟體。"
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "桌面視窗控制項(_D)"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr "使用桌面原生的最小化、最大化與關閉按鈕。將於下次啟動商店時生效"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr "Nodalix 商店需要在背景執行，才能檢查應用程式更新"
+
+#: src/bz-transaction-tile.blp:211
+msgid "Finishing Up"
+msgstr "即將完成"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "探索"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "您無法從 Nodalix 商店中移除 Nodalix 商店！"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "結束商店"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "在 Nodalix OS 上尋找、安裝與更新軟體"
+
+#: src/bz-new-permissions-dialog.vala:30
+msgid "New Permissions"
+msgstr "新權限"
+
+#: src/bz-new-permissions-dialog.vala:51
+msgid "_Accept"
+msgstr "接受(_A)"
+
+#: src/bz-new-permissions-dialog.vala:103
+#, c-format
+msgid "New Permission for %s"
+msgid_plural "New Permissions for %s"
+msgstr[0] "為 %s 授予新權限"
+
+#: src/bz-new-permissions-dialog.vala:108
+msgid "This update requires the following additional permission"
+msgid_plural "This update requires the following additional permissions"
+msgstr[0] "此更新需要以下額外權限"
+
+#: src/bz-updates-card.vala:159
+msgid "This update requests new permissions"
+msgstr "此更新要求新權限"
+
+#: data/os.nodalix.Store.desktop.in:9
+msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
+msgstr "GTK;系統;套件管理;探索;Flatpak;軟體;商店;"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "Exhibit app page"
+msgstr "Exhibit 應用程式頁面"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "探索並安裝應用程式"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"一個專注於從 Flatpak 遠端來源（特別是 Flathub）探索與安裝應用程式及附加元件"
+"的 Linux 新應用程式商店。"
+
+#: data/os.nodalix.Store.metainfo.xml.in:29 src/bz-application.c:703
+msgid "Adam Masciola"
+msgstr "Adam Masciola"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"一個專注於從 Flatpak 遠端來源（特別是 Flathub）探索與安裝應用程式及附加元件"
+"的 GNOME 新應用程式商店。"
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "Nucleus 應用程式頁面"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "探索並管理應用程式"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"一個快速且現代的 Linux 應用程式商店，專注於探索與安裝 Flatpak 應用程式及附加"
+"元件，特別是來自 Flathub 的應用程式。"
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>新功能</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "新增「類似應用程式」區段"
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>錯誤修正</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr "修正登入時開啟第二個視窗會當機的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "只有在精選區段不是空的時才從該區段開始"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr "截圖載入時，防止輪播變更版面配置"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "感謝閱讀，祝您有美好的一天！"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "在「我們愛遊戲」區段新增三個分頁"
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "應用程式連結現在可以橫跨兩欄"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "改善應用程式的啟動時間"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "改善圖片檢視器的開啟動畫"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "進行了許多無障礙改進"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr "修正忙碌重新整理時應用程式頁面有時不會更新的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>維護版本</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "新增行動版搜尋篩選器"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr "修正使用者資料夾大小被無限擷取的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "新增網路子分類"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "移除標籤清單中的 SEO 手法"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "重新設計部分使用者介面元件"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"修正更新不會顯示的問題的熱修正。另外在搜尋頁的應用程式方塊上新增取消按鈕。"
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>其他修正</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr "修正 Flathub 頁面的 SVG 圖形以實心填滿方式算繪的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr "對非常新的 Flathub 應用程式停用損壞的圖表"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr "新增對 KRunner 傳送損壞應用程式 ID 的因應方法"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "新增安裝 (.flatpak) 套件的支援"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "新的進度指示器"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr "能夠檢視與刪除應用程式快取"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>修正</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr "修正非 Flathub 應用程式的下載內容選單方塊不顯示標籤的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "沒有開啟視窗時減少記憶體用量"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr "修正交易執行期間視窗可能以錯誤大小開啟的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "許多其他錯誤修正"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "新增預覽 metainfo 檔案的支援"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr "在程式庫檢視中顯示已安裝應用程式的總數"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr "讓匯出的桌面搜尋提供者應用程式圖示大小可以調整"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr "修正下載時間軸圖表重新算繪過於頻繁的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr "修正動畫元件刻度與影格速率不同步的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr "修正直向 pride 旗幟條紋的進度動畫"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "重新設計附加元件對話方塊"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "在下載時間軸下方新增漸層"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "在搜尋頁新增篩選按鈕"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr "為部分專有應用程式新增顯示 EULA 的按鈕"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr "讓已驗證開發者的名稱成為可點擊的連結"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "修正更新卡片的顏色"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "讓更新橫幅跟隨強調色"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>變更</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "更新至 GNOME 50 執行環境"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "強制使用 Adwaita 圖示主題以確保一致性"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr "在應用程式描述中支援可點擊的連結"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr "為非同步材質新增定時保留快取，減少圖片閃爍"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr "在程式庫檢視中新增依大小排序已安裝應用程式的功能"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "修正更新卡片周圍的雙重陰影"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr "修正全域進度按鈕在不可見時仍顯示焦點框的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr "修正更新工作中顯示的總大小不正確的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr "修正 Flathub 尚未完成同步時介面空白的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "感謝閱讀，祝您有美好的一天！"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr "本版本包含許多技術改進。此更新日誌大約涵蓋 2 週的工作。"
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "遵循系統的家長監護設定"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr "所有視窗關閉時回收下載工作執行緒，減少總記憶體用量"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "在完整應用程式檢視中新增助憶符"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "許多語言翻譯更新"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr "修正已安裝應用程式模型為空時程式庫頁面損壞的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr "修正導致 RetroDeck 顯示為 18.4 EB 的整數轉換錯誤"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr "讓「所有應用程式」分類頁遵循全域篩選器"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "修正一些文字換行問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr "本版本修正了一些錯誤，並大幅改善搜尋功能。"
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"如果您錯過了上一版本：在 0.7.9 中，我們還新增了在程式庫檢視中取消交易的功能、"
+"全新的截圖輪播、搜尋建議按鈕，以及應用程式執行環境大小資訊。您現在也可以在開"
+"始交易時按住 Shift 略過確認對話方塊。"
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "感謝閱讀！"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**新功能**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "搜尋建議標籤"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "**取消安裝**交易"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "按 Shift 略過對話方塊"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr "應用程式頁面的執行環境大小資訊"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**已更新**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "重新設計的「新功能」對話方塊"
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr "利用 Flathub 排名改善搜尋結果"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "改善截圖輪播"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"本版本可讓您在應用程式的 Flatpak 版本中，於程式庫頁面檢視與移除使用者範圍內安"
+"裝的應用程式。尚不支援從使用者遠端來源安裝。"
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "本版本包含以下改進："
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr "將工作側邊欄與安裝頁面合併到程式庫頁面"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr "在程式庫與應用程式頁面新增每個應用程式的已安裝版本號"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "新增捐款對話方塊"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr "修正附加元件與執行環境 EOL 偵測失效的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "在精選區段新增 `enable-bulk-install` 鍵"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr "在主設定中新增 `override-eol-markings` 字串清單"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "改善內容對話方塊"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "修正殘留資料列過早顯示的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "為旗幟新增旋轉切換"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "改善下載統計的工具提示"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "新增對 flatpak 套件的讀取支援"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr "修正交易期間偶爾出現嚴重輸出的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr "修正錯誤彈出視窗無法在交易側邊欄中出現的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "小型錯誤修正版本"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr "修正開啟第二個視窗時已安裝頁面為空的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "修正搜尋結果中截圖閃爍的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr "修正某些地區設定下 pride 旗幟有時不顯示的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "在收藏頁新增「全部安裝」"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "將使用者資料移到垃圾桶，而非直接刪除"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "調整權限對話方塊"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr "修正 EOL 篩選失效的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "在已安裝頁面新增文字篩選器"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr "為 YAML 設定中的字串屬性新增選用的翻譯對應"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "預設隱藏 EOL 應用程式"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "許多其他小型錯誤修正與改進"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr "這個小版本確保新圖示在 KDE Plasma 中正確顯示。"
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "新的市集攤位圖示"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "移除 Flathub 樣式"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "新增 pride 旗幟的水平版本"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr "應用程式描述中的文字選取可以跨越段落分隔"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr "設定解析中支援 YAML 錨點與別名"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr "透過跳過未變更的項目，大幅減少長期磁碟快取寫入"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "在彈出視窗中顯示背景狀態"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "新增應用程式權限系統"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "恢復發行 URL"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr "修正快捷鍵對話方塊中的同步遠端動作"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "修正彗星動畫中的視覺頓挫"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "支援 Flathub 帳號，並可管理書籤"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr "Flathub 書籤取代了星號數量；您可以在應用程式頁面新增或移除書籤"
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "「只顯示已驗證」選項"
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "為大多數分類提供完整的分類頁面"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr "依桌面環境顯示「Adwaita」或「KDE」分類"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr "更新應用程式方塊的已安裝指示器"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "3 個新的旗幟選項"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr "修正 GNOME 搜尋提供者，讓它顯示應用程式頁面而非搜尋"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr "修正應用程式未在背景執行時 flatpakref URI 無法開啟的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr "修正部分專有應用程式被標記為「特殊授權」的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr "修正圖表無法與觸控配合運作的問題"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr "另一個快速版本，用以恢復已安裝頁面的字母排序"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr "快速版本，允許在 Flathub 不穩定時手動重新整理"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr "修正頻繁的磁碟寫入；將重新整理頻率設為 1 天而非 1 小時"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr "解除安裝應用程式時新增「刪除使用者資料」選項"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr "透過非同步載入重做載入流程，使首次啟動後明顯更快"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "Flathub 頁面上的遊戲區段"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr "改善行動版介面，特別是應用程式頁面"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr "在大多數顯示應用程式的地方旁邊加上已驗證徽章"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr "解釋已驗證與未驗證意義的彈出視窗"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr "當開發者有超過 6 個應用程式時的「更多來自此開發者的應用程式」頁面"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr "按下時會顯示具有相同標籤的其他應用程式的標籤"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "年齡分級對話方塊"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "將搜尋篩選器改為全域內容篩選器"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "5 個新的 pride 旗幟"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "讓摘要保持在 10 至 35 個字元之間"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "無描述"
 
 #~ msgid "Malformed Link"
 #~ msgstr "不正確的連結"
 
 #~ msgid ""
-#~ "The link used to open this app has incorrect capitalization and may stop working in the future.\n"
+#~ "The link used to open this app has incorrect capitalization and may stop "
+#~ "working in the future.\n"
 #~ "\n"
 #~ "This is most likely caused by KRunner sending incorrect app IDs"
 #~ msgstr ""
@@ -3567,12 +4432,6 @@ msgstr "退出商店(_Q)"
 
 #~ msgid "_Install"
 #~ msgstr "安裝(_I)"
-
-#~ msgid "Adam Masciola"
-#~ msgstr "Adam Masciola"
-
-#~ msgid "Nucleus app page"
-#~ msgstr "Nucleus 應用程式頁面"
 
 #~ msgid "_Refresh Content"
 #~ msgstr "重新整理內容(&R)"
@@ -3702,13 +4561,15 @@ msgstr "退出商店(_Q)"
 #~ msgstr "現在更新"
 
 #~ msgid ""
-#~ "The ability to inspect and install local .flatpak bundle files is coming soon! In the meantime, try running\n"
+#~ "The ability to inspect and install local .flatpak bundle files is coming "
+#~ "soon! In the meantime, try running\n"
 #~ "\n"
 #~ "flatpak install --bundle your-bundle.flatpak\n"
 #~ "\n"
 #~ "on the command line."
 #~ msgstr ""
-#~ "檢視與安裝本機 .flatpak 封裝檔的功能即將推出！在此之前，請於命令列執行下列指令：\n"
+#~ "檢視與安裝本機 .flatpak 封裝檔的功能即將推出！在此之前，請於命令列執行下列"
+#~ "指令：\n"
 #~ "\n"
 #~ "flatpak install --bundle your-bundle.flatpak\n"
 #~ "\n"
@@ -3826,15 +4687,18 @@ msgstr "退出商店(_Q)"
 #~ msgstr "此系統未註冊 Flathub"
 
 #~ msgid ""
-#~ "Would you like to add Flathub as a remote? If you decline, the Flathub page"
-#~ " will not be available. You can change this later."
-#~ msgstr "是否要加入 Flathub 作為遠端？若選擇略過，將無法使用 Flathub 頁面。之後仍可變更。"
+#~ "Would you like to add Flathub as a remote? If you decline, the Flathub "
+#~ "page will not be available. You can change this later."
+#~ msgstr ""
+#~ "是否要加入 Flathub 作為遠端？若選擇略過，將無法使用 Flathub 頁面。之後仍可"
+#~ "變更。"
 
 #~ msgid "Add Flathub"
 #~ msgstr "加入 Flathub"
 
 #, c-format
-#~ msgid "Beginning remote entry retrieval while referencing %d blocklist(s)..."
+#~ msgid ""
+#~ "Beginning remote entry retrieval while referencing %d blocklist(s)..."
 #~ msgstr "開始擷取遠端項目，並參考 %d 份封鎖清單..."
 
 #, c-format

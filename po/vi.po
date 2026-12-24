@@ -26,8 +26,8 @@ msgstr "Thêm, xóa hoặc cập nhật phần mềm Flatpak trên máy tính n�
 #: data/os.nodalix.Store.desktop.in:10
 msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
 msgstr ""
-"GTK;System;PackageManager;Discover;Flatpak;Software;Store;Trình quản lý "
-"gói; Khám phá; Phần mềm; Cửa hàng;"
+"GTK;System;PackageManager;Discover;Flatpak;Software;Store;Trình quản lý gói; "
+"Khám phá; Phần mềm; Cửa hàng;"
 
 #: data/os.nodalix.Store.gschema.xml:6
 msgid "Hide EOL Entries"
@@ -126,9 +126,8 @@ msgstr "Quản lý tiện ích mở rộng"
 msgid "Remove"
 msgstr "Gỡ bỏ"
 
-#: src/bz-addons-dialog.c:95 src/bz-full-view.blp:277
-#: src/bz-full-view.blp:492 src/bz-transaction-view.blp:186
-#: src/bz-window.c:1102
+#: src/bz-addons-dialog.c:95 src/bz-full-view.blp:277 src/bz-full-view.blp:492
+#: src/bz-transaction-view.blp:186 src/bz-window.c:1102
 msgid "Install"
 msgstr "Cài đặt"
 
@@ -302,18 +301,15 @@ msgid "Identifying Information"
 msgstr "Thông tin nhận dạng"
 
 #: src/bz-age-rating-dialog.c:216
-msgid ""
-"No information regarding sharing of user information with third parties"
-msgstr ""
-"Không có thông tin về việc chia sẻ thông tin người dùng với bên thứ ba"
+msgid "No information regarding sharing of user information with third parties"
+msgstr "Không có thông tin về việc chia sẻ thông tin người dùng với bên thứ ba"
 
 #: src/bz-age-rating-dialog.c:219
 msgid "Location Sharing"
 msgstr "Chia sẻ vị trí"
 
 #: src/bz-age-rating-dialog.c:220
-msgid ""
-"No information regarding sharing of physical location with other users"
+msgid "No information regarding sharing of physical location with other users"
 msgstr "Không có thông tin về việc chia sẻ vị trí thực với người dùng khác"
 
 #: src/bz-age-rating-dialog.c:223
@@ -515,8 +511,8 @@ msgstr "Không có media"
 
 #: src/bz-application.c:556
 msgid ""
-"This functionality is currently disabled. It is recommended you download "
-"and install Flatseal to manage app permissions."
+"This functionality is currently disabled. It is recommended you download and "
+"install Flatseal to manage app permissions."
 msgstr ""
 "Chức năng này hiện bị tắt. Khuyến nghị bạn tải và cài Flatseal để quản lý "
 "quyền ứng dụng."
@@ -576,8 +572,8 @@ msgid ""
 "There is no curation information provided on this system. You can still "
 "browse applications on Flathub"
 msgstr ""
-"Không có thông tin chọn lọc trên hệ thống này. Bạn vẫn có thể duyệt ứng "
-"dụng trên Flathub"
+"Không có thông tin chọn lọc trên hệ thống này. Bạn vẫn có thể duyệt ứng dụng "
+"trên Flathub"
 
 #: src/bz-curated-view.blp:18
 msgid "Browse Flathub"
@@ -609,15 +605,13 @@ msgstr ""
 msgid ""
 "The ownership of the %s app ID has been manually verified by the Flathub "
 "team."
-msgstr ""
-"Quyền sở hữu ID ứng dụng %s đã được đội ngũ Flathub xác minh thủ công."
+msgstr "Quyền sở hữu ID ứng dụng %s đã được đội ngũ Flathub xác minh thủ công."
 
 #: src/bz-developer-badge.c:161
 #, c-format
 msgid ""
 "The ownership of the %s app ID has been verified by <b>%s</b> on <b>%s</b>."
-msgstr ""
-"Quyền sở hữu ID ứng dụng %s đã được <b>%s</b> xác minh trên <b>%s</b>."
+msgstr "Quyền sở hữu ID ứng dụng %s đã được <b>%s</b> xác minh trên <b>%s</b>."
 
 #: src/bz-developer-badge.c:168
 #, c-format
@@ -1074,8 +1068,8 @@ msgstr "Không có URL"
 
 #: src/bz-full-view.c:511
 msgid ""
-"This application has a FLOSS license, meaning the source code can be "
-"audited for safety."
+"This application has a FLOSS license, meaning the source code can be audited "
+"for safety."
 msgstr ""
 "Ứng dụng này có giấy phép FLOSS, nghĩa là mã nguồn có thể được kiểm tra để "
 "đảm bảo an toàn."
@@ -1085,8 +1079,8 @@ msgid ""
 "This application has a proprietary license, meaning the source code is "
 "developed privately and cannot be audited by an independent third party."
 msgstr ""
-"Ứng dụng này có giấy phép độc quyền, nghĩa là mã nguồn được phát triển "
-"riêng tư và không thể được kiểm tra bởi bên thứ ba độc lập."
+"Ứng dụng này có giấy phép độc quyền, nghĩa là mã nguồn được phát triển riêng "
+"tư và không thể được kiểm tra bởi bên thứ ba độc lập."
 
 #: src/bz-full-view.c:519
 msgid "More Apps"
@@ -1263,8 +1257,8 @@ msgid ""
 "You have multiple versions of this app installed. Which one would you like "
 "to proceed with? "
 msgstr ""
-"Bạn đã cài nhiều phiên bản của ứng dụng này. Bạn muốn tiếp tục với phiên "
-"bản nào? "
+"Bạn đã cài nhiều phiên bản của ứng dụng này. Bạn muốn tiếp tục với phiên bản "
+"nào? "
 
 #: src/bz-installed-page.c:402 src/bz-window.c:1101 src/bz-window.c:1124
 msgid "Cancel"
@@ -1280,11 +1274,15 @@ msgstr "Tham gia"
 
 #: src/bz-license-dialog.c:115
 msgid ""
-"This app is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
 "\n"
 "You may not be able to contribute to this app."
 msgstr ""
-"Ứng dụng này không được phát triển công khai, chỉ nhà phát triển biết cách nó hoạt động. Có thể không an toàn theo cách khó phát hiện và có thể thay đổi mà không được giám sát.\n"
+"Ứng dụng này không được phát triển công khai, chỉ nhà phát triển biết cách "
+"nó hoạt động. Có thể không an toàn theo cách khó phát hiện và có thể thay "
+"đổi mà không được giám sát.\n"
 "\n"
 "Bạn có thể không đóng góp được cho ứng dụng này."
 
@@ -1301,11 +1299,13 @@ msgstr ""
 #: src/bz-license-dialog.c:135
 #, c-format
 msgid ""
-"This app is developed in the open by an international community, and released under the <a href=\"%s\">%s</a> license.\n"
+"This app is developed in the open by an international community, and "
+"released under the <a href=\"%s\">%s</a> license.\n"
 "\n"
 "You can participate and help make it even better."
 msgstr ""
-"Ứng dụng này được cộng đồng quốc tế phát triển công khai và phát hành theo giấy phép <a href=\"%s\">%s</a>.\n"
+"Ứng dụng này được cộng đồng quốc tế phát triển công khai và phát hành theo "
+"giấy phép <a href=\"%s\">%s</a>.\n"
 "\n"
 "Bạn có thể tham gia và giúp nó tốt hơn."
 
@@ -1639,13 +1639,15 @@ msgstr "_Phím tắt"
 
 #: src/bz-window.c:844
 msgid ""
-"The ability to inspect and install local .flatpak bundle files is coming soon! In the meantime, try running\n"
+"The ability to inspect and install local .flatpak bundle files is coming "
+"soon! In the meantime, try running\n"
 "\n"
 "flatpak install --bundle your-bundle.flatpak\n"
 "\n"
 "on the command line."
 msgstr ""
-"Khả năng kiểm tra và cài đặt tập tin .flatpak bundle cục bộ sẽ sớm có! Trong lúc chờ đợi, hãy thử chạy\n"
+"Khả năng kiểm tra và cài đặt tập tin .flatpak bundle cục bộ sẽ sớm có! Trong "
+"lúc chờ đợi, hãy thử chạy\n"
 "\n"
 "flatpak install --bundle your-bundle.flatpak\n"
 "\n"
@@ -1729,9 +1731,8 @@ msgid "Quit"
 msgstr "Thoát"
 
 #: data/os.nodalix.Store.desktop.in:5 data/os.nodalix.Store.metainfo.xml.in:8
-#: src/bz-application.c:816 src/bz-donations-dialog.blp:8
-#: src/bz-window.blp:55 src/bz-window.blp:201 src/bz-window.c:435
-#: src/bz-window.c:436
+#: src/bz-application.c:816 src/bz-donations-dialog.blp:8 src/bz-window.blp:55
+#: src/bz-window.blp:201 src/bz-window.c:435 src/bz-window.c:436
 msgid "Store"
 msgstr "Cửa hàng"
 
@@ -1747,3 +1748,3050 @@ msgstr "_Giới thiệu Cửa hàng"
 #: src/bz-window.blp:321
 msgid "_Quit Store"
 msgstr "Thoát _Cửa hàng"
+
+#: src/bz-addons-dialog.blp:172 src/bz-full-view.blp:266
+#: src/context-tile-callbacks.c:142
+msgid "Download"
+msgstr "Tải xuống"
+
+#: src/bz-app-size-dialog.c:111 src/bz-bundle-install-dialog.c:183
+#: src/context-tile-callbacks.c:104 src/context-tile-callbacks.c:401
+#: src/context-tile-callbacks.c:423
+msgid "N/A"
+msgstr "N/A"
+
+#: src/bz-apps-page.blp:97 src/bz-full-view.c:212
+msgid "Show All"
+msgstr "Hiện tất cả"
+
+#: src/bz-error-dialog.blp:36 src/bz-safety-dialog.blp:100 src/error.c:69
+#: src/error.c:88 src/update-worker.c:495
+msgid "Details"
+msgstr "Chi tiết"
+
+#: src/bz-error-dialog.blp:48
+msgid "Copy"
+msgstr "Sao chép"
+
+#: src/bz-favorites-page.blp:5 src/bz-window.blp:311
+msgid "Favorites"
+msgstr "Yêu thích"
+
+#: src/bz-featured-carousel.blp:33
+msgid "Previous"
+msgstr "Trước"
+
+#: src/bz-featured-carousel.blp:57
+msgid "Next"
+msgstr "Tiếp theo"
+
+#: src/bz-flathub-category.c:95
+msgid "Editing"
+msgstr "Chỉnh sửa"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-flathub-category.c:98 src/bz-search-pill-list.c:77
+msgid "Music"
+msgstr "Âm nhạc"
+
+#: src/bz-flathub-category.c:109
+msgid "Action"
+msgstr "Hành động"
+
+#: src/bz-flathub-category.c:112
+msgid "Blocks"
+msgstr "Khối"
+
+#: src/bz-flathub-category.c:113
+msgid "Board"
+msgstr "Bảng"
+
+#: src/bz-flathub-category.c:119
+msgid "Simulation"
+msgstr "Mô phỏng"
+
+#: src/bz-flathub-category.c:120
+msgid "Sports"
+msgstr "Thể thao"
+
+#: src/bz-flathub-category.c:128
+msgid "Mail"
+msgstr "Thư"
+
+#: src/bz-full-view.blp:673
+msgid "Links"
+msgstr "Liên kết"
+
+#: src/bz-library-page.blp:113
+msgid "Downloads"
+msgstr "Tải về"
+
+#: src/bz-library-page.blp:312
+msgid "Name"
+msgstr "Tên"
+
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "Cập nhật"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:36
+msgid "_Automatic"
+msgstr "_Tự động"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "Cửa sổ"
+
+#. Translators: something happened less than a day ago
+#: src/bz-releases-list.c:119
+msgid "Today"
+msgstr "Hôm nay"
+
+#: src/bz-screenshot-page.blp:73
+msgid "Back"
+msgstr "Lùi"
+
+#: src/bz-screenshot-page.blp:201
+msgid "Zoom Out"
+msgstr "Thu nhỏ"
+
+#: src/bz-screenshot-page.blp:211
+msgid "Zoom In"
+msgstr "Phóng to"
+
+#: src/bz-search-filter-popover.blp:64
+msgid "Categories"
+msgstr "Danh mục"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:72
+msgid "Video"
+msgstr "Video"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:92
+msgid "Calendar"
+msgstr "Lịch"
+
+#: src/bz-transaction-tile.blp:235
+msgid "Done"
+msgstr "Xong"
+
+#: src/bz-transaction-tile.blp:283
+msgid "Error"
+msgstr "Lỗi"
+
+#: src/bz-transaction-tile.blp:351
+msgid "Show Details"
+msgstr "Hiện chi tiết"
+
+#. Translators: .
+#: src/bz-window.blp:122
+msgid "Library"
+msgstr "Thư viện"
+
+#: data/os.nodalix.Store.desktop.in:20
+msgid "New Window"
+msgstr "Cửa sổ mới"
+
+#: src/bz-other-sources-list.vala:54
+msgid "User"
+msgstr "Người dùng"
+
+#: src/bz-transaction-tile.c:360 src/bz-transaction-tile.c:363
+msgid "Transaction Error"
+msgstr "Lỗi giao dịch"
+
+#: src/bz-update-history-dialog.blp:5 src/bz-update-history-dialog.blp:11
+msgid "Installed Updates"
+msgstr "Bản cập nhật đã cài đặt"
+
+#: src/bz-update-history-dialog.blp:128 src/bz-update-history-dialog.c:99
+msgid "Release Notes"
+msgstr "Ghi chú phát hành"
+
+#: src/bz-update-history-dialog.blp:143
+msgid "No Release Info"
+msgstr "Không có thông tin phát hành"
+
+#: src/bz-updates-card.blp:23
+msgid "_Update All"
+msgstr "_Cập nhật tất cả"
+
+#: src/bz-user-data-page.blp:5
+msgid "Manage Leftover User Data"
+msgstr "Quản lý dữ liệu người dùng còn sót"
+
+#: src/bz-user-data-page.blp:32
+msgid "No Leftover User Data Found"
+msgstr "Không tìm thấy dữ liệu người dùng còn sót"
+
+#: src/bz-user-data-page.blp:33
+msgid "Personal data left behind by apps that were removed will show up here"
+msgstr "Dữ liệu cá nhân còn lại từ các ứng dụng đã gỡ sẽ hiển thị ở đây"
+
+#: src/bz-user-data-page.c:230
+#, c-format
+msgid "Trashed User Data for %u App"
+msgid_plural "Trashed User Data for %u Apps"
+msgstr[0] "Đã xóa dữ liệu người dùng của %u ứng dụng"
+
+#: src/bz-user-data-page.c:234
+#, c-format
+msgid "Trashed User Data for %s"
+msgstr "Đã xóa dữ liệu người dùng của %s"
+
+#: src/bz-user-data-tile.blp:91
+msgid "Open User Data Folder"
+msgstr "Mở thư mục dữ liệu người dùng"
+
+#: src/bz-user-data-tile.blp:102
+msgid "Trash User Data"
+msgstr "Đưa dữ liệu người dùng vào thùng rác"
+
+#: src/bz-window.blp:80
+msgid "Refreshing"
+msgstr "Đang làm mới"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "Khám phá"
+
+#: src/bz-window.blp:221
+msgid ""
+"You have a network connection but are viewing a cached version of Flathub"
+msgstr "Bạn có kết nối mạng nhưng đang xem bản Flathub đã lưu trong bộ nhớ đệm"
+
+#: src/bz-window.blp:232
+msgid "Network connection is metered — automatic refreshes disabled"
+msgstr "Kết nối mạng tính phí — tự động làm mới đã bị tắt"
+
+#: src/bz-window.blp:268
+msgid "_Refresh"
+msgstr "_Làm mới"
+
+#: src/bz-window.blp:272
+msgid "_Login With Flathub"
+msgstr "_Đăng nhập bằng Flathub"
+
+#: src/bz-window.blp:278
+msgid "_Manage Leftover User Data"
+msgstr "_Quản lý dữ liệu người dùng còn sót"
+
+#: src/bz-window.blp:318
+msgid "Log Out"
+msgstr "Đăng xuất"
+
+#: src/bz-window.c:719 src/bz-window.c:768
+msgid "Failed to launch application"
+msgstr "Không khởi chạy được ứng dụng"
+
+#: src/bz-window.c:847
+msgid "Could not open link"
+msgstr "Không mở được liên kết"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "Bạn không thể gỡ Cửa hàng Nodalix khỏi Cửa hàng Nodalix!"
+
+#: src/context-tile-callbacks.c:92
+#, c-format
+msgid "%d downloads in the last month"
+msgstr "%d lượt tải xuống trong tháng trước"
+
+#: src/context-tile-callbacks.c:139
+#, c-format
+msgid "+%s Runtime"
+msgstr "+%s môi trường chạy"
+
+#: src/context-tile-callbacks.c:151 src/context-tile-callbacks.c:163
+msgid "Size information unavailable"
+msgstr "Không có thông tin dung lượng"
+
+#: src/context-tile-callbacks.c:166
+#, c-format
+msgid "Installed size of %s"
+msgstr "Dung lượng đã cài đặt của %s"
+
+#: src/context-tile-callbacks.c:266
+msgid "Free software"
+msgstr "Phần mềm tự do"
+
+#: src/context-tile-callbacks.c:272
+#, c-format
+msgid "Special License: %s"
+msgstr "Giấy phép đặc biệt: %s"
+
+#: src/context-tile-callbacks.c:290
+msgid "Free Software"
+msgstr "Phần mềm tự do"
+
+#: src/context-tile-callbacks.c:412 src/context-tile-callbacks.c:415
+msgid "Low Risk"
+msgstr "Rủi ro thấp"
+
+#: src/context-tile-callbacks.c:418
+msgid "Medium Risk"
+msgstr "Rủi ro trung bình"
+
+#: src/context-tile-callbacks.c:421
+msgid "High Risk"
+msgstr "Rủi ro cao"
+
+#: src/safety-calculator.c:80
+msgid "Unknown Permissions"
+msgstr "Quyền không rõ"
+
+#: src/safety-calculator.c:81
+msgid "Permissions are missing for this app."
+msgstr "Thiếu thông tin quyền của ứng dụng này."
+
+#: src/safety-calculator.c:95
+msgid "No Permissions"
+msgstr "Không có quyền"
+
+#: src/safety-calculator.c:96
+msgid "App is fully sandboxed"
+msgstr "Ứng dụng được cách ly hoàn toàn trong hộp cát"
+
+#: src/safety-calculator.c:103
+msgid "Network Access"
+msgstr "Truy cập mạng"
+
+#: src/safety-calculator.c:104
+msgid "Can access the internet"
+msgstr "Có thể truy cập internet"
+
+#: src/safety-calculator.c:106
+msgid "No Network Access"
+msgstr "Không truy cập mạng"
+
+#: src/safety-calculator.c:107
+msgid "Cannot access the internet"
+msgstr "Không thể truy cập internet"
+
+#: src/safety-calculator.c:114
+msgid "User Device Access"
+msgstr "Truy cập thiết bị người dùng"
+
+#: src/safety-calculator.c:115
+msgid "Can access devices such as webcams or gaming controllers"
+msgstr "Có thể truy cập các thiết bị như webcam hoặc tay cầm chơi game"
+
+#: src/safety-calculator.c:117
+msgid "No User Device Access"
+msgstr "Không truy cập thiết bị người dùng"
+
+#: src/safety-calculator.c:118
+msgid "Cannot access devices such as webcams or gaming controllers"
+msgstr "Không thể truy cập các thiết bị như webcam hoặc tay cầm chơi game"
+
+#: src/safety-calculator.c:123
+msgid "Input Device Access"
+msgstr "Truy cập thiết bị nhập"
+
+#: src/safety-calculator.c:124
+msgid "Can access input devices"
+msgstr "Có thể truy cập thiết bị nhập"
+
+#: src/safety-calculator.c:130
+msgid "Microphone Access and Audio Playback"
+msgstr "Truy cập micrô và phát âm thanh"
+
+#: src/safety-calculator.c:131
+msgid "Can listen using microphones and play audio without asking permission"
+msgstr "Có thể nghe qua micrô và phát âm thanh mà không cần xin phép"
+
+#: src/safety-calculator.c:137
+msgid "System Device Access"
+msgstr "Truy cập thiết bị hệ thống"
+
+#: src/safety-calculator.c:138
+msgid "Can access system devices which require elevated permissions"
+msgstr "Có thể truy cập các thiết bị hệ thống cần quyền nâng cao"
+
+#: src/safety-calculator.c:144
+msgid "Screen Contents Access"
+msgstr "Truy cập nội dung màn hình"
+
+#: src/safety-calculator.c:145
+msgid "Can access the contents of the screen or other windows"
+msgstr "Có thể truy cập nội dung màn hình hoặc các cửa sổ khác"
+
+#: src/safety-calculator.c:151
+msgid "Legacy Windowing System"
+msgstr "Hệ thống cửa sổ cũ"
+
+#: src/safety-calculator.c:152
+msgid "Always uses a legacy windowing system (X11)"
+msgstr "Luôn dùng hệ thống cửa sổ cũ (X11)"
+
+#: src/safety-calculator.c:159
+msgid "Can acquire arbitrary permissions"
+msgstr "Có thể tự cấp các quyền tùy ý"
+
+#: src/safety-calculator.c:165
+msgid "User Settings"
+msgstr "Cài đặt người dùng"
+
+#: src/safety-calculator.c:166
+msgid "Can access and change user settings"
+msgstr "Có thể truy cập và thay đổi cài đặt người dùng"
+
+#: src/safety-calculator.c:172
+msgid "Full File System Read/Write Access"
+msgstr "Đọc/ghi toàn bộ hệ thống tệp"
+
+#: src/safety-calculator.c:173
+msgid "Can read and write all data on the file system"
+msgstr "Có thể đọc và ghi mọi dữ liệu trên hệ thống tệp"
+
+#: src/safety-calculator.c:180
+msgid "Home Folder Read/Write Access"
+msgstr "Đọc/ghi thư mục chính"
+
+#: src/safety-calculator.c:181
+msgid "Can read and write all data in your home directory"
+msgstr "Có thể đọc và ghi mọi dữ liệu trong thư mục chính của bạn"
+
+#: src/safety-calculator.c:188
+msgid "Full File System Read Access"
+msgstr "Đọc toàn bộ hệ thống tệp"
+
+#: src/safety-calculator.c:189
+msgid "Can read all data on the file system"
+msgstr "Có thể đọc mọi dữ liệu trên hệ thống tệp"
+
+#: src/safety-calculator.c:197
+msgid "Home Folder Read Access"
+msgstr "Đọc thư mục chính"
+
+#: src/safety-calculator.c:198
+msgid "Can read all data in your home directory"
+msgstr "Có thể đọc mọi dữ liệu trong thư mục chính của bạn"
+
+#: src/safety-calculator.c:206
+msgid "Download Folder Read/Write Access"
+msgstr "Đọc/ghi thư mục Tải xuống"
+
+#: src/safety-calculator.c:207
+msgid "Can read and write all data in your downloads directory"
+msgstr "Có thể đọc và ghi mọi dữ liệu trong thư mục tải xuống của bạn"
+
+#: src/safety-calculator.c:217
+msgid "Download Folder Read Access"
+msgstr "Đọc thư mục Tải xuống"
+
+#: src/safety-calculator.c:218
+msgid "Can read all data in your downloads directory"
+msgstr "Có thể đọc mọi dữ liệu trong thư mục tải xuống của bạn"
+
+#: src/safety-calculator.c:235
+msgid "Can read and write all data in the directory"
+msgstr "Có thể đọc và ghi mọi dữ liệu trong thư mục"
+
+#: src/safety-calculator.c:255
+msgid "Can read all data in the directory"
+msgstr "Có thể đọc mọi dữ liệu trong thư mục"
+
+#: src/safety-calculator.c:271
+msgid "No File System Access"
+msgstr "Không truy cập hệ thống tệp"
+
+#: src/safety-calculator.c:272
+msgid "Cannot access the file system at all"
+msgstr "Hoàn toàn không thể truy cập hệ thống tệp"
+
+#: src/safety-calculator.c:279
+msgid "Uses System Services"
+msgstr "Dùng dịch vụ hệ thống"
+
+#: src/safety-calculator.c:280
+msgid "Can request data from non-portal system services"
+msgstr "Có thể yêu cầu dữ liệu từ các dịch vụ hệ thống không qua cổng"
+
+#: src/safety-calculator.c:286
+msgid "Uses Session Services"
+msgstr "Dùng dịch vụ phiên"
+
+#: src/safety-calculator.c:287
+msgid "Can request data from non-portal session services"
+msgstr "Có thể yêu cầu dữ liệu từ các dịch vụ phiên không qua cổng"
+
+#: src/safety-calculator.c:332
+msgid "No Service Access"
+msgstr "Không truy cập dịch vụ"
+
+#: src/safety-calculator.c:333
+msgid "Cannot access non-portal session or system services at all"
+msgstr ""
+"Hoàn toàn không thể truy cập dịch vụ phiên hoặc hệ thống không qua cổng"
+
+#: src/safety-calculator.c:372
+msgid "Verified App Developer"
+msgstr "Nhà phát triển ứng dụng đã được xác minh"
+
+#: src/safety-calculator.c:373
+msgid "The developer of this app has been verified to be who they say they are"
+msgstr "Nhà phát triển của ứng dụng này đã được xác minh đúng là người họ nói"
+
+#: src/safety-calculator.c:382
+msgid "Proprietary Code"
+msgstr "Mã nguồn độc quyền"
+
+#: src/safety-calculator.c:383
+msgid ""
+"The source code is not public, so it cannot be independently audited and "
+"might be unsafe"
+msgstr ""
+"Mã nguồn không công khai, nên không thể kiểm tra độc lập và có thể không an "
+"toàn"
+
+#: src/safety-calculator.c:393
+msgid "Auditable Code"
+msgstr "Mã nguồn có thể kiểm tra"
+
+#: src/safety-calculator.c:394
+msgid ""
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
+msgstr ""
+"Mã nguồn công khai và có thể được kiểm tra độc lập, giúp ứng dụng có nhiều "
+"khả năng an toàn hơn"
+
+#: src/safety-calculator.c:532
+#, c-format
+msgid "Use the %s System Service"
+msgstr "Dùng dịch vụ hệ thống %s"
+
+#: src/safety-calculator.c:536
+#, c-format
+msgid "Use the %s Session Service"
+msgstr "Dùng dịch vụ phiên %s"
+
+#: src/safety-calculator.c:540
+#, c-format
+msgid "Use the %s Service"
+msgstr "Dùng dịch vụ %s"
+
+#: src/safety-calculator.c:550
+msgid "Can see the non-portal service"
+msgstr "Có thể xem dịch vụ không qua cổng"
+
+#: src/safety-calculator.c:552
+msgid "Can talk to the non-portal service"
+msgstr "Có thể trò chuyện với dịch vụ không qua cổng"
+
+#: src/safety-calculator.c:554
+msgid "Can own the non-portal service"
+msgstr "Có thể sở hữu dịch vụ không qua cổng"
+
+#: src/safety-calculator.c:569
+msgid "Global Menu Integration"
+msgstr "Tích hợp menu toàn cục"
+
+#: src/safety-calculator.c:570
+msgid "Can display its menus in a global menu bar"
+msgstr "Có thể hiển thị menu trong thanh menu toàn cục"
+
+#: src/safety-calculator.c:575
+msgid "KDE Settings Integration"
+msgstr "Tích hợp cài đặt KDE"
+
+#: src/safety-calculator.c:576
+msgid "Can detect when KDE desktop settings change"
+msgstr "Có thể phát hiện khi cài đặt màn hình KDE thay đổi"
+
+#: src/safety-calculator.c:581
+msgid "KDE Global Settings"
+msgstr "Cài đặt toàn cục KDE"
+
+#: src/safety-calculator.c:582
+msgid "Can read KDE desktop preferences like fonts and colors"
+msgstr "Có thể đọc các tùy chọn màn hình KDE như phông chữ và màu sắc"
+
+#: src/safety-calculator.c:587
+msgid "Secret Storage Service"
+msgstr "Dịch vụ lưu trữ bí mật"
+
+#: src/safety-calculator.c:588
+msgid "Can store and retrieve its own passwords using the system keyring"
+msgstr "Có thể lưu và lấy mật khẩu của chính nó bằng vòng khóa hệ thống"
+
+#: src/safety-calculator.c:593
+msgid "Desktop Notifications Service"
+msgstr "Dịch vụ thông báo trên màn hình"
+
+#: src/safety-calculator.c:594
+msgid "Can send desktop notifications"
+msgstr "Có thể gửi thông báo trên màn hình"
+
+#: src/safety-calculator.c:600
+msgid "System Tray Integration"
+msgstr "Tích hợp khay hệ thống"
+
+#: src/safety-calculator.c:601
+msgid "Can display an icon in the system tray"
+msgstr "Có thể hiển thị biểu tượng trong khay hệ thống"
+
+#: src/safety-calculator.c:606
+msgid "KDE Connect Integration"
+msgstr "Tích hợp KDE Connect"
+
+#: src/safety-calculator.c:607
+msgid "Can interact with devices paired via KDE Connect"
+msgstr "Có thể tương tác với thiết bị đã ghép nối qua KDE Connect"
+
+#: src/shortcuts-dialog.blp:5
+msgctxt "shortcut window"
+msgid "Navigation"
+msgstr "Điều hướng"
+
+#: src/shortcuts-dialog.blp:8
+msgctxt "shortcut window"
+msgid "Open Explore Page"
+msgstr "Mở trang Khám phá"
+
+#: src/shortcuts-dialog.blp:14
+msgctxt "shortcut window"
+msgid "Open Library Page"
+msgstr "Mở trang Thư viện"
+
+#: src/shortcuts-dialog.blp:20
+msgctxt "shortcut window"
+msgid "Open Search Page"
+msgstr "Mở trang Tìm kiếm"
+
+#: src/shortcuts-dialog.blp:25
+msgctxt "shortcut window"
+msgid "Remotes"
+msgstr "Kho từ xa"
+
+#: src/shortcuts-dialog.blp:27
+msgctxt "shortcut window"
+msgid "Sync Remotes"
+msgstr "Đồng bộ kho từ xa"
+
+#: src/shortcuts-dialog.blp:46
+msgctxt "shortcut window"
+msgid "Close Window"
+msgstr "Đóng cửa sổ"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "Thoát Cửa hàng"
+
+#: src/transaction-notification.c:133
+#, c-format
+msgid "%s Installed"
+msgstr "%s đã cài đặt"
+
+#: src/transaction-notification.c:135
+msgid "The app is ready to be used"
+msgstr "Ứng dụng đã sẵn sàng để sử dụng"
+
+#: src/update-worker.c:278
+msgid "Updates Are Out of Date"
+msgstr "Bản cập nhật đã lỗi thời"
+
+#: src/update-worker.c:279
+msgid "Please check for available updates"
+msgstr "Vui lòng kiểm tra các bản cập nhật có sẵn"
+
+#: src/update-worker.c:535
+#, c-format
+msgid "%u App Updated"
+msgid_plural "%u Apps Updated"
+msgstr[0] "Đã cập nhật %u ứng dụng"
+
+#: src/update-worker.c:538
+#, c-format
+msgid "%s has been updated."
+msgstr "%s đã được cập nhật."
+
+#: src/update-worker.c:541
+#, c-format
+msgid "%s and %s have been updated."
+msgstr "%s và %s đã được cập nhật."
+
+#: src/update-worker.c:545
+#, c-format
+msgid "Includes %s, %s and %s."
+msgstr "Bao gồm %s, %s và %s."
+
+#: data/os.nodalix.Store.desktop.in:6
+msgid "App Store"
+msgstr "Cửa hàng ứng dụng"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "Tìm, cài đặt và cập nhật phần mềm trên Nodalix OS"
+
+#: data/os.nodalix.Store.desktop.in:13
+msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
+msgstr "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
+
+#: src/bz-cosmic-place-applet-dialog.vala:25
+msgid "Place Applet"
+msgstr "Đặt tiện ích"
+
+#: src/bz-cosmic-place-applet-dialog.vala:26
+msgid "Choose where to add this applet."
+msgstr "Chọn nơi thêm tiện ích này."
+
+#: src/bz-cosmic-place-applet-dialog.vala:30
+msgid "Panel"
+msgstr "Bảng điều khiển"
+
+#: src/bz-cosmic-place-applet-dialog.vala:31
+msgid "Dock"
+msgstr "Dock"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "New Year, New Workflows"
+msgstr "Năm mới, quy trình làm việc mới"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "Apps to take notes, track tasks, and make plans"
+msgstr "Ứng dụng để ghi chú, theo dõi việc cần làm và lên kế hoạch"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Staff Picks"
+msgstr "Lựa chọn của nhân viên"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Apps we love right now"
+msgstr "Những ứng dụng chúng tôi yêu thích hiện nay"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Get Creative"
+msgstr "Sáng tạo"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Essential apps for drawing, editing photos, and digital design"
+msgstr "Ứng dụng thiết yếu để vẽ, chỉnh sửa ảnh và thiết kế kỹ thuật số"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Build Native Apps"
+msgstr "Xây dựng ứng dụng gốc"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Develop apps that feel at home on your system"
+msgstr "Phát triển ứng dụng cảm thấy thoải mái trên hệ thống của bạn"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Stay in Touch"
+msgstr "Giữ liên lạc"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Essential collaboration and communication apps"
+msgstr "Ứng dụng cộng tác và giao tiếp thiết yếu"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Ready for Vacations"
+msgstr "Sẵn sàng cho kỳ nghỉ"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Maps, transit, weather, and trip planning apps"
+msgstr "Ứng dụng bản đồ, giao thông, thời tiết và lập kế hoạch chuyến đi"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Smarter Every Day"
+msgstr "Thông minh hơn mỗi ngày"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Apps to help you study, research, and write"
+msgstr "Ứng dụng giúp bạn học tập, nghiên cứu và viết"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Get Cozy"
+msgstr "Thư giãn"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Great apps for reading, watching movies, and playing games"
+msgstr "Ứng dụng tuyệt vời để đọc, xem phim và chơi game"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Web Developer Essentials"
+msgstr "Các công cụ thiết yếu cho nhà phát triển web"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Making websites is more fun with these apps"
+msgstr "Làm website thú vị hơn với các ứng dụng này"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Take Better Notes"
+msgstr "Ghi chú tốt hơn"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Find your new favorite note taking tool"
+msgstr "Tìm công cụ ghi chú mới yêu thích của bạn"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Get Focused"
+msgstr "Tập trung"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Great apps for task management"
+msgstr "Ứng dụng tuyệt vời để quản lý công việc"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Make Some Noise"
+msgstr "Tạo chút âm thanh"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Apps for creating and producing music"
+msgstr "Ứng dụng để sáng tác và sản xuất âm nhạc"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Get To Work"
+msgstr "Bắt đầu làm việc"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Essential office apps"
+msgstr "Ứng dụng văn phòng thiết yếu"
+
+#: src/bz-install-controls.vala:306
+#, c-format
+msgid "Install %s from %s"
+msgstr "Cài đặt %s từ %s"
+
+#: src/bz-install-controls.vala:306
+#, c-format
+msgid "Install %s"
+msgstr "Cài đặt %s"
+
+#: src/bz-new-permissions-dialog.vala:30
+msgid "New Permissions"
+msgstr "Quyền mới"
+
+#: src/bz-new-permissions-dialog.vala:51
+msgid "_Accept"
+msgstr "_Chấp nhận"
+
+#: src/bz-new-permissions-dialog.vala:103
+#, c-format
+msgid "New Permission for %s"
+msgid_plural "New Permissions for %s"
+msgstr[0] "Quyền mới cho %s"
+
+#: src/bz-new-permissions-dialog.vala:108
+msgid "This update requires the following additional permission"
+msgid_plural "This update requires the following additional permissions"
+msgstr[0] "Bản cập nhật này yêu cầu các quyền bổ sung sau"
+
+#: src/bz-other-sources-list.vala:57
+msgid "Beta"
+msgstr "Beta"
+
+#: src/bz-other-sources-list.vala:60
+msgid "End-Of-Life"
+msgstr "Hết vòng đời"
+
+#: src/bz-runtime-updates-entry.vala:30 src/bz-updates-card.vala:199
+#, c-format
+msgid "%u Runtime Update"
+msgid_plural "%u Runtime Updates"
+msgstr[0] "%u cập nhật môi trường chạy"
+
+#: src/bz-share-list.vala:111
+msgctxt "Project URL Type"
+msgid "Manifest"
+msgstr "Manifest"
+
+#: src/bz-updates-card.vala:159
+msgid "This update requests new permissions"
+msgstr "Bản cập nhật này yêu cầu các quyền mới"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Discover and install apps"
+msgstr "Khám phá và cài đặt ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and add-ons, particularly from Flathub."
+msgstr ""
+"Cửa hàng ứng dụng nhanh và hiện đại cho Linux, tập trung vào việc khám phá "
+"và cài đặt ứng dụng và tiện ích Flatpak, đặc biệt từ Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:16
+msgid "Queue multiple installs and keep browsing"
+msgstr "Xếp hàng nhiều lần cài đặt và tiếp tục duyệt"
+
+#: data/os.nodalix.Store.metainfo.xml.in:17
+msgid "Easily view app permissions"
+msgstr "Dễ dàng xem quyền của ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:18
+msgid "Sign in to Flathub to view and manage your favorites"
+msgstr "Đăng nhập Flathub để xem và quản lý mục yêu thích"
+
+#: data/os.nodalix.Store.metainfo.xml.in:19
+msgid "Search apps directly from GNOME Shell"
+msgstr "Tìm ứng dụng trực tiếp từ GNOME Shell"
+
+#: data/os.nodalix.Store.metainfo.xml.in:63
+msgid "App page for Exhibit"
+msgstr "Trang ứng dụng cho Exhibit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:67
+msgid "Library page"
+msgstr "Trang thư viện"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "Exhibit app page"
+msgstr "Trang ứng dụng Exhibit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Cửa hàng ứng dụng mới cho Linux, tập trung vào việc khám phá và cài đặt ứng "
+"dụng và tiện ích từ các kho Flatpak từ xa, đặc biệt là Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "Khám phá và quản lý ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"Cửa hàng ứng dụng nhanh và hiện đại cho Linux, tập trung vào việc khám phá "
+"và cài đặt ứng dụng và tiện ích Flatpak, đặc biệt từ Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>Tính năng mới</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "Đã thêm mục \"Ứng dụng tương tự\""
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>Sửa lỗi</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr "Đã sửa lỗi sập khi mở cửa sổ thứ hai khi đã đăng nhập"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "Chỉ bắt đầu ở mục Được tuyển chọn nếu mục đó không trống"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr "Đã ngăn băng chiếu thay đổi bố cục khi ảnh chụp màn hình đang tải"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "Cảm ơn bạn đã đọc, chúc bạn một ngày tốt lành!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "Đã thêm ba tab mới vào mục \"Chúng tôi ❤️ Trò chơi\""
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "Liên kết ứng dụng giờ có thể trải dài hai cột"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "Đã cải thiện thời gian khởi động ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "Đã cải thiện hoạt ảnh mở trình xem ảnh"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "Đã thực hiện nhiều cải tiến về khả năng truy cập"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr "Đã sửa lỗi trang ứng dụng đôi khi không cập nhật khi đang làm mới bận"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>Bản bảo trì</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "Thêm bộ lọc tìm kiếm trên di động"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr "Sửa lỗi lấy kích thước thư mục dữ liệu người dùng liên tục không dừng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "Thêm danh mục con Mạng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "Xóa thủ thuật SEO trong danh sách thẻ"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "Làm lại một số thành phần giao diện"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"Bản sửa lỗi nhanh cho sự cố cập nhật không hiển thị. Cũng thêm nút hủy trên "
+"ô ứng dụng ở trang tìm kiếm."
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>Sửa lỗi khác</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr "Sửa lỗi đồ họa SVG trên trang Flathub được vẽ bằng màu đặc"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr "Tắt biểu đồ lỗi cho các ứng dụng Flathub rất mới"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr "Thêm cách khắc phục cho việc KRunner gửi ID ứng dụng bị lỗi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "Thêm hỗ trợ cài đặt gói (.flatpak)"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "Chỉ báo tiến trình mới"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr "Khả năng xem và xóa bộ nhớ đệm ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>Sửa</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr ""
+"Sửa lỗi ô ngữ cảnh tải xuống không hiển thị nhãn cho ứng dụng không phải từ "
+"Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "Giảm sử dụng RAM khi không có cửa sổ nào mở"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr "Sửa lỗi cửa sổ có thể mở với kích thước sai khi giao dịch đang chạy"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "Nhiều lỗi khác đã được sửa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "Thêm hỗ trợ xem trước tệp metainfo"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr "Hiển thị tổng số ứng dụng đã cài đặt trong chế độ xem thư viện"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr ""
+"Cho phép điều chỉnh kích thước biểu tượng của nhà cung cấp tìm kiếm trên máy "
+"tính đã xuất"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr "Sửa lỗi biểu đồ dòng thời gian tải xuống được vẽ lại quá nhiều"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr "Sửa lỗi các nhịp của widget hoạt hình không đồng bộ với fps"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr "Sửa hoạt ảnh tiến trình cho các sọc cờ pride dọc"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "Làm lại hộp thoại tiện ích bổ sung"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "Thêm gradient bên dưới dòng thời gian tải xuống"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "Thêm nút bộ lọc trên trang tìm kiếm"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr "Thêm nút hiển thị EULA cho một số ứng dụng độc quyền"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr "Tên của nhà phát triển đã xác minh giờ là liên kết có thể nhấp"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "Sửa màu thẻ cập nhật"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "Biểu ngữ cập nhật giờ theo màu nhấn"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>Thay đổi</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "Cập nhật lên môi trường chạy GNOME 50"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "Buộc dùng chủ đề biểu tượng Adwaita để đảm bảo nhất quán"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr "Thêm hỗ trợ liên kết có thể nhấp trong mô tả ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr ""
+"Thêm bộ nhớ đệm lưu giữ có thời hạn cho kết cấu không đồng bộ, giúp giảm "
+"nhấp nháy hình ảnh"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr ""
+"Thêm khả năng sắp xếp ứng dụng đã cài đặt theo kích thước trong chế độ xem "
+"thư viện"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "Sửa bóng kép xung quanh thẻ cập nhật"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr "Sửa nút tiến trình chung hiển thị viền tiêu điểm khi không nhìn thấy"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr "Sửa tổng dung lượng hiển thị không đúng trong các tác vụ cập nhật"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr "Sửa giao diện trống khi Flathub chưa đồng bộ xong"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "Cảm ơn bạn đã đọc và chúc bạn một ngày tốt lành!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr ""
+"Bản phát hành này có nhiều cải tiến kỹ thuật. Nhật ký thay đổi này phản ánh "
+"khoảng 2 tuần công việc."
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "Tôn trọng cài đặt kiểm soát của phụ huynh trên hệ thống"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr ""
+"Thu hồi các luồng tải xuống khi tất cả cửa sổ đã đóng, giảm tổng mức sử dụng "
+"bộ nhớ"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "Thêm phím tắt gợi nhớ vào chế độ xem đầy đủ ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "Nhiều cập nhật bản dịch ngôn ngữ"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr "Sửa trang thư viện bị lỗi khi mô hình ứng dụng đã cài đặt trống"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr "Sửa lỗi ép kiểu số nguyên khiến RetroDeck hiển thị là 18,4 exabyte"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr "Các trang danh mục \"tất cả ứng dụng\" tuân theo bộ lọc toàn cục"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "Sửa một số vấn đề ngắt dòng văn bản"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr ""
+"Bản phát hành này sửa một số lỗi và cải thiện đáng kể chức năng tìm kiếm."
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"Nếu bạn bỏ lỡ bản phát hành trước: trong 0.7.9, chúng tôi cũng đã thêm khả "
+"năng hủy giao dịch trong chế độ xem thư viện, băng chiếu ảnh chụp màn hình "
+"hoàn toàn mới, nút gợi ý tìm kiếm và thông tin dung lượng môi trường chạy "
+"của ứng dụng. Bạn cũng có thể bỏ qua hộp thoại xác nhận bằng cách giữ Shift "
+"khi bắt đầu một giao dịch."
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "Cảm ơn bạn đã đọc!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**Tính năng mới**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "Nhãn gợi ý tìm kiếm"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "Giao dịch **hủy cài đặt**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "Bỏ qua hộp thoại bằng cách nhấn Shift"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr "Thông tin dung lượng môi trường chạy cho trang ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**Đã cập nhật**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "Hộp thoại \"Có gì mới\" được thiết kế lại"
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr "Cải thiện kết quả tìm kiếm bằng cách dùng xếp hạng Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "Cải thiện băng chiếu ảnh chụp màn hình"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"Bản phát hành này cho phép bạn xem và xóa các ứng dụng đã cài đặt theo phạm "
+"vi người dùng khỏi trang thư viện trong phiên bản Flatpak của ứng dụng. Việc "
+"cài đặt từ kho từ xa của người dùng chưa được hỗ trợ."
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "Bản phát hành này có các cải tiến sau:"
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr "Gộp thanh tác vụ và trang cài đặt vào trang thư viện"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr ""
+"Thêm số phiên bản đã cài đặt của mỗi ứng dụng vào trang thư viện và trang "
+"ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "Thêm hộp thoại quyên góp"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr "Sửa phát hiện EOL của tiện ích bổ sung và môi trường chạy bị lỗi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "Thêm khóa `enable-bulk-install` vào các mục được tuyển chọn"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr "Thêm chuỗi danh sách `override-eol-markings` vào cấu hình chính"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "Cải thiện hộp thoại ngữ cảnh"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "Sửa thanh dữ liệu còn sót hiển thị quá sớm"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "Thêm nút xoay cho cờ"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "Cải thiện chú thích công cụ thống kê tải xuống"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "Thêm hỗ trợ đọc gói flatpak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr "Sửa đầu ra nghiêm trọng đôi khi xuất hiện trong giao dịch"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr "Sửa cửa sổ lỗi không hiện được trong thanh bên giao dịch"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "Bản sửa lỗi nhỏ"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr "Sửa lỗi trang đã cài đặt trống khi mở cửa sổ thứ hai"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "Sửa hiện tượng nhấp nháy ảnh chụp màn hình trong kết quả tìm kiếm"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr "Sửa lỗi cờ pride đôi khi không hiển thị với một số ngôn ngữ"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "Thêm \"Cài đặt tất cả\" vào trang yêu thích"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "Đưa dữ liệu người dùng vào thùng rác thay vì xóa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "Tinh chỉnh hộp thoại quyền"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr "Sửa lỗi bộ lọc EOL không hoạt động"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "Thêm bộ lọc văn bản vào trang đã cài đặt"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr ""
+"Thêm ánh xạ bản dịch tùy chọn cho các thuộc tính chuỗi trong cấu hình YAML"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "Ẩn ứng dụng EOL theo mặc định"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "Nhiều sửa lỗi và cải tiến nhỏ khác"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr ""
+"Bản phát hành nhỏ này đảm bảo biểu tượng mới được hiển thị đúng trên KDE "
+"Plasma."
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "Biểu tượng gian hàng chợ mới"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "Gỡ bỏ kiểu Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "Thêm phiên bản ngang của cờ pride"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr "Có thể chọn văn bản trong mô tả ứng dụng qua ranh giới đoạn"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr "Hỗ trợ neo và bí danh YAML khi phân tích cấu hình"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr ""
+"Giảm mạnh việc ghi bộ nhớ đệm đĩa theo thời gian bằng cách bỏ qua mục không "
+"đổi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "Hiển thị trạng thái nền trong cửa sổ bật lên"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "Thêm hệ thống quyền ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "Khôi phục URL phát hành"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr "Sửa hành động đồng bộ kho từ xa trong hộp thoại phím tắt"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "Sửa giật hình trong hoạt ảnh sao chổi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "Hỗ trợ tài khoản Flathub với khả năng quản lý dấu trang"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr ""
+"Dấu trang Flathub thay thế số sao; bạn có thể thêm hoặc gỡ dấu trang từ "
+"trang ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "Tùy chọn \"Chỉ hiển thị đã xác minh\""
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "Trang danh mục đầy đủ cho hầu hết các danh mục"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr ""
+"Danh mục \"Adwaita\" hoặc \"KDE\" hiển thị tùy theo môi trường máy tính"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr "Cập nhật chỉ báo đã cài đặt cho ô ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "3 tùy chọn cờ mới"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr ""
+"Đã sửa nhà cung cấp tìm kiếm GNOME để hiển thị trang ứng dụng thay vì tìm "
+"kiếm"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr "Đã sửa lỗi URI flatpakref không mở được khi ứng dụng không chạy nền"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr ""
+"Đã sửa lỗi một số ứng dụng độc quyền bị đánh dấu là \"Giấy phép đặc biệt\""
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr "Đã sửa lỗi biểu đồ không hoạt động khi dùng cảm ứng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr ""
+"Một bản phát hành nhanh khác để khôi phục sắp xếp theo thứ tự chữ cái trên "
+"trang đã cài đặt"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr ""
+"Bản phát hành nhanh để cho phép làm mới thủ công khi Flathub không ổn định"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr ""
+"Sửa lỗi ghi đĩa thường xuyên; đặt tần suất làm mới thành 1 ngày thay vì 1 giờ"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr "Thêm tùy chọn \"Xóa dữ liệu người dùng\" khi gỡ cài đặt ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr ""
+"Làm lại việc tải để nhanh hơn đáng kể sau lần khởi động đầu tiên nhờ tải "
+"không đồng bộ"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "Một mục trò chơi trên trang Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr "Cải thiện giao diện trên di động, đặc biệt là trang ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr "Huy hiệu xác minh bên cạnh hầu hết các nơi hiển thị ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr ""
+"Cửa sổ bật lên giải thích ý nghĩa của việc được xác minh và không được xác "
+"minh"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr ""
+"Trang \"ứng dụng khác của\" dành cho khi nhà phát triển có hơn 6 ứng dụng"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr "Thẻ hiển thị các ứng dụng khác có cùng thẻ khi được nhấn"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "Hộp thoại xếp hạng độ tuổi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "Đã chuyển bộ lọc tìm kiếm thành bộ lọc nội dung toàn cục"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "5 cờ pride mới"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "Giữ phần tóm tắt ngắn hơn, từ 10 đến 35 ký tự"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "Không có mô tả"
+
+#: src/bz-addon-tile.c:168 src/bz-favorites-tile.c:155
+msgctxt "Install Controls"
+msgid "Uninstall"
+msgstr "Gỡ cài đặt"
+
+#: src/bz-addon-tile.c:170 src/bz-bundle-install-dialog.blp:148
+#: src/bz-bundle-install-dialog.blp:162 src/bz-favorites-tile.c:157
+#: src/bz-install-controls.blp:49
+msgctxt "Install Controls"
+msgid "Install"
+msgstr "Cài đặt"
+
+#: src/bz-addons-dialog.blp:7
+msgid "Add-on"
+msgstr "Tiện ích bổ sung"
+
+#: src/bz-addons-dialog.blp:15 src/bz-addons-dialog.blp:22
+#: src/bz-addons-dialog.blp:71 src/bz-installed-tile.blp:93
+msgid "Manage Add-Ons"
+msgstr "Quản lý tiện ích bổ sung"
+
+#: src/bz-addons-dialog.blp:81
+msgid "No Add-Ons Visible"
+msgstr "Không có tiện ích bổ sung nào hiển thị"
+
+#: src/bz-addons-dialog.blp:82
+msgid ""
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
+msgstr ""
+"Tùy chọn bộ lọc hiện tại đang ẩn mọi tiện ích bổ sung đã biết. Hãy thử điều "
+"chỉnh chúng."
+
+#: src/bz-addons-dialog.blp:89
+msgid "Add-on Page"
+msgstr "Trang tiện ích bổ sung"
+
+#: src/bz-addons-dialog.blp:221 src/bz-full-view.blp:405
+msgid "Downloads/Month"
+msgstr "Lượt tải/tháng"
+
+#: src/bz-addons-dialog.blp:261
+msgid ""
+"This add-on uses a runtime that no longer receives updates or security "
+"fixes. It may become unsafe to use."
+msgstr ""
+"Tiện ích bổ sung này dùng một môi trường chạy không còn nhận cập nhật hay "
+"bản vá bảo mật. Việc sử dụng có thể không an toàn."
+
+#: src/bz-addons-dialog.blp:344 src/bz-full-view.blp:599
+msgid "Other Sources"
+msgstr "Nguồn khác"
+
+#: src/bz-addons-dialog.c:332
+#, c-format
+msgid "Add-on for %s"
+msgstr "Tiện ích bổ sung cho %s"
+
+#: src/bz-addons-dialog.c:396
+msgid "Download Stats"
+msgstr "Thống kê tải xuống"
+
+#: src/bz-app-permissions.c:175
+#, c-format
+msgid "System folder %s"
+msgstr "Thư mục hệ thống %s"
+
+#: src/bz-app-permissions.c:177
+#, c-format
+msgid "Home subfolder %s"
+msgstr "Thư mục con trong thư mục chính %s"
+
+#: src/bz-app-permissions.c:179
+msgid "Host system folders"
+msgstr "Thư mục hệ thống của máy chủ"
+
+#: src/bz-app-permissions.c:181
+msgid "Host system configuration from /etc"
+msgstr "Cấu hình hệ thống máy chủ từ /etc"
+
+#: src/bz-app-permissions.c:184
+#, c-format
+msgid "Desktop subfolder %s"
+msgstr "Thư mục con trên màn hình %s"
+
+#: src/bz-app-permissions.c:185
+msgid "Desktop folder"
+msgstr "Thư mục màn hình"
+
+#: src/bz-app-permissions.c:188
+#, c-format
+msgid "Documents subfolder %s"
+msgstr "Thư mục con Tài liệu %s"
+
+#: src/bz-app-permissions.c:189
+msgid "Documents folder"
+msgstr "Thư mục Tài liệu"
+
+#: src/bz-app-permissions.c:192
+#, c-format
+msgid "Music subfolder %s"
+msgstr "Thư mục con Âm nhạc %s"
+
+#: src/bz-app-permissions.c:193
+msgid "Music folder"
+msgstr "Thư mục Âm nhạc"
+
+#: src/bz-app-permissions.c:196
+#, c-format
+msgid "Pictures subfolder %s"
+msgstr "Thư mục con Hình ảnh %s"
+
+#: src/bz-app-permissions.c:197
+msgid "Pictures folder"
+msgstr "Thư mục Hình ảnh"
+
+#: src/bz-app-permissions.c:200
+#, c-format
+msgid "Public Share subfolder %s"
+msgstr "Thư mục con Chia sẻ công cộng %s"
+
+#: src/bz-app-permissions.c:201
+msgid "Public Share folder"
+msgstr "Thư mục Chia sẻ công cộng"
+
+#: src/bz-app-permissions.c:204
+#, c-format
+msgid "Videos subfolder %s"
+msgstr "Thư mục con Video %s"
+
+#: src/bz-app-permissions.c:205
+msgid "Videos folder"
+msgstr "Thư mục Video"
+
+#: src/bz-app-permissions.c:208
+#, c-format
+msgid "Templates subfolder %s"
+msgstr "Thư mục con Mẫu %s"
+
+#: src/bz-app-permissions.c:209
+msgid "Templates folder"
+msgstr "Thư mục Mẫu"
+
+#: src/bz-app-permissions.c:212
+#, c-format
+msgid "User cache subfolder %s"
+msgstr "Thư mục con bộ nhớ đệm người dùng %s"
+
+#: src/bz-app-permissions.c:213
+msgid "User cache folder"
+msgstr "Thư mục bộ nhớ đệm người dùng"
+
+#: src/bz-app-permissions.c:216
+#, c-format
+msgid "User configuration subfolder %s"
+msgstr "Thư mục con cấu hình người dùng %s"
+
+#: src/bz-app-permissions.c:217
+msgid "User configuration folder"
+msgstr "Thư mục cấu hình người dùng"
+
+#: src/bz-app-permissions.c:220
+#, c-format
+msgid "User data subfolder %s"
+msgstr "Thư mục con dữ liệu người dùng %s"
+
+#: src/bz-app-permissions.c:221
+msgid "User data folder"
+msgstr "Thư mục dữ liệu người dùng"
+
+#: src/bz-app-permissions.c:224
+#, c-format
+msgid "User runtime subfolder %s"
+msgstr "Thư mục con thời gian chạy người dùng %s"
+
+#: src/bz-app-permissions.c:225
+msgid "User runtime folder"
+msgstr "Thư mục thời gian chạy người dùng"
+
+#: src/bz-app-permissions.c:227
+#, c-format
+msgid "Filesystem access to %s"
+msgstr "Quyền truy cập hệ thống tệp đến %s"
+
+#: src/bz-app-permissions.c:229
+msgid "Unknown filesystem path"
+msgstr "Đường dẫn hệ thống tệp không xác định"
+
+#: src/bz-app-size-dialog.blp:40 src/bz-app-size-dialog.blp:99
+msgid "Installed Size"
+msgstr "Dung lượng đã cài đặt"
+
+#: src/bz-app-size-dialog.blp:72
+msgid "Amount to download from the internet"
+msgstr "Dung lượng cần tải từ internet"
+
+#: src/bz-app-size-dialog.blp:100
+msgid "Size on Disk"
+msgstr "Dung lượng trên đĩa"
+
+#: src/bz-app-size-dialog.blp:202
+msgid "Open user data folder"
+msgstr "Mở thư mục dữ liệu người dùng"
+
+#: src/bz-app-size-dialog.blp:212
+msgid "Your User Data"
+msgstr "Dữ liệu người dùng của bạn"
+
+#: src/bz-app-size-dialog.blp:213
+msgid "Caches, settings, and other app data"
+msgstr "Bộ nhớ đệm, cài đặt và dữ liệu ứng dụng khác"
+
+#: src/bz-app-size-dialog.blp:233
+msgid "Cache"
+msgstr "Bộ nhớ đệm"
+
+#: src/bz-app-size-dialog.blp:234
+msgid "Temporary cached data"
+msgstr "Dữ liệu bộ nhớ đệm tạm thời"
+
+#: src/bz-app-size-dialog.blp:246
+msgid "Clear Cache"
+msgstr "Xóa bộ nhớ đệm"
+
+#: src/bz-app-size-dialog.c:99
+msgid "Installed Runtime Size"
+msgstr "Dung lượng môi trường chạy đã cài đặt"
+
+#: src/bz-app-size-dialog.c:99
+msgid "Runtime Download Size"
+msgstr "Dung lượng tải môi trường chạy"
+
+#: src/bz-app-size-dialog.c:195 src/bz-app-size-dialog.c:208
+msgid "Storage"
+msgstr "Bộ nhớ"
+
+#: src/bz-app-tile.blp:55 src/bz-developer-badge.c:98
+#: src/bz-rich-app-tile.blp:106 src/bz-rich-app-tile.c:441
+msgid "Verified"
+msgstr "Đã xác minh"
+
+#: src/bz-application.c:814
+msgid "Special Thanks"
+msgstr "Cảm ơn đặc biệt"
+
+#: src/bz-application.c:884
+msgid "Logged Out Successfully!"
+msgstr "Đã đăng xuất thành công!"
+
+#: src/bz-application.c:1055
+msgid "Performing setup…"
+msgstr "Đang thiết lập…"
+
+#: src/bz-application.c:1097
+msgid "Set Up Flathub?"
+msgstr "Thiết lập Flathub?"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"Flathub chưa được thiết lập trên hệ thống này. Bạn sẽ không thể duyệt và cài "
+"đặt ứng dụng trong Cửa hàng khi nó không khả dụng.\n"
+"\n"
+"Bạn vẫn có thể dùng Cửa hàng để duyệt và gỡ các ứng dụng đã cài đặt."
+
+#: src/bz-application.c:1728
+msgid "A backend error occurred"
+msgstr "Đã xảy ra lỗi phụ trợ"
+
+#: src/bz-application.c:1935 src/bz-application.c:4344
+msgid "Refreshing…"
+msgstr "Đang làm mới…"
+
+#: src/bz-application.c:2096
+#, c-format
+msgid "Loading %d apps…"
+msgstr "Đang tải %d ứng dụng…"
+
+#: src/bz-application.c:2157 src/bz-application.c:2234
+msgid "Failed to open file"
+msgstr "Không mở được tệp"
+
+#: src/bz-application.c:2248
+msgid "Failed to load metainfo"
+msgstr "Không tải được metainfo"
+
+#: src/bz-application.c:2374
+msgid "An initialization error occurred"
+msgstr "Đã xảy ra lỗi khởi tạo"
+
+#: src/bz-application.c:2782
+msgid "Checking for updates…"
+msgstr "Đang kiểm tra cập nhật…"
+
+#: src/bz-application.c:2897
+msgid "Failed to check for updates"
+msgstr "Không kiểm tra được cập nhật"
+
+#: src/bz-application.c:4117
+msgid "Could not find app"
+msgstr "Không tìm thấy ứng dụng"
+
+#: src/bz-application.c:4339
+#, c-format
+msgid "Loading %d app…"
+msgid_plural "Loading %d apps…"
+msgstr[0] "Đang tải %d ứng dụng…"
+
+#: src/bz-application.c:4346
+msgid "Writing to cache…"
+msgstr "Đang ghi vào bộ nhớ đệm…"
+
+#: src/bz-apps-page.c:214
+#, c-format
+msgid "All \"%s\""
+msgstr "Tất cả “%s”"
+
+#: src/bz-article.blp:86
+msgid "Failed to Load Article"
+msgstr "Không tải được bài viết"
+
+#: src/bz-bulk-install-dialog.c:88
+msgid "All apps are already installed"
+msgstr "Tất cả ứng dụng đã được cài đặt"
+
+#: src/bz-bulk-install-dialog.c:90
+msgid "_OK"
+msgstr "_OK"
+
+#: src/bz-bulk-install-dialog.c:106
+#, c-format
+msgid "Install %u App?"
+msgid_plural "Install %u Apps?"
+msgstr[0] "Cài đặt %u ứng dụng?"
+
+#: src/bz-bulk-install-dialog.c:114
+msgid ""
+"The following will be installed. Additional shared components may also be "
+"installed"
+msgstr ""
+"Các mục sau sẽ được cài đặt. Cũng có thể cài thêm các thành phần dùng chung "
+"khác."
+
+#: src/bz-bulk-install-dialog.c:115
+#, c-format
+msgid "%d addons will be installed."
+msgstr "Sẽ cài đặt %d tiện ích bổ sung."
+
+#: src/bz-bulk-install-dialog.c:116
+msgid "Additionally, addons will be installed."
+msgstr "Ngoài ra, các tiện ích bổ sung cũng sẽ được cài đặt."
+
+#: src/bz-bulk-install-dialog.c:117 src/bz-transaction-dialog.c:199
+#: src/bz-transaction-dialog.c:244
+msgid "_Cancel"
+msgstr "_Hủy"
+
+#: src/bz-bulk-install-dialog.c:118
+msgid "_Install All"
+msgstr "_Cài đặt tất cả"
+
+#: src/bz-bundle-install-dialog.blp:20 src/bz-bundle-install-dialog.blp:26
+msgid "Bundle Installation"
+msgstr "Cài đặt gói"
+
+#: src/bz-bundle-install-dialog.blp:198
+msgid "Additional dependencies may take extra space"
+msgstr "Các phụ thuộc bổ sung có thể chiếm thêm dung lượng"
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"Cài đặt ứng dụng này có thể cần thêm một nguồn phần mềm mới. Các ứng dụng "
+"khác từ nguồn này sẽ xuất hiện trong Cửa hàng.\n"
+"\n"
+"Chỉ thêm nguồn này nếu bạn chắc chắn tin cậy nó."
+
+#: src/bz-bundle-install-dialog.blp:414
+msgid "Successfully Installed!"
+msgstr "Cài đặt thành công!"
+
+#: src/bz-bundle-install-dialog.blp:450 src/bz-bundle-install-dialog.blp:536
+msgid "Show App Details"
+msgstr "Hiển thị chi tiết ứng dụng"
+
+#: src/bz-bundle-install-dialog.blp:501
+msgid "Already Installed"
+msgstr "Đã cài đặt"
+
+#: src/bz-bundle-install-dialog.blp:548
+msgid "Installation Failed"
+msgstr "Cài đặt không thành công"
+
+#: src/bz-bundle-install-dialog.c:166
+msgid "Unknown install size"
+msgstr "Không rõ dung lượng cài đặt"
+
+#: src/bz-bundle-install-dialog.c:169
+#, c-format
+msgid "About %s to install"
+msgstr "Khoảng %s để cài đặt"
+
+#: src/bz-bundle-install-dialog.c:212
+msgid "No special permissions"
+msgstr "Không có quyền đặc biệt"
+
+#: src/bz-curated-view.blp:29
+msgid ""
+"There is no curation information provided on this system. You can still "
+"browse apps on Flathub"
+msgstr ""
+"Hệ thống này không cung cấp thông tin tuyển chọn. Bạn vẫn có thể duyệt ứng "
+"dụng trên Flathub"
+
+#: src/bz-developer-badge.c:94 src/bz-developer-badge.c:98
+msgid "Not Verified"
+msgstr "Chưa xác minh"
+
+#: src/bz-developer-badge.c:253
+#, c-format
+msgid ""
+"The ownership of the %1$s app ID has been verified by <b>%2$s</b> on "
+"<b>%3$s</b>."
+msgstr ""
+"Quyền sở hữu ID ứng dụng %1$s đã được <b>%2$s</b> xác minh vào <b>%3$s</b>."
+
+#: src/bz-developer-badge.c:260
+#, c-format
+msgid "The ownership of the %1$s app ID has been verified using %2$s."
+msgstr "Quyền sở hữu ID ứng dụng %1$s đã được xác minh bằng %2$s."
+
+#: src/bz-entry-group-util.c:76
+msgid ""
+"You have multiple versions of this app installed. Which one would you like "
+"to proceed with?"
+msgstr ""
+"Bạn đã cài đặt nhiều phiên bản của ứng dụng này. Bạn muốn tiếp tục với phiên "
+"bản nào?"
+
+#: src/bz-favorite-button.blp:13
+msgid "Favorite Count"
+msgstr "Số lượt yêu thích"
+
+#: src/bz-favorite-button.c:391
+msgid "Failed to update favorite"
+msgstr "Không cập nhật được mục yêu thích"
+
+#: src/bz-favorite-button.c:438
+msgid "Log in with Flathub to manage favorites"
+msgstr "Đăng nhập Flathub để quản lý mục yêu thích"
+
+#: src/bz-favorite-button.c:444
+msgid "Log In"
+msgstr "Đăng nhập"
+
+#: src/bz-favorites-page.blp:16 src/bz-section-view.blp:87
+msgid "Install All"
+msgstr "Cài đặt tất cả"
+
+#: src/bz-favorites-page.blp:46
+msgid "No Favorites"
+msgstr "Chưa có mục yêu thích"
+
+#: src/bz-favorites-page.blp:47
+msgid "Applications you mark as favorite will appear here"
+msgstr "Ứng dụng bạn đánh dấu yêu thích sẽ xuất hiện ở đây"
+
+#: src/bz-favorites-tile.blp:57
+msgid "Support This Application"
+msgstr "Hỗ trợ ứng dụng này"
+
+#: src/bz-favorites-tile.blp:104
+msgid "Remove From Favorites"
+msgstr "Xóa khỏi mục yêu thích"
+
+#: src/bz-favorites-tile.c:353
+msgid "Failed to remove favorite"
+msgstr "Không xóa được mục yêu thích"
+
+#: src/bz-flathub-category.c:96
+msgid "Midi"
+msgstr "Midi"
+
+#: src/bz-flathub-category.c:97
+msgid "Mixer"
+msgstr "Bộ trộn"
+
+#: src/bz-flathub-category.c:99
+msgid "Player"
+msgstr "Trình phát"
+
+#: src/bz-flathub-category.c:100
+msgid "Recorder"
+msgstr "Trình ghi"
+
+#: src/bz-flathub-category.c:101
+msgid "Sequencer"
+msgstr "Bộ tuần tự"
+
+#: src/bz-flathub-category.c:102
+msgid "Tuner"
+msgstr "Bộ điều chỉnh"
+
+#: src/bz-flathub-category.c:103
+msgid "TV"
+msgstr "TV"
+
+#: src/bz-flathub-category.c:108
+msgid "Emulation"
+msgstr "Giả lập"
+
+#: src/bz-flathub-category.c:110
+msgid "Adventure"
+msgstr "Phiêu lưu"
+
+#: src/bz-flathub-category.c:111
+msgid "Arcade"
+msgstr "Arcade"
+
+#: src/bz-flathub-category.c:114
+msgid "Card"
+msgstr "Bài"
+
+#: src/bz-flathub-category.c:115
+msgid "Kids"
+msgstr "Trẻ em"
+
+#: src/bz-flathub-category.c:116
+msgid "Logic"
+msgstr "Logic"
+
+#: src/bz-flathub-category.c:117
+msgid "Role Playing"
+msgstr "Nhập vai"
+
+#: src/bz-flathub-category.c:118
+msgid "Shooter"
+msgstr "Bắn súng"
+
+#: src/bz-flathub-category.c:121
+msgid "Strategy"
+msgstr "Chiến thuật"
+
+#: src/bz-flathub-category.c:126
+msgid "Browsers"
+msgstr "Trình duyệt"
+
+#: src/bz-flathub-category.c:127
+msgid "Chat"
+msgstr "Trò chuyện"
+
+#: src/bz-flathub-category.c:129
+msgid "File Sharing"
+msgstr "Chia sẻ tệp"
+
+#: src/bz-flathub-category.c:149
+msgid "Adwaita"
+msgstr "Adwaita"
+
+#: src/bz-flathub-category.c:149
+msgid "More Adwaita"
+msgstr "Thêm Adwaita"
+
+#: src/bz-flathub-category.c:150
+msgid "KDE Apps"
+msgstr "Ứng dụng KDE"
+
+#: src/bz-flathub-category.c:150
+msgid "More KDE Apps"
+msgstr "Thêm ứng dụng KDE"
+
+#: src/bz-flathub-category.c:151
+msgid "Made for COSMIC™"
+msgstr "Dành cho COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "For COSMIC™"
+msgstr "Cho COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "More COSMIC Apps"
+msgstr "Thêm ứng dụng COSMIC"
+
+#: src/bz-flathub-category.c:152 src/bz-flathub-page.blp:416
+msgid "Games"
+msgstr "Trò chơi"
+
+#: src/bz-flathub-category.c:153 src/bz-flathub-page.blp:422
+msgid "Emulators"
+msgstr "Trình giả lập"
+
+#: src/bz-flathub-category.c:153
+msgid "More Emulators"
+msgstr "Thêm trình giả lập"
+
+#: src/bz-flathub-category.c:154 src/bz-flathub-page.blp:428
+msgid "Launchers"
+msgstr "Trình khởi chạy"
+
+#: src/bz-flathub-category.c:154
+msgid "More Game Launchers"
+msgstr "Thêm trình khởi chạy trò chơi"
+
+#: src/bz-flathub-category.c:155
+msgid "Game Tools"
+msgstr "Công cụ trò chơi"
+
+#: src/bz-flathub-category.c:155
+msgid "More Game Tools"
+msgstr "Thêm công cụ trò chơi"
+
+#: src/bz-flathub-page.blp:32
+msgid "Can't Reach Flathub"
+msgstr "Không kết nối được Flathub"
+
+#: src/bz-flathub-page.blp:33
+msgid "You can still manage and search for apps."
+msgstr "Bạn vẫn có thể quản lý và tìm kiếm ứng dụng."
+
+#: src/bz-flathub-page.blp:50
+msgid "Reconnect"
+msgstr "Kết nối lại"
+
+#: src/bz-flathub-page.blp:378
+msgid "We​ ♥​ Games"
+msgstr "Chúng tôi ♥ Trò chơi"
+
+#: src/bz-full-view.blp:94
+msgid ""
+"This is a local preview, some details may differ from the published listing"
+msgstr ""
+"Đây là bản xem trước cục bộ, một số chi tiết có thể khác với trang đã xuất "
+"bản"
+
+#: src/bz-full-view.blp:97
+msgid "Preview Store Appearance"
+msgstr "Xem trước giao diện Cửa hàng"
+
+#: src/bz-full-view.blp:223
+msgid "_Support"
+msgstr "_Hỗ trợ"
+
+#: src/bz-full-view.blp:530
+msgid "Trash Data"
+msgstr "Dữ liệu thùng rác"
+
+#: src/bz-full-view.blp:627
+msgid "Add-ons"
+msgstr "Tiện ích bổ sung"
+
+#: src/bz-full-view.blp:662
+msgid "More Add-Ons"
+msgstr "Thêm tiện ích bổ sung"
+
+#: src/bz-full-view.blp:704
+msgid "Similar Apps"
+msgstr "Ứng dụng tương tự"
+
+#: src/bz-full-view.c:197
+msgid ""
+"This app has a FLOSS license, meaning the source code can be audited for "
+"safety."
+msgstr ""
+"Ứng dụng này có giấy phép FLOSS, nghĩa là mã nguồn có thể được kiểm tra về "
+"độ an toàn."
+
+#: src/bz-full-view.c:198
+msgid ""
+"This app has a proprietary license, meaning the source code is developed "
+"privately and cannot be audited by an independent third party."
+msgstr ""
+"Ứng dụng này có giấy phép độc quyền, nghĩa là mã nguồn được phát triển riêng "
+"và không thể được bên thứ ba độc lập kiểm tra."
+
+#: src/bz-full-view.c:205
+msgid "Other Apps From This Developer"
+msgstr "Ứng dụng khác từ nhà phát triển này"
+
+#: src/bz-full-view.c:206
+#, c-format
+msgid "Other Apps From %s"
+msgstr "Ứng dụng khác từ %s"
+
+#: src/bz-full-view.c:221
+#, c-format
+msgid "%s is not installed, but it still has <b>%s</b> of data present."
+msgstr "%s chưa được cài đặt, nhưng vẫn còn <b>%s</b> dữ liệu."
+
+#: src/bz-full-view.c:303
+#, c-format
+msgid "Apps by %s"
+msgstr "Ứng dụng của %s"
+
+#: src/bz-full-view.c:305
+msgid "Apps by This Developer"
+msgstr "Ứng dụng của nhà phát triển này"
+
+#: src/bz-full-view.c:462 src/bz-user-data-tile.c:160
+msgid "Failed to Remove User Data"
+msgstr "Không xóa được dữ liệu người dùng"
+
+#: src/bz-install-controls.blp:57
+msgctxt "Install Controls"
+msgid "Cancel"
+msgstr "Hủy"
+
+#: src/bz-install-controls.blp:65
+msgctxt "Install Controls"
+msgid "Cancelling"
+msgstr "Đang hủy"
+
+#: src/bz-install-controls.blp:94
+msgid "_Open"
+msgstr "_Mở"
+
+#: src/bz-install-controls.blp:117 src/bz-transaction-dialog.c:200
+msgid "_Remove"
+msgstr "_Xóa"
+
+#: src/bz-installed-tile.blp:77
+msgid "Donate"
+msgstr "Quyên góp"
+
+#: src/bz-library-page.blp:17
+msgid "Search installed apps"
+msgstr "Tìm ứng dụng đã cài đặt"
+
+#: src/bz-library-page.blp:32
+msgid "No Apps Found"
+msgstr "Không tìm thấy ứng dụng"
+
+#: src/bz-library-page.blp:49
+msgid "Search Store Instead"
+msgstr "Tìm trong Cửa hàng"
+
+#: src/bz-library-page.blp:86
+msgid "Pending Updates"
+msgstr "Cập nhật đang chờ"
+
+#: src/bz-library-page.blp:156
+msgid "Recently Uninstalled"
+msgstr "Vừa gỡ cài đặt"
+
+#: src/bz-library-page.blp:207
+msgid "Clear Finished Tasks"
+msgstr "Xóa các tác vụ đã xong"
+
+#: src/bz-library-page.blp:234
+msgid "Sort Options"
+msgstr "Tùy chọn sắp xếp"
+
+#: src/bz-library-page.blp:298
+msgid "Sort By"
+msgstr "Sắp xếp theo"
+
+#: src/bz-library-page.c:184
+#, c-format
+msgid "No matches found for \"%s\" in the list of installed apps"
+msgstr ""
+"Không tìm thấy kết quả nào cho “%s” trong danh sách ứng dụng đã cài đặt"
+
+#: src/bz-library-page.c:197
+#, c-format
+msgid "%u Available Update"
+msgid_plural "%u Available Updates"
+msgstr[0] "%u bản cập nhật khả dụng"
+
+#: src/bz-library-page.c:207
+#, c-format
+msgid "%u Installed App"
+msgid_plural "%u Installed Apps"
+msgstr[0] "%u ứng dụng đã cài đặt"
+
+#: src/bz-library-page.c:664 src/bz-search-page.c:815
+msgid "No applications found"
+msgstr "Không tìm thấy ứng dụng nào"
+
+#: src/bz-library-page.c:664 src/bz-search-page.c:818
+#, c-format
+msgid "One application found"
+msgid_plural "%u applications found"
+msgstr[0] "Đã tìm thấy %u ứng dụng"
+
+#: src/bz-license-dialog.blp:114
+msgid "Learn More"
+msgstr "Tìm hiểu thêm"
+
+#: src/bz-license-dialog.c:127
+msgid "Unknown License"
+msgstr "Giấy phép không rõ"
+
+#: src/bz-license-dialog.c:135 src/context-tile-callbacks.c:298
+msgid "Special License"
+msgstr "Giấy phép đặc biệt"
+
+#: src/bz-license-dialog.c:206
+msgid "The license of this app is not known"
+msgstr "Giấy phép của ứng dụng này chưa rõ"
+
+#: src/bz-license-dialog.c:212
+#, c-format
+msgid ""
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"Ứng dụng này được phát triển công khai bởi một cộng đồng quốc tế và phát "
+"hành theo giấy phép %s.\n"
+"\n"
+"Bạn có thể tham gia và giúp ứng dụng tốt hơn nữa."
+
+#: src/bz-license-dialog.c:220
+msgid ""
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"Ứng dụng này không được phát triển công khai, nên chỉ nhà phát triển biết "
+"cách nó hoạt động. Nó có thể không an toàn theo những cách khó phát hiện, và "
+"có thể thay đổi mà không có giám sát.\n"
+"\n"
+"Bạn có thể hoặc không thể đóng góp cho ứng dụng này."
+
+#: src/bz-license-dialog.c:226
+#, c-format
+msgid ""
+"This app is developed under the special license %s.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"Ứng dụng này được phát triển theo giấy phép đặc biệt %s.\n"
+"\n"
+"Bạn có thể hoặc không thể đóng góp cho ứng dụng này."
+
+#: src/bz-license-dialog.c:346 src/bz-license-dialog.c:365
+#: src/bz-safety-dialog.blp:103
+msgid "License"
+msgstr "Giấy phép"
+
+#: src/bz-login-page.blp:6 src/bz-login-page.blp:45
+msgid "Connect to Flathub"
+msgstr "Kết nối đến Flathub"
+
+#: src/bz-login-page.blp:35
+msgid "Something Went Wrong"
+msgstr "Đã xảy ra lỗi"
+
+#: src/bz-login-page.blp:46
+msgid "Log in to sync your favorited apps across devices"
+msgstr "Đăng nhập để đồng bộ các ứng dụng yêu thích trên các thiết bị"
+
+#: src/bz-login-page.blp:113
+msgid "Finish"
+msgstr "Hoàn tất"
+
+#: src/bz-login-page.c:665
+#, c-format
+msgid "Hello, %s!"
+msgstr "Xin chào, %s!"
+
+#: src/bz-metainfo-preview.c:105
+msgid "Add Icon to Metainfo Preview?"
+msgstr "Thêm biểu tượng vào bản xem trước metainfo?"
+
+#: src/bz-metainfo-preview.c:108
+msgid ""
+"Metainfo files don't include app icons by themselves. Would you like to "
+"select one manually?"
+msgstr ""
+"Tệp metainfo không tự bao gồm biểu tượng ứng dụng. Bạn có muốn chọn một biểu "
+"tượng thủ công không?"
+
+#: src/bz-metainfo-preview.c:111
+msgid "Skip"
+msgstr "Bỏ qua"
+
+#: src/bz-metainfo-preview.c:112 src/bz-metainfo-preview.c:163
+msgid "Select Icon"
+msgstr "Chọn biểu tượng"
+
+#: src/bz-metainfo-preview.c:166
+msgid "Image Files"
+msgstr "Tệp hình ảnh"
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "Tìm Flatpak, Nodalia và gói chính thức"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "Làm mới cập nhật"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "Cập nhật gói chính thức"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "Áp dụng cùng lúc các cập nhật kho chính thức đang chờ"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "Đang kiểm tra phần mềm"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "Đang hỏi NXPM về cập nhật Flatpak và kho chính thức."
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "Phần mềm đã là bản mới nhất"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr ""
+"Ứng dụng Flatpak, ứng dụng Nodalia và gói chính thức không có cập nhật đang "
+"chờ."
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM không khả dụng"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "Đang chờ NXPM…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "NXPM chưa được kết nối."
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "Đang yêu cầu thao tác…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "có bản cập nhật"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "Không tìm thấy gì"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "NXPM không có ứng dụng Nodalia nào để cung cấp."
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM không tìm thấy phần mềm đã cài đặt nào."
+
+#: src/bz-preferences-dialog.blp:25
+msgid "Network connection is metered — automatic store data refresh is paused"
+msgstr "Kết nối mạng tính phí — tự động làm mới dữ liệu cửa hàng đang tạm dừng"
+
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:222 src/bz-window.blp:233
+msgid "Refresh Manually"
+msgstr "Làm mới thủ công"
+
+#: src/bz-preferences-dialog.blp:31
+msgid "App Updates"
+msgstr "Cập nhật ứng dụng"
+
+#: src/bz-preferences-dialog.blp:33
+msgid ""
+"Auto-updates will pause on metered networks or when power saving is on to "
+"save data and battery."
+msgstr ""
+"Tự động cập nhật sẽ tạm dừng trên mạng tính phí hoặc khi bật tiết kiệm điện, "
+"để tiết kiệm dữ liệu và pin."
+
+#: src/bz-preferences-dialog.blp:37
+msgid "Automatically check for and download app updates"
+msgstr "Tự động kiểm tra và tải xuống cập nhật ứng dụng"
+
+#: src/bz-preferences-dialog.blp:49
+msgid "_Manual"
+msgstr "_Thủ công"
+
+#: src/bz-preferences-dialog.blp:50
+msgid "Checking for and downloading app updates must be done manually"
+msgstr ""
+"Việc kiểm tra và tải xuống cập nhật ứng dụng phải được thực hiện thủ công"
+
+#: src/bz-preferences-dialog.blp:69
+msgid "Automatic Update _Notifications"
+msgstr "Thông báo cập nhật _tự động"
+
+#: src/bz-preferences-dialog.blp:70
+msgid "Notify when updates have been automatically installed"
+msgstr "Thông báo khi các cập nhật đã được cài đặt tự động"
+
+#: src/bz-preferences-dialog.blp:78
+msgid "_Free Software Only"
+msgstr "Chỉ phần mềm _tự do"
+
+#: src/bz-preferences-dialog.blp:79
+msgid "Hide proprietary apps when browsing and searching"
+msgstr "Ẩn ứng dụng độc quyền khi duyệt và tìm kiếm"
+
+#: src/bz-preferences-dialog.blp:84
+msgid "F_lathub Results Only"
+msgstr "Chỉ kết quả từ _Flathub"
+
+#: src/bz-preferences-dialog.blp:85
+msgid "Limit search and browse results to apps only available on Flathub"
+msgstr ""
+"Giới hạn kết quả tìm kiếm và duyệt chỉ cho ứng dụng chỉ có trên Flathub"
+
+#: src/bz-preferences-dialog.blp:90
+msgid "_Verified Results Only"
+msgstr "Chỉ kết quả _đã xác minh"
+
+#: src/bz-preferences-dialog.blp:91
+msgid "Hide results that are not verified on Flathub"
+msgstr "Ẩn kết quả chưa được xác minh trên Flathub"
+
+#: src/bz-preferences-dialog.blp:96
+msgid "Hide _End-of-Life Apps"
+msgstr "Ẩn ứng dụng _hết vòng đời"
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "_Nút điều khiển cửa sổ máy tính"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"Dùng nút thu nhỏ, phóng to và đóng của máy tính. Sẽ có hiệu lực ở lần khởi "
+"động Cửa hàng tiếp theo"
+
+#: src/bz-preferences-dialog.blp:113
+msgid "Progress Bar Theme"
+msgstr "Giao diện thanh tiến trình"
+
+#: src/bz-preferences-dialog.c:46
+msgid "Male Homosexual Pride Colors"
+msgstr "Màu cờ tự hào đồng tính nam"
+
+#: src/bz-preferences-dialog.c:62
+msgid "Disability Pride Colors"
+msgstr "Màu cờ tự hào khuyết tật"
+
+#: src/bz-preferences-dialog.c:63
+msgid "Femboy Pride Colors"
+msgstr "Màu cờ tự hào Femboy"
+
+#: src/bz-preferences-dialog.c:64
+msgid "Neutrois Pride Colors"
+msgstr "Màu cờ tự hào Neutrois"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr "Cửa hàng Nodalix cần chạy nền để kiểm tra cập nhật ứng dụng"
+
+#. Translators: something happened more than a day ago but less than 2 days
+#. ago
+#: src/bz-releases-list.c:122
+msgid "Yesterday"
+msgstr "Hôm qua"
+
+#. Translators: something happened days ago
+#: src/bz-releases-list.c:125
+#, c-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d ngày trước"
+
+#. Translators: something happened weeks ago
+#: src/bz-releases-list.c:128
+#, c-format
+msgid "%d week ago"
+msgid_plural "%d weeks ago"
+msgstr[0] "%d tuần trước"
+
+#. Translators: something happened months ago
+#: src/bz-releases-list.c:131
+#, c-format
+msgid "%d month ago"
+msgid_plural "%d months ago"
+msgstr[0] "%d tháng trước"
+
+#. Translators: something happened years ago
+#: src/bz-releases-list.c:134
+#, c-format
+msgid "%d year ago"
+msgid_plural "%d years ago"
+msgstr[0] "%d năm trước"
+
+#: src/bz-releases-list.c:152
+msgid "%e %B %Y"
+msgstr "%e %B %Y"
+
+#: src/bz-releases-list.c:261
+msgid "Get More Information"
+msgstr "Xem thêm thông tin"
+
+#: src/bz-releases-preview.blp:30
+msgid "_Version History"
+msgstr "_Lịch sử phiên bản"
+
+#: src/bz-rich-app-tile.blp:217
+msgid "Uninstall"
+msgstr "Gỡ cài đặt"
+
+#: src/bz-safety-dialog.blp:30 src/bz-safety-dialog.c:237
+#: src/safety-calculator.c:158
+msgid "Arbitrary Permissions"
+msgstr "Quyền tùy ý"
+
+#: src/bz-safety-dialog.blp:47
+msgid ""
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
+"\n"
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
+msgstr ""
+"Ứng dụng này có một quyền gián tiếp cho phép tự cấp <b>bất kỳ quyền nào khác "
+"nó muốn</b>, vượt qua hộp cát Flatpak.\n"
+"\n"
+"Vì vậy nó có thể làm mọi việc mà một ứng dụng đặc quyền, không nằm trong hộp "
+"cát có thể làm, chẳng hạn truy cập mọi tệp của bạn và kết nối internet.\n"
+"\n"
+"Xem các quyền khác vẫn có thể cho bạn biết rõ hơn ứng dụng có khả năng làm "
+"gì."
+
+#: src/bz-safety-dialog.blp:51
+msgid "View Other Permissions"
+msgstr "Xem các quyền khác"
+
+#: src/bz-safety-dialog.blp:81 src/context-tile-callbacks.c:409
+msgid "Safe"
+msgstr "An toàn"
+
+#: src/bz-safety-dialog.blp:114
+msgid "App ID"
+msgstr "ID ứng dụng"
+
+#: src/bz-safety-dialog.blp:124
+msgid "SDK"
+msgstr "SDK"
+
+#: src/bz-safety-dialog.blp:157
+msgid ""
+"This app uses an outdated version of the software platform (SDK) and might "
+"contain bugs or security vulnerabilities which will not be fixed."
+msgstr ""
+"Ứng dụng này dùng phiên bản cũ của nền tảng phần mềm (SDK) và có thể chứa "
+"lỗi hoặc lỗ hổng bảo mật sẽ không được sửa."
+
+#: src/bz-safety-dialog.c:228 src/bz-safety-dialog.c:256
+msgid "Safety"
+msgstr "An toàn"
+
+#: src/bz-safety-dialog.c:316
+#, c-format
+msgid "%s is Safe"
+msgstr "%s an toàn"
+
+#: src/bz-safety-dialog.c:321
+#, c-format
+msgid "%s has no Unsafe Permissions"
+msgstr "%s không có quyền không an toàn"
+
+#: src/bz-safety-dialog.c:326
+#, c-format
+msgid "%s is Probably Safe"
+msgstr "%s có lẽ an toàn"
+
+#: src/bz-safety-dialog.c:331
+#, c-format
+msgid "%s is Possibly Unsafe"
+msgstr "%s có thể không an toàn"
+
+#: src/bz-safety-dialog.c:336
+#, c-format
+msgid "%s is Unsafe"
+msgstr "%s không an toàn"
+
+#: src/bz-screenshot-page.blp:101
+msgid "Previous Screenshot"
+msgstr "Ảnh chụp màn hình trước"
+
+#: src/bz-screenshot-page.blp:112
+msgid "Next Screenshot"
+msgstr "Ảnh chụp màn hình tiếp theo"
+
+#: src/bz-screenshot-page.blp:129
+msgid "Copy Image"
+msgstr "Sao chép hình ảnh"
+
+#: src/bz-screenshot-page.blp:190
+msgid "Reset View"
+msgstr "Đặt lại chế độ xem"
+
+#: src/bz-screenshots-carousel.blp:6
+msgid "Screenshots Carousel"
+msgstr "Băng chiếu ảnh chụp màn hình"
+
+#: src/bz-screenshots-carousel.blp:108
+msgid "No Screenshots"
+msgstr "Không có ảnh chụp màn hình"
+
+#: src/bz-screenshots-carousel.c:304
+#, c-format
+msgid "Screenshot %u %s"
+msgstr "Ảnh chụp màn hình %u %s"
+
+#: src/bz-screenshots-carousel.c:306
+#, c-format
+msgid "Screenshot %u"
+msgstr "Ảnh chụp màn hình %u"
+
+#: src/bz-search-bar.blp:47 src/bz-search-bar.blp:57
+msgid "Clear Search"
+msgstr "Xóa tìm kiếm"
+
+#: src/bz-search-filter-popover.blp:18 src/bz-search-page.blp:66
+msgid "Filters"
+msgstr "Bộ lọc"
+
+#: src/bz-search-filter-popover.blp:35
+msgid "_Verified"
+msgstr "Đã _xác minh"
+
+#: src/bz-search-filter-popover.blp:42
+msgid "_Free/Open"
+msgstr "_Tự do/Mở"
+
+#: src/bz-search-filter-popover.blp:49
+msgid "Non-_EOL"
+msgstr "Không _hết vòng đời"
+
+#: src/bz-search-filter-popover.blp:52
+msgid "Filter out End-of-Life apps"
+msgstr "Lọc bỏ ứng dụng hết vòng đời"
+
+#: src/bz-search-filter-popover.blp:57
+msgid "_Mobile Friendly"
+msgstr "_Thân thiện với di động"
+
+#: src/bz-search-page.blp:52
+msgid "Search Filters"
+msgstr "Bộ lọc tìm kiếm"
+
+#: src/bz-search-page.blp:174
+msgid "Browse Categories"
+msgstr "Duyệt danh mục"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:82
+msgid "Office"
+msgstr "Văn phòng"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:87
+msgid "PDF"
+msgstr "PDF"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:97
+msgid "Messaging"
+msgstr "Nhắn tin"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:102
+msgid "Paint"
+msgstr "Vẽ"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:107
+msgid "VPN"
+msgstr "VPN"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:112
+msgid "Torrent"
+msgstr "Torrent"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:117
+msgid "Emulator"
+msgstr "Trình giả lập"
+
+#: src/bz-stats-dialog.blp:72
+msgid "Since 4/15/2024"
+msgstr "Từ ngày 15/4/2024"
+
+#. Translators: M is the suffix for millions
+#: src/bz-stats-dialog.c:126
+#, c-format
+msgid "%.2fM Total Installs"
+msgstr "%.2f triệu lượt cài đặt"
+
+#. Translators: K is the suffix for thousands
+#: src/bz-stats-dialog.c:129
+#, c-format
+msgid "%.2fK Total Installs"
+msgstr "%.2f nghìn lượt cài đặt"
+
+#: src/bz-stats-dialog.c:131
+#, c-format
+msgid "%'d Total Installs"
+msgstr "%'d lượt cài đặt"
+
+#: src/bz-transaction-dialog.c:147
+msgid "Keep User Data"
+msgstr "Giữ dữ liệu người dùng"
+
+#: src/bz-transaction-dialog.c:148
+msgid "Allow restoring personal settings &amp; content"
+msgstr "Cho phép khôi phục cài đặt cá nhân &amp; nội dung"
+
+#: src/bz-transaction-dialog.c:157
+msgid "Delete All Data"
+msgstr "Xóa mọi dữ liệu"
+
+#: src/bz-transaction-dialog.c:158
+msgid "Permanently erase user data to save space"
+msgstr "Xóa vĩnh viễn dữ liệu người dùng để tiết kiệm dung lượng"
+
+#: src/bz-transaction-dialog.c:191
+msgid "Select which version to remove."
+msgstr "Chọn phiên bản cần xóa."
+
+#: src/bz-transaction-dialog.c:193
+#, c-format
+msgid "It will not be possible to use %s after it is uninstalled."
+msgstr "Sẽ không thể dùng %s sau khi gỡ cài đặt."
+
+#: src/bz-transaction-dialog.c:216
+#, c-format
+msgid "“%s” is High Risk"
+msgstr "“%s” có rủi ro cao"
+
+#: src/bz-transaction-dialog.c:220
+msgid ""
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
+"\n"
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
+msgstr ""
+"Ứng dụng này có toàn quyền truy cập hệ thống, bao gồm <b>tệp, lịch sử duyệt "
+"web và mật khẩu đã lưu của bạn</b>, và nhiều thứ khác. Nó cũng có quyền truy "
+"cập internet, nghĩa là có thể gửi dữ liệu của bạn đến bên thứ ba.\n"
+"\n"
+"Vì ứng dụng là độc quyền, không thể kiểm tra nó làm gì với các quyền này."
+
+#: src/bz-transaction-dialog.c:229
+msgid ""
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
+"\n"
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
+msgstr ""
+"Ứng dụng này dùng hệ thống cửa sổ X11 cũ, cho phép nó <b>ghi lại mọi phím "
+"bấm, chụp ảnh màn hình và theo dõi các ứng dụng khác</b>. Nó cũng có quyền "
+"truy cập internet, nghĩa là có thể gửi dữ liệu của bạn đến bên thứ ba.\n"
+"\n"
+"Vì ứng dụng là độc quyền, không thể kiểm tra nó làm gì với các quyền này."
+
+#: src/bz-transaction-dialog.c:245
+msgid "_Install Anyway"
+msgstr "_Vẫn cài đặt"
+
+#: src/bz-transaction-dialog.c:297 src/bz-transaction-dialog.c:325
+msgid "Failed to load transaction dialog"
+msgstr "Không tải được hộp thoại giao dịch"
+
+#: src/bz-transaction-tile.blp:130
+msgid "App Add-On"
+msgstr "Tiện ích bổ sung ứng dụng"
+
+#: src/bz-transaction-tile.blp:183
+msgid "In Queue"
+msgstr "Trong hàng đợi"
+
+#: src/bz-transaction-tile.blp:211
+msgid "Finishing Up"
+msgstr "Đang hoàn tất"
+
+#: src/bz-transaction-tile.blp:259
+msgid "Cancelled"
+msgstr "Đã hủy"
+
+#: src/bz-transaction-tile.blp:341
+msgid "Cancel Transaction"
+msgstr "Hủy giao dịch"
+
+#: src/bz-transaction-tile.blp:464
+msgid "Show Error Info"
+msgstr "Hiển thị thông tin lỗi"
+
+#: src/bz-transaction-tile.c:107
+#, c-format
+msgid "%s Freed"
+msgstr "Đã giải phóng %s"

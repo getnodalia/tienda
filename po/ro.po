@@ -1,0 +1,4367 @@
+#
+msgid ""
+msgstr ""
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2);\n"
+
+#: src/bz-addons-dialog.blp:172 src/bz-full-view.blp:266
+#: src/context-tile-callbacks.c:142
+msgid "Download"
+msgstr "Descărcare"
+
+#. Translators: As in 'The app is installed'.
+#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:361 src/bz-full-view.blp:281
+#: src/bz-nxpm-page.blp:21 src/bz-releases-list.c:203
+msgid "Installed"
+msgstr "Instalat"
+
+#: src/bz-addons-dialog.c:346 src/bz-full-view.c:607 src/bz-section-view.blp:72
+msgid "Show More"
+msgstr "Mai multe"
+
+#: src/bz-app-size-dialog.c:111 src/bz-bundle-install-dialog.c:183
+#: src/context-tile-callbacks.c:104 src/context-tile-callbacks.c:401
+#: src/context-tile-callbacks.c:423
+msgid "N/A"
+msgstr "N/A"
+
+#. Translators: Put one translator per line, in the form NAME <EMAIL>, YEAR1,
+#. YEAR2
+#: src/bz-application.c:804
+msgid "translator-credits"
+msgstr ""
+"Mișu Moldovan <dumol@gnome.ro>\n"
+"Mugurel Tudor <mugurelu@gnome.ro>\n"
+"Lucian Adrian Grijincu <lucian.grijincu@gmail.com>\n"
+"Daniel Șerbănescu <daniel [at] serbanescu [dot] dk>\n"
+"Florentina Mușat <florentina [dot] musat [dot] 28 [at] gmail [dot] com>\n"
+"Antonio Marin <gnmer.6qxyg@slmail.me>"
+
+#: src/bz-application.c:1105
+msgid "Later"
+msgstr "Mai târziu"
+
+#: src/bz-apps-page.blp:97 src/bz-full-view.c:212
+msgid "Show All"
+msgstr "Afișare toate"
+
+#: src/bz-bulk-install-dialog.c:117 src/bz-transaction-dialog.c:199
+#: src/bz-transaction-dialog.c:244
+msgid "_Cancel"
+msgstr "_Anulează"
+
+#: src/bz-bundle-install-dialog.blp:440 src/bz-bundle-install-dialog.blp:526
+#: src/bz-rich-app-tile.blp:199 src/bz-transaction-tile.blp:328
+msgid "Open"
+msgstr "Deschide"
+
+#: src/bz-curated-view.blp:49
+msgid "Offline"
+msgstr "Offline"
+
+#: src/bz-entry-group-util.c:80 src/bz-nxpm-page.blp:144
+#: src/bz-rich-app-tile.blp:231
+msgid "Cancel"
+msgstr "Anulează"
+
+#: src/bz-error-dialog.blp:36 src/bz-safety-dialog.blp:100 src/error.c:69
+#: src/error.c:88 src/update-worker.c:495
+msgid "Details"
+msgstr "Detalii"
+
+#: src/bz-error-dialog.blp:48
+msgid "Copy"
+msgstr "Copiază"
+
+#: src/bz-favorites-page.blp:5 src/bz-window.blp:311
+msgid "Favorites"
+msgstr "Preferate"
+
+#: src/bz-featured-carousel.blp:33
+msgid "Previous"
+msgstr "Precedentul"
+
+#: src/bz-featured-carousel.blp:57
+msgid "Next"
+msgstr "Următorul"
+
+#: src/bz-flathub-category.c:95
+msgid "Editing"
+msgstr "Editare"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-flathub-category.c:98 src/bz-search-pill-list.c:77
+msgid "Music"
+msgstr "Muzică"
+
+#: src/bz-flathub-category.c:109
+msgid "Action"
+msgstr "Acțiune"
+
+#: src/bz-flathub-category.c:112
+msgid "Blocks"
+msgstr "Blocuri"
+
+#: src/bz-flathub-category.c:113
+msgid "Board"
+msgstr "Tablă"
+
+#: src/bz-flathub-category.c:119
+msgid "Simulation"
+msgstr "Simulare"
+
+#: src/bz-flathub-category.c:128
+msgid "Mail"
+msgstr "Poștă"
+
+#: src/bz-flathub-category.c:134
+msgid "Media"
+msgstr "Media"
+
+#: src/bz-flathub-category.c:136
+msgid "Learn"
+msgstr "Învățare"
+
+#: src/bz-flathub-category.c:137
+msgid "Play"
+msgstr "Redă"
+
+#: src/bz-flathub-category.c:138
+msgid "Create"
+msgstr "Creare"
+
+#: src/bz-flathub-category.c:142
+msgid "System"
+msgstr "Sistem"
+
+#: src/bz-flathub-category.c:143
+msgid "Utilities"
+msgstr "Utilitare"
+
+#: src/bz-flathub-category.c:143 src/bz-flathub-page.blp:434
+msgid "Tools"
+msgstr "Instrumente"
+
+#: src/bz-flathub-category.c:146 src/bz-flathub-page.blp:161
+msgid "Recently Added"
+msgstr "Adăugate recent"
+
+#: src/bz-flathub-category.c:146 src/bz-flathub-page.blp:118
+msgid "New"
+msgstr "Nou"
+
+#: src/bz-flathub-category.c:147 src/bz-flathub-page.blp:149
+msgid "Recently Updated"
+msgstr "Actualizate recent"
+
+#: src/bz-flathub-category.c:148
+msgid "Mobile"
+msgstr "Mobil"
+
+#: src/bz-full-view.blp:673
+msgid "Links"
+msgstr "Linkuri"
+
+#: src/bz-install-controls.blp:94
+msgid "_Open"
+msgstr "_Deschide"
+
+#: src/bz-install-controls.blp:117 src/bz-transaction-dialog.c:200
+msgid "_Remove"
+msgstr "_Elimină"
+
+#: src/bz-install-controls.blp:148 src/bz-nxpm-page.c:249
+msgid "Update"
+msgstr "Actualizare"
+
+#: src/bz-install-controls.blp:170 src/bz-installed-tile.blp:106
+#: src/bz-nxpm-page.c:254
+msgid "Remove"
+msgstr "Elimină"
+
+#: src/bz-library-page.blp:113
+msgid "Downloads"
+msgstr "Descărcate"
+
+#: src/bz-library-page.blp:312
+msgid "Name"
+msgstr "Nume"
+
+#: src/bz-library-page.blp:318
+msgid "Size"
+msgstr "Dimensiune"
+
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "Actualizări"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:19
+msgid "Preferences"
+msgstr "Preferințe"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "Fereastră"
+
+#. Translators: something happened less than a day ago
+#: src/bz-releases-list.c:119
+msgid "Today"
+msgstr "Azi"
+
+#: src/bz-releases-list.c:193
+#, c-format
+msgid "Version %s"
+msgstr "Versiunea %s"
+
+#: src/bz-screenshot-page.blp:73
+msgid "Back"
+msgstr "Înapoi"
+
+#: src/bz-screenshot-page.blp:201
+msgid "Zoom Out"
+msgstr "Micșorare"
+
+#: src/bz-screenshot-page.blp:211
+msgid "Zoom In"
+msgstr "Mărire"
+
+#: src/bz-search-filter-popover.blp:64
+msgid "Categories"
+msgstr "Categorii"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:67
+msgid "Browser"
+msgstr "Browser"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:72
+msgid "Video"
+msgstr "Video"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:92
+msgid "Calendar"
+msgstr "Calendar"
+
+#: src/bz-stats-dialog.blp:28
+msgid "Timeline"
+msgstr "Cronologie"
+
+#: src/bz-subcategory-list.c:77
+msgid "No Results Found"
+msgstr "Nu s-au găsit rezultate"
+
+#: src/bz-transaction-dialog.c:117 src/context-tile-callbacks.c:251
+#: src/context-tile-callbacks.c:256 src/context-tile-callbacks.c:284
+#: src/context-tile-callbacks.c:293
+msgid "Unknown"
+msgstr "Necunoscut"
+
+#: src/bz-transaction-tile.blp:235
+msgid "Done"
+msgstr "Gata"
+
+#: src/bz-transaction-tile.blp:283
+msgid "Error"
+msgstr "Eroare"
+
+#: src/bz-transaction-tile.blp:351
+msgid "Show Details"
+msgstr "Afișează detaliile"
+
+#. Translators: .
+#: src/bz-window.blp:122
+msgid "Library"
+msgstr "Bibliotecă"
+
+#: src/bz-window.blp:137
+msgid "Search"
+msgstr "Caută"
+
+#: src/bz-window.blp:213
+msgid "Main Menu"
+msgstr "Opțiuni"
+
+#: src/bz-window.blp:284
+msgid "_Preferences"
+msgstr "_Preferințe"
+
+#: src/bz-window.blp:289
+msgid "_Keyboard Shortcuts"
+msgstr "Scur_tături"
+
+#: data/os.nodalix.Store.desktop.in:20
+msgid "New Window"
+msgstr "Fereastră nouă"
+
+#: src/bz-other-sources-list.vala:54
+msgid "User"
+msgstr "Utilizator"
+
+#: src/bz-hardware-support-dialog.c:78
+msgid "Requires touchscreens"
+msgstr "Necesită ecrane tactile"
+
+#: src/bz-hardware-support-dialog.c:79
+msgid "Recommends touchscreens"
+msgstr "Recomandă ecrane tactile"
+
+#: src/bz-hardware-support-dialog.c:80
+msgid "Supports touchscreens"
+msgstr "Suportă ecrane tactile"
+
+#: src/bz-hardware-support-dialog.c:81
+msgid "Unknown support for touchscreens"
+msgstr "Suport necunoscut pentru ecrane tactile"
+
+#: src/bz-hardware-support-dialog.c:160
+msgid "Mobile support"
+msgstr "Suport mobil"
+
+#: src/bz-hardware-support-dialog.c:161
+msgid "Works on mobile devices"
+msgstr "Funcționează pe dispozitive mobile"
+
+#: src/bz-hardware-support-dialog.c:161
+msgid "May not work well on mobile devices"
+msgstr "Poate să nu funcționeze bine pe dispozitive mobile"
+
+#: src/bz-hardware-support-dialog.c:166
+msgid "Desktop support"
+msgstr "Suport desktop"
+
+#: src/bz-hardware-support-dialog.c:167
+msgid "Works well on large screens"
+msgstr "Funcționează bine pe ecrane mari"
+
+#: src/bz-hardware-support-dialog.c:201
+#, c-format
+msgid "%s works best on specific hardware"
+msgstr "%s funcționează cel mai bine pe hardware specific"
+
+#: src/bz-hardware-support-dialog.c:209
+#, c-format
+msgid "%s works on most devices"
+msgstr "%s funcționează pe majoritatea dispozitivelor"
+
+#: src/bz-install-controls.blp:57
+msgctxt "Install Controls"
+msgid "Cancel"
+msgstr "Anulează"
+
+#: src/bz-install-controls.blp:65
+msgctxt "Install Controls"
+msgid "Cancelling"
+msgstr "Se anulează"
+
+#: src/bz-install-controls.blp:107 src/bz-install-controls.blp:160
+msgid "Uninstall Application"
+msgstr "Dezinstalează aplicația"
+
+#: src/bz-installed-tile.blp:77
+msgid "Donate"
+msgstr "Donează"
+
+#: src/bz-library-page.blp:17
+msgid "Search installed apps"
+msgstr "Caută în aplicațiile instalate"
+
+#: src/bz-library-page.blp:32
+msgid "No Apps Found"
+msgstr "Nu s-au găsit aplicații"
+
+#: src/bz-library-page.blp:49
+msgid "Search Store Instead"
+msgstr "Caută în Magazin"
+
+#: src/bz-library-page.blp:86
+msgid "Pending Updates"
+msgstr "Actualizări în așteptare"
+
+#: src/bz-library-page.blp:156
+msgid "Recently Uninstalled"
+msgstr "Dezinstalate recent"
+
+#: src/bz-library-page.blp:207
+msgid "Clear Finished Tasks"
+msgstr "Golește sarcinile finalizate"
+
+#: src/bz-library-page.blp:234
+msgid "Sort Options"
+msgstr "Opțiuni de sortare"
+
+#: src/bz-library-page.blp:298
+msgid "Sort By"
+msgstr "Sortează după"
+
+#: src/bz-library-page.c:184
+#, c-format
+msgid "No matches found for \"%s\" in the list of installed apps"
+msgstr "Nu s-au găsit rezultate pentru „%s” în lista aplicațiilor instalate"
+
+#: src/bz-library-page.c:197
+#, c-format
+msgid "%u Available Update"
+msgid_plural "%u Available Updates"
+msgstr[0] "%u actualizare disponibilă"
+msgstr[1] "%u actualizări disponibile"
+msgstr[2] "%u de actualizări disponibile"
+
+#: src/bz-library-page.c:207
+#, c-format
+msgid "%u Installed App"
+msgid_plural "%u Installed Apps"
+msgstr[0] "%u aplicație instalată"
+msgstr[1] "%u aplicații instalate"
+msgstr[2] "%u de aplicații instalate"
+
+#: src/bz-library-page.c:664 src/bz-search-page.c:815
+msgid "No applications found"
+msgstr "Nu s-au găsit aplicații"
+
+#: src/bz-library-page.c:664 src/bz-search-page.c:818
+#, c-format
+msgid "One application found"
+msgid_plural "%u applications found"
+msgstr[0] "O aplicație găsită"
+msgstr[1] "%u aplicații găsite"
+msgstr[2] "%u de aplicații găsite"
+
+#: src/bz-license-dialog.blp:87
+msgid "Get Involved"
+msgstr "Implică-te"
+
+#: src/bz-license-dialog.blp:114
+msgid "Learn More"
+msgstr "Află mai multe"
+
+#: src/bz-license-dialog.c:127
+msgid "Unknown License"
+msgstr "Licență necunoscută"
+
+#: src/bz-license-dialog.c:130
+msgid "Community Built"
+msgstr "Creată de comunitate"
+
+#: src/bz-license-dialog.c:133 src/context-tile-callbacks.c:296
+msgid "Proprietary"
+msgstr "Proprietară"
+
+#: src/bz-license-dialog.c:135 src/context-tile-callbacks.c:298
+msgid "Special License"
+msgstr "Licență specială"
+
+#: src/bz-license-dialog.c:203
+msgid ""
+"This app is developed in the open by an international community.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"Această aplicație este dezvoltată deschis de o comunitate internațională.\n"
+"\n"
+"Poți participa și ajuta la îmbunătățirea ei."
+
+#: src/bz-license-dialog.c:206
+msgid "The license of this app is not known"
+msgstr "Licența acestei aplicații nu este cunoscută"
+
+#: src/bz-license-dialog.c:212
+#, c-format
+msgid ""
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"Această aplicație este dezvoltată deschis de o comunitate internațională și "
+"lansată sub licența %s.\n"
+"\n"
+"Poți participa și ajuta la îmbunătățirea ei."
+
+#: src/bz-license-dialog.c:220
+msgid ""
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"Această aplicație nu este dezvoltată deschis, așa că doar dezvoltatorii ei "
+"știu cum funcționează. Poate fi nesigură în moduri greu de detectat și se "
+"poate schimba fără supraveghere.\n"
+"\n"
+"S-ar putea să poți contribui la această aplicație, sau nu."
+
+#: src/bz-license-dialog.c:226
+#, c-format
+msgid ""
+"This app is developed under the special license %s.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"Această aplicație este dezvoltată sub licența specială %s.\n"
+"\n"
+"S-ar putea să poți contribui la această aplicație, sau nu."
+
+#: src/bz-license-dialog.c:346 src/bz-license-dialog.c:365
+#: src/bz-safety-dialog.blp:103
+msgid "License"
+msgstr "Licență"
+
+#: src/bz-login-page.blp:6 src/bz-login-page.blp:45
+msgid "Connect to Flathub"
+msgstr "Conectează-te la Flathub"
+
+#: src/bz-login-page.blp:35
+msgid "Something Went Wrong"
+msgstr "A apărut o problemă"
+
+#: src/bz-login-page.blp:46
+msgid "Log in to sync your favorited apps across devices"
+msgstr ""
+"Conectează-te pentru a sincroniza aplicațiile tale favorite pe toate "
+"dispozitivele"
+
+#: src/bz-login-page.blp:113
+msgid "Finish"
+msgstr "Terminat"
+
+#: src/bz-login-page.c:665
+#, c-format
+msgid "Hello, %s!"
+msgstr "Bun venit, %s!"
+
+#: src/bz-metainfo-preview.c:105
+msgid "Add Icon to Metainfo Preview?"
+msgstr "Adaugi pictogramă la previzualizarea metainformațiilor?"
+
+#: src/bz-metainfo-preview.c:108
+msgid ""
+"Metainfo files don't include app icons by themselves. Would you like to "
+"select one manually?"
+msgstr ""
+"Fișierele metainfo nu includ singure pictogramele aplicațiilor. Vrei să "
+"selectezi una manual?"
+
+#: src/bz-metainfo-preview.c:111
+msgid "Skip"
+msgstr "Omite"
+
+#: src/bz-metainfo-preview.c:112 src/bz-metainfo-preview.c:163
+msgid "Select Icon"
+msgstr "Selectează pictograma"
+
+#: src/bz-metainfo-preview.c:166
+msgid "Image Files"
+msgstr "Fișiere de imagine"
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "Caută pachete Flatpak, Nodalia și oficiale"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "Reîmprospătează actualizările"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "Actualizează pachetele oficiale"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "Aplică împreună actualizările depozitelor oficiale aflate în așteptare"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "Se verifică software-ul"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "Se solicită NXPM actualizările pentru Flatpak și depozitele oficiale."
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "Software-ul este la zi"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr ""
+"Aplicațiile Flatpak, aplicațiile Nodalia și pachetele oficiale nu au "
+"actualizări în așteptare."
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM nu este disponibil"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "Se așteaptă NXPM…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "NXPM nu este conectat."
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "Se solicită operațiunea…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "actualizare disponibilă"
+
+#. Translators: As in, "1 Install" / "100 Installs"
+#: src/bz-nxpm-page.c:259 src/bz-world-map.c:603
+msgid "Install"
+msgid_plural "Installs"
+msgstr[0] "Instalare"
+msgstr[1] "Instalări"
+msgstr[2] "Instalări"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "Nu s-a găsit nimic"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "NXPM nu are aplicații Nodalia de oferit."
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM nu a găsit software instalat."
+
+#: src/bz-preferences-dialog.blp:25
+msgid "Network connection is metered — automatic store data refresh is paused"
+msgstr ""
+"Conexiunea la rețea este cu consum măsurat — reîmprospătarea automată a "
+"datelor magazinului este oprită"
+
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:222 src/bz-window.blp:233
+msgid "Refresh Manually"
+msgstr "Reîmprospătează manual"
+
+#: src/bz-preferences-dialog.blp:31
+msgid "App Updates"
+msgstr "Actualizări ale aplicațiilor"
+
+#: src/bz-preferences-dialog.blp:33
+msgid ""
+"Auto-updates will pause on metered networks or when power saving is on to "
+"save data and battery."
+msgstr ""
+"Actualizările automate vor fi suspendate pe rețelele cu consum măsurat sau "
+"când economisirea energiei este activă, pentru a economisi date și baterie."
+
+#: src/bz-preferences-dialog.blp:36
+msgid "_Automatic"
+msgstr "_Automat"
+
+#: src/bz-preferences-dialog.blp:37
+msgid "Automatically check for and download app updates"
+msgstr "Verifică și descarcă automat actualizările aplicațiilor"
+
+#: src/bz-preferences-dialog.blp:49
+msgid "_Manual"
+msgstr "_Manual"
+
+#: src/bz-preferences-dialog.blp:50
+msgid "Checking for and downloading app updates must be done manually"
+msgstr ""
+"Verificarea și descărcarea actualizărilor aplicațiilor trebuie făcute manual"
+
+#: src/bz-preferences-dialog.blp:69
+msgid "Automatic Update _Notifications"
+msgstr "_Notificări pentru actualizările automate"
+
+#: src/bz-preferences-dialog.blp:70
+msgid "Notify when updates have been automatically installed"
+msgstr "Notifică atunci când actualizările au fost instalate automat"
+
+#: src/bz-preferences-dialog.blp:75
+msgid "Content Filters"
+msgstr "Filtre de conținut"
+
+#: src/bz-preferences-dialog.blp:78
+msgid "_Free Software Only"
+msgstr "Doar software _liber"
+
+#: src/bz-preferences-dialog.blp:79
+msgid "Hide proprietary apps when browsing and searching"
+msgstr "Ascunde aplicațiile proprietare la răsfoire și căutare"
+
+#: src/bz-preferences-dialog.blp:84
+msgid "F_lathub Results Only"
+msgstr "Doar rezultatele din F_lathub"
+
+#: src/bz-preferences-dialog.blp:85
+msgid "Limit search and browse results to apps only available on Flathub"
+msgstr ""
+"Limitează rezultatele căutării și răsfoirii la aplicațiile disponibile doar "
+"pe Flathub"
+
+#: src/bz-preferences-dialog.blp:90
+msgid "_Verified Results Only"
+msgstr "Doar rezultatele _verificate"
+
+#: src/bz-preferences-dialog.blp:91
+msgid "Hide results that are not verified on Flathub"
+msgstr "Ascunde rezultatele care nu sunt verificate pe Flathub"
+
+#: src/bz-preferences-dialog.blp:96
+msgid "Hide _End-of-Life Apps"
+msgstr "Ascunde aplicațiile _scoase din uz"
+
+#: src/bz-preferences-dialog.blp:97
+msgid "Hide apps which are no longer supported by their developers"
+msgstr "Ascunde aplicațiile care nu mai sunt susținute de dezvoltatori"
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "Controalele _ferestrei de desktop"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"Folosește butoanele de minimizare, maximizare și închidere ale desktopului. "
+"Se aplică la următoarea pornire a Magazinului"
+
+#: src/bz-preferences-dialog.blp:113
+msgid "Progress Bar Theme"
+msgstr "Tema barei de progres"
+
+#: src/bz-preferences-dialog.c:43
+msgid "Accent Color"
+msgstr "Culoare de accent"
+
+#: src/bz-preferences-dialog.c:44
+msgid "Pride Colors"
+msgstr "Culori Pride"
+
+#: src/bz-preferences-dialog.c:45
+msgid "Lesbian Pride Colors"
+msgstr "Culori Pride lesbiene"
+
+#: src/bz-preferences-dialog.c:46
+msgid "Male Homosexual Pride Colors"
+msgstr "Culori Pride pentru homosexualii bărbați"
+
+#: src/bz-preferences-dialog.c:47
+msgid "Transgender Pride Colors"
+msgstr "Culori Pride transgender"
+
+#: src/bz-preferences-dialog.c:48
+msgid "Nonbinary Pride Colors"
+msgstr "Culori Pride nonbinare"
+
+#: src/bz-preferences-dialog.c:49
+msgid "Bisexual Pride Colors"
+msgstr "Culori Pride bisexuale"
+
+#: src/bz-preferences-dialog.c:50
+msgid "Asexual Pride Colors"
+msgstr "Culori Pride asexuale"
+
+#: src/bz-preferences-dialog.c:51
+msgid "Pansexual Pride Colors"
+msgstr "Culori Pride pansexuale"
+
+#: src/bz-preferences-dialog.c:52
+msgid "Aromantic Pride Colors"
+msgstr "Culori Pride aromantice"
+
+#: src/bz-preferences-dialog.c:53
+msgid "Genderfluid Pride Colors"
+msgstr "Culori Pride genderfluid"
+
+#: src/bz-preferences-dialog.c:54
+msgid "Polysexual Pride Colors"
+msgstr "Culori Pride polisexuale"
+
+#: src/bz-preferences-dialog.c:55
+msgid "Omnisexual Pride Colors"
+msgstr "Culori Pride omnisexuale"
+
+#: src/bz-preferences-dialog.c:56
+msgid "Aroace Pride Colors"
+msgstr "Culori Pride aroace"
+
+#: src/bz-preferences-dialog.c:57
+msgid "Agender Pride Colors"
+msgstr "Culori Pride agender"
+
+#: src/bz-preferences-dialog.c:58
+msgid "Genderqueer Pride Colors"
+msgstr "Culori Pride genderqueer"
+
+#: src/bz-preferences-dialog.c:59
+msgid "Intersex Pride Colors"
+msgstr "Culori Pride intersex"
+
+#: src/bz-preferences-dialog.c:60
+msgid "Demigender Pride Colors"
+msgstr "Culori Pride demigender"
+
+#: src/bz-preferences-dialog.c:61
+msgid "Biromantic Pride Colors"
+msgstr "Culori Pride biromantice"
+
+#: src/bz-preferences-dialog.c:62
+msgid "Disability Pride Colors"
+msgstr "Culori Pride pentru persoane cu dizabilități"
+
+#: src/bz-preferences-dialog.c:63
+msgid "Femboy Pride Colors"
+msgstr "Culori Pride femboy"
+
+#: src/bz-preferences-dialog.c:64
+msgid "Neutrois Pride Colors"
+msgstr "Culori Pride neutrois"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr ""
+"Nodalix Store trebuie să ruleze în fundal pentru a verifica actualizările "
+"aplicațiilor"
+
+#: src/bz-releases-dialog.blp:5
+msgid "Version History"
+msgstr "Istoricul versiunilor"
+
+#. Translators: something happened more than a day ago but less than 2 days
+#. ago
+#: src/bz-releases-list.c:122
+msgid "Yesterday"
+msgstr "Ieri"
+
+#. Translators: something happened days ago
+#: src/bz-releases-list.c:125
+#, c-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "Acum %d zi"
+msgstr[1] "Acum %d zile"
+msgstr[2] "Acum %d de zile"
+
+#. Translators: something happened weeks ago
+#: src/bz-releases-list.c:128
+#, c-format
+msgid "%d week ago"
+msgid_plural "%d weeks ago"
+msgstr[0] "Acum %d săptămână"
+msgstr[1] "Acum %d săptămâni"
+msgstr[2] "Acum %d de săptămâni"
+
+#. Translators: something happened months ago
+#: src/bz-releases-list.c:131
+#, c-format
+msgid "%d month ago"
+msgid_plural "%d months ago"
+msgstr[0] "Acum %d lună"
+msgstr[1] "Acum %d luni"
+msgstr[2] "Acum %d de luni"
+
+#. Translators: something happened years ago
+#: src/bz-releases-list.c:134
+#, c-format
+msgid "%d year ago"
+msgid_plural "%d years ago"
+msgstr[0] "Acum %d an"
+msgstr[1] "Acum %d ani"
+msgstr[2] "Acum %d de ani"
+
+#: src/bz-releases-list.c:152
+msgid "%e %B %Y"
+msgstr "%e %B %Y"
+
+#: src/bz-releases-list.c:248
+msgid "No details for this release"
+msgstr "Nu există detalii pentru această versiune"
+
+#: src/bz-releases-list.c:261
+msgid "Get More Information"
+msgstr "Obține mai multe informații"
+
+#: src/bz-releases-preview.blp:30
+msgid "_Version History"
+msgstr "_Istoricul versiunilor"
+
+#: src/bz-rich-app-tile.blp:217
+msgid "Uninstall"
+msgstr "Dezinstalează"
+
+#. Translators: If you can't find a short enough translation, use "/" to use
+#. an icon instead.
+#: src/bz-rich-app-tile.c:381
+msgid "Get"
+msgstr "Obține"
+
+#: src/bz-safety-dialog.blp:30 src/bz-safety-dialog.c:237
+#: src/safety-calculator.c:158
+msgid "Arbitrary Permissions"
+msgstr "Permisiuni arbitrare"
+
+#: src/bz-safety-dialog.blp:47
+msgid ""
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
+"\n"
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
+msgstr ""
+"Această aplicație are o permisiune care îi permite indirect să își acorde "
+"singură <b>orice altă permisiune dorește</b>, ocolind sandbox-ul Flatpak.\n"
+"\n"
+"Prin urmare, poate face orice poate face o aplicație privilegiată, fără "
+"sandbox, cum ar fi să acceseze toate fișierele tale și să se conecteze la "
+"internet.\n"
+"\n"
+"Vizualizarea celorlalte permisiuni poate oferi totuși o idee mai bună despre "
+"ce face probabil aplicația."
+
+#: src/bz-safety-dialog.blp:51
+msgid "View Other Permissions"
+msgstr "Vezi celelalte permisiuni"
+
+#: src/bz-safety-dialog.blp:81 src/context-tile-callbacks.c:409
+msgid "Safe"
+msgstr "Sigură"
+
+#: src/bz-safety-dialog.blp:114
+msgid "App ID"
+msgstr "ID-ul aplicației"
+
+#: src/bz-safety-dialog.blp:124
+msgid "SDK"
+msgstr "SDK"
+
+#: src/bz-safety-dialog.blp:157
+msgid ""
+"This app uses an outdated version of the software platform (SDK) and might "
+"contain bugs or security vulnerabilities which will not be fixed."
+msgstr ""
+"Această aplicație folosește o versiune învechită a platformei software (SDK) "
+"și poate conține erori sau vulnerabilități de securitate care nu vor fi "
+"remediate."
+
+#: src/bz-safety-dialog.c:228 src/bz-safety-dialog.c:256
+msgid "Safety"
+msgstr "Siguranță"
+
+#: src/bz-safety-dialog.c:316
+#, c-format
+msgid "%s is Safe"
+msgstr "%s este sigură"
+
+#: src/bz-safety-dialog.c:321
+#, c-format
+msgid "%s has no Unsafe Permissions"
+msgstr "%s nu are permisiuni nesigure"
+
+#: src/bz-safety-dialog.c:326
+#, c-format
+msgid "%s is Probably Safe"
+msgstr "%s este probabil sigură"
+
+#: src/bz-safety-dialog.c:331
+#, c-format
+msgid "%s is Possibly Unsafe"
+msgstr "%s este posibil nesigură"
+
+#: src/bz-safety-dialog.c:336
+#, c-format
+msgid "%s is Unsafe"
+msgstr "%s este nesigură"
+
+#: src/bz-screenshot-page.blp:101
+msgid "Previous Screenshot"
+msgstr "Captura de ecran anterioară"
+
+#: src/bz-screenshot-page.blp:112
+msgid "Next Screenshot"
+msgstr "Captura de ecran următoare"
+
+#: src/bz-screenshot-page.blp:129
+msgid "Copy Image"
+msgstr "Copiază imaginea"
+
+#: src/bz-screenshot-page.blp:190
+msgid "Reset View"
+msgstr "Resetează vizualizarea"
+
+#: src/bz-screenshots-carousel.blp:6
+msgid "Screenshots Carousel"
+msgstr "Caruselul capturilor de ecran"
+
+#: src/bz-screenshots-carousel.blp:108
+msgid "No Screenshots"
+msgstr "Nu există capturi de ecran"
+
+#: src/bz-screenshots-carousel.c:304
+#, c-format
+msgid "Screenshot %u %s"
+msgstr "Captura de ecran %u %s"
+
+#: src/bz-screenshots-carousel.c:306
+#, c-format
+msgid "Screenshot %u"
+msgstr "Captura de ecran %u"
+
+#: src/bz-search-bar.blp:47 src/bz-search-bar.blp:57
+msgid "Clear Search"
+msgstr "Golește căutarea"
+
+#: src/bz-search-filter-popover.blp:18 src/bz-search-page.blp:66
+msgid "Filters"
+msgstr "Filtre"
+
+#: src/bz-search-filter-popover.blp:35
+msgid "_Verified"
+msgstr "_Verificate"
+
+#: src/bz-search-filter-popover.blp:42
+msgid "_Free/Open"
+msgstr "_Libere/deschise"
+
+#: src/bz-search-filter-popover.blp:49
+msgid "Non-_EOL"
+msgstr "Non-_EOL"
+
+#: src/bz-search-filter-popover.blp:52
+msgid "Filter out End-of-Life apps"
+msgstr "Filtrează aplicațiile scoase din uz"
+
+#: src/bz-search-filter-popover.blp:57
+msgid "_Mobile Friendly"
+msgstr "_Compatibile cu mobilul"
+
+#: src/bz-search-page.blp:45
+msgid "Search Apps, Games, Software"
+msgstr "Caută aplicații, jocuri, software"
+
+#: src/bz-search-page.blp:52
+msgid "Search Filters"
+msgstr "Filtre de căutare"
+
+#: src/bz-search-page.blp:174
+msgid "Browse Categories"
+msgstr "Răsfoiește categoriile"
+
+#: src/bz-search-page.blp:210
+msgid "Categories Unavailable"
+msgstr "Categoriile nu sunt disponibile"
+
+#: src/bz-search-page.blp:211
+msgid "Search for apps using the search bar above."
+msgstr "Caută aplicații folosind bara de căutare de mai sus."
+
+#: src/bz-search-page.blp:329
+msgid "No Applications Found"
+msgstr "Nu s-au găsit aplicații"
+
+#: src/bz-search-page.c:253
+#, c-format
+msgid "No results found for \"%s\" in Flathub"
+msgstr "Nu s-au găsit rezultate pentru „%s” pe Flathub"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:82
+msgid "Office"
+msgstr "Birou"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:87
+msgid "PDF"
+msgstr "PDF"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:97
+msgid "Messaging"
+msgstr "Mesagerie"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:102
+msgid "Paint"
+msgstr "Desen"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:107
+msgid "VPN"
+msgstr "VPN"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:112
+msgid "Torrent"
+msgstr "Torrent"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:117
+msgid "Emulator"
+msgstr "Emulator"
+
+#: src/bz-stats-dialog.blp:48
+msgid "Installs:"
+msgstr "Instalări:"
+
+#: src/bz-stats-dialog.blp:58
+msgid "World"
+msgstr "Lume"
+
+#: src/bz-stats-dialog.blp:72
+msgid "Since 4/15/2024"
+msgstr "Din 15.4.2024"
+
+#. Translators: M is the suffix for millions
+#: src/bz-stats-dialog.c:126
+#, c-format
+msgid "%.2fM Total Installs"
+msgstr "%.2f M instalări totale"
+
+#. Translators: K is the suffix for thousands
+#: src/bz-stats-dialog.c:129
+#, c-format
+msgid "%.2fK Total Installs"
+msgstr "%.2f K instalări totale"
+
+#: src/bz-stats-dialog.c:131
+#, c-format
+msgid "%'d Total Installs"
+msgstr "%'d instalări totale"
+
+#: src/bz-subcategory-list.c:99
+msgid "Search failed"
+msgstr "Căutarea a eșuat"
+
+#: src/bz-transaction-dialog.c:147
+msgid "Keep User Data"
+msgstr "Păstrează datele utilizatorului"
+
+#: src/bz-transaction-dialog.c:148
+msgid "Allow restoring personal settings &amp; content"
+msgstr "Permite restaurarea setărilor &amp; a conținutului personal"
+
+#: src/bz-transaction-dialog.c:157
+msgid "Delete All Data"
+msgstr "Șterge toate datele"
+
+#: src/bz-transaction-dialog.c:158
+msgid "Permanently erase user data to save space"
+msgstr "Șterge permanent datele utilizatorului pentru a economisi spațiu"
+
+#: src/bz-transaction-dialog.c:188
+#, c-format
+msgid "Remove %s?"
+msgstr "Elimini %s?"
+
+#: src/bz-transaction-dialog.c:191
+msgid "Select which version to remove."
+msgstr "Selectează versiunea care va fi eliminată."
+
+#: src/bz-transaction-dialog.c:193
+#, c-format
+msgid "It will not be possible to use %s after it is uninstalled."
+msgstr "Nu va mai fi posibil să folosești %s după dezinstalare."
+
+#: src/bz-transaction-dialog.c:216
+#, c-format
+msgid "“%s” is High Risk"
+msgstr "„%s” are risc ridicat"
+
+#: src/bz-transaction-dialog.c:220
+msgid ""
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
+"\n"
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
+msgstr ""
+"Această aplicație are acces complet la sistemul tău, inclusiv la <b>toate "
+"fișierele tale, istoricul de navigare, parolele salvate</b> și altele. Are "
+"și acces la internet, ceea ce înseamnă că ar putea trimite datele tale unor "
+"părți terțe.\n"
+"\n"
+"Deoarece aplicația este proprietară, nu poate fi auditat ce face cu aceste "
+"permisiuni."
+
+#: src/bz-transaction-dialog.c:229
+msgid ""
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
+"\n"
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
+msgstr ""
+"Această aplicație folosește sistemul de ferestre X11 moștenit, care îi "
+"permite să <b>înregistreze toate apăsările de taste, să facă capturi de "
+"ecran și să monitorizeze alte aplicații</b>. Are și acces la internet, ceea "
+"ce înseamnă că ar putea trimite datele tale unor părți terțe.\n"
+"\n"
+"Deoarece aplicația este proprietară, nu poate fi auditat ce face cu aceste "
+"permisiuni."
+
+#: src/bz-transaction-dialog.c:245
+msgid "_Install Anyway"
+msgstr "_Instalează oricum"
+
+#: src/bz-transaction-dialog.c:297 src/bz-transaction-dialog.c:325
+msgid "Failed to load transaction dialog"
+msgstr "Nu s-a putut încărca dialogul tranzacției"
+
+#: src/bz-transaction-manager.c:835
+#, c-format
+msgid "Finished in %.02f seconds"
+msgstr "Finalizat în %.02f secunde"
+
+#: src/bz-transaction-tile.blp:130
+msgid "App Add-On"
+msgstr "Extensie a aplicației"
+
+#: src/bz-transaction-tile.blp:159
+msgid "Runtime"
+msgstr "Runtime"
+
+#: src/bz-transaction-tile.blp:183
+msgid "In Queue"
+msgstr "În coadă"
+
+#: src/bz-transaction-tile.blp:211
+msgid "Finishing Up"
+msgstr "Se finalizează"
+
+#: src/bz-transaction-tile.blp:259
+msgid "Cancelled"
+msgstr "Anulată"
+
+#: src/bz-transaction-tile.blp:341
+msgid "Cancel Transaction"
+msgstr "Anulează tranzacția"
+
+#: src/bz-transaction-tile.blp:464
+msgid "Show Error Info"
+msgstr "Afișează informațiile despre eroare"
+
+#: src/bz-transaction-tile.c:107
+#, c-format
+msgid "%s Freed"
+msgstr "%s eliberate"
+
+#: src/bz-transaction-tile.c:360 src/bz-transaction-tile.c:363
+msgid "Transaction Error"
+msgstr "Eroare de tranzacție"
+
+#: src/bz-transaction.c:345
+msgid "Pending"
+msgstr "În așteptare"
+
+#: src/bz-update-history-dialog.blp:5 src/bz-update-history-dialog.blp:11
+msgid "Installed Updates"
+msgstr "Actualizări instalate"
+
+#: src/bz-update-history-dialog.blp:128 src/bz-update-history-dialog.c:99
+msgid "Release Notes"
+msgstr "Note de lansare"
+
+#: src/bz-update-history-dialog.blp:143
+msgid "No Release Info"
+msgstr "Nu există informații despre lansare"
+
+#: src/bz-updates-card.blp:23
+msgid "_Update All"
+msgstr "_Actualizează tot"
+
+#: src/bz-user-data-page.blp:5
+msgid "Manage Leftover User Data"
+msgstr "Gestionează datele utilizatorului rămase"
+
+#: src/bz-user-data-page.blp:32
+msgid "No Leftover User Data Found"
+msgstr "Nu s-au găsit date ale utilizatorului rămase"
+
+#: src/bz-user-data-page.blp:33
+msgid "Personal data left behind by apps that were removed will show up here"
+msgstr ""
+"Datele personale lăsate în urmă de aplicațiile eliminate vor apărea aici"
+
+#: src/bz-user-data-page.c:230
+#, c-format
+msgid "Trashed User Data for %u App"
+msgid_plural "Trashed User Data for %u Apps"
+msgstr[0] "Datele utilizatorului mutate în coșul de gunoi pentru %u aplicație"
+msgstr[1] "Datele utilizatorului mutate în coșul de gunoi pentru %u aplicații"
+msgstr[2] ""
+"Datele utilizatorului mutate în coșul de gunoi pentru %u de aplicații"
+
+#: src/bz-user-data-page.c:234
+#, c-format
+msgid "Trashed User Data for %s"
+msgstr "Datele utilizatorului mutate în coșul de gunoi pentru %s"
+
+#: src/bz-user-data-tile.blp:91
+msgid "Open User Data Folder"
+msgstr "Deschide folderul datelor utilizatorului"
+
+#: src/bz-user-data-tile.blp:102
+msgid "Trash User Data"
+msgstr "Mută datele utilizatorului în coșul de gunoi"
+
+#: src/bz-window.blp:80
+msgid "Refreshing"
+msgstr "Se reîmprospătează"
+
+#: src/bz-window.blp:98
+msgid "Curated"
+msgstr "Selecționate"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "Descoperă"
+
+#: src/bz-window.blp:221
+msgid ""
+"You have a network connection but are viewing a cached version of Flathub"
+msgstr ""
+"Ai o conexiune la rețea, dar vizualizezi o versiune din memoria cache a "
+"Flathub"
+
+#: src/bz-window.blp:232
+msgid "Network connection is metered — automatic refreshes disabled"
+msgstr ""
+"Conexiunea la rețea este cu consum măsurat — reîmprospătările automate sunt "
+"dezactivate"
+
+#: src/bz-window.blp:268
+msgid "_Refresh"
+msgstr "_Reîmprospătează"
+
+#: src/bz-window.blp:272
+msgid "_Login With Flathub"
+msgstr "_Conectare cu Flathub"
+
+#: src/bz-window.blp:278
+msgid "_Manage Leftover User Data"
+msgstr "_Gestionează datele utilizatorului rămase"
+
+#. Translators: Menu entry; "Store" is the translated name of the application.
+#: src/bz-window.blp:295
+msgid "_About Store"
+msgstr "_Despre Magazin"
+
+#. Translators: "Store" is the translated name of the application.
+#: src/bz-window.blp:302
+msgid "_Quit Store"
+msgstr "_Închide Magazinul"
+
+#: src/bz-window.blp:318
+msgid "Log Out"
+msgstr "Deconectare"
+
+#. Translators: %s is the title of the current page. The first word is the
+#. name of the application.
+#: src/bz-window.c:439
+#, c-format
+msgid "Store — %s"
+msgstr "Magazin — %s"
+
+#: src/bz-window.c:719 src/bz-window.c:768
+msgid "Failed to launch application"
+msgstr "Nu s-a putut lansa aplicația"
+
+#: src/bz-window.c:847
+msgid "Could not open link"
+msgstr "Nu s-a putut deschide linkul"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "Nu poți elimina Nodalix Store din Nodalix Store!"
+
+#: src/bz-window.c:1439 src/bz-window.c:1473
+msgid "Can't do that right now!"
+msgstr "Nu poți face asta chiar acum!"
+
+#: src/context-tile-callbacks.c:68
+msgid "---"
+msgstr "---"
+
+#. Translators: M is the suffix for millions
+#: src/context-tile-callbacks.c:75
+#, c-format
+msgid "%.*fM"
+msgstr "%.*f M"
+
+#. Translators: K is the suffix for thousands
+#: src/context-tile-callbacks.c:82
+#, c-format
+msgid "%.*fK"
+msgstr "%.*f K"
+
+#: src/context-tile-callbacks.c:92
+#, c-format
+msgid "%d downloads in the last month"
+msgstr "%d descărcări în ultima lună"
+
+#: src/context-tile-callbacks.c:139
+#, c-format
+msgid "+%s Runtime"
+msgstr "+%s runtime"
+
+#: src/context-tile-callbacks.c:151 src/context-tile-callbacks.c:163
+msgid "Size information unavailable"
+msgstr "Informațiile despre dimensiune nu sunt disponibile"
+
+#: src/context-tile-callbacks.c:154
+#, c-format
+msgid "Download size of %s"
+msgstr "Dimensiunea la descărcare pentru %s"
+
+#: src/context-tile-callbacks.c:166
+#, c-format
+msgid "Installed size of %s"
+msgstr "Dimensiunea instalată pentru %s"
+
+#: src/context-tile-callbacks.c:199
+msgid "All Ages"
+msgstr "Toate vârstele"
+
+#: src/context-tile-callbacks.c:211
+msgid "Age rating information unavailable"
+msgstr "Informațiile despre clasificarea pe vârstă nu sunt disponibile"
+
+#: src/context-tile-callbacks.c:216
+msgid "Suitable for all ages"
+msgstr "Potrivit pentru toate vârstele"
+
+#: src/context-tile-callbacks.c:218
+#, c-format
+msgid "Suitable for ages %d and up"
+msgstr "Potrivit pentru vârste de %d ani și peste"
+
+#: src/context-tile-callbacks.c:261
+#, c-format
+msgid "Free software licensed under %s"
+msgstr "Software liber cu licență %s"
+
+#: src/context-tile-callbacks.c:266
+msgid "Free software"
+msgstr "Software liber"
+
+#: src/context-tile-callbacks.c:269
+msgid "Proprietary Software"
+msgstr "Software proprietar"
+
+#: src/context-tile-callbacks.c:272
+#, c-format
+msgid "Special License: %s"
+msgstr "Licență specială: %s"
+
+#: src/context-tile-callbacks.c:290
+msgid "Free Software"
+msgstr "Software liber"
+
+#: src/context-tile-callbacks.c:318
+msgid "Adaptive"
+msgstr "Adaptiv"
+
+#: src/context-tile-callbacks.c:318
+msgid "Desktop Only"
+msgstr "Doar desktop"
+
+#: src/context-tile-callbacks.c:324
+msgid "Works on desktop, tablets, and phones"
+msgstr "Funcționează pe desktop, tablete și telefoane"
+
+#: src/context-tile-callbacks.c:325
+msgid "May not work on mobile devices"
+msgstr "Poate să nu funcționeze pe dispozitive mobile"
+
+#: src/context-tile-callbacks.c:412 src/context-tile-callbacks.c:415
+msgid "Low Risk"
+msgstr "Risc scăzut"
+
+#: src/context-tile-callbacks.c:418
+msgid "Medium Risk"
+msgstr "Risc mediu"
+
+#: src/context-tile-callbacks.c:421
+msgid "High Risk"
+msgstr "Risc ridicat"
+
+#: src/safety-calculator.c:80
+msgid "Unknown Permissions"
+msgstr "Permisiuni necunoscute"
+
+#: src/safety-calculator.c:81
+msgid "Permissions are missing for this app."
+msgstr "Lipsesc permisiunile pentru această aplicație."
+
+#: src/safety-calculator.c:95
+msgid "No Permissions"
+msgstr "Fără permisiuni"
+
+#: src/safety-calculator.c:96
+msgid "App is fully sandboxed"
+msgstr "Aplicația este complet izolată în sandbox"
+
+#: src/safety-calculator.c:103
+msgid "Network Access"
+msgstr "Acces la rețea"
+
+#: src/safety-calculator.c:104
+msgid "Can access the internet"
+msgstr "Poate accesa internetul"
+
+#: src/safety-calculator.c:106
+msgid "No Network Access"
+msgstr "Fără acces la rețea"
+
+#: src/safety-calculator.c:107
+msgid "Cannot access the internet"
+msgstr "Nu poate accesa internetul"
+
+#: src/safety-calculator.c:114
+msgid "User Device Access"
+msgstr "Acces la dispozitivele utilizatorului"
+
+#: src/safety-calculator.c:115
+msgid "Can access devices such as webcams or gaming controllers"
+msgstr "Poate accesa dispozitive precum camere web sau controlere de joc"
+
+#: src/safety-calculator.c:117
+msgid "No User Device Access"
+msgstr "Fără acces la dispozitivele utilizatorului"
+
+#: src/safety-calculator.c:118
+msgid "Cannot access devices such as webcams or gaming controllers"
+msgstr "Nu poate accesa dispozitive precum camere web sau controlere de joc"
+
+#: src/safety-calculator.c:123
+msgid "Input Device Access"
+msgstr "Acces la dispozitivele de intrare"
+
+#: src/safety-calculator.c:124
+msgid "Can access input devices"
+msgstr "Poate accesa dispozitive de intrare"
+
+#: src/safety-calculator.c:130
+msgid "Microphone Access and Audio Playback"
+msgstr "Acces la microfon și redare audio"
+
+#: src/safety-calculator.c:131
+msgid "Can listen using microphones and play audio without asking permission"
+msgstr "Poate asculta prin microfoane și reda sunet fără să ceară permisiunea"
+
+#: src/safety-calculator.c:137
+msgid "System Device Access"
+msgstr "Acces la dispozitivele de sistem"
+
+#: src/safety-calculator.c:138
+msgid "Can access system devices which require elevated permissions"
+msgstr "Poate accesa dispozitive de sistem care necesită permisiuni ridicate"
+
+#: src/safety-calculator.c:144
+msgid "Screen Contents Access"
+msgstr "Acces la conținutul ecranului"
+
+#: src/safety-calculator.c:145
+msgid "Can access the contents of the screen or other windows"
+msgstr "Poate accesa conținutul ecranului sau al altor ferestre"
+
+#: src/safety-calculator.c:151
+msgid "Legacy Windowing System"
+msgstr "Sistem de ferestre moștenit"
+
+#: src/safety-calculator.c:152
+msgid "Always uses a legacy windowing system (X11)"
+msgstr "Folosește mereu un sistem de ferestre moștenit (X11)"
+
+#: src/safety-calculator.c:159
+msgid "Can acquire arbitrary permissions"
+msgstr "Poate obține permisiuni arbitrare"
+
+#: src/safety-calculator.c:165
+msgid "User Settings"
+msgstr "Setările utilizatorului"
+
+#: src/safety-calculator.c:166
+msgid "Can access and change user settings"
+msgstr "Poate accesa și modifica setările utilizatorului"
+
+#: src/safety-calculator.c:172
+msgid "Full File System Read/Write Access"
+msgstr "Acces complet de citire/scriere la sistemul de fișiere"
+
+#: src/safety-calculator.c:173
+msgid "Can read and write all data on the file system"
+msgstr "Poate citi și scrie toate datele din sistemul de fișiere"
+
+#: src/safety-calculator.c:180
+msgid "Home Folder Read/Write Access"
+msgstr "Acces de citire/scriere la folderul de acasă"
+
+#: src/safety-calculator.c:181
+msgid "Can read and write all data in your home directory"
+msgstr "Poate citi și scrie toate datele din folderul de acasă"
+
+#: src/safety-calculator.c:188
+msgid "Full File System Read Access"
+msgstr "Acces complet de citire la sistemul de fișiere"
+
+#: src/safety-calculator.c:189
+msgid "Can read all data on the file system"
+msgstr "Poate citi toate datele din sistemul de fișiere"
+
+#: src/safety-calculator.c:197
+msgid "Home Folder Read Access"
+msgstr "Acces de citire la folderul de acasă"
+
+#: src/safety-calculator.c:198
+msgid "Can read all data in your home directory"
+msgstr "Poate citi toate datele din folderul de acasă"
+
+#: src/safety-calculator.c:206
+msgid "Download Folder Read/Write Access"
+msgstr "Acces de citire/scriere la folderul de descărcări"
+
+#: src/safety-calculator.c:207
+msgid "Can read and write all data in your downloads directory"
+msgstr "Poate citi și scrie toate datele din folderul de descărcări"
+
+#: src/safety-calculator.c:217
+msgid "Download Folder Read Access"
+msgstr "Acces de citire la folderul de descărcări"
+
+#: src/safety-calculator.c:218
+msgid "Can read all data in your downloads directory"
+msgstr "Poate citi toate datele din folderul de descărcări"
+
+#: src/safety-calculator.c:235
+msgid "Can read and write all data in the directory"
+msgstr "Poate citi și scrie toate datele din folder"
+
+#: src/safety-calculator.c:255
+msgid "Can read all data in the directory"
+msgstr "Poate citi toate datele din folder"
+
+#: src/safety-calculator.c:271
+msgid "No File System Access"
+msgstr "Fără acces la sistemul de fișiere"
+
+#: src/safety-calculator.c:272
+msgid "Cannot access the file system at all"
+msgstr "Nu poate accesa deloc sistemul de fișiere"
+
+#: src/safety-calculator.c:279
+msgid "Uses System Services"
+msgstr "Folosește servicii de sistem"
+
+#: src/safety-calculator.c:280
+msgid "Can request data from non-portal system services"
+msgstr "Poate solicita date de la servicii de sistem care nu trec prin portal"
+
+#: src/safety-calculator.c:286
+msgid "Uses Session Services"
+msgstr "Folosește servicii de sesiune"
+
+#: src/safety-calculator.c:287
+msgid "Can request data from non-portal session services"
+msgstr "Poate solicita date de la servicii de sesiune care nu trec prin portal"
+
+#: src/safety-calculator.c:332
+msgid "No Service Access"
+msgstr "Fără acces la servicii"
+
+#: src/safety-calculator.c:333
+msgid "Cannot access non-portal session or system services at all"
+msgstr ""
+"Nu poate accesa deloc servicii de sesiune sau de sistem care nu trec prin "
+"portal"
+
+#: src/safety-calculator.c:372
+msgid "Verified App Developer"
+msgstr "Dezvoltator de aplicații verificat"
+
+#: src/safety-calculator.c:373
+msgid "The developer of this app has been verified to be who they say they are"
+msgstr ""
+"Dezvoltatorul acestei aplicații a fost verificat ca fiind cine spune că este"
+
+#: src/safety-calculator.c:382
+msgid "Proprietary Code"
+msgstr "Cod proprietar"
+
+#: src/safety-calculator.c:383
+msgid ""
+"The source code is not public, so it cannot be independently audited and "
+"might be unsafe"
+msgstr ""
+"Codul sursă nu este public, așa că nu poate fi auditat independent și ar "
+"putea fi nesigur"
+
+#: src/safety-calculator.c:393
+msgid "Auditable Code"
+msgstr "Cod auditabil"
+
+#: src/safety-calculator.c:394
+msgid ""
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
+msgstr ""
+"Codul sursă este public și poate fi auditat independent, ceea ce face "
+"aplicația mai probabil sigură"
+
+#: src/safety-calculator.c:532
+#, c-format
+msgid "Use the %s System Service"
+msgstr "Folosește serviciul de sistem %s"
+
+#: src/safety-calculator.c:536
+#, c-format
+msgid "Use the %s Session Service"
+msgstr "Folosește serviciul de sesiune %s"
+
+#: src/safety-calculator.c:540
+#, c-format
+msgid "Use the %s Service"
+msgstr "Folosește serviciul %s"
+
+#: src/safety-calculator.c:550
+msgid "Can see the non-portal service"
+msgstr "Poate vedea serviciul care nu trece prin portal"
+
+#: src/safety-calculator.c:552
+msgid "Can talk to the non-portal service"
+msgstr "Poate vorbi cu serviciul care nu trece prin portal"
+
+#: src/safety-calculator.c:554
+msgid "Can own the non-portal service"
+msgstr "Poate deține serviciul care nu trece prin portal"
+
+#: src/safety-calculator.c:569
+msgid "Global Menu Integration"
+msgstr "Integrare cu meniul global"
+
+#: src/safety-calculator.c:570
+msgid "Can display its menus in a global menu bar"
+msgstr "Poate afișa meniurile sale într-o bară de meniu globală"
+
+#: src/safety-calculator.c:575
+msgid "KDE Settings Integration"
+msgstr "Integrare cu setările KDE"
+
+#: src/safety-calculator.c:576
+msgid "Can detect when KDE desktop settings change"
+msgstr "Poate detecta când se schimbă setările desktopului KDE"
+
+#: src/safety-calculator.c:581
+msgid "KDE Global Settings"
+msgstr "Setările globale KDE"
+
+#: src/safety-calculator.c:582
+msgid "Can read KDE desktop preferences like fonts and colors"
+msgstr ""
+"Poate citi preferințele desktopului KDE, cum ar fi fonturile și culorile"
+
+#: src/safety-calculator.c:587
+msgid "Secret Storage Service"
+msgstr "Serviciu de stocare a secretelor"
+
+#: src/safety-calculator.c:588
+msgid "Can store and retrieve its own passwords using the system keyring"
+msgstr ""
+"Poate stoca și recupera propriile parole folosind inelul de chei al "
+"sistemului"
+
+#: src/safety-calculator.c:593
+msgid "Desktop Notifications Service"
+msgstr "Serviciul de notificări de pe desktop"
+
+#: src/safety-calculator.c:594
+msgid "Can send desktop notifications"
+msgstr "Poate trimite notificări de pe desktop"
+
+#: src/safety-calculator.c:600
+msgid "System Tray Integration"
+msgstr "Integrare cu zona de notificare"
+
+#: src/safety-calculator.c:601
+msgid "Can display an icon in the system tray"
+msgstr "Poate afișa o pictogramă în zona de notificare a sistemului"
+
+#: src/safety-calculator.c:606
+msgid "KDE Connect Integration"
+msgstr "Integrare cu KDE Connect"
+
+#: src/safety-calculator.c:607
+msgid "Can interact with devices paired via KDE Connect"
+msgstr "Poate interacționa cu dispozitivele asociate prin KDE Connect"
+
+#: src/shortcuts-dialog.blp:5
+msgctxt "shortcut window"
+msgid "Navigation"
+msgstr "Navigare"
+
+#: src/shortcuts-dialog.blp:8
+msgctxt "shortcut window"
+msgid "Open Explore Page"
+msgstr "Deschide pagina Explorează"
+
+#: src/shortcuts-dialog.blp:14
+msgctxt "shortcut window"
+msgid "Open Library Page"
+msgstr "Deschide pagina Bibliotecă"
+
+#: src/shortcuts-dialog.blp:20
+msgctxt "shortcut window"
+msgid "Open Search Page"
+msgstr "Deschide pagina de căutare"
+
+#: src/shortcuts-dialog.blp:25
+msgctxt "shortcut window"
+msgid "Remotes"
+msgstr "Surse la distanță"
+
+#: src/shortcuts-dialog.blp:27
+msgctxt "shortcut window"
+msgid "Sync Remotes"
+msgstr "Sincronizează sursele la distanță"
+
+#: src/shortcuts-dialog.blp:33
+msgctxt "shortcut window"
+msgid "General"
+msgstr "General"
+
+#: src/shortcuts-dialog.blp:36
+msgctxt "shortcut window"
+msgid "Open Preferences"
+msgstr "Deschide preferințele"
+
+#: src/shortcuts-dialog.blp:41
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Afișează comenzile rapide"
+
+#: src/shortcuts-dialog.blp:46
+msgctxt "shortcut window"
+msgid "Close Window"
+msgstr "Închide fereastra"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "Închide Magazinul"
+
+#: src/transaction-notification.c:133
+#, c-format
+msgid "%s Installed"
+msgstr "%s este instalată"
+
+#: src/transaction-notification.c:135
+msgid "The app is ready to be used"
+msgstr "Aplicația este gata de utilizare"
+
+#: src/update-worker.c:278
+msgid "Updates Are Out of Date"
+msgstr "Actualizările sunt învechite"
+
+#: src/update-worker.c:279
+msgid "Please check for available updates"
+msgstr "Verifică dacă există actualizări disponibile"
+
+#: src/update-worker.c:535
+#, c-format
+msgid "%u App Updated"
+msgid_plural "%u Apps Updated"
+msgstr[0] "%u aplicație actualizată"
+msgstr[1] "%u aplicații actualizate"
+msgstr[2] "%u de aplicații actualizate"
+
+#: src/update-worker.c:538
+#, c-format
+msgid "%s has been updated."
+msgstr "%s a fost actualizată."
+
+#: src/update-worker.c:541
+#, c-format
+msgid "%s and %s have been updated."
+msgstr "%s și %s au fost actualizate."
+
+#: src/update-worker.c:545
+#, c-format
+msgid "Includes %s, %s and %s."
+msgstr "Include %s, %s și %s."
+
+#: data/os.nodalix.Store.desktop.in:6
+msgid "App Store"
+msgstr "Magazin de aplicații"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "Găsește, instalează și actualizează software pe Nodalix OS"
+
+#: data/os.nodalix.Store.desktop.in:13
+msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
+msgstr "Sistem;Pachet;Manager;Descoperă;Flatpak;Software;Aplicație;Magazin;"
+
+#: src/bz-cosmic-place-applet-dialog.vala:25
+msgid "Place Applet"
+msgstr "Plasează apletul"
+
+#: src/bz-cosmic-place-applet-dialog.vala:26
+msgid "Choose where to add this applet."
+msgstr "Alege unde să adaugi acest aplet."
+
+#: src/bz-cosmic-place-applet-dialog.vala:30
+msgid "Panel"
+msgstr "Panou"
+
+#: src/bz-cosmic-place-applet-dialog.vala:31
+msgid "Dock"
+msgstr "Dock"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "New Year, New Workflows"
+msgstr "Anul nou, fluxuri noi de lucru"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "Apps to take notes, track tasks, and make plans"
+msgstr "Aplicații pentru a lua notițe, a urmări sarcini și a face planuri"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Staff Picks"
+msgstr "Alegerile echipei"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Apps we love right now"
+msgstr "Aplicații pe care le iubim chiar acum"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Get Creative"
+msgstr "Fii creativ"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Essential apps for drawing, editing photos, and digital design"
+msgstr ""
+"Aplicații esențiale pentru desen, editarea fotografiilor și design digital"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Build Native Apps"
+msgstr "Creează aplicații native"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Develop apps that feel at home on your system"
+msgstr "Dezvoltă aplicații care se simt ca acasă pe sistemul tău"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Stay in Touch"
+msgstr "Rămâi în legătură"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Essential collaboration and communication apps"
+msgstr "Aplicații esențiale pentru colaborare și comunicare"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Ready for Vacations"
+msgstr "Pregătit pentru vacanțe"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Maps, transit, weather, and trip planning apps"
+msgstr ""
+"Aplicații pentru hărți, transport public, meteo și planificarea călătoriilor"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Smarter Every Day"
+msgstr "Mai inteligent în fiecare zi"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Apps to help you study, research, and write"
+msgstr "Aplicații care te ajută să înveți, să cercetezi și să scrii"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Get Cozy"
+msgstr "Fii confortabil"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Great apps for reading, watching movies, and playing games"
+msgstr "Aplicații excelente pentru citit, vizionat filme și jucat jocuri"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Web Developer Essentials"
+msgstr "Esențialul pentru dezvoltatorii web"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Making websites is more fun with these apps"
+msgstr "Realizarea site-urilor web este mai distractivă cu aceste aplicații"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Take Better Notes"
+msgstr "Ia notițe mai bune"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Find your new favorite note taking tool"
+msgstr "Găsește noul tău instrument favorit pentru notițe"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Get Focused"
+msgstr "Concentrează-te"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Great apps for task management"
+msgstr "Aplicații excelente pentru gestionarea sarcinilor"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Make Some Noise"
+msgstr "Fă puțin zgomot"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Apps for creating and producing music"
+msgstr "Aplicații pentru crearea și producerea muzicii"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Get To Work"
+msgstr "Pune-te pe treabă"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Essential office apps"
+msgstr "Aplicații esențiale pentru birou"
+
+#: src/bz-install-controls.vala:306
+#, c-format
+msgid "Install %s from %s"
+msgstr "Instalează %s din %s"
+
+#: src/bz-install-controls.vala:306
+#, c-format
+msgid "Install %s"
+msgstr "Instalează %s"
+
+#: src/bz-new-permissions-dialog.vala:30
+msgid "New Permissions"
+msgstr "Permisiuni noi"
+
+#: src/bz-new-permissions-dialog.vala:51
+msgid "_Accept"
+msgstr "_Acceptă"
+
+#: src/bz-new-permissions-dialog.vala:103
+#, c-format
+msgid "New Permission for %s"
+msgid_plural "New Permissions for %s"
+msgstr[0] "Permisiune nouă pentru %s"
+msgstr[1] "Permisiuni noi pentru %s"
+msgstr[2] "Permisiuni noi pentru %s"
+
+#: src/bz-new-permissions-dialog.vala:108
+msgid "This update requires the following additional permission"
+msgid_plural "This update requires the following additional permissions"
+msgstr[0] "Această actualizare necesită următoarea permisiune suplimentară"
+msgstr[1] "Această actualizare necesită următoarele permisiuni suplimentare"
+msgstr[2] "Această actualizare necesită următoarele permisiuni suplimentare"
+
+#: src/bz-other-sources-list.vala:57
+msgid "Beta"
+msgstr "Beta"
+
+#: src/bz-other-sources-list.vala:60
+msgid "End-Of-Life"
+msgstr "Sfârșitul ciclului de viață"
+
+#: src/bz-runtime-updates-entry.vala:30 src/bz-updates-card.vala:199
+#, c-format
+msgid "%u Runtime Update"
+msgid_plural "%u Runtime Updates"
+msgstr[0] "%u actualizare a runtime-ului"
+msgstr[1] "%u actualizări ale runtime-ului"
+msgstr[2] "%u de actualizări ale runtime-ului"
+
+#: src/bz-share-list.vala:53
+msgid "Copy Link"
+msgstr "Copiază linkul"
+
+#: src/bz-share-list.vala:101
+msgctxt "Project URL Type"
+msgid "Flathub Page"
+msgstr "Pagina Flathub"
+
+#: src/bz-share-list.vala:102
+msgctxt "Project URL Type"
+msgid "Project Website"
+msgstr "Site-ul proiectului"
+
+#: src/bz-share-list.vala:103
+msgctxt "Project URL Type"
+msgid "Issue Tracker"
+msgstr "Sistem de urmărire a problemelor"
+
+#: src/bz-share-list.vala:104
+msgctxt "Project URL Type"
+msgid "FAQ"
+msgstr "Întrebări frecvente"
+
+#: src/bz-share-list.vala:105
+msgctxt "Project URL Type"
+msgid "Help"
+msgstr "Ajutor"
+
+#: src/bz-share-list.vala:106
+msgctxt "Project URL Type"
+msgid "Donate"
+msgstr "Donează"
+
+#: src/bz-share-list.vala:107
+msgctxt "Project URL Type"
+msgid "Translate"
+msgstr "Traduce"
+
+#: src/bz-share-list.vala:108
+msgctxt "Project URL Type"
+msgid "Contact"
+msgstr "Contact"
+
+#: src/bz-share-list.vala:109
+msgctxt "Project URL Type"
+msgid "Source Code"
+msgstr "Cod sursă"
+
+#: src/bz-share-list.vala:110
+msgctxt "Project URL Type"
+msgid "Contribute"
+msgstr "Contribuie"
+
+#: src/bz-share-list.vala:111
+msgctxt "Project URL Type"
+msgid "Manifest"
+msgstr "Manifest"
+
+#: src/bz-updates-card.vala:159
+msgid "This update requests new permissions"
+msgstr "Această actualizare cere permisiuni noi"
+
+#: data/os.nodalix.Store.desktop.in:5
+msgid "Add, remove or update flatpak software on this computer"
+msgstr ""
+"Adaugă, elimină sau actualizează software-ul Flatpak de pe acest computer"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Discover and install apps"
+msgstr "Descoperă și instalează aplicații"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and add-ons, particularly from Flathub."
+msgstr ""
+"Un magazin rapid și modern de aplicații pentru Linux, axat pe descoperirea "
+"și instalarea aplicațiilor și extensiilor Flatpak, în special din Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:16
+msgid "Queue multiple installs and keep browsing"
+msgstr "Pune mai multe instalări în coadă și continuă să răsfoiești"
+
+#: data/os.nodalix.Store.metainfo.xml.in:17
+msgid "Easily view app permissions"
+msgstr "Vezi cu ușurință permisiunile aplicațiilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:18
+msgid "Sign in to Flathub to view and manage your favorites"
+msgstr "Conectează-te la Flathub pentru a vedea și gestiona favoritele tale"
+
+#: data/os.nodalix.Store.metainfo.xml.in:19
+msgid "Search apps directly from GNOME Shell"
+msgstr "Caută aplicații direct din GNOME Shell"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "The home page displaying Flathub apps"
+msgstr "Pagina de pornire care afișează aplicațiile Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:63
+msgid "App page for Exhibit"
+msgstr "Pagina aplicației Exhibit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:67
+msgid "Library page"
+msgstr "Pagina bibliotecii"
+
+#: data/os.nodalix.Store.metainfo.xml.in:71
+msgid "Search page"
+msgstr "Pagina de căutare"
+
+#: data/os.nodalix.Store.metainfo.xml.in:75
+msgid "Category page"
+msgstr "Pagina categoriei"
+
+#: data/os.nodalix.Store.desktop.in:9
+msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
+msgstr "GTK;Sistem;PackageManager;Descoperă;Flatpak;Software;Magazin;"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "Exhibit app page"
+msgstr "Pagina aplicației Exhibit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "Descoperă și instalează aplicații"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Un magazin nou de aplicații pentru Linux, axat pe descoperirea și instalarea "
+"aplicațiilor și extensiilor din sursele Flatpak, în special Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:29 src/bz-application.c:703
+msgid "Adam Masciola"
+msgstr "Adam Masciola"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Un magazin nou de aplicații pentru GNOME, axat pe descoperirea și instalarea "
+"aplicațiilor și extensiilor din sursele Flatpak, în special Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "Pagina aplicației Nucleus"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "Descoperă și gestionează aplicațiile"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"Un magazin rapid și modern de aplicații pentru Linux, axat pe descoperirea "
+"și instalarea aplicațiilor și extensiilor Flatpak, în special din Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>Funcții noi</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "Am adăugat secțiunea „Aplicații similare”"
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>Rezolvări de erori</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr ""
+"Am remediat un blocaj la deschiderea unei a doua ferestre când ești conectat"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "Începe în secțiunea Selecție doar dacă nu este goală"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr ""
+"Am împiedicat caruselul să schimbe aspectul cât timp se încarcă capturile de "
+"ecran"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "Mulțumim că ai citit și îți dorim o zi minunată!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "Am adăugat trei file noi în secțiunea „Vi ❤️ jocurile”"
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "Linkurile aplicațiilor pot acum să se întindă pe două coloane"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "Am îmbunătățit timpul de pornire al aplicațiilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "Am îmbunătățit animația de deschidere a vizualizatorului de imagini"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "Am adus numeroase îmbunătățiri de accesibilitate"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr ""
+"Am remediat o problemă în care pagina aplicației nu se actualiza uneori în "
+"timpul reîmprospătării"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>Versiune de întreținere</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "Am adăugat filtrul de căutare pentru mobil"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr ""
+"Am remediat preluarea infinită a dimensiunii folderului cu datele "
+"utilizatorului"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "Am adăugat subcategorii pentru rețea"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "Am eliminat lista de etichete optimizată pentru SEO"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "Am reproiectat unele componente ale interfeței"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"Remediere rapidă pentru o problemă în care actualizările nu erau afișate. "
+"Adaugă și un buton de anulare pe plăcile aplicațiilor din pagina de căutare."
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>Alte rezolvări</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr ""
+"Am remediat grafica SVG a paginii Flathub, care era randată cu umplere solidă"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr "Am dezactivat graficele defecte pentru aplicațiile Flathub foarte noi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr ""
+"Am adăugat o soluție pentru cazul în care KRunner trimite ID-uri de "
+"aplicații defecte"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "Am adăugat suport pentru instalarea pachetelor (.flatpak)"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "Indicatori de progres noi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr ""
+"Posibilitatea de a vedea și de a șterge memoriile cache ale aplicațiilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>Rezolvări</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr ""
+"Am remediat faptul că plăcuța de context pentru descărcare nu afișa o "
+"etichetă pentru aplicațiile din afara Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "Am redus utilizarea RAM când nu sunt ferestre deschise"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr ""
+"Am remediat o problemă în care o fereastră se putea deschide cu dimensiune "
+"greșită în timpul unei tranzacții"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "Multe alte rezolvări de erori"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "Am adăugat suport pentru previzualizarea fișierelor metainfo"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr ""
+"Afișează numărul total de aplicații instalate în vizualizarea bibliotecii"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr ""
+"Dimensiunile pictogramelor exportate ale furnizorului de căutare pentru "
+"desktop pot fi ajustate"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr ""
+"Am remediat graficul cronologiei descărcărilor care se redesena prea des"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr "Am remediat sincronizarea tick-urilor widgeturilor animate cu fps-ul"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr ""
+"Am remediat animația de progres pentru dungile verticale ale steagului pride"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "Am reproiectat dialogul extensiilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "Am adăugat un gradient sub cronologia descărcărilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "Am adăugat un buton de filtrare pe pagina de căutare"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr ""
+"Am adăugat un buton care afișează EULA pentru unele aplicații proprietare"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr ""
+"Numele dezvoltatorilor verificați sunt acum linkuri pe care se poate da clic"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "Am remediat culorile cardului de actualizare"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "Bannerul de actualizare urmează acum culoarea de accent"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>Modificări</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "Actualizare la runtime-ul GNOME 50"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "Forțează tema de pictograme Adwaita pentru a asigura consecvența"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr ""
+"Am adăugat suport pentru linkuri pe care se poate da clic în descrierile "
+"aplicațiilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr ""
+"Am adăugat o memorie cache temporară pentru texturile asincrone, reducând "
+"pâlpâirea imaginilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr ""
+"Am adăugat posibilitatea de a sorta aplicațiile instalate după dimensiune în "
+"vizualizarea bibliotecii"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "Am remediat umbra dublă din jurul cardurilor de actualizare"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr ""
+"Am remediat butonul global de progres care afișa un contur de focalizare "
+"când era invizibil"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr ""
+"Am remediat dimensiunea totală incorectă afișată pentru sarcinile de "
+"actualizare"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr ""
+"Am remediat interfața goală când Flathub nu și-a terminat încă sincronizarea"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "Mulțumim că ai citit și îți dorim o zi minunată!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr ""
+"Această versiune conține multe îmbunătățiri tehnice. Jurnalul de modificări "
+"acoperă aproximativ 2 săptămâni de muncă."
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "Respectă setările de control parental ale sistemului"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr ""
+"Închide lucrătorii de descărcare când toate ferestrele sunt închise, "
+"reducând utilizarea totală a memoriei"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "Am adăugat mnemonice în vizualizarea completă a aplicațiilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "Multe actualizări ale traducerilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr ""
+"Am remediat pagina bibliotecii care era ruptă când modelul aplicațiilor "
+"instalate este gol"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr ""
+"Am remediat o eroare de conversie a numerelor întregi care făcea ca "
+"RetroDeck să pară că are 18,4 exabyte"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr ""
+"Am făcut ca paginile categoriei „toate aplicațiile” să respecte filtrele "
+"globale"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "Am remediat unele probleme de încadrare a textului"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr ""
+"Această versiune remediază unele erori și îmbunătățește considerabil funcția "
+"de căutare."
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"Dacă ai ratat versiunea anterioară: în 0.7.9 am adăugat și posibilitatea de "
+"a anula tranzacțiile în vizualizarea bibliotecii, un carusel nou de capturi "
+"de ecran, butoane de sugestii pentru căutare și informații despre "
+"dimensiunea runtime-ului aplicațiilor. Acum poți, de asemenea, să sari peste "
+"dialogurile de confirmare ținând apăsat shift când pornești o tranzacție."
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "Mulțumim că ai citit!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**Funcții noi**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "Pastile cu sugestii de căutare"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "Tranzacții de **anulare a instalării**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "Sari peste dialoguri apăsând shift"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr "Informații despre dimensiunea runtime-ului pe paginile aplicațiilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**Actualizat**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "Dialog „Ce este nou” reproiectat"
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr ""
+"Rezultatele căutării sunt îmbunătățite prin utilizarea clasamentelor Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "Carusel de capturi de ecran îmbunătățit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"Această versiune îți permite să vezi și să elimini din pagina bibliotecii "
+"aplicațiile instalate la nivel de utilizator din versiunea Flatpak a "
+"aplicației. Instalarea din sursele de utilizator nu este încă acceptată."
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "Această versiune vine cu următoarele îmbunătățiri:"
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr ""
+"Unește bara laterală a sarcinilor și pagina de instalare în pagina "
+"bibliotecii"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr ""
+"Adaugă numerele versiunilor instalate ale fiecărei aplicații pe paginile "
+"bibliotecii și ale aplicațiilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "Adaugă dialogul de donații"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr ""
+"Am remediat detectarea defectă a extensiilor și a sfârșitului ciclului de "
+"viață al runtime-ului"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "Adaugă cheia `enable-bulk-install` în secțiunile selectate"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr ""
+"Adaugă lista de șiruri `override-eol-markings` din configurația principală"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "Am îmbunătățit dialogurile contextuale"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "Am remediat bara de date rămase care apărea prea devreme"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "Am adăugat un comutator de rotire pentru steaguri"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "Am îmbunătățit tooltipurile statisticilor de descărcare"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "Adaugă suport de citire pentru pachetele Flatpak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr "Am remediat ieșirea critică care apărea uneori în timpul tranzacțiilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr ""
+"Am remediat popover-ul de erori care nu se deschidea în bara laterală a "
+"tranzacțiilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "Versiune minoră de remediere a erorilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr ""
+"Am remediat problema în care pagina instalată era goală la deschiderea unei "
+"a doua ferestre"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "Am remediat clipirea capturilor de ecran din rezultatele căutării"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr ""
+"Am remediat faptul că steagurile pride nu apăreau uneori pe anumite "
+"localizări"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "Am adăugat „Instalează tot” pe pagina de favorite"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "Mută datele utilizatorului în coșul de gunoi în loc să le ștergi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "Ajustări ale dialogului de permisiuni"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr "Am remediat filtrarea defectă a aplicațiilor scoase din uz"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "Am adăugat filtru de text pe pagina aplicațiilor instalate"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr ""
+"Am adăugat mapări opționale de traduceri pentru proprietățile de text din "
+"configurațiile YAML"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "Ascunde implicit aplicațiile scoase din uz"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "Multe alte remedieri minore de erori și îmbunătățiri"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr ""
+"Această versiune mică asigură că noua pictogramă este afișată corect în KDE "
+"Plasma."
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "Pictogramă nouă pentru tarabă de piață"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "Am eliminat stilul Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "Am adăugat versiuni orizontale ale steagurilor pride"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr ""
+"Selectarea textului în descrierile aplicațiilor poate fi făcută și peste "
+"întreruperile de paragraf"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr ""
+"Am adăugat suport pentru ancore și aliasuri YAML în analiza configurației"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr ""
+"Am redus drastic scrierile în memoria cache pe disc de-a lungul timpului, "
+"sărind peste intrările neschimbate"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "Afișează starea de fundal în popover"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "Am adăugat un sistem de permisiuni pentru aplicații"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "Am readus URL-urile versiunilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr ""
+"Am remediat acțiunea de sincronizare a surselor la distanță din dialogul de "
+"comenzi rapide"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "Am remediat sacadările vizuale din animațiile cometă"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "Suport pentru cont Flathub cu posibilitatea de a gestiona marcajele"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr ""
+"Marcajele Flathub înlocuiesc numărul de stele; poți adăuga sau elimina "
+"marcaje de pe paginile aplicațiilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "O opțiune „Afișează doar verificate”"
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "Pagini complete de categorii pentru majoritatea categoriilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr "O categorie „Adwaita” sau „KDE”, afișată în funcție de mediul desktop"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr ""
+"Indicator actualizat pentru aplicațiile instalate de pe plăcile aplicațiilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "3 opțiuni noi de steaguri"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr ""
+"Am remediat furnizorul de căutare GNOME pentru a afișa pagina aplicației în "
+"loc de căutare"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr ""
+"Am remediat problema în care URI-urile flatpakref nu se deschideau când "
+"aplicația nu rula în fundal"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr ""
+"Am remediat problema în care unele aplicații proprietare erau marcate drept "
+"„Licență specială”"
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr "Am remediat problema în care graficele nu funcționau la atingere"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr ""
+"Încă o versiune rapidă pentru a restaura sortarea alfabetică pe pagina "
+"aplicațiilor instalate"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr ""
+"Versiune rapidă care permite reîmprospătarea manuală dacă Flathub "
+"funcționează intermitent"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr ""
+"Am remediat scrierile frecvente pe disc; frecvența de reîmprospătare este 1 "
+"zi în loc de 1 oră"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr ""
+"Am adăugat opțiunea „Șterge datele utilizatorului” la dezinstalarea unei "
+"aplicații"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr ""
+"Încărcarea a fost regândită pentru a fi considerabil mai rapidă după prima "
+"pornire, prin încărcare asincronă"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "O secțiune de jocuri pe pagina Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr "Interfață îmbunătățită pe mobil, în special pe paginile aplicațiilor"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr ""
+"Insigne de verificare lângă majoritatea locurilor unde sunt afișate "
+"aplicațiile"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr "Un popover care explică ce înseamnă verificarea și lipsa verificării"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr ""
+"O pagină „alte aplicații de la” pentru când un dezvoltator are mai mult de 6 "
+"aplicații"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr ""
+"Etichete care afișează alte aplicații cu aceeași etichetă când sunt apăsate"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "Un dialog pentru clasificarea pe vârstă"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "Filtrele de căutare au fost transformate în filtre globale de conținut"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "5 steaguri pride noi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "Rezumatul trebuie să fie mai scurt, între 10 și 35 de caractere"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "Fără descriere"
+
+#: src/bz-addon-tile.blp:62 src/bz-installed-tile.blp:53
+#: src/bz-rich-app-tile.blp:142
+msgid "Stopped Receiving Updates"
+msgstr "Nu mai primește actualizări"
+
+#: src/bz-addon-tile.c:168 src/bz-favorites-tile.c:155
+msgctxt "Install Controls"
+msgid "Uninstall"
+msgstr "Dezinstalează"
+
+#: src/bz-addon-tile.c:170 src/bz-bundle-install-dialog.blp:148
+#: src/bz-bundle-install-dialog.blp:162 src/bz-favorites-tile.c:157
+#: src/bz-install-controls.blp:49
+msgctxt "Install Controls"
+msgid "Install"
+msgstr "Instalează"
+
+#: src/bz-addons-dialog.blp:7
+msgid "Add-on"
+msgstr "Extensie"
+
+#: src/bz-addons-dialog.blp:15 src/bz-addons-dialog.blp:22
+#: src/bz-addons-dialog.blp:71 src/bz-installed-tile.blp:93
+msgid "Manage Add-Ons"
+msgstr "Gestionează extensiile"
+
+#: src/bz-addons-dialog.blp:81
+msgid "No Add-Ons Visible"
+msgstr "Nu sunt vizibile extensii"
+
+#: src/bz-addons-dialog.blp:82
+msgid ""
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
+msgstr ""
+"Preferințele de filtrare curente ascund toate extensiile cunoscute. Încearcă "
+"să le ajustezi."
+
+#: src/bz-addons-dialog.blp:89
+msgid "Add-on Page"
+msgstr "Pagina extensiei"
+
+#: src/bz-addons-dialog.blp:221 src/bz-full-view.blp:405
+msgid "Downloads/Month"
+msgstr "Descărcări pe lună"
+
+#: src/bz-addons-dialog.blp:247 src/bz-full-view.blp:438
+msgid "Stopped Receiving Core Updates"
+msgstr "Nu mai primește actualizări esențiale"
+
+#: src/bz-addons-dialog.blp:261
+msgid ""
+"This add-on uses a runtime that no longer receives updates or security "
+"fixes. It may become unsafe to use."
+msgstr ""
+"Această extensie folosește un runtime care nu mai primește actualizări sau "
+"remedieri de securitate. Poate deveni nesigură de folosit."
+
+#: src/bz-addons-dialog.blp:344 src/bz-full-view.blp:599
+msgid "Other Sources"
+msgstr "Alte surse"
+
+#: src/bz-addons-dialog.c:332
+#, c-format
+msgid "Add-on for %s"
+msgstr "Extensie pentru %s"
+
+#: src/bz-addons-dialog.c:346 src/bz-full-view.c:607
+msgid "Show Less"
+msgstr "Afișează mai puțin"
+
+#: src/bz-addons-dialog.c:396
+msgid "Download Stats"
+msgstr "Statistici de descărcare"
+
+#: src/bz-age-rating-dialog.blp:7 src/bz-age-rating-dialog.blp:31
+#: src/bz-age-rating-dialog.c:737 src/context-tile-callbacks.c:194
+#: src/context-tile-callbacks.c:201
+msgid "Age Rating"
+msgstr "Clasificare pe vârstă"
+
+#: src/bz-age-rating-dialog.c:88
+msgid "Cartoon Violence"
+msgstr "Violență de desene animate"
+
+#: src/bz-age-rating-dialog.c:90
+msgid "No information regarding cartoon violence"
+msgstr "Nu există informații despre violența din desene animate"
+
+#: src/bz-age-rating-dialog.c:94
+msgid "Fantasy Violence"
+msgstr "Violență fantastică"
+
+#: src/bz-age-rating-dialog.c:96
+msgid "No information regarding fantasy violence"
+msgstr "Nu există informații despre violența fantastică"
+
+#: src/bz-age-rating-dialog.c:100
+msgid "Realistic Violence"
+msgstr "Violență realistă"
+
+#: src/bz-age-rating-dialog.c:102
+msgid "No information regarding realistic violence"
+msgstr "Nu există informații despre violența realistă"
+
+#: src/bz-age-rating-dialog.c:106
+msgid "Violence Depicting Bloodshed"
+msgstr "Violență cu sânge"
+
+#: src/bz-age-rating-dialog.c:108
+msgid "No information regarding bloodshed"
+msgstr "Nu există informații despre violența cu sânge"
+
+#: src/bz-age-rating-dialog.c:112
+msgid "Sexual Violence"
+msgstr "Violență sexuală"
+
+#: src/bz-age-rating-dialog.c:114
+msgid "No information regarding sexual violence"
+msgstr "Nu există informații despre violența sexuală"
+
+#: src/bz-age-rating-dialog.c:118
+msgid "Alcohol"
+msgstr "Alcool"
+
+#: src/bz-age-rating-dialog.c:120
+msgid "No information regarding references to alcohol"
+msgstr "Nu există informații despre referințe la alcool"
+
+#: src/bz-age-rating-dialog.c:124
+msgid "Narcotics"
+msgstr "Narcotice"
+
+#: src/bz-age-rating-dialog.c:126
+msgid "No information regarding references to illicit drugs"
+msgstr "Nu există informații despre referințe la droguri ilicite"
+
+#: src/bz-age-rating-dialog.c:130
+msgid "Tobacco"
+msgstr "Tutun"
+
+#: src/bz-age-rating-dialog.c:132
+msgid "No information regarding references to tobacco products"
+msgstr "Nu există informații despre referințe la produse din tutun"
+
+#: src/bz-age-rating-dialog.c:136 src/bz-age-rating-dialog.c:475
+msgid "Nudity"
+msgstr "Nuditate"
+
+#: src/bz-age-rating-dialog.c:138
+msgid "No information regarding nudity of any sort"
+msgstr "Nu există informații despre nuditate de niciun fel"
+
+#: src/bz-age-rating-dialog.c:142
+msgid "Sexual Themes"
+msgstr "Teme sexuale"
+
+#: src/bz-age-rating-dialog.c:144
+msgid "No information regarding references to or depictions of sexual nature"
+msgstr ""
+"Nu există informații despre referințe sau reprezentări de natură sexuală"
+
+#: src/bz-age-rating-dialog.c:148
+msgid "Profanity"
+msgstr "Limbaj vulgar"
+
+#: src/bz-age-rating-dialog.c:150
+msgid "No information regarding profanity of any kind"
+msgstr "Nu există informații despre limbaj vulgar de niciun fel"
+
+#: src/bz-age-rating-dialog.c:154
+msgid "Inappropriate Humor"
+msgstr "Umor nepotrivit"
+
+#: src/bz-age-rating-dialog.c:156
+msgid "No information regarding inappropriate humor"
+msgstr "Nu există informații despre umor nepotrivit"
+
+#: src/bz-age-rating-dialog.c:160
+msgid "Discrimination"
+msgstr "Discriminare"
+
+#: src/bz-age-rating-dialog.c:162
+msgid "No information regarding discriminatory language of any kind"
+msgstr "Nu există informații despre limbaj discriminatoriu de niciun fel"
+
+#: src/bz-age-rating-dialog.c:166
+msgid "Advertising"
+msgstr "Publicitate"
+
+#: src/bz-age-rating-dialog.c:168
+msgid "No information regarding advertising of any kind"
+msgstr "Nu există informații despre publicitate de niciun fel"
+
+#: src/bz-age-rating-dialog.c:172
+msgid "Gambling"
+msgstr "Jocuri de noroc"
+
+#: src/bz-age-rating-dialog.c:174
+msgid "No information regarding gambling of any kind"
+msgstr "Nu există informații despre jocuri de noroc de niciun fel"
+
+#: src/bz-age-rating-dialog.c:178
+msgid "Purchasing"
+msgstr "Achiziții"
+
+#: src/bz-age-rating-dialog.c:180
+msgid "No information regarding the ability to spend money"
+msgstr "Nu există informații despre posibilitatea de a cheltui bani"
+
+#: src/bz-age-rating-dialog.c:184
+msgid "Chat Between Users"
+msgstr "Chat între utilizatori"
+
+#: src/bz-age-rating-dialog.c:186
+msgid "No information regarding ways to chat with other users"
+msgstr ""
+"Nu există informații despre modalități de a discuta cu alți utilizatori"
+
+#: src/bz-age-rating-dialog.c:190
+msgid "Audio Chat Between Users"
+msgstr "Chat audio între utilizatori"
+
+#: src/bz-age-rating-dialog.c:192
+msgid "No information regarding ways to talk with other users"
+msgstr "Nu există informații despre modalități de a vorbi cu alți utilizatori"
+
+#: src/bz-age-rating-dialog.c:196
+msgid "Contact Details"
+msgstr "Date de contact"
+
+#: src/bz-age-rating-dialog.c:198
+msgid ""
+"No information regarding sharing of social network usernames or email "
+"addresses"
+msgstr ""
+"Nu există informații despre partajarea numelor de utilizator de pe rețele "
+"sociale sau a adreselor de e-mail"
+
+#: src/bz-age-rating-dialog.c:202
+msgid "Identifying Information"
+msgstr "Informații de identificare"
+
+#: src/bz-age-rating-dialog.c:204
+msgid "No information regarding sharing of user information with third parties"
+msgstr ""
+"Nu există informații despre partajarea informațiilor utilizatorului cu terțe "
+"părți"
+
+#: src/bz-age-rating-dialog.c:208
+msgid "Location Sharing"
+msgstr "Partajarea locației"
+
+#: src/bz-age-rating-dialog.c:210
+msgid "No information regarding sharing of physical location with other users"
+msgstr ""
+"Nu există informații despre partajarea locației fizice cu alți utilizatori"
+
+#: src/bz-age-rating-dialog.c:214
+msgid "Prostitution"
+msgstr "Prostituție"
+
+#: src/bz-age-rating-dialog.c:216
+msgid "No information regarding references to prostitution"
+msgstr "Nu există informații despre referințe la prostituție"
+
+#: src/bz-age-rating-dialog.c:220
+msgid "Adultery"
+msgstr "Adulter"
+
+#: src/bz-age-rating-dialog.c:222
+msgid "No information regarding references to adultery"
+msgstr "Nu există informații despre referințe la adulter"
+
+#: src/bz-age-rating-dialog.c:226
+msgid "Sexualized Characters"
+msgstr "Personaje sexualizate"
+
+#: src/bz-age-rating-dialog.c:228
+msgid "No information regarding sexualized characters"
+msgstr "Nu există informații despre personaje sexualizate"
+
+#: src/bz-age-rating-dialog.c:232
+msgid "Desecration"
+msgstr "Profanare"
+
+#: src/bz-age-rating-dialog.c:234
+msgid "No information regarding references to desecration"
+msgstr "Nu există informații despre referințe la profanare"
+
+#: src/bz-age-rating-dialog.c:238
+msgid "Human Remains"
+msgstr "Rămășițe umane"
+
+#: src/bz-age-rating-dialog.c:240
+msgid "No information regarding visible dead human remains"
+msgstr "Nu există informații despre rămășițe umane decedate vizibile"
+
+#: src/bz-age-rating-dialog.c:244
+msgid "Slavery"
+msgstr "Sclavie"
+
+#: src/bz-age-rating-dialog.c:246
+msgid "No information regarding references to slavery"
+msgstr "Nu există informații despre referințe la sclavie"
+
+#: src/bz-age-rating-dialog.c:424
+msgid "Does not include references to drugs"
+msgstr "Nu include referințe la droguri"
+
+#: src/bz-age-rating-dialog.c:426
+msgid ""
+"Does not include swearing, profanity, and other kinds of strong language"
+msgstr "Nu include înjurături, limbaj vulgar și alte forme de limbaj puternic"
+
+#: src/bz-age-rating-dialog.c:428
+msgid "Does not include ads or monetary transactions"
+msgstr "Nu include reclame sau tranzacții bănești"
+
+#: src/bz-age-rating-dialog.c:430
+msgid "Does not include sex or nudity"
+msgstr "Nu include sex sau nuditate"
+
+#: src/bz-age-rating-dialog.c:432
+msgid "Does not include uncontrolled chat functionality"
+msgstr "Nu include funcționalitate de chat necontrolată"
+
+#: src/bz-age-rating-dialog.c:434
+msgid "Does not include violence"
+msgstr "Nu include violență"
+
+#: src/bz-age-rating-dialog.c:469
+msgid "Drugs"
+msgstr "Droguri"
+
+#: src/bz-age-rating-dialog.c:471
+msgid "Strong Language"
+msgstr "Limbaj puternic"
+
+#: src/bz-age-rating-dialog.c:473
+msgid "Money"
+msgstr "Bani"
+
+#: src/bz-age-rating-dialog.c:477
+msgid "Social"
+msgstr "Social"
+
+#: src/bz-age-rating-dialog.c:479
+msgid "Violence"
+msgstr "Violență"
+
+#. Translators: Age rating format, e.g. "12+" for ages 12 and up
+#: src/bz-age-rating-dialog.c:686 src/context-tile-callbacks.c:184
+#, c-format
+msgid "%d+"
+msgstr "%d+"
+
+#: src/bz-age-rating-dialog.c:712
+msgctxt "Age rating"
+msgid "All"
+msgstr "Toate"
+
+#: src/bz-age-rating-dialog.c:748
+#, c-format
+msgid "%s has an unknown age rating"
+msgstr "%s are o clasificare de vârstă necunoscută"
+
+#: src/bz-age-rating-dialog.c:754
+#, c-format
+msgid "%s is suitable for everyone"
+msgstr "%s este potrivit pentru toată lumea"
+
+#: src/bz-age-rating-dialog.c:757
+#, c-format
+msgid "%s is suitable for young children"
+msgstr "%s este potrivit pentru copii mici"
+
+#: src/bz-age-rating-dialog.c:760
+#, c-format
+msgid "%s is suitable for children"
+msgstr "%s este potrivit pentru copii"
+
+#: src/bz-age-rating-dialog.c:763
+#, c-format
+msgid "%s is suitable for teenagers"
+msgstr "%s este potrivit pentru adolescenți"
+
+#: src/bz-age-rating-dialog.c:766
+#, c-format
+msgid "%s is suitable for adults"
+msgstr "%s este potrivit pentru adulți"
+
+#: src/bz-age-rating-dialog.c:769
+#, c-format
+msgid "%s is suitable for %s"
+msgstr "%s este potrivit pentru %s"
+
+#: src/bz-age-rating-dialog.c:868
+#, c-format
+msgid "%s • %s"
+msgstr "%s • %s"
+
+#: src/bz-app-permissions.c:175
+#, c-format
+msgid "System folder %s"
+msgstr "Folder de sistem %s"
+
+#: src/bz-app-permissions.c:177
+#, c-format
+msgid "Home subfolder %s"
+msgstr "Subfolder din folderul de acasă %s"
+
+#: src/bz-app-permissions.c:179
+msgid "Host system folders"
+msgstr "Foldere de sistem ale gazdei"
+
+#: src/bz-app-permissions.c:181
+msgid "Host system configuration from /etc"
+msgstr "Configurația sistemului gazdă din /etc"
+
+#: src/bz-app-permissions.c:184
+#, c-format
+msgid "Desktop subfolder %s"
+msgstr "Subfolder din Desktop %s"
+
+#: src/bz-app-permissions.c:185
+msgid "Desktop folder"
+msgstr "Folderul Desktop"
+
+#: src/bz-app-permissions.c:188
+#, c-format
+msgid "Documents subfolder %s"
+msgstr "Subfolder din Documente %s"
+
+#: src/bz-app-permissions.c:189
+msgid "Documents folder"
+msgstr "Folderul Documente"
+
+#: src/bz-app-permissions.c:192
+#, c-format
+msgid "Music subfolder %s"
+msgstr "Subfolder din Muzică %s"
+
+#: src/bz-app-permissions.c:193
+msgid "Music folder"
+msgstr "Folderul Muzică"
+
+#: src/bz-app-permissions.c:196
+#, c-format
+msgid "Pictures subfolder %s"
+msgstr "Subfolder din Imagini %s"
+
+#: src/bz-app-permissions.c:197
+msgid "Pictures folder"
+msgstr "Folderul Imagini"
+
+#: src/bz-app-permissions.c:200
+#, c-format
+msgid "Public Share subfolder %s"
+msgstr "Subfolder din Partajarea publică %s"
+
+#: src/bz-app-permissions.c:201
+msgid "Public Share folder"
+msgstr "Folderul Partajare publică"
+
+#: src/bz-app-permissions.c:204
+#, c-format
+msgid "Videos subfolder %s"
+msgstr "Subfolder din Videoclipuri %s"
+
+#: src/bz-app-permissions.c:205
+msgid "Videos folder"
+msgstr "Folderul Videoclipuri"
+
+#: src/bz-app-permissions.c:208
+#, c-format
+msgid "Templates subfolder %s"
+msgstr "Subfolder din Șabloane %s"
+
+#: src/bz-app-permissions.c:209
+msgid "Templates folder"
+msgstr "Folderul Șabloane"
+
+#: src/bz-app-permissions.c:212
+#, c-format
+msgid "User cache subfolder %s"
+msgstr "Subfolder din memoria cache a utilizatorului %s"
+
+#: src/bz-app-permissions.c:213
+msgid "User cache folder"
+msgstr "Folderul memoriei cache a utilizatorului"
+
+#: src/bz-app-permissions.c:216
+#, c-format
+msgid "User configuration subfolder %s"
+msgstr "Subfolder din configurația utilizatorului %s"
+
+#: src/bz-app-permissions.c:217
+msgid "User configuration folder"
+msgstr "Folderul configurației utilizatorului"
+
+#: src/bz-app-permissions.c:220
+#, c-format
+msgid "User data subfolder %s"
+msgstr "Subfolder din datele utilizatorului %s"
+
+#: src/bz-app-permissions.c:221
+msgid "User data folder"
+msgstr "Folderul datelor utilizatorului"
+
+#: src/bz-app-permissions.c:224
+#, c-format
+msgid "User runtime subfolder %s"
+msgstr "Subfolder din runtime-ul utilizatorului %s"
+
+#: src/bz-app-permissions.c:225
+msgid "User runtime folder"
+msgstr "Folderul runtime-ului utilizatorului"
+
+#: src/bz-app-permissions.c:227
+#, c-format
+msgid "Filesystem access to %s"
+msgstr "Acces la sistemul de fișiere pentru %s"
+
+#: src/bz-app-permissions.c:229
+msgid "Unknown filesystem path"
+msgstr "Cale necunoscută a sistemului de fișiere"
+
+#: src/bz-app-size-dialog.blp:30 src/bz-app-size-dialog.blp:71
+msgid "Download Size"
+msgstr "Dimensiune la descărcare"
+
+#: src/bz-app-size-dialog.blp:40 src/bz-app-size-dialog.blp:99
+msgid "Installed Size"
+msgstr "Dimensiune instalată"
+
+#: src/bz-app-size-dialog.blp:72
+msgid "Amount to download from the internet"
+msgstr "Cantitatea de descărcat de pe internet"
+
+#: src/bz-app-size-dialog.blp:100
+msgid "Size on Disk"
+msgstr "Dimensiune pe disc"
+
+#: src/bz-app-size-dialog.blp:202
+msgid "Open user data folder"
+msgstr "Deschide folderul datelor utilizatorului"
+
+#: src/bz-app-size-dialog.blp:212
+msgid "Your User Data"
+msgstr "Datele tale de utilizator"
+
+#: src/bz-app-size-dialog.blp:213
+msgid "Caches, settings, and other app data"
+msgstr "Memorii cache, setări și alte date ale aplicațiilor"
+
+#: src/bz-app-size-dialog.blp:233
+msgid "Cache"
+msgstr "Cache"
+
+#: src/bz-app-size-dialog.blp:234
+msgid "Temporary cached data"
+msgstr "Date temporare din memoria cache"
+
+#: src/bz-app-size-dialog.blp:246
+msgid "Clear Cache"
+msgstr "Golește memoria cache"
+
+#: src/bz-app-size-dialog.c:99
+msgid "Installed Runtime Size"
+msgstr "Dimensiunea runtime-ului instalat"
+
+#: src/bz-app-size-dialog.c:99
+msgid "Runtime Download Size"
+msgstr "Dimensiunea runtime-ului de descărcat"
+
+#: src/bz-app-size-dialog.c:195 src/bz-app-size-dialog.c:208
+msgid "Storage"
+msgstr "Spațiu de stocare"
+
+#: src/bz-app-tile.blp:55 src/bz-developer-badge.c:98
+#: src/bz-rich-app-tile.blp:106 src/bz-rich-app-tile.c:441
+msgid "Verified"
+msgstr "Verificat"
+
+#. Translators: Name of the application; translate it (Spanish: "Tienda").
+#. Translators: This is the name of the application, like "App Store" or
+#. * "Mail" on other systems: translate it (Spanish: "Tienda").
+#: src/bz-application.c:799 src/bz-window.blp:55 src/bz-window.blp:201
+#: src/bz-window.c:436 src/bz-window.c:437
+msgid "Store"
+msgstr "Magazin"
+
+#: src/bz-application.c:814
+msgid "Special Thanks"
+msgstr "Mulțumiri speciale"
+
+#: src/bz-application.c:884
+msgid "Logged Out Successfully!"
+msgstr "Te-ai deconectat cu succes!"
+
+#: src/bz-application.c:1055
+msgid "Performing setup…"
+msgstr "Se efectuează configurarea…"
+
+#: src/bz-application.c:1097
+msgid "Set Up Flathub?"
+msgstr "Configurezi Flathub?"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"Flathub nu este configurat pe acest sistem. Nu vei putea răsfoi și instala "
+"aplicații din Magazin cât timp nu este disponibil.\n"
+"\n"
+"Poți folosi în continuare Magazinul pentru a răsfoi și a elimina aplicațiile "
+"deja instalate."
+
+#: src/bz-application.c:1106
+msgid "Set Up Flathub"
+msgstr "Configurează Flathub"
+
+#: src/bz-application.c:1728
+msgid "A backend error occurred"
+msgstr "A apărut o eroare de backend"
+
+#: src/bz-application.c:1935 src/bz-application.c:4344
+msgid "Refreshing…"
+msgstr "Se reîmprospătează…"
+
+#: src/bz-application.c:2096
+#, c-format
+msgid "Loading %d apps…"
+msgstr "Se încarcă %d aplicații…"
+
+#: src/bz-application.c:2157 src/bz-application.c:2234
+msgid "Failed to open file"
+msgstr "Nu s-a putut deschide fișierul"
+
+#: src/bz-application.c:2248
+msgid "Failed to load metainfo"
+msgstr "Nu s-au putut încărca metainformațiile"
+
+#: src/bz-application.c:2374
+msgid "An initialization error occurred"
+msgstr "A apărut o eroare de inițializare"
+
+#: src/bz-application.c:2782
+msgid "Checking for updates…"
+msgstr "Se caută actualizări…"
+
+#: src/bz-application.c:2897
+msgid "Failed to check for updates"
+msgstr "Nu s-au putut căuta actualizări"
+
+#: src/bz-application.c:4117
+msgid "Could not find app"
+msgstr "Nu s-a găsit aplicația"
+
+#: src/bz-application.c:4339
+#, c-format
+msgid "Loading %d app…"
+msgid_plural "Loading %d apps…"
+msgstr[0] "Se încarcă %d aplicație…"
+msgstr[1] "Se încarcă %d aplicații…"
+msgstr[2] "Se încarcă %d de aplicații…"
+
+#: src/bz-application.c:4346
+msgid "Writing to cache…"
+msgstr "Se scrie în memoria cache…"
+
+#: src/bz-apps-page.c:214
+#, c-format
+msgid "All \"%s\""
+msgstr "Toate „%s”"
+
+#: src/bz-apps-page.c:462 src/bz-subcategory-list.c:88
+#, c-format
+msgid "%d Applications"
+msgstr "%d aplicații"
+
+#: src/bz-article.blp:86
+msgid "Failed to Load Article"
+msgstr "Nu s-a putut încărca articolul"
+
+#: src/bz-bulk-install-dialog.c:88
+msgid "All apps are already installed"
+msgstr "Toate aplicațiile sunt deja instalate"
+
+#: src/bz-bulk-install-dialog.c:90
+msgid "_OK"
+msgstr "_OK"
+
+#: src/bz-bulk-install-dialog.c:106
+#, c-format
+msgid "Install %u App?"
+msgid_plural "Install %u Apps?"
+msgstr[0] "Instalezi %u aplicație?"
+msgstr[1] "Instalezi %u aplicații?"
+msgstr[2] "Instalezi %u de aplicații?"
+
+#: src/bz-bulk-install-dialog.c:114
+msgid ""
+"The following will be installed. Additional shared components may also be "
+"installed"
+msgstr ""
+"Următoarele vor fi instalate. Pot fi instalate și componente partajate "
+"suplimentare"
+
+#: src/bz-bulk-install-dialog.c:115
+#, c-format
+msgid "%d addons will be installed."
+msgstr "%d extensii vor fi instalate."
+
+#: src/bz-bulk-install-dialog.c:116
+msgid "Additionally, addons will be installed."
+msgstr "În plus, vor fi instalate extensii."
+
+#: src/bz-bulk-install-dialog.c:118
+msgid "_Install All"
+msgstr "_Instalează tot"
+
+#: src/bz-bundle-install-dialog.blp:20 src/bz-bundle-install-dialog.blp:26
+msgid "Bundle Installation"
+msgstr "Instalare pachet"
+
+#: src/bz-bundle-install-dialog.blp:198
+msgid "Additional dependencies may take extra space"
+msgstr "Dependențele suplimentare pot ocupa spațiu în plus"
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"Instalarea acestei aplicații poate necesita adăugarea unei noi surse de "
+"software. Alte aplicații din această sursă vor apărea în Magazin.\n"
+"\n"
+"Adaugă această sursă doar dacă ești sigur că o consideri de încredere."
+
+#: src/bz-bundle-install-dialog.blp:414
+msgid "Successfully Installed!"
+msgstr "Instalat cu succes!"
+
+#: src/bz-bundle-install-dialog.blp:450 src/bz-bundle-install-dialog.blp:536
+msgid "Show App Details"
+msgstr "Afișează detaliile aplicației"
+
+#: src/bz-bundle-install-dialog.blp:501
+msgid "Already Installed"
+msgstr "Deja instalată"
+
+#: src/bz-bundle-install-dialog.blp:548
+msgid "Installation Failed"
+msgstr "Instalarea a eșuat"
+
+#: src/bz-bundle-install-dialog.c:166
+msgid "Unknown install size"
+msgstr "Dimensiune necunoscută la instalare"
+
+#: src/bz-bundle-install-dialog.c:169
+#, c-format
+msgid "About %s to install"
+msgstr "Aproximativ %s de instalat"
+
+#: src/bz-bundle-install-dialog.c:212
+msgid "No special permissions"
+msgstr "Fără permisiuni speciale"
+
+#: src/bz-curated-view.blp:27
+msgid "No Curation"
+msgstr "Fără curatoriere"
+
+#: src/bz-curated-view.blp:29
+msgid ""
+"There is no curation information provided on this system. You can still "
+"browse apps on Flathub"
+msgstr ""
+"Nu există informații de curatoriere furnizate pe acest sistem. Poți răsfoi "
+"în continuare aplicațiile de pe Flathub"
+
+#: src/bz-curated-view.blp:33
+msgid "Browse Flathub"
+msgstr "Răsfoiește Flathub"
+
+#: src/bz-developer-badge.c:94 src/bz-developer-badge.c:98
+msgid "Not Verified"
+msgstr "Neverificată"
+
+#: src/bz-developer-badge.c:213
+msgid "Developer information not available."
+msgstr "Informațiile despre dezvoltator nu sunt disponibile."
+
+#: src/bz-developer-badge.c:219 src/bz-developer-badge.c:233
+#, c-format
+msgid ""
+"The ownership of the %s app ID has not been verified and it may be a "
+"community package."
+msgstr ""
+"Proprietatea asupra ID-ului de aplicație %s nu a fost verificată, iar "
+"aceasta poate fi un pachet al comunității."
+
+#: src/bz-developer-badge.c:237
+#, c-format
+msgid ""
+"The ownership of the %s app ID has been manually verified by the Flathub "
+"team."
+msgstr ""
+"Proprietatea asupra ID-ului de aplicație %s a fost verificată manual de "
+"echipa Flathub."
+
+#: src/bz-developer-badge.c:253
+#, c-format
+msgid ""
+"The ownership of the %1$s app ID has been verified by <b>%2$s</b> on "
+"<b>%3$s</b>."
+msgstr ""
+"Proprietatea asupra ID-ului de aplicație %1$s a fost verificată de <b>%2$s</"
+"b> pe <b>%3$s</b>."
+
+#: src/bz-developer-badge.c:260
+#, c-format
+msgid "The ownership of the %1$s app ID has been verified using %2$s."
+msgstr ""
+"Proprietatea asupra ID-ului de aplicație %1$s a fost verificată folosind "
+"%2$s."
+
+#: src/bz-developer-badge.c:264
+#, c-format
+msgid "The ownership of the %s app ID has been verified."
+msgstr "Proprietatea asupra ID-ului de aplicație %s a fost verificată."
+
+#: src/bz-entry-group-util.c:73
+msgid "Choose an Installation"
+msgstr "Alege o instalare"
+
+#: src/bz-entry-group-util.c:76
+msgid ""
+"You have multiple versions of this app installed. Which one would you like "
+"to proceed with?"
+msgstr ""
+"Ai mai multe versiuni ale acestei aplicații instalate. Cu care dorești să "
+"continui?"
+
+#: src/bz-error-dialog.c:56
+msgid "Copied!"
+msgstr "Copiat!"
+
+#: src/bz-favorite-button.blp:13
+msgid "Favorite Count"
+msgstr "Număr de favorite"
+
+#: src/bz-favorite-button.c:391
+msgid "Failed to update favorite"
+msgstr "Nu s-a putut actualiza favoritul"
+
+#: src/bz-favorite-button.c:438
+msgid "Log in with Flathub to manage favorites"
+msgstr "Conectează-te cu Flathub pentru a gestiona favoritele"
+
+#: src/bz-favorite-button.c:444
+msgid "Log In"
+msgstr "Conectare"
+
+#: src/bz-favorites-page.blp:16 src/bz-section-view.blp:87
+msgid "Install All"
+msgstr "Instalează tot"
+
+#: src/bz-favorites-page.blp:46
+msgid "No Favorites"
+msgstr "Niciun favorit"
+
+#: src/bz-favorites-page.blp:47
+msgid "Applications you mark as favorite will appear here"
+msgstr "Aplicațiile pe care le marchezi ca favorite vor apărea aici"
+
+#: src/bz-favorites-tile.blp:57
+msgid "Support This Application"
+msgstr "Susține această aplicație"
+
+#: src/bz-favorites-tile.blp:104
+msgid "Remove From Favorites"
+msgstr "Elimină din favorite"
+
+#: src/bz-favorites-tile.c:353
+msgid "Failed to remove favorite"
+msgstr "Nu s-a putut elimina favoritul"
+
+#: src/bz-flathub-category.c:96
+msgid "Midi"
+msgstr "Midi"
+
+#: src/bz-flathub-category.c:97
+msgid "Mixer"
+msgstr "Mixer"
+
+#: src/bz-flathub-category.c:99
+msgid "Player"
+msgstr "Player"
+
+#: src/bz-flathub-category.c:100
+msgid "Recorder"
+msgstr "Înregistrator"
+
+#: src/bz-flathub-category.c:101
+msgid "Sequencer"
+msgstr "Secvențiator"
+
+#: src/bz-flathub-category.c:102
+msgid "Tuner"
+msgstr "Tuner"
+
+#: src/bz-flathub-category.c:103
+msgid "TV"
+msgstr "TV"
+
+#: src/bz-flathub-category.c:108
+msgid "Emulation"
+msgstr "Emulare"
+
+#: src/bz-flathub-category.c:110
+msgid "Adventure"
+msgstr "Aventură"
+
+#: src/bz-flathub-category.c:111
+msgid "Arcade"
+msgstr "Arcade"
+
+#: src/bz-flathub-category.c:114
+msgid "Card"
+msgstr "Cărți"
+
+#: src/bz-flathub-category.c:115
+msgid "Kids"
+msgstr "Copii"
+
+#: src/bz-flathub-category.c:116
+msgid "Logic"
+msgstr "Logică"
+
+#: src/bz-flathub-category.c:117
+msgid "Role Playing"
+msgstr "Joc de rol"
+
+#: src/bz-flathub-category.c:118
+msgid "Shooter"
+msgstr "Shooter"
+
+#: src/bz-flathub-category.c:120
+msgid "Sports"
+msgstr "Sport"
+
+#: src/bz-flathub-category.c:121
+msgid "Strategy"
+msgstr "Strategie"
+
+#: src/bz-flathub-category.c:126
+msgid "Browsers"
+msgstr "Browsere"
+
+#: src/bz-flathub-category.c:127
+msgid "Chat"
+msgstr "Chat"
+
+#: src/bz-flathub-category.c:129
+msgid "File Sharing"
+msgstr "Partajare de fișiere"
+
+#: src/bz-flathub-category.c:134
+msgid "Audio & Video"
+msgstr "Audio și video"
+
+#: src/bz-flathub-category.c:134
+msgid "More Audio & Video"
+msgstr "Mai multe aplicații audio și video"
+
+#: src/bz-flathub-category.c:135
+msgid "Developer Tools"
+msgstr "Instrumente pentru dezvoltatori"
+
+#: src/bz-flathub-category.c:135
+msgid "Develop"
+msgstr "Dezvoltare"
+
+#: src/bz-flathub-category.c:135
+msgid "More Developer Tools"
+msgstr "Mai multe instrumente pentru dezvoltatori"
+
+#: src/bz-flathub-category.c:136
+msgid "Education"
+msgstr "Educație"
+
+#: src/bz-flathub-category.c:136
+msgid "More Education"
+msgstr "Mai multe aplicații educaționale"
+
+#: src/bz-flathub-category.c:137
+msgid "Gaming"
+msgstr "Jocuri"
+
+#: src/bz-flathub-category.c:137
+msgid "More Gaming"
+msgstr "Mai multe jocuri"
+
+#: src/bz-flathub-category.c:138
+msgid "Graphics & Photography"
+msgstr "Grafică și fotografie"
+
+#: src/bz-flathub-category.c:138
+msgid "More Graphics & Photography"
+msgstr "Mai multe aplicații de grafică și fotografie"
+
+#: src/bz-flathub-category.c:139
+msgid "Networking"
+msgstr "Rețea"
+
+#: src/bz-flathub-category.c:139
+msgid "Internet"
+msgstr "Internet"
+
+#: src/bz-flathub-category.c:139
+msgid "More Networking"
+msgstr "Mai multe aplicații de rețea"
+
+#: src/bz-flathub-category.c:140
+msgid "Productivity"
+msgstr "Productivitate"
+
+#: src/bz-flathub-category.c:140
+msgid "Work"
+msgstr "Muncă"
+
+#: src/bz-flathub-category.c:140
+msgid "More Productivity"
+msgstr "Mai multe aplicații de productivitate"
+
+#: src/bz-flathub-category.c:141
+msgid "Science"
+msgstr "Știință"
+
+#: src/bz-flathub-category.c:141
+msgid "More Science"
+msgstr "Mai multe aplicații științifice"
+
+#: src/bz-flathub-category.c:142
+msgid "More System"
+msgstr "Mai multe aplicații de sistem"
+
+#: src/bz-flathub-category.c:143
+msgid "More Utilities"
+msgstr "Mai multe utilitare"
+
+#: src/bz-flathub-category.c:144 src/bz-flathub-page.blp:106
+#: src/bz-flathub-page.blp:138
+msgid "Trending"
+msgstr "În tendințe"
+
+#: src/bz-flathub-category.c:144
+msgid "More Trending"
+msgstr "Mai multe din tendințe"
+
+#: src/bz-flathub-category.c:145 src/bz-flathub-page.blp:112
+#: src/bz-flathub-page.blp:173
+msgid "Popular"
+msgstr "Populare"
+
+#: src/bz-flathub-category.c:145
+msgid "More Popular"
+msgstr "Mai multe populare"
+
+#: src/bz-flathub-category.c:146
+msgid "More New"
+msgstr "Mai multe noutăți"
+
+#: src/bz-flathub-category.c:147 src/bz-flathub-page.blp:124
+msgid "Updated"
+msgstr "Actualizate"
+
+#: src/bz-flathub-category.c:147
+msgid "More Updated"
+msgstr "Mai multe actualizate"
+
+#: src/bz-flathub-category.c:148
+msgid "More Mobile"
+msgstr "Mai multe aplicații mobile"
+
+#: src/bz-flathub-category.c:149
+msgid "Adwaita"
+msgstr "Adwaita"
+
+#: src/bz-flathub-category.c:149
+msgid "More Adwaita"
+msgstr "Mai multe aplicații Adwaita"
+
+#: src/bz-flathub-category.c:150
+msgid "KDE Apps"
+msgstr "Aplicații KDE"
+
+#: src/bz-flathub-category.c:150
+msgid "More KDE Apps"
+msgstr "Mai multe aplicații KDE"
+
+#: src/bz-flathub-category.c:151
+msgid "Made for COSMIC™"
+msgstr "Realizat pentru COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "For COSMIC™"
+msgstr "Pentru COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "More COSMIC Apps"
+msgstr "Mai multe aplicații COSMIC"
+
+#: src/bz-flathub-category.c:152 src/bz-flathub-page.blp:416
+msgid "Games"
+msgstr "Jocuri"
+
+#: src/bz-flathub-category.c:152 src/bz-flathub-page.blp:461
+msgid "More Games"
+msgstr "Mai multe jocuri"
+
+#: src/bz-flathub-category.c:153 src/bz-flathub-page.blp:422
+msgid "Emulators"
+msgstr "Emulatoare"
+
+#: src/bz-flathub-category.c:153
+msgid "More Emulators"
+msgstr "Mai multe emulatoare"
+
+#: src/bz-flathub-category.c:154 src/bz-flathub-page.blp:428
+msgid "Launchers"
+msgstr "Lansatoare"
+
+#: src/bz-flathub-category.c:154
+msgid "More Game Launchers"
+msgstr "Mai multe lansatoare de jocuri"
+
+#: src/bz-flathub-category.c:155
+msgid "Game Tools"
+msgstr "Instrumente pentru jocuri"
+
+#: src/bz-flathub-category.c:155
+msgid "More Game Tools"
+msgstr "Mai multe instrumente pentru jocuri"
+
+#: src/bz-flathub-page.blp:22
+msgid "Flathub Not Added"
+msgstr "Flathub nu este adăugat"
+
+#: src/bz-flathub-page.blp:23
+msgid "The Flathub remote was not found on any of your Flatpak installations"
+msgstr ""
+"Sursa Flathub nu a fost găsită în niciuna dintre instalările tale Flatpak"
+
+#: src/bz-flathub-page.blp:32
+msgid "Can't Reach Flathub"
+msgstr "Nu se poate accesa Flathub"
+
+#: src/bz-flathub-page.blp:33
+msgid "You can still manage and search for apps."
+msgstr "Poți gestiona și căuta în continuare aplicații."
+
+#: src/bz-flathub-page.blp:39
+msgid "Search Apps"
+msgstr "Caută aplicații"
+
+#: src/bz-flathub-page.blp:50
+msgid "Reconnect"
+msgstr "Reconectare"
+
+#: src/bz-flathub-page.blp:207
+msgid "App of the Day"
+msgstr "Aplicația zilei"
+
+#: src/bz-flathub-page.blp:272
+msgid "On the Go"
+msgstr "În mișcare"
+
+#: src/bz-flathub-page.blp:284
+msgid "Apps for your Linux phones and tablets"
+msgstr "Aplicații pentru telefoanele și tabletele tale Linux"
+
+#: src/bz-flathub-page.blp:295 src/bz-flathub-page.blp:318
+msgid "More Mobile Apps"
+msgstr "Mai multe aplicații mobile"
+
+#: src/bz-flathub-page.blp:378
+msgid "We​ ♥​ Games"
+msgstr "Noi ♥ jocurile"
+
+#: src/bz-flathub-page.blp:391
+msgid "Games and apps to run your favorite titles"
+msgstr "Jocuri și aplicații pentru a rula titlurile tale preferate"
+
+#: src/bz-full-view.blp:94
+msgid ""
+"This is a local preview, some details may differ from the published listing"
+msgstr ""
+"Aceasta este o previzualizare locală, unele detalii pot diferi de fișa "
+"publicată"
+
+#: src/bz-full-view.blp:97
+msgid "Preview Store Appearance"
+msgstr "Previzualizează aspectul Magazinului"
+
+#: src/bz-full-view.blp:223
+msgid "_Support"
+msgstr "_Susține"
+
+#: src/bz-full-view.blp:452
+msgid ""
+"This app uses a runtime that no longer receives updates or security fixes. "
+"It may become unsafe to use."
+msgstr ""
+"Această aplicație folosește un runtime care nu mai primește actualizări sau "
+"remedieri de securitate. Poate deveni nesigur de folosit."
+
+#: src/bz-full-view.blp:530
+msgid "Trash Data"
+msgstr "Șterge datele"
+
+#: src/bz-full-view.blp:627
+msgid "Add-ons"
+msgstr "Extensii"
+
+#: src/bz-full-view.blp:662
+msgid "More Add-Ons"
+msgstr "Mai multe extensii"
+
+#: src/bz-full-view.blp:704
+msgid "Similar Apps"
+msgstr "Aplicații similare"
+
+#: src/bz-full-view.c:179
+msgid "No URL"
+msgstr "Fără URL"
+
+#: src/bz-full-view.c:197
+msgid ""
+"This app has a FLOSS license, meaning the source code can be audited for "
+"safety."
+msgstr ""
+"Această aplicație are o licență FLOSS, ceea ce înseamnă că codul sursă poate "
+"fi auditat pentru siguranță."
+
+#: src/bz-full-view.c:198
+msgid ""
+"This app has a proprietary license, meaning the source code is developed "
+"privately and cannot be audited by an independent third party."
+msgstr ""
+"Această aplicație are o licență proprietară, ceea ce înseamnă că fiind "
+"dezvoltat privat, codul sursă nu poate fi auditat de o terță parte "
+"independentă."
+
+#: src/bz-full-view.c:205
+msgid "Other Apps From This Developer"
+msgstr "Alte aplicații ale acestui dezvoltator"
+
+#: src/bz-full-view.c:206
+#, c-format
+msgid "Other Apps From %s"
+msgstr "Alte aplicații de la %s"
+
+#: src/bz-full-view.c:221
+#, c-format
+msgid "%s is not installed, but it still has <b>%s</b> of data present."
+msgstr "%s nu este instalată, dar încă mai are <b>%s</b> de date prezente."
+
+#: src/bz-full-view.c:303
+#, c-format
+msgid "Apps by %s"
+msgstr "Aplicații de la %s"
+
+#: src/bz-full-view.c:305
+msgid "Apps by This Developer"
+msgstr "Aplicații de la acest dezvoltator"
+
+#: src/bz-full-view.c:307
+#, c-format
+msgid "%d Application"
+msgid_plural "%d Applications"
+msgstr[0] "%d aplicație"
+msgstr[1] "%d aplicații"
+msgstr[2] "%d de aplicații"
+
+#: src/bz-full-view.c:462 src/bz-user-data-tile.c:160
+msgid "Failed to Remove User Data"
+msgstr "Nu s-au putut elimina datele utilizatorului"
+
+#: src/bz-hardware-support-dialog.blp:7 src/bz-hardware-support-dialog.blp:31
+msgid "Hardware Support"
+msgstr "Compatibilitate hardware"
+
+#: src/bz-hardware-support-dialog.c:62
+msgid "Keyboard support"
+msgstr "Suport pentru tastatură"
+
+#: src/bz-hardware-support-dialog.c:64
+msgid "Requires keyboards"
+msgstr "Necesită tastaturi"
+
+#: src/bz-hardware-support-dialog.c:65
+msgid "Recommends keyboards"
+msgstr "Recomandă tastaturi"
+
+#: src/bz-hardware-support-dialog.c:66
+msgid "Supports keyboards"
+msgstr "Suportă tastaturi"
+
+#: src/bz-hardware-support-dialog.c:67
+msgid "Unknown support for keyboards"
+msgstr "Suport necunoscut pentru tastaturi"
+
+#: src/bz-hardware-support-dialog.c:69
+msgid "Mouse support"
+msgstr "Suport pentru mouse"
+
+#: src/bz-hardware-support-dialog.c:71
+msgid "Requires mice or pointing devices"
+msgstr "Necesită mouse-uri sau dispozitive de indicare"
+
+#: src/bz-hardware-support-dialog.c:72
+msgid "Recommends mice or pointing devices"
+msgstr "Recomandă mouse-uri sau dispozitive de indicare"
+
+#: src/bz-hardware-support-dialog.c:73
+msgid "Supports mice or pointing devices"
+msgstr "Suportă mouse-uri sau dispozitive de indicare"
+
+#: src/bz-hardware-support-dialog.c:74
+msgid "Unknown support for mice or pointing devices"
+msgstr "Suport necunoscut pentru mouse-uri sau dispozitive de indicare"
+
+#: src/bz-hardware-support-dialog.c:76
+msgid "Touchscreen support"
+msgstr "Suport pentru ecran tactil"

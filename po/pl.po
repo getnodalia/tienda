@@ -15,7 +15,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
 "X-Generator: Gtranslator 51.0\n"
 
 #: data/os.nodalix.Store.desktop.in:4
@@ -34,7 +35,10 @@ msgstr "Dodawaj, usuwaj i aktualizuj flatpaki na tym komputerze"
 #: data/os.nodalix.Store.desktop.in:11
 msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
 msgstr ""
-"System;Package;Manager;Discover;Flatpak;Software;Store;Marketplace;Pakiet;Paczka;Zarządzanie;Oprogramowaniem;Odkryj;Odkrywaj;Odkrywca;Oprogramowanie;Sklep;Bazar;AppStore;Play;Aplikacja;Aplikacje;Rynek;Targ;Bazar;Apki;Apka;Program;Programy;Pobieranie;Pobierz;Instalowanie;Instaluj;Instalacja;Flathub;"
+"System;Package;Manager;Discover;Flatpak;Software;Store;Marketplace;Pakiet;"
+"Paczka;Zarządzanie;Oprogramowaniem;Odkryj;Odkrywaj;Odkrywca;Oprogramowanie;"
+"Sklep;Bazar;AppStore;Play;Aplikacja;Aplikacje;Rynek;Targ;Bazar;Apki;Apka;"
+"Program;Programy;Pobieranie;Pobierz;Instalowanie;Instaluj;Instalacja;Flathub;"
 
 #: data/os.nodalix.Store.desktop.in:18
 msgid "New Window"
@@ -49,9 +53,9 @@ msgid ""
 "A fast and modern app store for Linux with a focus on discovering and "
 "installing Flatpak apps and add-ons, particularly from Flathub."
 msgstr ""
-"Nowoczesny, szybki sklep z aplikacjami na Linuksa z naciskiem na odkrywanie"
-" oraz instalowanie aplikacji i dodatków z repozytoriów flatpaka, "
-"szczególnie z Flathuba."
+"Nowoczesny, szybki sklep z aplikacjami na Linuksa z naciskiem na odkrywanie "
+"oraz instalowanie aplikacji i dodatków z repozytoriów flatpaka, szczególnie "
+"z Flathuba."
 
 #: data/os.nodalix.Store.metainfo.xml.in:16
 msgid "Queue multiple installs and keep browsing"
@@ -122,8 +126,8 @@ msgstr "Brak widocznych dodatków"
 
 #: src/bz-addons-dialog.blp:82
 msgid ""
-"Your current filter preferences are hiding all known add-ons. Try adjusting"
-" them."
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
 msgstr ""
 "Bieżące preferencje filtrowania ukrywają wszystkie znane dodatki. Proszę "
 "spróbować je dostosować."
@@ -138,8 +142,8 @@ msgid "Download"
 msgstr "Rozmiar do pobrania"
 
 #. Translators: As in 'The app is installed'.
-#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:356
-#: src/bz-full-view.blp:282 src/bz-releases-list.c:204
+#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:356 src/bz-full-view.blp:282
+#: src/bz-releases-list.c:204
 msgid "Installed"
 msgstr "Zainstalowano"
 
@@ -172,8 +176,7 @@ msgstr "Dodatek dla aplikacji %s"
 msgid "Show Less"
 msgstr "Mniej"
 
-#: src/bz-addons-dialog.c:365 src/bz-full-view.c:613
-#: src/bz-section-view.blp:72
+#: src/bz-addons-dialog.c:365 src/bz-full-view.c:613 src/bz-section-view.blp:72
 msgid "Show More"
 msgstr "Więcej"
 
@@ -398,8 +401,8 @@ msgid ""
 "No information regarding sharing of social network usernames or email "
 "addresses"
 msgstr ""
-"Brak informacji o udostępnianiu nazw użytkowników serwisów "
-"społecznościowych lub adresów e-mail"
+"Brak informacji o udostępnianiu nazw użytkowników serwisów społecznościowych "
+"lub adresów e-mail"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:202
@@ -409,8 +412,7 @@ msgstr "Informacje identyfikujące"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:204
-msgid ""
-"No information regarding sharing of user information with third parties"
+msgid "No information regarding sharing of user information with third parties"
 msgstr ""
 "Brak informacji o udostępnianiu informacji o użytkownikach stronom trzecim"
 
@@ -422,8 +424,7 @@ msgstr "Udostępnianie położenia"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:210
-msgid ""
-"No information regarding sharing of physical location with other users"
+msgid "No information regarding sharing of physical location with other users"
 msgstr ""
 "Brak informacji o udostępnianiu rzeczywistego adresu innym użytkownikom"
 
@@ -1045,8 +1046,8 @@ msgid ""
 "The ownership of the %1$s app ID has been verified by <b>%2$s</b> on "
 "<b>%3$s</b>."
 msgstr ""
-"Własność identyfikatora aplikacji %1$s została zweryfikowana przez "
-"<b>%2$s</b> na platformie <b>%3$s</b>."
+"Własność identyfikatora aplikacji %1$s została zweryfikowana przez <b>%2$s</"
+"b> na platformie <b>%3$s</b>."
 
 #: src/bz-developer-badge.c:260
 #, c-format
@@ -1650,8 +1651,8 @@ msgstr "Gry i aplikacje do uruchamiania ulubionych tytułów"
 msgid ""
 "This is a local preview, some details may differ from the published listing"
 msgstr ""
-"To jest lokalny podgląd, niektóre szczegóły mogą się różnić od "
-"opublikowanej pozycji"
+"To jest lokalny podgląd, niektóre szczegóły mogą się różnić od opublikowanej "
+"pozycji"
 
 #: src/bz-full-view.blp:96
 msgid "Preview Store Appearance"
@@ -1706,8 +1707,8 @@ msgid ""
 "This app has a proprietary license, meaning the source code is developed "
 "privately and cannot be audited by an independent third party."
 msgstr ""
-"Ta aplikacja ma licencję własnościową — oznacza to, że jej kod źródłowy "
-"jest tworzony prywatnie i niezależne osoby trzecie nie mogą go audytować."
+"Ta aplikacja ma licencję własnościową — oznacza to, że jej kod źródłowy jest "
+"tworzony prywatnie i niezależne osoby trzecie nie mogą go audytować."
 
 #: src/bz-full-view.c:210
 msgid "Other Apps From This Developer"
@@ -1722,8 +1723,7 @@ msgstr "Inne aplikacje od: %s"
 #, c-format
 msgid "%s is not installed, but it still has <b>%s</b> of data present."
 msgstr ""
-"Aplikacja %s nie jest zainstalowana, lecz nadal ma <b>%s</b> obecnych "
-"danych."
+"Aplikacja %s nie jest zainstalowana, lecz nadal ma <b>%s</b> obecnych danych."
 
 #: src/bz-full-view.c:309
 #, c-format
@@ -2007,21 +2007,27 @@ msgstr "Licencja tej aplikacji jest nieznana."
 #: src/bz-license-dialog.c:212
 #, c-format
 msgid ""
-"This app is developed in the open by an international community, and released under the %s license.\n"
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
 "\n"
 "You can participate and help make it even better."
 msgstr ""
-"Ta aplikacja jest tworzona jako wolna przez międzynarodową społeczność i jest wydawana z licencją %s.\n"
+"Ta aplikacja jest tworzona jako wolna przez międzynarodową społeczność i "
+"jest wydawana z licencją %s.\n"
 "\n"
 "Możesz mieć wkład i sprawić, że będzie lepsza."
 
 #: src/bz-license-dialog.c:220
 msgid ""
-"This app is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
 "\n"
 "You may or may not be able to contribute to this app."
 msgstr ""
-"Ta aplikacja nie jest tworzona jako wolna, zatem tylko jej twórcy wiedzą jak działa. Może być niewykrywalnie niebezpieczna, oraz zmieniać się bez ostrzeżenia.\n"
+"Ta aplikacja nie jest tworzona jako wolna, zatem tylko jej twórcy wiedzą jak "
+"działa. Może być niewykrywalnie niebezpieczna, oraz zmieniać się bez "
+"ostrzeżenia.\n"
 "\n"
 "Nie wiadomo, czy będzie można współtworzyć tę aplikację."
 
@@ -2136,14 +2142,12 @@ msgid "Preferences"
 msgstr "Preferencje"
 
 #: src/bz-preferences-dialog.blp:25
-msgid ""
-"Network connection is metered — automatic store data refresh is paused"
+msgid "Network connection is metered — automatic store data refresh is paused"
 msgstr ""
 "Wykryto taryfowe połączenie internetowe — zatrzymano automatyczne "
 "odświeżanie danych sklepowych"
 
-#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:244
-#: src/bz-window.blp:255
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:244 src/bz-window.blp:255
 msgid "Refresh Manually"
 msgstr "Odśwież ręcznie"
 
@@ -2406,17 +2410,23 @@ msgstr "Samowolne uprawnienia"
 
 #: src/bz-safety-dialog.blp:49
 msgid ""
-"This app has a permission that indirectly allows it to grant itself <b>any other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
 "\n"
-"It can therefore do anything a privileged, non-sandboxed application can do, such as accessing all your files and connecting to the internet.\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
 "\n"
-"Viewing the other permissions may still give a better idea of what the app is likely to do."
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
 msgstr ""
-"Ta aplikacja ma uprawnienie pozwalające jej na okrężne przyznawanie sobie <b>każdego uprawnienia, które chce</b>, obchodząc izolację Flatpaka.\n"
+"Ta aplikacja ma uprawnienie pozwalające jej na okrężne przyznawanie sobie "
+"<b>każdego uprawnienia, które chce</b>, obchodząc izolację Flatpaka.\n"
 "\n"
-"Zatem może ona robić wszystko co uprawniona, nieizolowana aplikacja w tym mieć dostęp do twoich plików oraz łączyć się z internetem.\n"
+"Zatem może ona robić wszystko co uprawniona, nieizolowana aplikacja w tym "
+"mieć dostęp do twoich plików oraz łączyć się z internetem.\n"
 "\n"
-"Obejrzenie innych uprawnień nadal jest dobrym pomysłem, by dowiedzieć się co aplikacja najprawdopodobniej będzie robić."
+"Obejrzenie innych uprawnień nadal jest dobrym pomysłem, by dowiedzieć się co "
+"aplikacja najprawdopodobniej będzie robić."
 
 #: src/bz-safety-dialog.blp:53
 msgid "View Other Permissions"
@@ -2440,9 +2450,8 @@ msgid ""
 "This app uses an outdated version of the software platform (SDK) and might "
 "contain bugs or security vulnerabilities which will not be fixed."
 msgstr ""
-"Ta aplikacja wykorzystuje przestarzałą wersję środowiska programowania "
-"(SDK) i może zawierać błędy i luki bezpieczeństwa, które nie zostaną "
-"naprawione."
+"Ta aplikacja wykorzystuje przestarzałą wersję środowiska programowania (SDK) "
+"i może zawierać błędy i luki bezpieczeństwa, które nie zostaną naprawione."
 
 #: src/bz-safety-dialog.c:308 src/bz-safety-dialog.c:341
 msgid "Safety"
@@ -2818,23 +2827,38 @@ msgstr "Aplikacja %s jest wysokim zagrożeniem"
 
 #: src/bz-transaction-dialog.c:221
 msgid ""
-"This app has full access to your system, including all <b>your files, browser history, saved passwords</b>, and more. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Ta aplikacja ma pełny dostęp do twojego systemu, w tym <b>twoich plików, historii przeglądania, zapisanych haseł</b> i wielu innych. Posiada również dostęp do internetu, co oznacza, że może wysyłać twoje dane do osób trzecich.\n"
+"Ta aplikacja ma pełny dostęp do twojego systemu, w tym <b>twoich plików, "
+"historii przeglądania, zapisanych haseł</b> i wielu innych. Posiada również "
+"dostęp do internetu, co oznacza, że może wysyłać twoje dane do osób "
+"trzecich.\n"
 "\n"
-"Ponieważ ta aplikacja jest własnościowa, nie może być audytowana pod względem tego, co robi z tymi uprawnieniami."
+"Ponieważ ta aplikacja jest własnościowa, nie może być audytowana pod "
+"względem tego, co robi z tymi uprawnieniami."
 
 #: src/bz-transaction-dialog.c:230
 msgid ""
-"This app uses the legacy X11 windowing system, which allows it to <b>record all keystrokes, capture screenshots, and monitor other applications</b>. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Ta aplikacja wykorzystuje przestarzały system okien X11, który pozwala jej na <b>rejestrowanie wszystkich wciśnięć klawiszy, robienia zrzutów ekranu i monitorowania innych aplikacji</b> Posiada również dostęp do internetu, co oznacza, że może wysyłać twoje dane do osób trzecich.\n"
+"Ta aplikacja wykorzystuje przestarzały system okien X11, który pozwala jej "
+"na <b>rejestrowanie wszystkich wciśnięć klawiszy, robienia zrzutów ekranu i "
+"monitorowania innych aplikacji</b> Posiada również dostęp do internetu, co "
+"oznacza, że może wysyłać twoje dane do osób trzecich.\n"
 "\n"
-"Ponieważ ta aplikacja jest własnościowa, nie może być audytowana pod względem tego, co robi z tymi uprawnieniami."
+"Ponieważ ta aplikacja jest własnościowa, nie może być audytowana pod "
+"względem tego, co robi z tymi uprawnieniami."
 
 #: src/bz-transaction-dialog.c:246
 msgid "_Install Anyway"
@@ -2999,8 +3023,7 @@ msgstr ""
 #: src/bz-window.blp:254
 msgid "Network connection is metered — automatic refreshes disabled"
 msgstr ""
-"Wykryto taryfowe połączenie internetowe — zatrzymano automatyczne "
-"odświeżanie"
+"Wykryto taryfowe połączenie internetowe — zatrzymano automatyczne odświeżanie"
 
 #: src/bz-window.blp:297
 msgid "_Refresh"
@@ -3199,8 +3222,7 @@ msgstr "Brak dostępu do urządzeń użytkownika"
 
 #: src/safety-calculator.c:118
 msgid "Cannot access devices such as webcams or gaming controllers"
-msgstr ""
-"Nie ma dostępu do urządzeń, na przykład kamerki lub kontrolera do gier"
+msgstr "Nie ma dostępu do urządzeń, na przykład kamerki lub kontrolera do gier"
 
 #: src/safety-calculator.c:123
 msgid "Input Device Access"
@@ -3351,8 +3373,7 @@ msgid "Verified App Developer"
 msgstr "Zweryfikowany twórca aplikacji"
 
 #: src/safety-calculator.c:373
-msgid ""
-"The developer of this app has been verified to be who they say they are"
+msgid "The developer of this app has been verified to be who they say they are"
 msgstr ""
 "Twórca tej aplikacji został zweryfikowany czy jest kim za kogo się podaje"
 
@@ -3365,8 +3386,8 @@ msgid ""
 "The source code is not public, so it cannot be independently audited and "
 "might be unsafe"
 msgstr ""
-"Kod źródłowy nie jest publiczny, więc nie może być niezależnie audytowany i"
-" aplikacja może być niebezpieczna"
+"Kod źródłowy nie jest publiczny, więc nie może być niezależnie audytowany i "
+"aplikacja może być niebezpieczna"
 
 #: src/safety-calculator.c:393
 msgid "Auditable Code"
@@ -3374,8 +3395,8 @@ msgstr "Audytowalny kod"
 
 #: src/safety-calculator.c:394
 msgid ""
-"The source code is public and can be independently audited, which makes the"
-" app more likely to be safe"
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
 msgstr ""
 "Kod źródłowy jest publiczny i może być niezależnie audytowany, więc "
 "bezpieczeństwo aplikacji jest pewniejsze"
@@ -3557,9 +3578,8 @@ msgid "Includes %s, %s and %s."
 msgstr "W tym: %s, %s i %s."
 
 #: data/os.nodalix.Store.desktop.in:5 data/os.nodalix.Store.metainfo.xml.in:8
-#: src/bz-application.c:816 src/bz-donations-dialog.blp:8
-#: src/bz-window.blp:55 src/bz-window.blp:201 src/bz-window.c:435
-#: src/bz-window.c:436
+#: src/bz-application.c:816 src/bz-donations-dialog.blp:8 src/bz-window.blp:55
+#: src/bz-window.blp:201 src/bz-window.c:435 src/bz-window.c:436
 msgid "Store"
 msgstr "Sklep"
 
@@ -3568,6 +3588,912 @@ msgstr "Sklep"
 msgid "Store — %s"
 msgstr "Sklep — %s"
 
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "Aktualizacje"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "Okno"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"Flathub nie jest skonfigurowany w tym systemie. Dopóki jest niedostępny, nie "
+"będzie można przeglądać i instalować aplikacji w sklepie.\n"
+"\n"
+"Nadal możesz używać sklepu, aby przeglądać i usuwać już zainstalowane "
+"aplikacje."
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"Instalacja tej aplikacji może wymagać dodania nowego źródła oprogramowania. "
+"Inne aplikacje z tego źródła pojawią się w sklepie.\n"
+"\n"
+"Dodawaj to źródło tylko wtedy, gdy masz pewność, że mu ufasz."
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "Szukaj w pakietach Flatpak, Nodalia i oficjalnych"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "Odśwież aktualizacje"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "Zaktualizuj oficjalne pakiety"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr "Zastosuj razem oczekujące aktualizacje z oficjalnych repozytoriów"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "Sprawdzanie oprogramowania"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr "Pytanie NXPM o aktualizacje Flatpak i oficjalnych repozytoriów."
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "Oprogramowanie jest aktualne"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr ""
+"Aplikacje Flatpak, aplikacje Nodalia i oficjalne pakiety nie mają "
+"oczekujących aktualizacji."
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM jest niedostępny"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "Oczekiwanie na NXPM…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "NXPM nie jest połączony."
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "Żądanie operacji…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "dostępna aktualizacja"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "Nic nie znaleziono"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "NXPM nie ma aplikacji Nodalia do zaoferowania."
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM nie znalazł zainstalowanego oprogramowania."
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "_Sterowanie oknami pulpitu"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"Używaj przycisków minimalizacji, maksymalizacji i zamykania pulpitu. Zmiana "
+"zacznie obowiązywać przy następnym uruchomieniu sklepu"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr "Sklep Nodalix musi działać w tle, aby sprawdzać aktualizacje aplikacji"
+
+#: src/bz-transaction-tile.blp:211
+msgid "Finishing Up"
+msgstr "Kończenie"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "Odkrywaj"
+
+#. Translators: Menu entry; "Store" is the translated name of the application.
+#: src/bz-window.blp:295
+msgid "_About Store"
+msgstr "_O sklepie"
+
+#. Translators: "Store" is the translated name of the application.
+#: src/bz-window.blp:302
+msgid "_Quit Store"
+msgstr "_Zakończ sklep"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "Nie można usunąć sklepu Nodalix ze sklepu Nodalix!"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "Zakończ sklep"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "Wyszukuj, instaluj i aktualizuj oprogramowanie w Nodalix OS"
+
+#: data/os.nodalix.Store.desktop.in:9
+msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
+msgstr "GTK;System;Menedżer pakietów;Odkrywaj;Flatpak;Oprogramowanie;Sklep;"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "Exhibit app page"
+msgstr "Strona aplikacji Exhibit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "Odkrywaj i instaluj aplikacje"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Nowy sklep z aplikacjami dla Linuksa, skupiający się na odkrywaniu i "
+"instalowaniu aplikacji oraz dodatków ze zdalnych repozytoriów Flatpak, "
+"zwłaszcza Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:29 src/bz-application.c:703
+msgid "Adam Masciola"
+msgstr "Adam Masciola"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Nowy sklep z aplikacjami dla GNOME, skupiający się na odkrywaniu i "
+"instalowaniu aplikacji oraz dodatków ze zdalnych repozytoriów Flatpak, "
+"zwłaszcza Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "Strona aplikacji Nucleus"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "Odkrywaj i zarządzaj aplikacjami"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"Szybki i nowoczesny sklep z aplikacjami dla Linuksa, skupiający się na "
+"odkrywaniu i instalowaniu aplikacji Flatpak oraz dodatków, zwłaszcza z "
+"Flathub."
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>Nowe funkcje</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "Dodano sekcję „Podobne aplikacje”"
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>Poprawki błędów</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr "Naprawiono awarię przy otwieraniu drugiego okna po zalogowaniu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "Start z sekcji Wybrane tylko wtedy, gdy nie jest pusta"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr "Karuzela nie zmienia już układu podczas wczytywania zrzutów ekranu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "Dziękujemy za lekturę i miłego dnia!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "Dodano trzy nowe karty do sekcji „We ❤️ Games”"
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "Linki do aplikacji mogą teraz zajmować dwie kolumny"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "Poprawiono czas uruchamiania aplikacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "Ulepszono animację otwierania przeglądarki obrazów"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "Wprowadzono wiele ulepszeń dostępności"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr ""
+"Naprawiono problem, przez który strona aplikacji czasem nie aktualizowała "
+"się podczas odświeżania"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>Wydanie konserwacyjne</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "Dodaj filtr wyszukiwania na urządzeniach mobilnych"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr "Napraw nieskończone pobieranie rozmiaru folderu danych użytkownika"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "Dodaj podkategorie Sieć"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "Usuń element SEO z listy tagów"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "Przerób niektóre komponenty interfejsu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"Szybka poprawka problemu z brakiem wyświetlania aktualizacji. Dodano też "
+"przycisk anulowania na kafelkach aplikacji na stronie wyszukiwania."
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>Inne poprawki</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr ""
+"Napraw renderowanie grafik SVG na stronie Flathub z jednolitym wypełnieniem"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr "Wyłącz uszkodzone wykresy dla bardzo nowych aplikacji Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr ""
+"Dodaj obejście problemu, gdy KRunner wysyła uszkodzone identyfikatory "
+"aplikacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "Dodaj obsługę instalacji paczek (.flatpak)"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "Nowe wskaźniki postępu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr "Możliwość przeglądania i usuwania pamięci podręcznej aplikacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>Poprawki</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr ""
+"Napraw brak etykiety kafelka kontekstu pobierania dla aplikacji spoza Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "Zmniejsz zużycie RAM, gdy nie ma otwartych okien"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr ""
+"Napraw problem, przez który okno mogło otwierać się w złym rozmiarze podczas "
+"trwającej operacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "Wiele innych poprawek błędów"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "Dodaj obsługę podglądu plików metainfo"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr "Pokaż łączną liczbę zainstalowanych aplikacji w widoku biblioteki"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr ""
+"Umożliw zmianę rozmiarów ikon eksportowanego dostawcy wyszukiwania pulpitu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr "Napraw zbyt częste ponowne renderowanie wykresu osi czasu pobierania"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr ""
+"Napraw znaczniki animowanych widżetów niezsynchronizowane z liczbą klatek na "
+"sekundę"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr "Napraw animację postępu dla pionowych pasów flagi dumy"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "Przerób okno dodatków"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "Dodaj gradient pod osią czasu pobierania"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "Dodaj przycisk filtra na stronie wyszukiwania"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr ""
+"Dodaj przycisk wyświetlania EULA dla niektórych aplikacji zastrzeżonych"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr "Nazwy zweryfikowanych deweloperów jako klikalne linki"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "Napraw kolory karty aktualizacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "Baner aktualizacji podąża za kolorem akcentu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>Zmiany</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "Aktualizacja do środowiska uruchomieniowego GNOME 50"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "Wymuś motyw ikon Adwaita dla spójności"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr "Dodaj obsługę klikalnych linków w opisach aplikacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr ""
+"Dodaj czasowo utrzymywaną pamięć podręczną tekstur asynchronicznych, co "
+"ogranicza migotanie obrazów"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr ""
+"Dodaj możliwość sortowania zainstalowanych aplikacji według rozmiaru w "
+"widoku biblioteki"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "Napraw podwójny cień wokół kart aktualizacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr ""
+"Napraw wyświetlanie pierścienia fokusa przez globalny przycisk postępu, gdy "
+"jest niewidoczny"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr "Napraw błędny łączny rozmiar wyświetlany w zadaniach aktualizacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr "Napraw pusty interfejs, gdy Flathub nie zakończył synchronizacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "Dziękujemy za lekturę i miłego dnia!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr ""
+"To wydanie zawiera wiele ulepszeń technicznych. Ten dziennik zmian obejmuje "
+"około 2 tygodni pracy."
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "Respektuj ustawienia kontroli rodzicielskiej systemu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr ""
+"Zamykaj procesy pobierania, gdy wszystkie okna są zamknięte, co zmniejsza "
+"łączne zużycie pamięci"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "Dodaj skróty klawiszowe do pełnego widoku aplikacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "Liczne aktualizacje tłumaczeń"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr ""
+"Napraw uszkodzoną stronę biblioteki, gdy model zainstalowanych aplikacji "
+"jest pusty"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr ""
+"Napraw błąd rzutowania liczby całkowitej, przez który RetroDeck miał 18,4 "
+"eksabajta"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr "Strony kategorii „wszystkie aplikacje” respektują filtry globalne"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "Napraw niektóre problemy z zawijaniem tekstu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr "To wydanie naprawia kilka błędów i znacznie ulepsza wyszukiwanie."
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"Jeśli przegapiłeś poprzednie wydanie: w wersji 0.7.9 dodaliśmy też możliwość "
+"anulowania operacji w widoku biblioteki, nowy karuzelę zrzutów ekranu, "
+"przyciski sugestii wyszukiwania oraz informacje o rozmiarze środowiska "
+"uruchomieniowego aplikacji. Można też pomijać okna potwierdzenia, trzymając "
+"Shift podczas rozpoczynania operacji."
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "Dziękujemy za lekturę!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**Nowe funkcje**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "Pigułki sugestii wyszukiwania"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "Operacje **anulowania instalacji**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "Pomijaj okna dialogowe, naciskając Shift"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr ""
+"Informacje o rozmiarze środowiska uruchomieniowego na stronach aplikacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**Zaktualizowano**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "Przeprojektowane okno „Co nowego”"
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr "Ulepszone wyniki wyszukiwania dzięki rankingom Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "Ulepszona karuzela zrzutów ekranu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"To wydanie pozwala przeglądać i usuwać aplikacje zainstalowane dla "
+"użytkownika z poziomu strony biblioteki w wersji Flatpak. Instalacja z "
+"zdalnych repozytoriów użytkownika nie jest jeszcze obsługiwana."
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "To wydanie zawiera następujące ulepszenia:"
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr "Łączy pasek zadań i stronę instalacji ze stroną biblioteki"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr ""
+"Dodaj numery zainstalowanych wersji każdej aplikacji na stronach biblioteki "
+"i aplikacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "Dodaj okno darowizn"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr ""
+"Napraw wykrywanie uszkodzonych dodatków i końca wsparcia środowiska "
+"uruchomieniowego"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "Dodaj klucz `enable-bulk-install` do sekcji wybranych"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr "Dodaj listę ciągów `override-eol-markings` w głównej konfiguracji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "Ulepsz okna kontekstowe"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "Napraw przedwczesne wyświetlanie paska pozostałych danych"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "Przełącznik obracania flag"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "Ulepsz podpowiedzi statystyk pobierania"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "Dodaj obsługę odczytu paczek flatpak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr ""
+"Napraw krytyczne dane wyjściowe pojawiające się czasem podczas operacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr "Napraw dymek błędu, który nie pojawiał się w pasku zadań operacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "Drobne wydanie z poprawkami"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr ""
+"Napraw pustą stronę zainstalowanych aplikacji po otwarciu drugiego okna"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "Napraw migotanie zrzutów ekranu w wynikach wyszukiwania"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr "Napraw brak flag dumy w niektórych lokalizacjach"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "Dodaj „Zainstaluj wszystkie” na stronę ulubionych"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "Przenoś dane użytkownika do kosza zamiast je usuwać"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "Drobne zmiany w oknie uprawnień"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr "Napraw uszkodzone filtrowanie aplikacji po końcu wsparcia"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "Dodaj filtr tekstowy na stronę zainstalowanych"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr ""
+"Dodaj opcjonalne mapowania tłumaczeń dla właściwości tekstowych w "
+"konfiguracjach YAML"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "Domyślnie ukrywaj aplikacje po końcu wsparcia"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "Wiele innych drobnych poprawek błędów i ulepszeń"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr ""
+"To niewielkie wydanie zapewnia poprawne wyświetlanie nowej ikony w KDE "
+"Plasma."
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "Nowa ikona stoiska na targu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "Usuń stylizację Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "Dodaj poziome wersje flag dumy"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr ""
+"Zaznaczanie tekstu w opisach aplikacji może obejmować podziały akapitów"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr "Obsługa kotwic i aliasów YAML w analizie konfiguracji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr ""
+"Znacznie ogranicz zapisy pamięci podręcznej na dysku, pomijając niezmienione "
+"wpisy"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "Pokaż status tła w dymku"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "Dodaj system uprawnień aplikacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "Przywróć adresy URL wydań"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr "Napraw akcję sync-remotes w oknie skrótów"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "Napraw wizualne przycięcia w animacjach komet"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "Obsługa konta Flathub z możliwością zarządzania zakładkami"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr ""
+"Zakładki Flathub zastępują liczbę gwiazdek; możesz dodawać lub usuwać "
+"zakładki na stronach aplikacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "Opcja „Pokazuj tylko zweryfikowane”"
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "Wyczerpujące strony kategorii dla większości kategorii"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr ""
+"Kategoria „Adwaita” lub „KDE” wyświetlana zależnie od środowiska pulpitu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr "Zaktualizowany wskaźnik zainstalowania na kafelkach aplikacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "3 nowe opcje flag"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr ""
+"Naprawiono dostawcę wyszukiwania GNOME, który pokazuje stronę aplikacji "
+"zamiast wyszukiwania"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr ""
+"Naprawiono problem, przez który identyfikatory URI flatpakref nie otwierały "
+"się, gdy aplikacja nie działała w tle"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr ""
+"Naprawiono problem, przez który niektóre aplikacje zastrzeżone były "
+"oznaczane jako „Specjalna licencja”"
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr "Naprawiono problem, przez który wykresy nie działały z dotykiem"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr ""
+"Kolejne szybkie wydanie przywracające sortowanie alfabetyczne na stronie "
+"zainstalowanych"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr ""
+"Szybkie wydanie umożliwiające ręczne odświeżenie, gdy Flathub działa "
+"niestabilnie"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr ""
+"Napraw częste zapisy na dysku; ustaw częstotliwość odświeżania na 1 dzień "
+"zamiast 1 godziny"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr "Dodaj opcję „Usuń dane użytkownika” przy odinstalowywaniu aplikacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr ""
+"Przerobiono wczytywanie na asynchroniczne, co znacznie przyspiesza je po "
+"pierwszym uruchomieniu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "Sekcja gier na stronie Flathub"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr ""
+"Ulepszony interfejs na urządzeniach mobilnych, zwłaszcza na stronach "
+"aplikacji"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr ""
+"Odznaki weryfikacji obok większości miejsc, w których pokazywane są aplikacje"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr "Dymek wyjaśniający, co oznaczają weryfikacja i jej brak"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr ""
+"Strona „Inne aplikacje tego dewelopera” dla deweloperów z ponad 6 aplikacjami"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr "Tagi pokazujące po kliknięciu inne aplikacje z tym samym tagiem"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "Okno klasyfikacji wiekowej"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "Zmieniono filtry wyszukiwania na globalne filtry treści"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "5 nowych flag dumy"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "Utrzymuj podsumowanie krótsze, między 10 a 35 znakami"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "Brak opisu"
+
 #~ msgid "Ubuntu Troubles!"
 #~ msgstr "Kłopoty Ubuntu!"
 
@@ -3575,13 +4501,16 @@ msgstr "Sklep — %s"
 #~ msgstr "Zniekształcony odnośnik"
 
 #~ msgid ""
-#~ "The link used to open this app has incorrect capitalization and may stop working in the future.\n"
+#~ "The link used to open this app has incorrect capitalization and may stop "
+#~ "working in the future.\n"
 #~ "\n"
 #~ "This is most likely caused by KRunner sending incorrect app IDs"
 #~ msgstr ""
-#~ "Odnośnik używany do otwarcia tej aplikacji ma niepoprawne wielkości liter i może przestać działać w przyszłości.\n"
+#~ "Odnośnik używany do otwarcia tej aplikacji ma niepoprawne wielkości liter "
+#~ "i może przestać działać w przyszłości.\n"
 #~ "\n"
-#~ "Jest to prawdopodobnie spowodowane przez aplikacje KRunner przesyłają niepoprawne identyfikatory aplikacji"
+#~ "Jest to prawdopodobnie spowodowane przez aplikacje KRunner przesyłają "
+#~ "niepoprawne identyfikatory aplikacji"
 
 #~ msgid "For This User Only"
 #~ msgstr "Tylko dla tego użytkownika"
@@ -3605,17 +4534,14 @@ msgstr "Sklep — %s"
 #~ msgid ""
 #~ "Select which version to install. May install additional shared components"
 #~ msgstr ""
-#~ "Wybierz wersję do zainstalowania. Może zainstalować dodatkowe współdzielone"
-#~ " składniki"
+#~ "Wybierz wersję do zainstalowania. Może zainstalować dodatkowe "
+#~ "współdzielone składniki"
 
 #~ msgid "May install additional shared components"
 #~ msgstr "Może zainstalować dodatkowe współdzielone składniki"
 
 #~ msgid "_Install"
 #~ msgstr "Za_instaluj"
-
-#~ msgid "Exhibit app page"
-#~ msgstr "Strona wystawy aplikacji"
 
 #~ msgid "App Size"
 #~ msgstr "Rozmiar aplikacji"

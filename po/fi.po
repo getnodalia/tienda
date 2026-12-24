@@ -29,7 +29,8 @@ msgstr "Lisää, poista tai päivitä tämän tietokoneen Flatpak-ohjelmistoja"
 #: data/os.nodalix.Store.desktop.in:11
 msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
 msgstr ""
-"System;Package;Manager;Discover;Flatpak;Software;App;Store;sovellus;äppi;appi;sovelluskauppa;ohjelma;ohjelmisto;"
+"System;Package;Manager;Discover;Flatpak;Software;App;Store;sovellus;äppi;"
+"appi;sovelluskauppa;ohjelma;ohjelmisto;"
 
 #: data/os.nodalix.Store.desktop.in:18
 msgid "New Window"
@@ -115,8 +116,8 @@ msgstr "Ei lisäosia näkyvissä"
 
 #: src/bz-addons-dialog.blp:82
 msgid ""
-"Your current filter preferences are hiding all known add-ons. Try adjusting"
-" them."
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
 msgstr ""
 "Suodattimen nykyiset asetukset piilottavat kaikki tunnetut lisäosat. Säädä "
 "suodatuksen asetuksia."
@@ -131,8 +132,8 @@ msgid "Download"
 msgstr "Lataus"
 
 #. Translators: As in 'The app is installed'.
-#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:356
-#: src/bz-full-view.blp:282 src/bz-releases-list.c:204
+#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:356 src/bz-full-view.blp:282
+#: src/bz-releases-list.c:204
 msgid "Installed"
 msgstr "Asennettu"
 
@@ -165,8 +166,7 @@ msgstr "Lisäosa sovellukselle %s"
 msgid "Show Less"
 msgstr "Näytä vähemmän"
 
-#: src/bz-addons-dialog.c:365 src/bz-full-view.c:612
-#: src/bz-section-view.blp:72
+#: src/bz-addons-dialog.c:365 src/bz-full-view.c:612 src/bz-section-view.blp:72
 msgid "Show More"
 msgstr "Näytä enemmän"
 
@@ -402,8 +402,7 @@ msgstr "Tunnistettavat tiedot"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:204
-msgid ""
-"No information regarding sharing of user information with third parties"
+msgid "No information regarding sharing of user information with third parties"
 msgstr ""
 "Ei tietoa liittyen käyttäjätiedon jakamisesta kolmansien osapuolten kanssa"
 
@@ -415,8 +414,7 @@ msgstr "Sijainnin jakaminen"
 #. TRANSLATORS: content rating description, see
 #. https://hughsie.github.io/oars/
 #: src/bz-age-rating-dialog.c:210
-msgid ""
-"No information regarding sharing of physical location with other users"
+msgid "No information regarding sharing of physical location with other users"
 msgstr "Ei tietoa liittyen fyysisen sijainnin jakamisesta muille käyttäjille"
 
 #. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
@@ -920,7 +918,7 @@ msgstr "_Asenna kaikki"
 
 #: src/bz-bundle-install-dialog.blp:20 src/bz-bundle-install-dialog.blp:26
 msgid "Bundle Installation"
-msgstr ""
+msgstr "Paketin asennus"
 
 #: src/bz-bundle-install-dialog.blp:198
 msgid "Additional dependencies may take extra space"
@@ -955,7 +953,7 @@ msgstr "Tuntematon asennuksen koko"
 #: src/bz-bundle-install-dialog.c:171
 #, c-format
 msgid "About %s to install"
-msgstr ""
+msgstr "Noin %s asennettavaksi"
 
 #: src/bz-bundle-install-dialog.c:214
 msgid "No special permissions"
@@ -991,8 +989,8 @@ msgid ""
 "There is no curation information provided on this system. You can still "
 "browse apps on Flathub"
 msgstr ""
-"Tämä järjestelmä ei sisällä valikointitietoa. Voit silti selata sovelluksia"
-" Flathubista"
+"Tämä järjestelmä ei sisällä valikointitietoa. Voit silti selata sovelluksia "
+"Flathubista"
 
 #: src/bz-curated-view.blp:33
 msgid "Browse Flathub"
@@ -1000,7 +998,7 @@ msgstr "Selaa Flathubia"
 
 #: src/bz-curated-view.blp:49
 msgid "Offline"
-msgstr ""
+msgstr "Offline"
 
 #: src/bz-developer-badge.c:94 src/bz-developer-badge.c:98
 msgid "Not Verified"
@@ -1033,13 +1031,13 @@ msgid ""
 "The ownership of the %1$s app ID has been verified by <b>%2$s</b> on "
 "<b>%3$s</b>."
 msgstr ""
-"Sovellustunnisteen %1$s omistajuuden on vahvistanut <b>%2$s</b> "
-"<b>%3$s</b>issa."
+"Sovellustunnisteen %1$s omistajuuden on vahvistanut <b>%2$s</b> <b>%3$s</"
+"b>issa."
 
 #: src/bz-developer-badge.c:260
 #, c-format
 msgid "The ownership of the %1$s app ID has been verified using %2$s."
-msgstr ""
+msgstr "%1$s-sovellustunnuksen omistajuus on vahvistettu käyttämällä %2$s."
 
 #: src/bz-developer-badge.c:264
 #, c-format
@@ -1547,8 +1545,7 @@ msgstr "Ole kotoisasti"
 #: src/bz-flathub-curated-section.vala:48
 msgid "Great apps for reading, watching movies, and playing games"
 msgstr ""
-"Loistavia sovelluksia lukemiseen, elokuvien katsomiseen ja pelien "
-"pelaamiseen"
+"Loistavia sovelluksia lukemiseen, elokuvien katsomiseen ja pelien pelaamiseen"
 
 #: src/bz-flathub-curated-section.vala:49
 msgid "Web Developer Essentials"
@@ -1642,10 +1639,12 @@ msgstr "Pelejä ja sovelluksia suosikkipeliesi pelaamiseen"
 msgid ""
 "This is a local preview, some details may differ from the published listing"
 msgstr ""
+"Tämä on paikallinen esikatselu, joten jotkin tiedot voivat poiketa "
+"julkaistusta kuvauksesta"
 
 #: src/bz-full-view.blp:96
 msgid "Preview Store Appearance"
-msgstr ""
+msgstr "Esikatsele kaupan ulkoasu"
 
 #: src/bz-full-view.blp:222
 msgid "_Support"
@@ -1696,9 +1695,8 @@ msgid ""
 "This app has a proprietary license, meaning the source code is developed "
 "privately and cannot be audited by an independent third party."
 msgstr ""
-"Tällä sovelluksella on omisteinen lisenssi. Se tarkoittaa, että lähdekoodia"
-" kehitetään yksityisesti, eikä sitä voi auditoida itsenäinen kolmas "
-"osapuoli."
+"Tällä sovelluksella on omisteinen lisenssi. Se tarkoittaa, että lähdekoodia "
+"kehitetään yksityisesti, eikä sitä voi auditoida itsenäinen kolmas osapuoli."
 
 #: src/bz-full-view.c:209
 msgid "Other Apps From This Developer"
@@ -1992,7 +1990,8 @@ msgstr "Tämän sovelluksen lisenssi ei ole tunnettu"
 #: src/bz-license-dialog.c:212
 #, c-format
 msgid ""
-"This app is developed in the open by an international community, and released under the %s license.\n"
+"This app is developed in the open by an international community, and "
+"released under the %s license.\n"
 "\n"
 "You can participate and help make it even better."
 msgstr ""
@@ -2002,11 +2001,15 @@ msgstr ""
 
 #: src/bz-license-dialog.c:220
 msgid ""
-"This app is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"This app is not developed in the open, so only its developers know how it "
+"works. It may be insecure in ways that are hard to detect, and it may change "
+"without oversight.\n"
 "\n"
 "You may or may not be able to contribute to this app."
 msgstr ""
-"Tätä sovellusta ei kehitetä avoimesti, joten vain sovelluksen kehittäjät tietävät miten se toimii. Sovellus saattaa muuttua yllättäen, ja tietoturvan tason määrittäminen on vaikeaa.\n"
+"Tätä sovellusta ei kehitetä avoimesti, joten vain sovelluksen kehittäjät "
+"tietävät miten se toimii. Sovellus saattaa muuttua yllättäen, ja tietoturvan "
+"tason määrittäminen on vaikeaa.\n"
 "\n"
 "Et välttämättä voi osallistua tai vaikuttaa sovelluksen kehitykseen."
 
@@ -2050,13 +2053,15 @@ msgstr "Hei, %s!"
 
 #: src/bz-metainfo-preview.c:105
 msgid "Add Icon to Metainfo Preview?"
-msgstr ""
+msgstr "Lisätäänkö metainfo-esikatseluun kuvake?"
 
 #: src/bz-metainfo-preview.c:108
 msgid ""
 "Metainfo files don't include app icons by themselves. Would you like to "
 "select one manually?"
 msgstr ""
+"Metainfo-tiedostoissa ei ole sovelluskuvakkeita. Haluatko valita kuvakkeen "
+"käsin?"
 
 #: src/bz-metainfo-preview.c:111
 msgid "Skip"
@@ -2115,14 +2120,12 @@ msgid "Preferences"
 msgstr "Asetukset"
 
 #: src/bz-preferences-dialog.blp:25
-msgid ""
-"Network connection is metered — automatic store data refresh is paused"
+msgid "Network connection is metered — automatic store data refresh is paused"
 msgstr ""
 "Verkkoyhteys on käytön mukaan laskutettava — automaattinen kauppadatan "
 "virkistäminen on keskeytetty"
 
-#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:244
-#: src/bz-window.blp:255
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:244 src/bz-window.blp:255
 msgid "Refresh Manually"
 msgstr "Virkistä manuaalisesti"
 
@@ -2180,8 +2183,7 @@ msgstr "Vain Flathub-tulokset"
 
 #: src/bz-preferences-dialog.blp:85
 msgid "Limit search and browse results to apps only available on Flathub"
-msgstr ""
-"Rajoita haku- ja selailutulokset vain Flathubissa oleviin sovelluksiin"
+msgstr "Rajoita haku- ja selailutulokset vain Flathubissa oleviin sovelluksiin"
 
 #: src/bz-preferences-dialog.blp:90
 msgid "_Verified Results Only"
@@ -2213,83 +2215,83 @@ msgstr "Pride-värit"
 
 #: src/bz-preferences-dialog.c:44
 msgid "Lesbian Pride Colors"
-msgstr ""
+msgstr "Lesbojen ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:45
 msgid "Male Homosexual Pride Colors"
-msgstr ""
+msgstr "Homomiesten ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:46
 msgid "Transgender Pride Colors"
-msgstr ""
+msgstr "Transsukupuolisten ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:47
 msgid "Nonbinary Pride Colors"
-msgstr ""
+msgstr "Ei-binaaristen ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:48
 msgid "Bisexual Pride Colors"
-msgstr ""
+msgstr "Biseksuaalien ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:49
 msgid "Asexual Pride Colors"
-msgstr ""
+msgstr "Aseksuaalien ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:50
 msgid "Pansexual Pride Colors"
-msgstr ""
+msgstr "Pansukupuolisten ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:51
 msgid "Aromantic Pride Colors"
-msgstr ""
+msgstr "Aromanttisten ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:52
 msgid "Genderfluid Pride Colors"
-msgstr ""
+msgstr "Genderfluidien ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:53
 msgid "Polysexual Pride Colors"
-msgstr ""
+msgstr "Polyseksuaalien ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:54
 msgid "Omnisexual Pride Colors"
-msgstr ""
+msgstr "Omniseksuaalien ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:55
 msgid "Aroace Pride Colors"
-msgstr ""
+msgstr "Aroace-ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:56
 msgid "Agender Pride Colors"
-msgstr ""
+msgstr "Agender-ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:57
 msgid "Genderqueer Pride Colors"
-msgstr ""
+msgstr "Genderqueer-ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:58
 msgid "Intersex Pride Colors"
-msgstr ""
+msgstr "Interseksuaalien ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:59
 msgid "Demigender Pride Colors"
-msgstr ""
+msgstr "Demigender-ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:60
 msgid "Biromantic Pride Colors"
-msgstr ""
+msgstr "Biromanttisten ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:61
 msgid "Disability Pride Colors"
-msgstr ""
+msgstr "Vammaisten ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:62
 msgid "Femboy Pride Colors"
-msgstr ""
+msgstr "Femboy-ylpeyden värit"
 
 #: src/bz-preferences-dialog.c:63
 msgid "Neutrois Pride Colors"
-msgstr ""
+msgstr "Neutroisten ylpeyden värit"
 
 #: src/bz-releases-dialog.blp:5 src/bz-updates-card.vala:167
 msgid "Version History"
@@ -2378,17 +2380,25 @@ msgstr "Mielivaltaiset oikeudet"
 
 #: src/bz-safety-dialog.blp:49
 msgid ""
-"This app has a permission that indirectly allows it to grant itself <b>any other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"This app has a permission that indirectly allows it to grant itself <b>any "
+"other permission it wants</b>, bypassing the Flatpak sandbox.\n"
 "\n"
-"It can therefore do anything a privileged, non-sandboxed application can do, such as accessing all your files and connecting to the internet.\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, "
+"such as accessing all your files and connecting to the internet.\n"
 "\n"
-"Viewing the other permissions may still give a better idea of what the app is likely to do."
+"Viewing the other permissions may still give a better idea of what the app "
+"is likely to do."
 msgstr ""
-"Tällä sovelluksella on käyttöoikeus, joka mahdollistaa sen epäsuorasti myöntää itselleen <b>minkä tahansa käyttöoikeuden</b>, ja siten ohittaa Flatpak-eristyksen.\n"
+"Tällä sovelluksella on käyttöoikeus, joka mahdollistaa sen epäsuorasti "
+"myöntää itselleen <b>minkä tahansa käyttöoikeuden</b>, ja siten ohittaa "
+"Flatpak-eristyksen.\n"
 "\n"
-"Näin ollen se voi tehdä mitä tahansa etuoikeutettua, mitä eristämättömät sovellukset voivat tehdä, kuten päästä tiedostoihisi ja yhdistää Internetiin.\n"
+"Näin ollen se voi tehdä mitä tahansa etuoikeutettua, mitä eristämättömät "
+"sovellukset voivat tehdä, kuten päästä tiedostoihisi ja yhdistää "
+"Internetiin.\n"
 "\n"
-"Muiden käyttöoikeuksien tarkastelu saattaa antaa vihjeitä, mitä sovellus todennäköisesti on aikeissa tehdä."
+"Muiden käyttöoikeuksien tarkastelu saattaa antaa vihjeitä, mitä sovellus "
+"todennäköisesti on aikeissa tehdä."
 
 #: src/bz-safety-dialog.blp:53
 msgid "View Other Permissions"
@@ -2413,8 +2423,7 @@ msgid ""
 "contain bugs or security vulnerabilities which will not be fixed."
 msgstr ""
 "Tämä sovellus käyttää vanhentunutta ohjelmistokehityspakettia (SDK), ja se "
-"saattaa sisältää ohjelmistovirheitä tai tietoturvaongelmia, joita ei "
-"korjata."
+"saattaa sisältää ohjelmistovirheitä tai tietoturvaongelmia, joita ei korjata."
 
 #: src/bz-safety-dialog.c:308 src/bz-safety-dialog.c:341
 msgid "Safety"
@@ -2783,20 +2792,38 @@ msgstr "“%s” on korkeariskinen"
 
 #: src/bz-transaction-dialog.c:221
 msgid ""
-"This app has full access to your system, including all <b>your files, browser history, saved passwords</b>, and more. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app has full access to your system, including all <b>your files, "
+"browser history, saved passwords</b>, and more. It also has access to the "
+"internet, meaning it could send your data to outside parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
-"Tällä sovelluksella on täysi pääsy järjestelmään, mukaan lukien <b>tiedostoihisi, selaushistoriaasi, tallennettuihin salasanoihin</b> ja niin edelleen. Sillä on pääsy myös Internetiin, mikä mahdollistaa datan lähettämisen kolmansille osapuolille.\n"
+"Tällä sovelluksella on täysi pääsy järjestelmään, mukaan lukien "
+"<b>tiedostoihisi, selaushistoriaasi, tallennettuihin salasanoihin</b> ja "
+"niin edelleen. Sillä on pääsy myös Internetiin, mikä mahdollistaa datan "
+"lähettämisen kolmansille osapuolille.\n"
 "\n"
-"Koska tämä sovellus on omisteinen eli suljettu luonteeltaan, sitä ei voi auditoida sen osalta, mitä sovellus tekee näillä oikeuksilla."
+"Koska tämä sovellus on omisteinen eli suljettu luonteeltaan, sitä ei voi "
+"auditoida sen osalta, mitä sovellus tekee näillä oikeuksilla."
 
 #: src/bz-transaction-dialog.c:230
 msgid ""
-"This app uses the legacy X11 windowing system, which allows it to <b>record all keystrokes, capture screenshots, and monitor other applications</b>. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"This app uses the legacy X11 windowing system, which allows it to <b>record "
+"all keystrokes, capture screenshots, and monitor other applications</b>. It "
+"also has access to the internet, meaning it could send your data to outside "
+"parties.\n"
 "\n"
-"Because the app is proprietary, it can not be audited for what it does with these permissions."
+"Because the app is proprietary, it can not be audited for what it does with "
+"these permissions."
 msgstr ""
+"Tämä sovellus käyttää vanhaa X11-ikkunointijärjestelmää, joka sallii sen "
+"<b>tallentaa kaikki näppäinpainallukset, ottaa kuvakaappauksia ja valvoa "
+"muita sovelluksia</b>. Sillä on myös pääsy internetiin, joten se voi "
+"lähettää tietojasi ulkopuolisille tahoille.\n"
+"\n"
+"Koska sovellus on omistusoikeudellinen, sen toimintaa näillä oikeuksilla ei "
+"voi tarkastaa."
 
 #: src/bz-transaction-dialog.c:246
 msgid "_Install Anyway"
@@ -2911,7 +2938,7 @@ msgstr[1] "%u sovelluksen käyttäjädata siirretty roskakoriin"
 #: src/bz-user-data-page.c:233
 #, c-format
 msgid "Trashed User Data for %s"
-msgstr ""
+msgstr "Roskakoriin siirretyt käyttäjätiedot kohteelle %s"
 
 #: src/bz-user-data-tile.blp:91
 msgid "Open User Data Folder"
@@ -2954,8 +2981,8 @@ msgstr "Katso mitä uutta se sisältää"
 msgid ""
 "You have a network connection but are viewing a cached version of Flathub"
 msgstr ""
-"Verkkoyhteys on käytettävissä, mutta katselet välimuistissa olevaa versiota"
-" Flathubista"
+"Verkkoyhteys on käytettävissä, mutta katselet välimuistissa olevaa versiota "
+"Flathubista"
 
 #: src/bz-window.blp:254
 msgid "Network connection is metered — automatic refreshes disabled"
@@ -3013,7 +3040,7 @@ msgstr "%.*f milj."
 #: src/context-tile-callbacks.c:82
 #, c-format
 msgid "%.*fK"
-msgstr ""
+msgstr "%.*fK"
 
 #: src/context-tile-callbacks.c:92
 #, c-format
@@ -3184,8 +3211,7 @@ msgstr "Pääsy järjestelmälaitteisiin"
 #: src/safety-calculator.c:138
 msgid "Can access system devices which require elevated permissions"
 msgstr ""
-"Voi käyttää järjestelmälaitteita, jotka vaativat korotettuja "
-"käyttöoikeuksia"
+"Voi käyttää järjestelmälaitteita, jotka vaativat korotettuja käyttöoikeuksia"
 
 #: src/safety-calculator.c:144
 msgid "Screen Contents Access"
@@ -3232,8 +3258,7 @@ msgstr "Luku-/kirjoitusoikeus kotikansioon"
 #: src/safety-calculator.c:181
 msgid "Can read and write all data in your home directory"
 msgstr ""
-"Voi lukea kaikkea kotikansiossasi olevaa sisältöä ja kirjoittaa "
-"kotikansioon"
+"Voi lukea kaikkea kotikansiossasi olevaa sisältöä ja kirjoittaa kotikansioon"
 
 #: src/safety-calculator.c:188
 msgid "Full File System Read Access"
@@ -3257,8 +3282,7 @@ msgstr "Luku-/kirjoitusoikeus Lataukset-kansioon"
 
 #: src/safety-calculator.c:207
 msgid "Can read and write all data in your downloads directory"
-msgstr ""
-"Voi lukea Lataukset-kansion sisällön ja kirjoittaa kyseiseen kansioon"
+msgstr "Voi lukea Lataukset-kansion sisällön ja kirjoittaa kyseiseen kansioon"
 
 #: src/safety-calculator.c:217
 msgid "Download Folder Read Access"
@@ -3306,18 +3330,15 @@ msgstr "Ei palvelupääsyä"
 
 #: src/safety-calculator.c:333
 msgid "Cannot access non-portal session or system services at all"
-msgstr ""
-"Ei lainkaan pääsyä portaalittomiin istunto- tai järjestelmäpalveluihin"
+msgstr "Ei lainkaan pääsyä portaalittomiin istunto- tai järjestelmäpalveluihin"
 
 #: src/safety-calculator.c:372
 msgid "Verified App Developer"
 msgstr "Vahvistettu sovelluskehittäjä"
 
 #: src/safety-calculator.c:373
-msgid ""
-"The developer of this app has been verified to be who they say they are"
-msgstr ""
-"Sovelluksen kehittäjän on vahvistettu olevan se, joka väittää olevansa"
+msgid "The developer of this app has been verified to be who they say they are"
+msgstr "Sovelluksen kehittäjän on vahvistettu olevan se, joka väittää olevansa"
 
 #: src/safety-calculator.c:382
 msgid "Proprietary Code"
@@ -3337,8 +3358,8 @@ msgstr "Koodi auditoitavissa"
 
 #: src/safety-calculator.c:394
 msgid ""
-"The source code is public and can be independently audited, which makes the"
-" app more likely to be safe"
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
 msgstr ""
 "Lähdekoodi on julkista ja itsenäisesti auditoitavissa, sovellus on "
 "todennäköisesti turvallinen"
@@ -3519,9 +3540,8 @@ msgid "Includes %s, %s and %s."
 msgstr "Mukaan lukien %s, %s ja %s."
 
 #: data/os.nodalix.Store.desktop.in:5 data/os.nodalix.Store.metainfo.xml.in:8
-#: src/bz-application.c:816 src/bz-donations-dialog.blp:8
-#: src/bz-window.blp:55 src/bz-window.blp:201 src/bz-window.c:435
-#: src/bz-window.c:436
+#: src/bz-application.c:816 src/bz-donations-dialog.blp:8 src/bz-window.blp:55
+#: src/bz-window.blp:201 src/bz-window.c:435 src/bz-window.c:436
 msgid "Store"
 msgstr "Kauppa"
 
@@ -3529,6 +3549,907 @@ msgstr "Kauppa"
 #, c-format
 msgid "Store — %s"
 msgstr "Kauppa — %s"
+
+#: src/bz-nxpm-page.blp:15 src/bz-window.blp:147
+msgid "Updates"
+msgstr "Päivitykset"
+
+#. Translators: the Nodalia suite of apps; it stays "Nodalia".
+#: src/bz-nxpm-page.blp:28
+msgid "Nodalia"
+msgstr "Nodalia"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Window"
+msgstr "Ikkuna"
+
+#: src/bz-application.c:1100
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and "
+"install applications in the Store while it is unavailable.\n"
+"\n"
+"You can still use the Store to browse and remove already installed apps."
+msgstr ""
+"Flathubia ei ole määritetty tälle järjestelmälle. Sovelluksia ei voi selata "
+"eikä asentaa kaupasta, kun se on pois käytöstä.\n"
+"\n"
+"Kauppaa voi silti käyttää jo asennettujen sovellusten selaamiseen ja "
+"poistamiseen."
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps "
+"from this source will show up in the Store.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"Tämän sovelluksen asentaminen saattaa edellyttää uuden ohjelmistolähteen "
+"lisäämistä. Muut tästä lähteestä peräisin olevat sovellukset näkyvät "
+"kaupassa.\n"
+"\n"
+"Lisää lähde vain, jos luotat siihen."
+
+#: src/bz-nxpm-page.blp:46
+msgid "Search Flatpak, Nodalia and official packages"
+msgstr "Hae Flatpak-, Nodalia- ja virallisia paketteja"
+
+#: src/bz-nxpm-page.blp:52
+msgid "Refresh updates"
+msgstr "Päivitä päivitykset"
+
+#: src/bz-nxpm-page.blp:68
+msgid "Update official packages"
+msgstr "Päivitä viralliset paketit"
+
+#: src/bz-nxpm-page.blp:69
+msgid "Apply the pending official repository updates together"
+msgstr ""
+"Ota vireillä olevat virallisten arkistojen päivitykset käyttöön yhdessä"
+
+#: src/bz-nxpm-page.blp:83
+msgid "Checking software"
+msgstr "Tarkistetaan ohjelmistoja"
+
+#: src/bz-nxpm-page.blp:84
+msgid "Asking NXPM for Flatpak and official repository updates."
+msgstr ""
+"Pyydetään NXPM:ää tarkistamaan Flatpak- ja virallisten arkistojen "
+"päivitykset."
+
+#: src/bz-nxpm-page.blp:109 src/bz-nxpm-page.c:321
+msgid "Software is up to date"
+msgstr "Ohjelmisto on ajan tasalla"
+
+#: src/bz-nxpm-page.blp:110 src/bz-nxpm-page.c:323
+msgid ""
+"Flatpak applications, Nodalia apps and official packages have no pending "
+"updates."
+msgstr ""
+"Flatpak-sovelluksissa, Nodalia-sovelluksissa ja virallisissa paketeissa ei "
+"ole vireillä olevia päivityksiä."
+
+#: src/bz-nxpm-page.blp:119
+msgid "NXPM is unavailable"
+msgstr "NXPM ei ole käytettävissä"
+
+#: src/bz-nxpm-page.c:98
+msgid "Waiting for NXPM…"
+msgstr "Odotetaan NXPM:ää…"
+
+#: src/bz-nxpm-page.c:108
+msgid "NXPM is not connected."
+msgstr "NXPM ei ole yhdistetty."
+
+#: src/bz-nxpm-page.c:113
+msgid "Requesting the operation…"
+msgstr "Pyydetään toimintoa…"
+
+#: src/bz-nxpm-page.c:217
+msgid "update available"
+msgstr "päivitys saatavilla"
+
+#: src/bz-nxpm-page.c:311 src/bz-nxpm-page.c:316
+msgid "Nothing found"
+msgstr "Mitään ei löytynyt"
+
+#: src/bz-nxpm-page.c:312
+msgid "NXPM has no Nodalia apps to offer."
+msgstr "NXPM:llä ei ole tarjottavia Nodalia-sovelluksia."
+
+#: src/bz-nxpm-page.c:317
+msgid "NXPM found no installed software."
+msgstr "NXPM ei löytänyt asennettuja ohjelmia."
+
+#: src/bz-preferences-dialog.blp:106
+msgid "_Desktop Window Controls"
+msgstr "_Työpöydän ikkunanhallinta"
+
+#: src/bz-preferences-dialog.blp:107
+msgid ""
+"Use the desktop's own minimize, maximize and close buttons. Takes effect the "
+"next time the Store starts"
+msgstr ""
+"Käytä työpöydän omia pienennä-, suurenna- ja sulje-painikkeita. Muutos tulee "
+"voimaan seuraavan kerran, kun kauppa käynnistyy"
+
+#: src/bz-preferences-dialog.c:291
+msgid "Nodalix Store needs to run in the background to check for app updates"
+msgstr ""
+"Nodalix-kaupan täytyy toimia taustalla, jotta sovellusten päivitykset "
+"voidaan tarkistaa"
+
+#: src/bz-transaction-tile.blp:211
+msgid "Finishing Up"
+msgstr "Viimeistellään"
+
+#: src/bz-window.blp:110
+msgid "Discover"
+msgstr "Löydä"
+
+#. Translators: Menu entry; "Store" is the translated name of the application.
+#: src/bz-window.blp:295
+msgid "_About Store"
+msgstr "_Tietoja kaupasta"
+
+#. Translators: "Store" is the translated name of the application.
+#: src/bz-window.blp:302
+msgid "_Quit Store"
+msgstr "_Lopeta kauppa"
+
+#: src/bz-window.c:1055
+msgid "You can't remove Nodalix Store from Nodalix Store!"
+msgstr "Nodalix-kauppaa ei voi poistaa Nodalix-kaupasta!"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Store"
+msgstr "Lopeta kauppa"
+
+#: data/os.nodalix.Store.desktop.in:7
+msgid "Find, install and update software on Nodalix OS"
+msgstr "Etsi, asenna ja päivitä ohjelmistoja Nodalix OS:ssä"
+
+#: data/os.nodalix.Store.desktop.in:9
+msgid "GTK;System;PackageManager;Discover;Flatpak;Software;Store;"
+msgstr "GTK;Järjestelmä;Pakettienhallinta;Löydä;Flatpak;Ohjelmisto;Kauppa;"
+
+#: data/os.nodalix.Store.metainfo.xml.in:59
+msgid "Exhibit app page"
+msgstr "Exhibit-sovelluksen sivu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and install applications"
+msgstr "Löydä ja asenna sovelluksia"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for Linux with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Uusi Linuxin sovelluskauppa, joka keskittyy sovellusten ja lisäosien "
+"löytämiseen ja asentamiseen Flatpak-lähteistä, erityisesti Flathubista."
+
+#: data/os.nodalix.Store.metainfo.xml.in:29 src/bz-application.c:703
+msgid "Adam Masciola"
+msgstr "Adam Masciola"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A new app store for GNOME with a focus on discovering and installing "
+"applications and addons from Flatpak remotes, particularly Flathub."
+msgstr ""
+"Uusi GNOME-sovelluskauppa, joka keskittyy sovellusten ja lisäosien "
+"löytämiseen ja asentamiseen Flatpak-lähteistä, erityisesti Flathubista."
+
+#: data/os.nodalix.Store.metainfo.xml.in:58
+msgid "Nucleus app page"
+msgstr "Nucleus-sovelluksen sivu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:8
+msgid "Discover and manage applications"
+msgstr "Löydä ja hallitse sovelluksia"
+
+#: data/os.nodalix.Store.metainfo.xml.in:10
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and addons, particularly from Flathub."
+msgstr ""
+"Nopea ja moderni Linuxin sovelluskauppa, joka keskittyy Flatpak-sovellusten "
+"ja lisäosien löytämiseen ja asentamiseen, erityisesti Flathubista."
+
+#: data/os.nodalix.Store.metainfo.xml.in:79
+#: data/os.nodalix.Store.metainfo.xml.in:101
+#: data/os.nodalix.Store.metainfo.xml.in:162
+#: data/os.nodalix.Store.metainfo.xml.in:187
+#: data/os.nodalix.Store.metainfo.xml.in:212
+msgid "<em>New Features</em>"
+msgstr "<em>Uudet ominaisuudet</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:83
+msgid "Added a \"Similar Apps\" section"
+msgstr "Lisätty «Samankaltaiset sovellukset» -osio"
+
+#: data/os.nodalix.Store.metainfo.xml.in:85
+#: data/os.nodalix.Store.metainfo.xml.in:111
+#: data/os.nodalix.Store.metainfo.xml.in:248
+#: data/os.nodalix.Store.metainfo.xml.in:278
+msgid "<em>Bug Fixes</em>"
+msgstr "<em>Virheenkorjaukset</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:89
+msgid "Fixed a crash when opening a second window while logged in"
+msgstr "Korjattu kaatuminen, kun toinen ikkuna avattiin kirjautuneena"
+
+#: data/os.nodalix.Store.metainfo.xml.in:90
+msgid "Only start on the Curated section if it is not empty"
+msgstr "Aloita Valitut-osiosta vain, jos se ei ole tyhjä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:91
+msgid ""
+"Stopped the carousel from changing the layout while screenshots are loading"
+msgstr "Karuselli ei enää muuta asettelua kuvakaappausten latautuessa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:93
+#: data/os.nodalix.Store.metainfo.xml.in:117
+#: data/os.nodalix.Store.metainfo.xml.in:135
+#: data/os.nodalix.Store.metainfo.xml.in:154
+#: data/os.nodalix.Store.metainfo.xml.in:179
+#: data/os.nodalix.Store.metainfo.xml.in:204
+#: data/os.nodalix.Store.metainfo.xml.in:229
+msgid "Thanks for reading, and have a great day!"
+msgstr "Kiitos lukemisesta ja mukavaa päivää!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:105
+msgid "Added three new tabs to the \"We ❤️ Games\" section"
+msgstr "Lisätty kolme uutta välilehteä «Rakastamme pelejä» -osioon"
+
+#: data/os.nodalix.Store.metainfo.xml.in:106
+msgid "App links can now span two columns"
+msgstr "Sovelluslinkit voivat nyt ulottua kahteen sarakkeeseen"
+
+#: data/os.nodalix.Store.metainfo.xml.in:107
+msgid "Improved the apps startup time"
+msgstr "Parannettu sovellusten käynnistysaikaa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:108
+msgid "Improved the image viewer opening animation"
+msgstr "Parannettu kuvankatselimen avautumisanimaatiota"
+
+#: data/os.nodalix.Store.metainfo.xml.in:109
+msgid "Made many accessibility improvements"
+msgstr "Tehty useita saavutettavuusparannuksia"
+
+#: data/os.nodalix.Store.metainfo.xml.in:115
+msgid ""
+"Fixed an issue where the app page would sometimes not update when busy "
+"refreshing"
+msgstr ""
+"Korjattu ongelma, jonka vuoksi sovellussivu ei joskus päivittynyt kiireisen "
+"virkistyksen aikana"
+
+#: data/os.nodalix.Store.metainfo.xml.in:125
+msgid "<em>Maintenance Release</em>"
+msgstr "<em>Ylläpitojulkaisu</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:129
+msgid "Add mobile search filter"
+msgstr "Lisää mobiilihakusuodatin"
+
+#: data/os.nodalix.Store.metainfo.xml.in:130
+msgid "Fix infinite fetching of user data folder size"
+msgstr "Korjaa käyttäjätietokansion koon loputon haku"
+
+#: data/os.nodalix.Store.metainfo.xml.in:131
+msgid "Add Network subcategories"
+msgstr "Lisää Verkko-alaluokat"
+
+#: data/os.nodalix.Store.metainfo.xml.in:132
+msgid "Remove tag list SEO-ism"
+msgstr "Poista tunnisteluettelo, joka oli hakukoneoptimointia varten"
+
+#: data/os.nodalix.Store.metainfo.xml.in:133
+msgid "Rework some UI components"
+msgstr "Uudista joitakin käyttöliittymän osia"
+
+#: data/os.nodalix.Store.metainfo.xml.in:143
+msgid ""
+"Hot fix for an issue where updates would not show. Also adds a cancel button "
+"to the app tiles on the search page."
+msgstr ""
+"Pikakorjaus ongelmaan, jossa päivityksiä ei näkynyt. Lisää myös "
+"peruutuspainikkeen hakusivun sovelluslaattoihin."
+
+#: data/os.nodalix.Store.metainfo.xml.in:146
+msgid "<em>Other Fixes</em>"
+msgstr "<em>Muut korjaukset</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:150
+msgid "Fix Flathub page svg graphics being rendered with a solid fill"
+msgstr "Korjaa Flathubin sivun SVG-grafiikat, joissa oli täyttö"
+
+#: data/os.nodalix.Store.metainfo.xml.in:151
+msgid "Disable broken graphs for very new Flathub apps"
+msgstr ""
+"Poista käytöstä rikkinäiset kaaviot hyvin uusista Flathub-sovelluksista"
+
+#: data/os.nodalix.Store.metainfo.xml.in:152
+msgid "Add workaround for KRunner sending broken app IDs"
+msgstr ""
+"Lisää kiertotie tilanteeseen, jossa KRunner lähettää virheellisiä "
+"sovellustunnuksia"
+
+#: data/os.nodalix.Store.metainfo.xml.in:166
+msgid "Add support for installing (.flatpak) bundles"
+msgstr "Lisää tuki (.flatpak)-pakettien asentamiseen"
+
+#: data/os.nodalix.Store.metainfo.xml.in:167
+msgid "New progress indicators"
+msgstr "Uudet edistymisilmaisimet"
+
+#: data/os.nodalix.Store.metainfo.xml.in:168
+msgid "The ability to view and delete app caches"
+msgstr "Mahdollisuus katsella ja poistaa sovellusten välimuisteja"
+
+#: data/os.nodalix.Store.metainfo.xml.in:170
+#: data/os.nodalix.Store.metainfo.xml.in:195
+#: data/os.nodalix.Store.metainfo.xml.in:222
+msgid "<em>Fixes</em>"
+msgstr "<em>Korjaukset</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:174
+msgid ""
+"Fix the download context tile not displaying a label for non-Flathub apps"
+msgstr ""
+"Korjaa latauskontekstilaatan näyttämättä jäänyt tunniste muille kuin Flathub-"
+"sovelluksille"
+
+#: data/os.nodalix.Store.metainfo.xml.in:175
+msgid "Reduce RAM usage when no windows are open"
+msgstr "Vähennä RAM-muistin käyttöä, kun ikkunoita ei ole auki"
+
+#: data/os.nodalix.Store.metainfo.xml.in:176
+msgid ""
+"Fix an issue where a window could open at the wrong size while a transaction "
+"was running"
+msgstr ""
+"Korjaa ongelma, jossa ikkuna saattoi avautua väärään kokoon käynnissä olevan "
+"toiminnon aikana"
+
+#: data/os.nodalix.Store.metainfo.xml.in:177
+#: data/os.nodalix.Store.metainfo.xml.in:202
+msgid "Many other bug fixes"
+msgstr "Monia muita virheenkorjauksia"
+
+#: data/os.nodalix.Store.metainfo.xml.in:191
+msgid "Add support for previewing metainfo files"
+msgstr "Lisää tuki metainfo-tiedostojen esikatseluun"
+
+#: data/os.nodalix.Store.metainfo.xml.in:192
+msgid "Show total installed apps number in the library view"
+msgstr "Näytä asennettujen sovellusten kokonaismäärä kirjastonäkymässä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:193
+msgid "Make exported desktop search provider app icon sizes adjustable"
+msgstr ""
+"Tee viedyn työpöydän hakupalvelun sovelluskuvakkeiden koosta säädettävä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:199
+msgid "Fix download timeline graph rerendering too much"
+msgstr "Korjaa latausaikajanan kaavion liian tiheä uudelleenpiirto"
+
+#: data/os.nodalix.Store.metainfo.xml.in:200
+msgid "Fix animated widget ticks not being in sync with fps"
+msgstr ""
+"Korjaa animoitujen widgetien merkit, jotka eivät olleet FPS-arvon mukaisia"
+
+#: data/os.nodalix.Store.metainfo.xml.in:201
+msgid "Fix progress animation for vertical pride flag stripes"
+msgstr "Korjaa pystysuorien ylpeyslippujen raitojen edistymisanimaatio"
+
+#: data/os.nodalix.Store.metainfo.xml.in:216
+msgid "Rework the add-ons dialog"
+msgstr "Uudista lisäosien valintaikkuna"
+
+#: data/os.nodalix.Store.metainfo.xml.in:217
+msgid "Add a gradient under the download timeline"
+msgstr "Lisää liukuva väri latausaikajanan alle"
+
+#: data/os.nodalix.Store.metainfo.xml.in:218
+msgid "Add a filter button to the search page"
+msgstr "Lisää suodatinpainike hakusivulle"
+
+#: data/os.nodalix.Store.metainfo.xml.in:219
+msgid "Add a button to show the EULA for some proprietary apps"
+msgstr ""
+"Lisää painike, jolla näytetään joidenkin omistusoikeudellisten sovellusten "
+"EULA"
+
+#: data/os.nodalix.Store.metainfo.xml.in:220
+msgid "Make the names of verified developers clickable links"
+msgstr "Tee vahvistettujen kehittäjien nimistä napsautettavia linkkejä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:226
+msgid "Fix the colours of the update card"
+msgstr "Korjaa päivityskortin värit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:227
+msgid "Make the update banner follow the accent colour"
+msgstr "Anna päivitysbannerin noudattaa korostusväriä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:237
+#: data/os.nodalix.Store.metainfo.xml.in:269
+msgid "<em>Changes</em>"
+msgstr "<em>Muutokset</em>"
+
+#: data/os.nodalix.Store.metainfo.xml.in:241
+msgid "Update to GNOME 50 Runtime"
+msgstr "Päivitys GNOME 50 -ajonaikaiseen ympäristöön"
+
+#: data/os.nodalix.Store.metainfo.xml.in:242
+msgid "Force Adwaita icon theme to ensure consistency"
+msgstr "Pakota Adwaita-kuvaketeema johdonmukaisuuden varmistamiseksi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:243
+msgid "Add support for clickable links in app descriptions"
+msgstr "Lisää tuki napsautettaville linkeille sovellusten kuvauksissa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:244
+msgid ""
+"Add timed lingering cache to async textures, thereby reducing image "
+"flickering"
+msgstr ""
+"Lisää ajastettu viivästyvä välimuisti asynkronisille tekstuureille, mikä "
+"vähentää kuvien välkkymistä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:245
+msgid "Add ability to sort installed apps by size in library view"
+msgstr ""
+"Lisää mahdollisuus lajitella asennetut sovellukset koon mukaan "
+"kirjastonäkymässä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:252
+msgid "Fix double shadow around update cards"
+msgstr "Korjaa päivityskorttien kaksinkertainen varjo"
+
+#: data/os.nodalix.Store.metainfo.xml.in:253
+msgid "Fix global progress button displaying a focus ring when invisible"
+msgstr ""
+"Korjaa globaali edistymispainike, joka näytti tarkennusrenkaan, kun se oli "
+"näkymätön"
+
+#: data/os.nodalix.Store.metainfo.xml.in:254
+msgid "Fix incorrect total size displayed on update tasks"
+msgstr "Korjaa päivitystehtävissä näkyvä väärä kokonaiskoko"
+
+#: data/os.nodalix.Store.metainfo.xml.in:255
+msgid "Fix empty UI when Flathub hasn't finished syncing yet"
+msgstr "Korjaa tyhjä käyttöliittymä, kun Flathub ei ole vielä synkronoitunut"
+
+#: data/os.nodalix.Store.metainfo.xml.in:257
+#: data/os.nodalix.Store.metainfo.xml.in:287
+msgid "Thanks for reading and have a great day!"
+msgstr "Kiitos lukemisesta ja mukavaa päivää!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:265
+msgid ""
+"This release contains many technical improvements. This changelog reflects "
+"roughly 2 weeks of work."
+msgstr ""
+"Tämä julkaisu sisältää paljon teknisiä parannuksia. Tämä muutosloki kattaa "
+"noin kaksi viikkoa työtä."
+
+#: data/os.nodalix.Store.metainfo.xml.in:273
+msgid "Respect system parental controls settings"
+msgstr "Noudata järjestelmän vanhempainvalvonnan asetuksia"
+
+#: data/os.nodalix.Store.metainfo.xml.in:274
+msgid ""
+"Reap download workers when all windows are closed, reducing total memory "
+"usage"
+msgstr ""
+"Vapauta lataustyöntekijät, kun kaikki ikkunat suljetaan, mikä vähentää "
+"kokonaismuistin käyttöä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:275
+msgid "Add mnemonics to full app view"
+msgstr "Lisää mnemonicit täydelliseen sovellusnäkymään"
+
+#: data/os.nodalix.Store.metainfo.xml.in:276
+msgid "Many updates to language translations"
+msgstr "Monia käännösten päivityksiä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:282
+msgid "Fix broken library page when backing installed apps model is empty"
+msgstr ""
+"Korjaa rikkinäinen kirjastosivu, kun varmuuskopioitujen asennettujen "
+"sovellusten malli on tyhjä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:283
+msgid ""
+"Fix int casting bug that was causing RetroDeck to appear to be 18.4 exabytes"
+msgstr ""
+"Korjaa kokonaislukumuunnosvirhe, jonka vuoksi RetroDeck näyttäytyi 18,4 "
+"eksatavuna"
+
+#: data/os.nodalix.Store.metainfo.xml.in:284
+msgid "Make \"all apps\" category pages respect global filters"
+msgstr "Saa kaikkien sovellusten luokkasivut noudattamaan yleisiä suodattimia"
+
+#: data/os.nodalix.Store.metainfo.xml.in:285
+msgid "Fix some text wrapping issues"
+msgstr "Korjaa joitakin tekstin rivittämisen ongelmia"
+
+#: data/os.nodalix.Store.metainfo.xml.in:295
+msgid "This release fixes some bugs and greatly improves search functionality."
+msgstr ""
+"Tämä julkaisu korjaa joitakin virheitä ja parantaa merkittävästi hakua."
+
+#: data/os.nodalix.Store.metainfo.xml.in:299
+msgid ""
+"If you missed the previous release, in 0.7.9 we also added the ability to "
+"cancel transactions in the library view, a brand new screenshots carousel, "
+"search suggestion buttons, and app runtime size information. You can also "
+"now skip confirmation dialogs by holding shift as you start a transaction."
+msgstr ""
+"Jos missasit edellisen julkaisun: versiossa 0.7.9 lisäsimme myös "
+"mahdollisuuden peruuttaa toimintoja kirjastonäkymässä, täysin uuden "
+"kuvakaappauskaruselin, hakuehdotuspainikkeet ja sovellusten ajonaikaisen "
+"koon tiedot. Voit myös ohittaa vahvistusikkunat pitämällä Vaihto-näppäintä "
+"painettuna toimintoa aloittaessasi."
+
+#: data/os.nodalix.Store.metainfo.xml.in:306
+msgid "Thanks for reading!"
+msgstr "Kiitos lukemisesta!"
+
+#: data/os.nodalix.Store.metainfo.xml.in:314
+msgid "**New Features**"
+msgstr "**Uudet ominaisuudet**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:316
+msgid "Search suggestion pills"
+msgstr "Hakuehdotuspillerit"
+
+#: data/os.nodalix.Store.metainfo.xml.in:317
+msgid "**Cancel installation** transactions"
+msgstr "**Asennuksen peruuttaminen** -toiminnot"
+
+#: data/os.nodalix.Store.metainfo.xml.in:318
+msgid "Skip dialogs by pressing shift"
+msgstr "Ohita valintaikkunat painamalla Vaihto"
+
+#: data/os.nodalix.Store.metainfo.xml.in:319
+msgid "Runtime size info for app pages"
+msgstr "Ajonaikaisen ympäristön kokotiedot sovellussivuilla"
+
+#: data/os.nodalix.Store.metainfo.xml.in:321
+msgid "**Updated**"
+msgstr "**Päivitetty**"
+
+#: data/os.nodalix.Store.metainfo.xml.in:323
+msgid "Redesigned \"What's New\" dialog"
+msgstr "Uudistettu «Mikä on uutta» -ikkuna"
+
+#: data/os.nodalix.Store.metainfo.xml.in:324
+msgid "Improved search results by utilizing Flathub rankings"
+msgstr "Parannetut hakutulokset Flathubin luokitusten avulla"
+
+#: data/os.nodalix.Store.metainfo.xml.in:325
+msgid "Improved screenshots carousel"
+msgstr "Parannettu kuvakaappauskaruselli"
+
+#: data/os.nodalix.Store.metainfo.xml.in:332
+msgid ""
+"This release lets you view and remove user-scoped installed apps from the "
+"library page in the Flatpak version of the app. Installing from user remotes "
+"is not supported yet."
+msgstr ""
+"Tämä julkaisu mahdollistaa käyttäjäkohtaisesti asennettujen sovellusten "
+"katselun ja poistamisen kirjastosivulta sovelluksen Flatpak-versiossa. "
+"Asentaminen käyttäjäkohtaisista lähteistä ei ole vielä tuettu."
+
+#: data/os.nodalix.Store.metainfo.xml.in:341
+#: data/os.nodalix.Store.metainfo.xml.in:355
+#: data/os.nodalix.Store.metainfo.xml.in:377
+#: data/os.nodalix.Store.metainfo.xml.in:389
+#: data/os.nodalix.Store.metainfo.xml.in:410
+#: data/os.nodalix.Store.metainfo.xml.in:429
+#: data/os.nodalix.Store.metainfo.xml.in:460
+#: data/os.nodalix.Store.metainfo.xml.in:471
+msgid "This release comes with the following improvements:"
+msgstr "Tämä julkaisu sisältää seuraavat parannukset:"
+
+#: data/os.nodalix.Store.metainfo.xml.in:343
+msgid "Merges the task sidebar and install page into the library page"
+msgstr "Tehtäväsivupalkki ja asennussivu yhdistetään kirjastosivuun"
+
+#: data/os.nodalix.Store.metainfo.xml.in:344
+msgid "Add installed version numbers of each app on the library and app pages"
+msgstr ""
+"Lisää kunkin sovelluksen asennetut versionumerot kirjasto- ja "
+"sovellussivuille"
+
+#: data/os.nodalix.Store.metainfo.xml.in:345
+msgid "Add donations dialog"
+msgstr "Lisää lahjoitusikkuna"
+
+#: data/os.nodalix.Store.metainfo.xml.in:346
+msgid "Fix broken add-on and runtime eol detection"
+msgstr "Korjaa lisäosien ja ajonaikaisen ympäristön päättymisen tunnistus"
+
+#: data/os.nodalix.Store.metainfo.xml.in:347
+msgid "Add `enable-bulk-install` key to curated sections"
+msgstr "Lisää avain `enable-bulk-install` valittuihin osioihin"
+
+#: data/os.nodalix.Store.metainfo.xml.in:348
+msgid "Add `override-eol-markings` main config string list"
+msgstr "Lisää `override-eol-markings`-merkkijonoluettelo pääasetuksiin"
+
+#: data/os.nodalix.Store.metainfo.xml.in:357
+msgid "Improve context dialogs"
+msgstr "Paranna kontekstivalintaikkunoita"
+
+#: data/os.nodalix.Store.metainfo.xml.in:358
+msgid "Fix leftover data bar being shown prematurely"
+msgstr "Korjaa jäännöstietopalkin näkyminen liian aikaisin"
+
+#: data/os.nodalix.Store.metainfo.xml.in:359
+msgid "Have a rotation toggle for flags"
+msgstr "Lisää lippujen kiertokytkin"
+
+#: data/os.nodalix.Store.metainfo.xml.in:361
+msgid "Improve download statistics tooltips"
+msgstr "Paranna lataustilastojen vihjeitä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:362
+msgid "Add read support for flatpak bundles"
+msgstr "Lisää lukutuki flatpak-paketeille"
+
+#: data/os.nodalix.Store.metainfo.xml.in:363
+msgid "Fix critical output sometimes during transactions"
+msgstr "Korjaa kriittinen tuloste, joka joskus näkyi toimintojen aikana"
+
+#: data/os.nodalix.Store.metainfo.xml.in:364
+msgid "Fix error popover refusing to spawn in transaction sidebar"
+msgstr "Korjaa virheponnahdusikkuna, joka ei avautunut toimintosivupalkissa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:371
+msgid "Minor bugfix release"
+msgstr "Pieni virheenkorjausjulkaisu"
+
+#: data/os.nodalix.Store.metainfo.xml.in:379
+msgid "Fix issue where installed page is empty on opening second window"
+msgstr ""
+"Korjaa ongelma, jossa asennettujen sovellusten sivu oli tyhjä toista ikkunaa "
+"avattaessa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:380
+msgid "Fix screenshot flickering in search results"
+msgstr "Korjaa kuvakaappausten välkkyminen hakutuloksissa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:381
+msgid "Fix pride flags sometimes not showing on certain locales"
+msgstr "Korjaa joskus näkymättömät ylpeyslipput tietyillä kielialueilla"
+
+#: data/os.nodalix.Store.metainfo.xml.in:382
+msgid "Add \"Install all\" to favorites page"
+msgstr "Lisää «Asenna kaikki» suosikkisivulle"
+
+#: data/os.nodalix.Store.metainfo.xml.in:391
+msgid "Trash user data instead of deleting"
+msgstr "Siirrä käyttäjätiedot roskakoriin poistamisen sijaan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:392
+msgid "Tweaks to permissions dialog"
+msgstr "Hienosäädöt käyttöoikeusikkunaan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:393
+msgid "Fix broken EOL filtering"
+msgstr "Korjaa rikkinäinen päättymissuodatus"
+
+#: data/os.nodalix.Store.metainfo.xml.in:394
+msgid "Add text filter to installed page"
+msgstr "Lisää tekstisuodatin asennettujen sivulle"
+
+#: data/os.nodalix.Store.metainfo.xml.in:395
+msgid ""
+"Add optional translations mappings for string properties in YAML configs"
+msgstr ""
+"Lisää valinnaiset käännösmäärittelyt YAML-asetusten merkkijonoominaisuuksille"
+
+#: data/os.nodalix.Store.metainfo.xml.in:396
+msgid "Hide EOL apps by default"
+msgstr "Piilota päättyneet sovellukset oletuksena"
+
+#: data/os.nodalix.Store.metainfo.xml.in:397
+msgid "Many other minor bug fixes and improvements"
+msgstr "Monia muita pieniä virheenkorjauksia ja parannuksia"
+
+#: data/os.nodalix.Store.metainfo.xml.in:404
+msgid ""
+"This small release ensures the new icon is rendered correctly on KDE Plasma."
+msgstr ""
+"Tämä pieni julkaisu varmistaa, että uusi kuvake näkyy oikein KDE Plasmassa."
+
+#: data/os.nodalix.Store.metainfo.xml.in:412
+msgid "New market stall icon"
+msgstr "Uusi markkinakojun kuvake"
+
+#: data/os.nodalix.Store.metainfo.xml.in:413
+msgid "Remove Flathub styling"
+msgstr "Poista Flathub-tyyli"
+
+#: data/os.nodalix.Store.metainfo.xml.in:414
+msgid "Add horizontal versions of pride flags"
+msgstr "Lisää vaakasuuntaiset versiot ylpeyslipuista"
+
+#: data/os.nodalix.Store.metainfo.xml.in:415
+msgid "Text selection in app descriptions can be made across paragraph breaks"
+msgstr "Tekstin valinta sovellusten kuvauksissa voi ulottua kappalerajojen yli"
+
+#: data/os.nodalix.Store.metainfo.xml.in:416
+msgid "Support YAML anchors and aliases in config parsing"
+msgstr "Tue YAML-ankkureita ja aliaksia asetusten jäsentämisessä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:417
+msgid ""
+"Drastically reduce disk cache writes over time by skipping unchanged entries"
+msgstr ""
+"Vähennä levyn välimuistikirjoituksia merkittävästi ohittamalla "
+"muuttumattomat merkinnät"
+
+#: data/os.nodalix.Store.metainfo.xml.in:418
+msgid "Show background status in popover"
+msgstr "Näytä taustatila ponnahdusikkunassa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:419
+msgid "Add app permission system"
+msgstr "Lisää sovellusten käyttöoikeusjärjestelmä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:420
+msgid "Add back release URLs"
+msgstr "Palauta julkaisujen URL-osoitteet"
+
+#: data/os.nodalix.Store.metainfo.xml.in:421
+msgid "Fix sync-remotes action in shortcut dialog"
+msgstr "Korjaa sync-remotes-toiminto pikanäppäinikkunassa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:422
+msgid "Fix visual hiccups in comet animations"
+msgstr "Korjaa visuaaliset nykäykset komeettaanimaatioissa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:431
+msgid "Flathub account support with the ability to manage bookmarks"
+msgstr "Flathub-tilituki kirjanmerkkien hallinnalla"
+
+#: data/os.nodalix.Store.metainfo.xml.in:432
+msgid ""
+"Flathub bookmarks replace star count; you can add or remove bookmarks from "
+"app pages"
+msgstr ""
+"Flathub-kirjanmerkit korvaavat tähtilaskurin; voit lisätä tai poistaa "
+"kirjanmerkkejä sovellussivuilla"
+
+#: data/os.nodalix.Store.metainfo.xml.in:433
+msgid "An \"Only Show Verified\" option"
+msgstr "Vaihtoehto «Näytä vain vahvistetut»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:434
+msgid "Exhaustive category pages for most categories"
+msgstr "Kattavat luokkasivut useimmille luokille"
+
+#: data/os.nodalix.Store.metainfo.xml.in:435
+msgid "An \"Adwaita\" or \"KDE\" category shown based on desktop environment"
+msgstr "Luokka «Adwaita» tai «KDE» työpöytäympäristön mukaan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:436
+msgid "Updated installed indicator for app tiles"
+msgstr "Päivitetty asennettu-merkkivalo sovelluslaatoissa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:437
+msgid "3 new flag options"
+msgstr "3 uutta lippuvaihtoehtoa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:438
+msgid "Fixed GNOME search provider to show the app page instead of search"
+msgstr "Korjattu GNOME-hakupalvelu näyttämään sovellussivu hakusivun sijaan"
+
+#: data/os.nodalix.Store.metainfo.xml.in:439
+msgid ""
+"Fixed issue where flatpakref URIs did not open when the app wasn't running "
+"in the background"
+msgstr ""
+"Korjattu ongelma, jossa flatpakref-URI-osoitteet eivät avautuneet, kun "
+"sovellus ei ollut käynnissä taustalla"
+
+#: data/os.nodalix.Store.metainfo.xml.in:440
+msgid ""
+"Fixed issue where some proprietary apps were marked as \"Special License\""
+msgstr ""
+"Korjattu ongelma, jossa jotkin omistusoikeudelliset sovellukset merkittiin "
+"«Erityislisenssiksi»"
+
+#: data/os.nodalix.Store.metainfo.xml.in:441
+msgid "Fixed issue where graphs did not work with touch"
+msgstr "Korjattu ongelma, jossa kaaviot eivät toimineet kosketusnäytöllä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:448
+msgid ""
+"Another quick release to restore alphabetical sorting on the installed page"
+msgstr ""
+"Toinen pikajulkaisu, jolla palautettiin aakkosellinen lajittelu asennettujen "
+"sivulla"
+
+#: data/os.nodalix.Store.metainfo.xml.in:454
+msgid "Quick release to allow manual refresh if flathub is being flaky"
+msgstr "Pikajulkaisu, jolla voi päivittää käsin, jos Flathub on epävakaa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:462
+msgid ""
+"Fix frequent disk writes; set refresh frequency to 1 day rather than 1 hour"
+msgstr ""
+"Korjaa tiheät levykirjoitukset; virkistystiheys on nyt 1 päivä eikä 1 tunti"
+
+#: data/os.nodalix.Store.metainfo.xml.in:463
+msgid "Add \"Delete User Data\" option when uninstalling an app"
+msgstr ""
+"Lisää «Poista käyttäjätiedot» -vaihtoehto sovelluksen poistamisen yhteyteen"
+
+#: data/os.nodalix.Store.metainfo.xml.in:473
+msgid ""
+"Reworked loading to be substantially faster after first start via async "
+"loading"
+msgstr ""
+"Lataus tehty uudelleen, ja se on paljon nopeampi ensimmäisen käynnistyksen "
+"jälkeen asynkronisen latauksen ansiosta"
+
+#: data/os.nodalix.Store.metainfo.xml.in:474
+msgid "A gaming section on the Flathub page"
+msgstr "Pelit-osio Flathub-sivulla"
+
+#: data/os.nodalix.Store.metainfo.xml.in:475
+msgid "Improved UI on mobile, especially on app pages"
+msgstr "Parannettu mobiilikäyttöliittymä, erityisesti sovellussivuilla"
+
+#: data/os.nodalix.Store.metainfo.xml.in:476
+msgid "Verified badges next to most places where apps are shown"
+msgstr "Vahvistetun merkit useimpien sovellusten näyttöpaikkojen vieressä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:477
+msgid "A popover that explains what verification and non-verification mean"
+msgstr ""
+"Ponnahdusikkuna, joka selittää vahvistuksen ja vahvistamattomuuden "
+"merkityksen"
+
+#: data/os.nodalix.Store.metainfo.xml.in:478
+msgid "An \"other apps by\" page for when a developer has more than 6 apps"
+msgstr ""
+"«Muut sovellukset tekijältä» -sivu tilanteisiin, joissa kehittäjällä on yli "
+"6 sovellusta"
+
+#: data/os.nodalix.Store.metainfo.xml.in:479
+msgid "Tags that show other apps with the same tag when pressed"
+msgstr ""
+"Tunnisteet, jotka näyttävät muut saman tunnisteen sovellukset painettaessa"
+
+#: data/os.nodalix.Store.metainfo.xml.in:480
+msgid "An age rating dialog"
+msgstr "Ikärajaluokitusikkuna"
+
+#: data/os.nodalix.Store.metainfo.xml.in:481
+msgid "Changed search filters into global content filters"
+msgstr "Hakusuodattimet muutettiin yleisiksi sisältösuodattimiksi"
+
+#: data/os.nodalix.Store.metainfo.xml.in:482
+msgid "5 new pride flags"
+msgstr "5 uutta ylpeyslippua"
+
+#: data/os.nodalix.Store.metainfo.xml.in:9
+msgid "Keep the summary shorter, between 10 and 35 characters"
+msgstr "Pidä yhteenveto lyhyempänä, 10–35 merkkiä"
+
+#: data/os.nodalix.Store.metainfo.xml.in:11
+msgid "No description"
+msgstr "Ei kuvausta"
 
 #~ msgid "Ubuntu Troubles!"
 #~ msgstr "Ubuntu-ongelmia!"
