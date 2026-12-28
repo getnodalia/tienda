@@ -3,8 +3,9 @@
  * Arco es la fuente de interfaz de Nodalix. Adwaita cubre sistemas
  * que aún no tienen instalado el paquete de fuentes. */
 :root {
-  --ndl-font-family-ui: "Nodalia Arco", "Adwaita Sans", Cantarell, sans-serif;
-  --ndl-font-family-display: "Nodalia Arco", "Adwaita Sans", Cantarell, sans-serif;
+  --ndl-font-family-ui: "Nodalia Arco", "Nodalia Emoji", "Adwaita Sans", Cantarell, sans-serif;
+  --ndl-font-family-mono: "Nodalia Arco Mono", "Nodalia Emoji", monospace;
+  --ndl-font-family-display: "Nodalia Arco", "Nodalia Emoji", "Adwaita Sans", Cantarell, sans-serif;
 }
 
 /* AdwSpinRow: el campo numérico va dentro de la fila, sin la píldora de NDL. */
