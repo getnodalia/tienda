@@ -17,7 +17,7 @@ que NDL documenta para las apps GTK existentes.
 - La hoja de color cambia sola entre claro, oscuro y alto contraste según
   `AdwStyleManager`. La densidad es la regular.
 - `src/ndl/nodalix-overrides.css` es una hoja nuestra: apunta la tipografía de
-  NDL a Adwaita Sans (Nodalix no empaqueta Inter ni Sora).
+  NDL a Nodalia Arco, que Nodalix instala con el sistema (Adwaita Sans donde no esté).
 - `src/ndl/nodalix-store.css` es la otra: viste con tokens de NDL lo que es
   propio de la Tienda y no de libadwaita (búsqueda, teselas de categoría,
   píldoras, indicadores de color, secciones de la portada). Se carga por
