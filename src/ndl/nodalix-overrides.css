@@ -3,9 +3,9 @@
  * Tipografía: la de Nodalia, Nodalia Arco, que Nodalix instala con el sistema
  * (paquete nodalix-fonts). Donde no esté, la del sistema. */
 :root {
-  --ndl-font-family-ui: "Nodalia Arco", "Adwaita Sans", Cantarell, sans-serif;
-  --ndl-font-family-display: "Nodalia Arco", "Adwaita Sans", Cantarell, sans-serif;
-  --ndl-font-family-mono: "Nodalia Arco Mono", "Adwaita Mono", monospace;
+  --ndl-font-family-ui: "Nodalia Arco", "Nodalia Emoji", "Adwaita Sans", Cantarell, sans-serif;
+  --ndl-font-family-display: "Nodalia Arco", "Nodalia Emoji", "Adwaita Sans", Cantarell, sans-serif;
+  --ndl-font-family-mono: "Nodalia Arco Mono", "Nodalia Emoji", "Adwaita Mono", monospace;
 }
 
 /* AdwSpinRow: el campo numérico va dentro de la fila, sin la píldora de NDL. */
